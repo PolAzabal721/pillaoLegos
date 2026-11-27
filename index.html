@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pillao Bloques: comparador de precios de sets de construcción</title>
+<meta name="description" content="Compara el precio de cada set de construcción en tiendas de España y elige la oferta más barata con envío.">
+<meta name="theme-color" content="#eef0f5" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1120" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="fonts/fuentes.css">
+<link rel="stylesheet" href="sistema.css">
+<link rel="stylesheet" href="web.css">
+<style>:root{--vert:#ffcf3a}</style>
+</head>
+<body>
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<div class="aviso" role="note">Prototipo: precios reales de las tiendas a las que ya tenemos acceso, sin publicar</div>
+<header class="cab"><div class="cab__in">
+  <a class="marca" href="./" translate="no">Pillao <b>Bloques</b></a>
+  <label class="busca"><span class="sr">Buscar set</span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" name="q" placeholder="Nombre del set o número, p. ej. 75401…" autocomplete="off"></label>
+  <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+</div></header>
+
+<div class="pag">
+<aside class="lado" id="filtros" aria-label="Filtros">
+  <div class="grupo"><h2>Tema</h2><div id="f-grupo"></div></div>
+  <div class="grupo"><h2>Tienda</h2><div id="f-tienda"></div></div>
+  <div class="grupo"><h2>Disponibilidad</h2><label class="op"><input type="checkbox" id="f-stock"> Solo en stock</label></div>
+</aside>
+
+<main id="contenido">
+  <button class="ver-filtros" id="ver-filtros" type="button" aria-expanded="false" aria-controls="filtros">Filtros</button>
+  <h1>Precios de sets de construcción en España</h1>
+  <p class="sub" id="resumen">Cargando precios…</p>
+  <p class="cuenta" id="cuenta" aria-live="polite"></p>
+  <div id="lista"></div>
+  <button class="ir mas" id="mas" type="button" hidden>Ver más sets</button>
+</main>
+</div>
+<footer class="pie">Pillao Bloques compara precios; la compra se hace en cada tienda. LEGO es una marca de LEGO Group, que no patrocina ni respalda esta web. Algunos enlaces son de afiliado: si compras, la tienda nos paga una comisión y a ti no te cuesta más.</footer>
+<script>
+window.CONFIG = {
+  unidad: ["set", "sets"],
+  colExtra: "",
+  grupo: function (p) {
+    var n = p.nombre;
+    var temas = [["Star Wars", /star wars/i], ["Marvel", /marvel|spider-?man|super heroes|vengadores|avengers/i], ["Technic", /technic/i], ["Pokémon", /pok[eé]mon/i],
+      ["Animal Crossing", /animal crossing/i], ["Super Mario", /super mario|mario/i], ["Ninjago", /ninjago/i], ["Disney", /disney/i],
+      ["Fórmula 1", /f[oó]rmula 1|\bf1\b|mclaren|mercedes-amg/i], ["Harry Potter", /harry potter|hogwarts/i], ["One Piece", /one piece/i],
+      ["Icons", /icons|e\.t\.|gremlins/i], ["City", /\bcity\b/i], ["Friends", /friends/i]];
+    for (var i = 0; i < temas.length; i++) if (temas[i][1].test(n)) return temas[i][0];
+    return "Otros";
+  },
+  titulo: function (p) { return p.nombre + (p.set ? " · set " + p.set : ""); },
+  datos: function (p) {
+    var n = p.ofertas.map(function (o) { return o.tienda; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).length;
+    return [this.grupo(p), n === 1 ? "1 tienda" : "<b>" + n + "</b> tiendas"];
+  },
+  sellos: function (p) {
+    var s = p.ofertas.filter(function (o) { return o.stock; }).map(function (o) { return o.total; });
+    if (s.length > 1) { var ah = Math.max.apply(0, s) - Math.min.apply(0, s); if (ah >= 1) return ['<span class="sello sello--ok">Ahorras ' + ah.toLocaleString("es-ES", { maximumFractionDigits: 2 }) + " € eligiendo bien</span>"]; }
+    return [];
+  }
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

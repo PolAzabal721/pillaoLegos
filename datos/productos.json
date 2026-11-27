@@ -1,0 +1,758 @@
+{
+ "actualizado": "2026-11-27T14:17:06+00:00",
+ "tiendas": {
+  "todoconsolas": {
+   "nombre": "Todo Consolas",
+   "afiliado": true
+  },
+  "mediamarkt": {
+   "nombre": "MediaMarkt",
+   "afiliado": true
+  },
+  "ebay": {
+   "nombre": "eBay",
+   "afiliado": false
+  }
+ },
+ "productos": [
+  {
+   "id": "76336",
+   "set": "76336",
+   "nombre": "Coche de Spider-Man vs. Lobezno Venomizado",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/274767-specific_photo2.jpg?20260806180201",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 14.95,
+     "envio": 0.0,
+     "total": 14.95,
+     "url": "https://www.awin1.com/pclick.php?p=45519418604&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.8,
+     "envio": 15.0,
+     "total": 34.8,
+     "url": "https://www.ebay.es/itm/205988109353?_skw=lego+76336&hash=item2ff5d91c29:g:zvEAAeSw0UVpYktw",
+     "stock": true,
+     "titulo": "LEGO 76336 COCHE DE SPEDER MAN VS WOLVERINE VENOMIZED SUPER HÉROES"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.45,
+     "envio": 16.54,
+     "total": 35.99,
+     "url": "https://www.ebay.es/itm/377585205452?_skw=lego+76336&hash=item57e9d500cc:g:03cAAeSwlrBq15gt",
+     "stock": true,
+     "titulo": "LEGO® Super Heroes 76336 Spider-Man Auto vs. Venomized Wolverine NEU OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 21.26,
+     "envio": 15.0,
+     "total": 36.26,
+     "url": "https://www.ebay.es/itm/206693342688?_skw=lego+76336&hash=item301fe21de0:g:zvEAAeSw0UVpYktw",
+     "stock": true,
+     "titulo": "LEGO 76336 Auto Speder Man Vs Venomized Wolverine Super Heroes"
+    }
+   ]
+  },
+  {
+   "id": "21370",
+   "set": "21370",
+   "nombre": "E.T. El Extraterrestre",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283807-specific_photo1.jpg?20261114193434",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 83.79,
+     "envio": 7.05,
+     "total": 90.84,
+     "url": "https://www.ebay.es/itm/287760613473?_skw=lego+21370&hash=item42ffde8061:g:snMAAeSwUrdqfH03",
+     "stock": true,
+     "titulo": "E.T. the Extra-Terrestrial (21370), LEGO LEGO Ideas de extraterrestres NUEVO EMBALAJE ORIGINAL"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 95.0,
+     "envio": 0.0,
+     "total": 95.0,
+     "url": "https://www.ebay.es/itm/327437970037?_skw=lego+21370&hash=item4c3cd2ea75:g:qD4AAeSwSk1q6lLA",
+     "stock": true,
+     "titulo": "LEGO® Ideas™ E.T. el Extra-Terrestre 21370 ¡NUEVO! Envío 24h"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 85.0,
+     "envio": 10.0,
+     "total": 95.0,
+     "url": "https://www.ebay.es/itm/860168679037?_skw=lego+21370&hash=itemc8460c6e7d:g:18MAAeSwvURrA3~1",
+     "stock": true,
+     "titulo": "LEGO Ideas E.T. The Extra-Terrestrial 21370 Set Completo 1226 Piezas 18+"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 99.95,
+     "envio": 0.0,
+     "total": 99.95,
+     "url": "https://www.awin1.com/pclick.php?p=46842994209&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "43017",
+   "set": "43017",
+   "nombre": "Editions Formula 1 43017 McLaren Mastercard F1 Team: Casco de Oscar Piastri",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279500-specific_photo1.jpg?20260929101936",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 64.95,
+     "envio": 0.0,
+     "total": 64.95,
+     "url": "https://www.awin1.com/pclick.php?p=46168666164&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.27,
+     "envio": 18.35,
+     "total": 65.62,
+     "url": "https://www.ebay.es/itm/147683270417?_skw=lego+43017&hash=item22629bdf11:g:zzsAAeSwEJBq-wol",
+     "stock": true,
+     "titulo": "Casco McLaren Mastercard F1® Team Oscar Piastri 43017 - nuevo..."
+    },
+    {
+     "tienda": "ebay",
+     "precio": 72.0,
+     "envio": 10.5,
+     "total": 82.5,
+     "url": "https://www.ebay.es/itm/800871256134?_skw=lego+43017&hash=itemba77a59046:g:VL4AAeSw64pq6dH3",
+     "stock": true,
+     "titulo": "LEGO Editions 43017 Casco de Oscar Placas McLaren Mastercard F1 Team Nuevo Coche"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 79.51,
+     "envio": 16.11,
+     "total": 95.62,
+     "url": "https://www.ebay.es/itm/407299098668?_skw=lego+43017&hash=item5ed4eb082c:g:vGwAAeSw1Hlq1OD6",
+     "stock": true,
+     "titulo": "LEGO Ediciones 43017 McLaren Mastercard F1 Equipo Oscar Piastri Casco Nuevo"
+    }
+   ]
+  },
+  {
+   "id": "21361",
+   "set": "21361",
+   "nombre": "Gremlins Gizmo",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283804-specific_photo1.jpg?20261114193513",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 99.95,
+     "envio": 0.0,
+     "total": 99.95,
+     "url": "https://www.awin1.com/pclick.php?p=46842994357&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.89,
+     "envio": 15.0,
+     "total": 124.89,
+     "url": "https://www.ebay.es/itm/206030394798?_skw=lego+21361&hash=item2ff85e55ae:g:ucwAAeSwU~BpePHX",
+     "stock": true,
+     "titulo": "LEGO 21361 GREMLINS GIZMO IDEAS"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 119.99,
+     "envio": 10.0,
+     "total": 129.99,
+     "url": "https://www.ebay.es/itm/286895465233?_skw=lego+21361&hash=item42cc4d6311:g:bzMAAeSwI95o-1vd",
+     "stock": true,
+     "titulo": "Lego ideas 21361 Gremlins Gizmo NUEVO EXCLUSIVO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 132.58,
+     "envio": 0.0,
+     "total": 132.58,
+     "url": "https://www.ebay.es/itm/286994243049?_skw=lego+21361&hash=item42d2309de9:g:bzMAAeSwI95o-1vd",
+     "stock": true,
+     "titulo": "LEGO ideas 21361 Gremlins Gizmo Set Completo Nuevo Edición Exclusiva"
+    }
+   ]
+  },
+  {
+   "id": "75642",
+   "set": "75642",
+   "nombre": "One Piece Duelo Contra el Capitan Smoker",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282933-specific_photo1.jpg?20261106102323",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 44.95,
+     "envio": 0.0,
+     "total": 44.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820820&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 56.99,
+     "envio": 5.0,
+     "total": 61.99,
+     "url": "https://www.ebay.es/itm/128194964630?_skw=lego+75642&hash=item1dd903ec96:g:7UgAAeSw-Xtq-KfZ",
+     "stock": true,
+     "titulo": "LEGO ONE PIECE 75642 Rendición de cuentas con capitán fumador 547 piezas nuevo sellado"
+    }
+   ]
+  },
+  {
+   "id": "60442",
+   "set": "60442",
+   "nombre": "Piloto Formula 1 McLaren",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/278051-specific_photo1.jpg?20260916181422",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 11.95,
+     "envio": 0.0,
+     "total": 11.95,
+     "url": "https://www.awin1.com/pclick.php?p=46014136409&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.95,
+     "envio": 3.0,
+     "total": 15.95,
+     "url": "https://www.ebay.es/itm/317656515092?_skw=lego+60442&hash=item49f5cdc214:g:UfYAAeSwCQBpPapd",
+     "stock": true,
+     "titulo": "LEGO CITY | Piloto de F1® con Coche McLaren - 60442"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 15.99,
+     "envio": 5.49,
+     "total": 21.48,
+     "url": "https://www.ebay.es/itm/128142406426?_skw=lego+60442&hash=item1dd5e1f31a:g:BnQAAeSw7fVq2TVK",
+     "stock": true,
+     "titulo": "LEGO 60442 City F1 Driver with McLaren Race Car - Nuevo Precintado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 14.98,
+     "envio": 6.99,
+     "total": 21.97,
+     "url": "https://www.ebay.es/itm/406039115785?_skw=lego+60442&hash=item5e89d13809:g:yxUAAeSw5EJocShB",
+     "stock": true,
+     "titulo": "60442 LEGO® CITY F1® piloto con coche de carreras McLaren \"Acción rápida con la F1®\""
+    }
+   ]
+  },
+  {
+   "id": "72151",
+   "set": "72151",
+   "nombre": "Pokemon Eevee",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/267722-specific_photo1.jpg?20260522123744",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 38.0,
+     "envio": 11.99,
+     "total": 49.99,
+     "url": "https://www.ebay.es/itm/366801656896?_skw=lego+72151&hash=item5567151c40:g:P-UAAeSwyOBq9Gnh",
+     "stock": true,
+     "titulo": "LEGO POKEMON (72151) EEVEE NUEVO"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=44795754935&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "72150",
+   "set": "72150",
+   "nombre": "Pokemon Munchlax",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282613-specific_photo1.jpg?20261102175114",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 54.95,
+     "envio": 0.0,
+     "total": 54.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820780&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 52.9,
+     "envio": 6.67,
+     "total": 59.57,
+     "url": "https://www.ebay.es/itm/960238341182?_skw=lego+72150&hash=itemdf92aa4c3e:g:R5cAAeSw80xrBXgw",
+     "stock": true,
+     "titulo": "LEGO Pokémon 72150 • Mampfaxo • Bloques de terminales Kit"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.99,
+     "envio": 13.12,
+     "total": 63.11,
+     "url": "https://www.ebay.es/itm/128202963749?_skw=lego+72150&hash=item1dd97dfb25:g:3bwAAeSw6DFq~bb3",
+     "stock": true,
+     "titulo": "LEGO 72150 Pokémon Mampfaxo Nuevo EMBALAJE ORIGINAL"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 63.24,
+     "envio": 15.5,
+     "total": 78.74,
+     "url": "https://www.ebay.es/itm/366825132193?_skw=lego+72150&hash=item55687b50a1:g:eQ8AAeSw49RrBjx3",
+     "stock": true,
+     "titulo": "LEGO Pokémon 72150 Mampfaxo 72150"
+    }
+   ]
+  },
+  {
+   "id": "72152",
+   "set": "72152",
+   "nombre": "Pokemon Pikachu y Poke Ball",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/267721-specific_photo1.jpg?20260522123811",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 80.53,
+     "envio": 28.68,
+     "total": 109.21,
+     "url": "https://www.ebay.es/itm/880087328386?_skw=lego+72152&hash=itemcce94ae682:g:e~MAAeSwOYxq7SBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l5v1AY2Ppwm0MGU6x2M3%2BO4SDJt8US4cJC2V%2FoK4PjpwcyDvoqA67xaH9hLakcwWJebM2psUWOUjS2V3T7%2BPP%2FoQ0DzIq%2FA43VR%2BqQBspmq66gnBpvcbviRESe8BmVTffMR0rvtJVRkVOsnL0WbB9OPE67OlvSbfMgxIyN4Yy4%2FzAoPMF0SwLrk1cVWGOtynwWprkPoQGW0siq50GKUZHPVX99rQ%2Fctjtksp7zY7QHJiKmBfS54nENmXbFY3xaAaXTABFWPom4GG8IdQDXX3oLj%2FvPpuqjam1iiLFedtZUFg%3D%3D",
+     "stock": true,
+     "titulo": "72152 Pikachu y Poké Ball Bloques de Construcción 2050 piezas Buen Regalo para Niño"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 144.9,
+     "envio": 6.99,
+     "total": 151.89,
+     "url": "https://www.ebay.es/itm/237116316235?_skw=lego+72152&hash=item37353bda4b:g:pn4AAeSwiiZqyRef",
+     "stock": true,
+     "titulo": "LEGO® Pokémon 72152 Pikachu y Pokéball Nuevo y EMBALAJE ORIGINAL"
+    },
+    {
+     "tienda": "todoconsolas",
+     "precio": 199.95,
+     "envio": 0.0,
+     "total": 199.95,
+     "url": "https://www.awin1.com/pclick.php?p=44795754861&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "75444",
+   "set": "75444",
+   "nombre": "Star Wars Ataque del AT-RT",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/275708-specific_photo1.jpg?20260824185506",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 29.95,
+     "envio": 0.0,
+     "total": 29.95,
+     "url": "https://www.awin1.com/pclick.php?p=45778525697&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.5,
+     "envio": 13.91,
+     "total": 31.41,
+     "url": "https://www.ebay.es/itm/137592574745?_skw=lego+75444&hash=item2009281319:g:3hgAAeSwy-Zqgu-1",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75444 Ataque Del AT-RT - Modelismo Con Caminante Imperial, Torre,"
+    }
+   ]
+  },
+  {
+   "id": "75451",
+   "set": "75451",
+   "nombre": "Star Wars Batalla contra el Droide Centinela en el Palacio Hutt",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/282932-specific_photo1.jpg?20261106102419",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 39.95,
+     "envio": 0.0,
+     "total": 39.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820868&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "75401",
+   "set": "75401",
+   "nombre": "Star Wars Interceptor Jedi de Ahsoka",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/281780-specific_photo1.jpg?20261024102658",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820138&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.5,
+     "envio": 10.49,
+     "total": 38.99,
+     "url": "https://www.ebay.es/itm/336587872022?_skw=lego+75401&hash=item4e5e335716:g:Or0AAeSwrclqCbnz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRU3OZFGpSIqYm97KLSjf%2BB3sK8EbvC2c%2F2hnJBj8E46syhyCobX%2BCvni%2BwNhqa%2B9Dr7WVG%2Bx%2FZ9RtIA4%2BFcpQKXIG0IyFTdldxd9eWkrFRRAMz6VhxvoMs%2B%2Felt8DcPR0ljiEH9TB7xIq9MQ7cTGm1ct2kKn6l%2BfgywhKsNO%2FVA%2BaYj9dkiTBZCvV%2BOXGVBhY4x2%2FljOsMkeq5filom4TZNy9v%2FG5fXN2xYpIWDcId3nbOcJfJbt51qVMcH8XoaB%2FyLIkJmXGh5vlC6fl7C2Znnw6KMoaAQ2r52RiZV77tw%3D%3D",
+     "stock": true,
+     "titulo": "LEGO Star Wars: Ahsoka Tano (75401), Obi-Wan Kenobi EP.2 + R4-P17 (75333)"
+    }
+   ]
+  },
+  {
+   "id": "75391",
+   "set": "75391",
+   "nombre": "Star Wars Microfighter: Ala-Y Del Capitán Rex",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/276590-specific_photo2.jpg?20260828190129",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 7.95,
+     "envio": 0.0,
+     "total": 7.95,
+     "url": "https://www.awin1.com/pclick.php?p=45849012617&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.18,
+     "envio": 8.0,
+     "total": 18.18,
+     "url": "https://www.ebay.es/itm/366835401141?_skw=lego+75391&hash=item55691801b5:g:Hy4AAeSw16pp~uO~",
+     "stock": true,
+     "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.99,
+     "envio": 8.0,
+     "total": 18.99,
+     "url": "https://www.ebay.es/itm/287486766114?_skw=lego+75391&hash=item42ef8bec22:g:BKgAAeSwb81pDLiO",
+     "stock": true,
+     "titulo": "CAJA SELLADA LEGO STAR WARS NAVE 75391 CAPITÁN REX Y-WING Y WING"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.99,
+     "envio": 8.0,
+     "total": 18.99,
+     "url": "https://www.ebay.es/itm/137890006792?_skw=lego+75391&hash=item201ae28708:g:xnkAAeSwd29pEaOq",
+     "stock": true,
+     "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
+    }
+   ]
+  },
+  {
+   "id": "75411",
+   "set": "75411",
+   "nombre": "Star Wars TM Meca de Darth Maul",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/281778-specific_photo1.jpg?20261024103228",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 11.95,
+     "envio": 0.0,
+     "total": 11.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680819586&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.05,
+     "envio": 8.0,
+     "total": 20.05,
+     "url": "https://www.ebay.es/itm/366835473318?_skw=lego+75411&hash=item5569191ba6:g:8UgAAeSw5LNrBdK3",
+     "stock": true,
+     "titulo": "DE LEGO Star Wars 75411 Armadura de Dark Maul Darth Maul Mech"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 11.99,
+     "envio": 12.05,
+     "total": 24.04,
+     "url": "https://www.ebay.es/itm/227444814748?_skw=lego+75411&hash=item34f4c4739c:g:y1oAAeSwFJVqYrAr",
+     "stock": true,
+     "titulo": "NUEVO Y EMBALAJE ORIGINAL - LEGO 75411 - Star Wars - Darth Maul Mech"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 9.32,
+     "envio": 16.05,
+     "total": 25.37,
+     "url": "https://www.ebay.es/itm/307285079310?_skw=lego+75411&hash=item478b9e350e:g:3v4AAeSwgqVq-t2X",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75411 Darth Maul Mech Juego Completo 143 piezas Nuevo y Precintado"
+    }
+   ]
+  },
+  {
+   "id": "76308",
+   "set": "76308",
+   "nombre": "Super Heroes Marvel Armadura Robotica de Spider-Man vs. el Anti-Venom",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/281779-specific_photo1.jpg?20261024102820",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 11.95,
+     "envio": 0.0,
+     "total": 11.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820158&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 13.92,
+     "envio": 8.0,
+     "total": 21.92,
+     "url": "https://www.ebay.es/itm/147668053581?_skw=lego+76308&hash=item2261b3ae4d:g:ILAAAeSwZbdq7Nd4",
+     "stock": true,
+     "titulo": "DE CAJA LEGO MARVEL AVENGERS 76308 armadura araña-hombre mech vs anti-veneno"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.5,
+     "envio": 8.9,
+     "total": 25.4,
+     "url": "https://www.ebay.es/itm/317572753181?_skw=lego+76308&hash=item49f0cfa71d:g:HLgAAeSwrWlq8twz",
+     "stock": true,
+     "titulo": "LEGO Marvel Mech Spider-Man Contra Anti-Venom 76308 LEGO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 15.28,
+     "envio": 15.5,
+     "total": 30.78,
+     "url": "https://www.ebay.es/itm/366825131440?_skw=lego+76308&hash=item55687b4db0:g:~L4AAeSw0~5rCN~k",
+     "stock": true,
+     "titulo": "LEGO Marvel Super Heroes 76308 Spider-Man Mech vs. Antiveneno 76308"
+    }
+   ]
+  },
+  {
+   "id": "n:lego animal crossing actividades al aire libre con coni",
+   "set": null,
+   "nombre": "Animal Crossing: Actividades al aire libre con Coni",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173418/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 16.99,
+     "envio": 0.0,
+     "total": 16.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673086)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-animal-crossing-actividades-al-aire-libre-con-coni-edad-recomendada-6-anos-164-piezas-1673086.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego animal crossing concierto totakeke en la plaza",
+   "set": null,
+   "nombre": "Animal Crossing: Concierto Totakeke en la plaza",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173424/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 69.99,
+     "envio": 0.0,
+     "total": 69.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673088)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-animal-crossing-concierto-de-totakeke-en-la-plaza-edad-recomendada-7-anos-550-piezas-1673088.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego animal crossing la visita canela",
+   "set": null,
+   "nombre": "Animal Crossing: La visita Canela",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173414/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 32.99,
+     "envio": 0.0,
+     "total": 32.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673085)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-animal-crossing-la-visita-de-canela-edad-recomendada-6-anos-389-piezas-1673085.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego animal crossing mininook y casa minina",
+   "set": null,
+   "nombre": "Animal Crossing: MiniNook y casa Minina",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173421/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 62.99,
+     "envio": 0.0,
+     "total": 62.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673087)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-animal-crossing-mininook-y-casa-de-minina-edad-recomendada-7-anos-535-piezas-1673087.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego animal crossing paseo en barca con el capit n",
+   "set": null,
+   "nombre": "Animal Crossing: Paseo en barca con el Capitán",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173407/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 25.99,
+     "envio": 0.0,
+     "total": 25.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673084)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-animal-crossing-paseo-en-barca-con-el-capitan-edad-recomendada-6-anos-233-piezas-1673084.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:coche de carreras lego mercedes amg petronas f1",
+   "set": null,
+   "nombre": "Coche de Carreras Lego Mercedes-AMG Petronas F1",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/271028-specific_photo1.jpg?20260622193125",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 17.95,
+     "envio": 0.0,
+     "total": 17.95,
+     "url": "https://www.awin1.com/pclick.php?p=45129502940&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego disney vaiana 2 diversi n en la isla con vaiana",
+   "set": null,
+   "nombre": "Disney Vaiana 2 Diversión en la Isla con Vaiana",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/276060-specific_photo1.jpg?20260824180014",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 13.95,
+     "envio": 0.0,
+     "total": 13.95,
+     "url": "https://www.awin1.com/pclick.php?p=45782238102&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego ninjago combate arin",
+   "set": null,
+   "nombre": "Ninjago: Combate Arin",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173399/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 13.99,
+     "envio": 0.0,
+     "total": 13.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673082)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-ninjago-combate-de-arin-edad-recomendada-4-anos-104-piezas-1673082.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego star wars busto de darth vader",
+   "set": null,
+   "nombre": "Star Wars Busto de Darth Vader",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/280176-specific_photo1.jpg?20261007172804",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 34.95,
+     "envio": 0.0,
+     "total": 34.95,
+     "url": "https://www.awin1.com/pclick.php?p=46268665737&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego super mario aventura en la nieve morsik",
+   "set": null,
+   "nombre": "Super Mario: Aventura en la nieve Morsik",
+   "img": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185173390/fee_1500_1500_png",
+   "ofertas": [
+    {
+     "tienda": "mediamarkt",
+     "precio": 60.99,
+     "envio": 0.0,
+     "total": 60.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3508009)p(270504)product(24915-1673081)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_juego-de-construccion-lego-super-mario-aventura-en-la-nieve-de-la-morsik-edad-recomendada-7-anos-567-piezas-1673081.html)",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  },
+  {
+   "id": "n:lego technic deportivo dodge viper gts r",
+   "set": null,
+   "nombre": "Technic Deportivo Dodge Viper GTS-R",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/279499-specific_photo1.jpg?20260929102047",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 49.95,
+     "envio": 0.0,
+     "total": 49.95,
+     "url": "https://www.awin1.com/pclick.php?p=46168666195&a=3149016&m=106903",
+     "stock": true,
+     "titulo": null
+    }
+   ]
+  }
+ ]
+}

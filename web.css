@@ -1,0 +1,24 @@
+/* Lo propio del comparador, sobre sistema.css */
+.foto{overflow:hidden;position:relative;text-align:center}
+.foto span{padding:8px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px;display:block;background:#fff}
+.ficha{margin-bottom:16px}
+.cuenta{font-weight:600;color:var(--muted);margin:-8px 0 16px}
+.titulo-eb{display:block;font-size:13px;color:var(--muted);max-width:42ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.estado{font-weight:600;font-size:14px}.estado--ok{color:var(--good)}
+.agot td{color:var(--muted)}
+.mas-of{margin:0;padding:10px 24px 16px;color:var(--muted);font-size:14px}
+.mas{display:flex;margin:8px auto 32px}
+.vacio{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px;text-align:center}
+.vacio p{margin:0 0 12px}
+.ver-filtros{display:none}
+#f-grupo,#f-tienda{max-height:340px;overflow:auto}
+@media (max-width:860px){
+  .ver-filtros{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:0 16px;font-weight:600;margin:0 0 16px;cursor:pointer}
+  .filtros-abiertos .lado{display:block;position:fixed;inset:auto 0 0 0;max-height:75vh;overflow:auto;background:var(--surface);z-index:20;padding:20px 16px 32px;
+    border-top:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 30px rgba(20,26,46,.2);overscroll-behavior:contain}
+  .titulo-eb{max-width:60vw}
+  .ofertas td.extra:empty{display:none}
+}
+.ir{white-space:nowrap}
+@media (max-width:860px){.ofertas tr{grid-template-columns:minmax(0,1fr) auto}.titulo-eb{max-width:100%}.ofertas td{min-width:0}}

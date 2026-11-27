@@ -1,0 +1,30 @@
+name: Actualizar precios
+# Baja los precios de Todo Consolas (Awin), MediaMarkt (Tradedoubler) y eBay y guarda datos/productos.json.
+# Necesita estos secretos del repositorio (Settings → Secrets and variables → Actions), los mismos que ya tiene Pillao:
+#   AWIN_TODOCONSOLAS_FEED, TRADEDOUBLER_TOKEN, EBAY_CLIENT_ID, EBAY_CLIENT_SECRET
+on:
+  schedule: [{ cron: "17 */6 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: actualizar, cancel-in-progress: false }
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar y procesar
+        env:
+          AWIN_TODOCONSOLAS_FEED: ${{ secrets.AWIN_TODOCONSOLAS_FEED }}
+          TRADEDOUBLER_TOKEN: ${{ secrets.TRADEDOUBLER_TOKEN }}
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+        run: python3 scripts/actualizar.py
+      - name: Guardar
+        run: |
+          git config user.name "pillao-bot"; git config user.email "pillao-bot@users.noreply.github.com"
+          git add datos/productos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Precios actualizados"
+          git pull --rebase origin main && git push
