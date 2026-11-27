@@ -189,8 +189,7 @@ def main():
 <section class="poster"><div class="poster__img"><img src="{esc(p['img'])}" alt="{esc(desc_corta)}" width="600" height="600" referrerpolicy="no-referrer" fetchpriority="high"></div>
 <div><div class="poster__meta">{meta}</div><h1>{esc(nombre_h1)}</h1>
 <p class="poster__res">Comparamos <b>{len(ofs)} oferta{'s' if len(ofs)!=1 else ''}</b> de <b>{nt} tienda{'s' if nt!=1 else ''}</b> · Actualizado el {HOY.day}/{HOY.month}/{HOY.year}</p>
-<div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div>{term}</div></section>
-<div class="cta"><span id="campana"></span><a class="boton boton--sec" href="/">Comparar otros {c['plural']}</a></div>
+<div class="precio-fila"><div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div><span id="campana"></span></div>{term}</div></section>
 <section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
 <section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
 {f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="rel">{rel}</ul></section>' if rel else ''}
