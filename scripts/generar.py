@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+"""Prototipo: genera fichas de producto, páginas de tienda, historial de ejemplo y sitemap de Pillao Bloques / Pillao Cartas,
+y engancha la campanita (junto al nombre) y el enlace a la ficha en app.js / index.html.  Uso: generar.py [--sin-ejemplo]"""
+import json, re, os, sys, random, hashlib, unicodedata, html, datetime
+
+RAIZ = "/home/claude/"
+AQUI = sys.argv[sys.argv.index("--aqui") + 1] if "--aqui" in sys.argv else None
+HOY = datetime.date.today()
+EJEMPLO = "--sin-ejemplo" not in sys.argv
+
+def slug(t, n=80):
+    t = unicodedata.normalize("NFD", str(t)); t = re.sub(r"[̀-ͯ]", "", t).lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:n].strip("-")
+esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
+def eur(n): return f"{n:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " €"
+
+TEMAS = [("Star Wars", r"star wars"), ("Marvel", r"marvel|spider-?man|super heroes|vengadores|avengers"), ("Technic", r"technic"),
+  ("Pokémon", r"pok[eé]mon"), ("Animal Crossing", r"animal crossing"), ("Super Mario", r"super mario"), ("Ninjago", r"ninjago"),
+  ("Disney", r"disney"), ("Fórmula 1", r"f[oó]rmula 1|\bf1\b|mclaren|mercedes-amg"), ("Harry Potter", r"harry potter|hogwarts"),
+  ("One Piece", r"one piece"), ("Icons", r"icons|e\.t\.|gremlins"), ("City", r"\bcity\b"), ("Friends", r"friends")]
+
+DESC_TIENDA = {
+  "todoconsolas": ("Todo Consolas", "Tienda online española de videojuegos, consolas y coleccionismo. Sus precios llegan a Pillao directamente de su catálogo, con el envío incluido cuando lo conocemos."),
+  "mediamarkt": ("MediaMarkt", "Cadena de electrónica y tecnología con tiendas y venta online en España. Sus precios llegan a Pillao directamente de su catálogo."),
+  "ebay": ("eBay", "Mercado online donde venden tanto tiendas como particulares. En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa."),
+}
+
+SITIOS = {
+ "pillaolegos": dict(sitio="bloques", nombre="Pillao Bloques", dominio="pillaobloques.com", ruta="set", plural="sets", cosa="sets de construcción", marca="LEGO", cuerpo="Sets"),
+ "pillaocartas": dict(sitio="cartas", nombre="Pillao Cartas", dominio="pillaocartas.com", ruta="producto", plural="productos", cosa="cartas coleccionables", marca="", cuerpo="Productos"),
+}
+
+def conStock(p):
+    s = [o for o in p["ofertas"] if o["stock"]]; return s or p["ofertas"]
+def mejor(p): return min(conStock(p), key=lambda o: o["total"])
+
+def tema_b(p):
+    for t, rx in TEMAS:
+        if re.search(rx, p["nombre"], re.I): return t
+    return "Otros"
+def limpio_b(p):
+    n = re.sub(r"^(%s|Super Heroes Marvel|Super Heroes|Pokemon|Formula 1)[:\s]+" % re.escape(tema_b(p)), "", p["nombre"], flags=re.I)
+    n = n[:1].upper() + n[1:]
+    return n.strip() or p["nombre"]
+def limpio_c(p):
+    n = re.sub(r"\bTcg\b", "", re.sub(r"^Coleccion\s+", "", str(p.get("coleccion") or p["nombre"]), flags=re.I), flags=re.I).strip()
+    return f'{p["tipo"]} {n}'
+
+def historial_ejemplo(prods):
+    """Historial inventado (90 días) que acaba exactamente en los precios de hoy. Solo para el prototipo."""
+    out = {}
+    for p in prods:
+        rnd = random.Random(int(hashlib.md5(str(p["id"]).encode()).hexdigest()[:8], 16))
+        ofs = [o for o in p["ofertas"] if o["stock"]] or p["ofertas"]
+        mn, mx = min(o["total"] for o in ofs), max(o["total"] for o in ofs)
+        md = round(sum(o["total"] for o in ofs) / len(ofs), 2)
+        f, pts = 1.0 + rnd.uniform(0.05, 0.22), []
+        for d in range(89, -1, -1):
+            if rnd.random() < 0.08: f = 1.0 + rnd.uniform(-0.02, 0.2)
+            f += (1.0 - f) * 0.04 + rnd.uniform(-0.01, 0.01)
+            fecha = (HOY - datetime.timedelta(days=d)).isoformat()
+            a = round(mn * (f if d else 1), 2); b = round(md * (f if d else 1), 2); c = round(mx * (f if d else 1), 2)
+            if len(ofs) == 1: b = c = a
+            pts.append([fecha, a, min(max(b, a), c), max(c, a)])
+        out[slug(p["id"])] = pts
+    return out
+
+def cabecera(c, titulo, desc, canon, extra=""):
+    d = c["dominio"]
+    return f'''<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(titulo)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="theme-color" content="#eef0f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1120" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://{d}{canon}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/icono-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{c['nombre']}"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="https://{d}{canon}">
+<meta property="og:image" content="https://{d}/og.png"><meta name="twitter:card" content="summary_large_image">
+{extra}<link rel="stylesheet" href="/fonts/fuentes.css">
+<link rel="stylesheet" href="/estilos.css">
+<link rel="stylesheet" href="/comun.css">
+<script>try{{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+</head>
+<body data-sitio="{c['sitio']}" data-nombre="{c['nombre']}">
+<header class="cab"><div class="cab__in">
+  <a class="marca" href="/" translate="no" aria-label="{c['nombre']}, inicio">{c['logo']}<span>Pillao <b>{c['nombre'].split()[1]}</b></span></a>
+  <a class="boton boton--sec" href="/">← Todos los {c['plural']}</a>
+</div></header>
+'''
+
+def pie(c, tiendas):
+    links = "".join(f'<a href="/tienda/{t}/">{esc(tiendas[t]["nombre"])}</a>' for t in tiendas)
+    return f'''<footer class="pie">
+  <p class="pie__tiendas"><b>Tiendas que comparamos:</b> {links}</p>
+  <p><b translate="no">{c['nombre']}</b> compara precios: la compra se hace en cada tienda. Algunos enlaces son de afiliado; si compras, la tienda nos paga una comisión y a ti no te cuesta más.</p>
+  <nav class="pie__legal" aria-label="Información legal"><a href="/legal.html#aviso-legal">Aviso legal</a><a href="/legal.html#condiciones">Condiciones de uso</a><a href="/legal.html#privacidad">Privacidad</a><a href="/legal.html#cookies">Cookies</a><button type="button" data-cookies>Configurar cookies</button></nav>
+</footer>
+<script src="/comun.js"></script>
+'''
+
+def ofertas_html(p, tiendas, cartas):
+    ofs = sorted(p["ofertas"], key=lambda o: (not o["stock"], o["total"]))
+    li = []
+    for k, o in enumerate(ofs):
+        top = k == 0 and o["stock"]
+        ps = p["total"] if False else None
+        sobres = p.get("sobres") or 0
+        pps = f'<span class="of__ps">{eur(o["total"]/sobres)} por sobre</span>' if cartas and sobres > 1 else ""
+        nom = tiendas.get(o["tienda"], {}).get("nombre", o["tienda"])
+        li.append(f'''<li class="of{' of--top' if top else ''}{'' if o['stock'] else ' of--agot'}"><div class="of__t"><b translate="no">{esc(nom)}</b>{'<span class="etq">Más barato</span>' if top else ''}{'<span class="etq etq--gris">Particular o tienda</span>' if o['tienda']=='ebay' else ''}<small>{'En stock' if o['stock'] else 'Agotado'} · {eur(o['precio'])+' + '+eur(o['envio'])+' de envío' if o['envio'] else 'Envío incluido'}</small>{'<small class="of__titulo">'+esc(o['titulo'])+'</small>' if o.get('titulo') else ''}</div><strong class="of__p">{eur(o['total'])}{pps}</strong><a class="boton{'' if top else ' boton--sec'}" href="{esc(o['url'])}" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> {esc(nom)}</span></a></li>''')
+    return '<ol class="ofertas">' + "".join(li) + "</ol>"
+
+def main():
+    prods_all = {}
+    for repo, c in SITIOS.items():
+        if AQUI and c["sitio"] != AQUI: continue
+        d = (os.getcwd() + "/") if AQUI else RAIZ + repo + "/"
+        idx = open(d + "index.html", encoding="utf-8").read()
+        c["logo"] = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S).group(0)
+        datos = json.load(open(d + "datos/productos.json", encoding="utf-8"))
+        prods, tiendas = datos["productos"], datos["tiendas"]
+        cartas = c["sitio"] == "cartas"
+        for i, p in enumerate(prods):
+            p["_i"] = i
+            p["_limpio"] = limpio_c(p) if cartas else limpio_b(p)
+            p["_tema"] = p["juego"] if cartas else tema_b(p)
+            p["_url"] = f'/{c["ruta"]}/' + (slug(p["id"]) if cartas else slug(f'{p["id"]}-{p["_limpio"].replace(p["id"], "")}', 70)) + "/"
+            p["_titulo"] = p["_limpio"] + (f' ({p["idioma"]})' if cartas and p.get("idioma") else "") if cartas else ((p["set"] + " · " if p.get("set") else "") + p["_limpio"])
+        # historial
+        hist = historial_ejemplo(prods) if EJEMPLO else json.load(open(d + "datos/historial.json"))["p"]
+        if EJEMPLO:
+            json.dump({"ejemplo": True, "p": hist}, open(d + "datos/historial.json", "w"), separators=(",", ":"))
+        # fichas
+        for p in prods:
+            b = mejor(p); ofs = p["ofertas"]; nt = len({o["tienda"] for o in ofs}); h = hist.get(slug(p["id"]), [])
+            mn = min([q[1] for q in h] + [b["total"]]); mx = max([q[1] for q in h] + [b["total"]])
+            term = ""
+            if mx > mn + 0.5:
+                pos = max(0, min(100, (b["total"] - mn) / (mx - mn) * 100))
+                term = f'<div class="barra"><div class="linea"><span class="punto" style="left:{pos:.1f}%"></span></div><div class="eti"><span>Mínimo <b>{eur(mn)}</b></span><span class="ya">Ahora {eur(b["total"])}</span><span>Máximo <b>{eur(mx)}</b></span></div></div>'
+            hermanos = [q for q in prods if q is not p and q["_tema"] == p["_tema"]]
+            hermanos = sorted(hermanos, key=lambda q: abs(mejor(q)["total"] - b["total"]))[:6]
+            rel = "".join(f'<li><a href="{q["_url"]}"><img src="{esc(q["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(q["_titulo"])}</b><small>desde {eur(mejor(q)["total"])}</small></span></a></li>' for q in hermanos)
+            nombre_h1 = p["_titulo"]
+            if cartas: desc_corta = f'{p["_limpio"]} ({p["idioma"]}) de {p["juego"]}'
+            else: desc_corta = f'LEGO {p["_titulo"]}'
+            titulo = f'{desc_corta}: precio y ofertas · {c["nombre"]}'
+            desc = f'Compara {nt} oferta{"s" if nt != 1 else ""} de {desc_corta}. Desde {eur(b["total"])} con el envío incluido. Precio actualizado y aviso por email cuando baje.'
+            ld = {"@context": "https://schema.org", "@graph": [
+              {"@type": "Product", "name": desc_corta, "image": p["img"], "category": p["_tema"],
+               "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": f'{b["total"]:.2f}', "highPrice": f'{max(o["total"] for o in ofs):.2f}', "offerCount": len(ofs)}},
+              {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": c["nombre"], "item": f'https://{c["dominio"]}/'},
+                {"@type": "ListItem", "position": 2, "name": c["cuerpo"], "item": f'https://{c["dominio"]}/'},
+                {"@type": "ListItem", "position": 3, "name": desc_corta}]}]}
+            if p.get("set"): ld["@graph"][0]["sku"] = p["set"]
+            meta = f'<span class="chipx">{esc(p["_tema"])}</span>' + (f'<span class="num">{esc(p["idioma"])}</span>' if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
+            if cartas and (p.get("sobres") or 0) > 1: meta += f'<span class="chipx">{p["sobres"]} sobres</span>'
+            pj = json.dumps({"id": p["id"], "ofertas": [{"total": o["total"], "stock": o["stock"]} for o in ofs], "_t": p["_titulo"]}, ensure_ascii=False).replace("</", "<\\/")
+            cuerpo = f'''<main class="ficha">
+<nav class="migas" aria-label="Migas"><a href="/">{c['nombre']}</a><span aria-hidden="true">›</span><a href="/">{c['cuerpo']}</a><span aria-hidden="true">›</span><span>{esc(p['_tema'])}</span></nav>
+<section class="poster"><div class="poster__img"><img src="{esc(p['img'])}" alt="{esc(desc_corta)}" width="600" height="600" referrerpolicy="no-referrer" fetchpriority="high"></div>
+<div><div class="poster__meta">{meta}</div><h1>{esc(nombre_h1)}</h1>
+<p class="poster__res">Comparamos <b>{len(ofs)} oferta{'s' if len(ofs)!=1 else ''}</b> de <b>{nt} tienda{'s' if nt!=1 else ''}</b> · Actualizado el {HOY.day}/{HOY.month}/{HOY.year}</p>
+<div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div>{term}</div></section>
+<div class="cta"><span id="campana"></span><a class="boton boton--sec" href="/">Comparar otros {c['plural']}</a></div>
+<section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
+<section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
+{f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="mas">{rel}</ul></section>' if rel else ''}
+</main>
+{pie(c, tiendas)}<script>
+(function(){{var P={pj};
+window.PILLAO={{producto:function(){{return P}},mejor:function(p){{var s=p.ofertas.filter(function(o){{return o.stock}});return s.length?s.slice().sort(function(a,b){{return a.total-b.total}})[0]:null}},titulo:function(){{return P._t}}}};
+var c=document.getElementById("campana");c.outerHTML=window.pillaoCampana(0,P,false);
+window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getElementById("grafico"),h)}});}})();
+</script>
+</body></html>
+'''
+            os.makedirs(d + p["_url"].strip("/"), exist_ok=True)
+            ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
+            open(d + p["_url"].strip("/") + "/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, p["_url"], ldtag) + cuerpo)
+        # tiendas
+        urls = ["/", "/legal.html"]
+        for tid, t in tiendas.items():
+            nom, texto = DESC_TIENDA.get(tid, (t["nombre"], ""))
+            mios = []
+            for p in prods:
+                os_ = [o for o in p["ofertas"] if o["tienda"] == tid]
+                if os_:
+                    ok = [o for o in os_ if o["stock"]]; mios.append((min(ok or os_, key=lambda o: o["total"]), p, bool(ok)))
+            mios.sort(key=lambda x: (not x[2], x[0]["total"]))
+            afil = "Esta tienda es afiliada: si compras desde Pillao, nos paga una comisión y a ti no te cuesta más." if t.get("afiliado") else "Pillao no cobra comisión por las ofertas de esta tienda."
+            lista = "".join(f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b><small>{eur(o["total"])}{"" if ok else " · agotado"}</small></span></a></li>' for o, p, ok in mios)
+            titulo = f'{c["cosa"].capitalize()} en {nom}: precios y ofertas · {c["nombre"]}'
+            desc = f'Compara los precios de {len(mios)} {c["plural"]} de {nom} y mira si hay una tienda más barata. Precios con envío incluido, actualizados cada pocas horas.'
+            ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f'{c["cuerpo"]} en {nom}', "numberOfItems": len(mios),
+                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'https://{c["dominio"]}{p["_url"]}', "name": p["_titulo"]} for i, (o, p, ok) in enumerate(mios[:50])]}
+            ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
+            cuerpo = f'''<main class="ficha">
+<nav class="migas" aria-label="Migas"><a href="/">{c['nombre']}</a><span aria-hidden="true">›</span><span>Tiendas</span><span aria-hidden="true">›</span><span>{esc(nom)}</span></nav>
+<section class="tienda-cab"><h1>{c['cuerpo']} en {esc(nom)}</h1><p>{esc(texto)}</p><p>Ahora comparamos <b>{len(mios)} {c['plural']}</b> de esta tienda. {afil}</p></section>
+<section class="panel"><h2>Todos los {c['plural']} de {esc(nom)}</h2><ul class="mas">{lista}</ul></section>
+</main>
+{pie(c, tiendas)}</body></html>
+'''
+            os.makedirs(d + f"tienda/{tid}", exist_ok=True)
+            open(d + f"tienda/{tid}/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, f"/tienda/{tid}/", ldtag) + cuerpo)
+            urls.append(f"/tienda/{tid}/")
+        urls += [p["_url"] for p in prods]
+        open(d + "sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+            "".join(f'  <url>\n    <loc>https://{c["dominio"]}{u}</loc>\n    <lastmod>{HOY.isoformat()}</lastmod>\n  </url>\n' for u in urls) + "</urlset>\n")
+
+        # ---- engancharlo en la lista (app.js) y el pie (index.html)
+        js = open(d + "app.js", encoding="utf-8").read()
+        if "set__fila" not in js:
+            js = js.replace("(window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p) : \"\") + ", "", 1)
+            js = js.replace("""return '<li class="set"><button class="set__btn\"""", """return '<li class="set"><div class="set__fila"><button class="set__btn\"""", 1)
+            js = js.replace("""</svg></button>' +\n      '<div class="set__ofertas\"""", """</svg></button>' + (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p, true) : "") + '</div>' +\n      '<div class="set__ofertas\"""", 1)
+            js = js.replace("b.parentNode.classList.toggle", "b.closest(\".set\").classList.toggle", 1)
+            assert "set__fila" in js and "closest(\".set\")" in js, repo
+        # enlace a la ficha al abrir
+        if "set__ficha" not in js:
+            fn = ('  function slug(t, n) { t = String(t).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }\n'
+                  '  function fichaUrl(p) { return "' + c["ruta"] + '/" + ' + ('slug(p.id, 80)' if cartas else 'slug(p.id + "-" + nombreLimpio(p).replace(p.id, ""), 70)') + ' + "/"; }\n')
+            js = js.replace("  function ofertasHtml(p) {", fn + "  function ofertasHtml(p) {", 1)
+            js = js.replace("return '<ol class=\"ofertas\">' + ofs.map(", "return '<a class=\"set__ficha\" href=\"' + fichaUrl(p) + '\">Ver ficha, gráfico de precios y aviso<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 6 6 6-6 6\"/></svg></a>' + '<ol class=\"ofertas\">' + ofs.map(", 1)
+            assert "fichaUrl(p)" in js, repo
+        open(d + "app.js", "w", encoding="utf-8").write(js)
+        idx = open(d + "index.html", encoding="utf-8").read()
+        if "pie__tiendas" not in idx:
+            links = "".join(f'<a href="tienda/{t}/">{esc(tiendas[t]["nombre"])}</a>' for t in tiendas)
+            idx = idx.replace("<footer class=\"pie\">", f'<footer class="pie">\n  <p class="pie__tiendas"><b>Tiendas que comparamos:</b> {links}</p>', 1)
+        open(d + "index.html", "w", encoding="utf-8").write(idx)
+        print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")
+
+main()

@@ -21,10 +21,12 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python3 scripts/actualizar.py
+      - name: Fichas, páginas de tienda y sitemap
+        run: python3 scripts/generar.py --aqui bloques --sin-ejemplo
       - name: Guardar
         run: |
           git config user.name "pillao-bot"; git config user.email "pillao-bot@users.noreply.github.com"
-          git add datos/productos.json
+          git add -A datos tienda sitemap.xml; for d in set producto; do [ -d $d ] && git add -A $d; done
           git diff --cached --quiet && exit 0
           git commit -m "Precios actualizados"
           git pull --rebase origin main && git push

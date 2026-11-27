@@ -119,6 +119,25 @@ def procesar(filas):
     return {"actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tiendas": TIENDAS, "productos": salida}
 
 
+def guardar_historial(datos):
+    """Un punto al día por producto: [fecha, más barato, medio, más caro] entre las ofertas con stock. Alimenta el gráfico de la web."""
+    ruta = os.path.join(RAIZ, "datos", "historial.json")
+    try:
+        h = json.load(open(ruta))
+        if h.get("ejemplo"): h = {}
+    except (OSError, ValueError): h = {}
+    p = h.get("p", {})
+    hoy = datetime.now(timezone.utc).date().isoformat()
+    for prod in datos["productos"]:
+        ofs = [o["total"] for o in prod["ofertas"] if o["stock"] and o["total"] > 0]
+        if not ofs: continue
+        clave = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u0300-\u036f]", "", __import__("unicodedata").normalize("NFD", str(prod["id"])).lower())).strip("-")[:80].strip("-")
+        pts = [q for q in p.get(clave, []) if q[0] != hoy]
+        pts.append([hoy, min(ofs), round(sum(ofs) / len(ofs), 2), max(ofs)])
+        p[clave] = pts[-400:]
+    json.dump({"p": p}, open(ruta, "w"), separators=(",", ":"))
+
+
 if __name__ == "__main__":
     if "--desde" in sys.argv:
         filas = [json.loads(l) for l in open(sys.argv[sys.argv.index("--desde") + 1]) if l.strip()]
@@ -127,4 +146,5 @@ if __name__ == "__main__":
     datos = procesar(filas)
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
+    guardar_historial(datos)
     print(f"{len(datos['productos'])} productos ·", {t: sum(1 for p in datos['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in TIENDAS})

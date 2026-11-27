@@ -84,12 +84,58 @@
   }
   function de(p) { return avisos[slug(p.id)] || []; }
 
-  // La web llama a esto al pintar la ficha de cada producto
-  window.pillaoCampana = function (i, p) {
-    var n = de(p).length;
-    return '<div class="av-fila"><button type="button" class="campana' + (n ? " con" : "") + '" data-aviso="' + i + '" aria-haspopup="dialog">' +
-      ICONO + (n ? '<path d="M15.5 4.5l2 2 4-4" stroke-width="2.2"/>' : '<path d="M19 2v6M16 5h6" stroke-width="2.2"/>') + "</svg>" +
-      "<span>" + (n ? "Tus avisos (" + n + ")" : "Avísame cuando baje de precio") + "</span></button></div>";
+  // La web llama a esto al pintar cada producto: mini = solo el icono, a la derecha del nombre; si no, con texto (ficha del producto)
+  window.pillaoCampana = function (i, p, mini) {
+    var n = de(p).length, mas = n ? '<path d="M15.5 4.5l2 2 4-4" stroke-width="2.2"/>' : '<path d="M19 2v6M16 5h6" stroke-width="2.2"/>';
+    var tit = n ? "Tus avisos de precio (" + n + ") y gráfico" : "Gráfico de precios y aviso por email";
+    if (mini) return '<button type="button" class="campana campana--mini' + (n ? " con" : "") + '" data-aviso="' + i + '" aria-haspopup="dialog" aria-label="' + tit + '" title="' + tit + '">' +
+      ICONO + mas + "</svg>" + (n > 1 ? '<span class="n">' + n + "</span>" : "") + "</button>";
+    return '<button type="button" class="campana' + (n ? " con" : "") + '" data-aviso="' + i + '" aria-haspopup="dialog">' + ICONO + mas + "</svg><span>" + (n ? "Tus avisos (" + n + ")" : "Avísame cuando baje de precio") + "</span></button>";
+  };
+  var rehacer = function (b, p) { var i = +b.dataset.aviso, mini = b.classList.contains("campana--mini"); b.outerHTML = window.pillaoCampana(i, p, mini); return document.querySelector('[data-aviso="' + i + '"]'); };
+
+  // ---------- Historial de precios (un punto al día: [fecha, más barato, medio, más caro]) ----------
+  var historial = null;
+  window.pillaoHistorial = function (p) {
+    historial = historial || fetch("/datos/historial.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : { p: {} }; }).catch(function () { return { p: {} }; });
+    return historial.then(function (h) { return { puntos: (h.p || {})[slug(p.id)] || [], ejemplo: !!h.ejemplo }; });
+  };
+  var PERIODOS = [["1m", "1 mes", 31], ["3m", "3 meses", 92], ["todo", "Todo", 0]];
+  var SERIES = [["barato", "Más barato", 1, "var(--verde)", ""], ["medio", "Precio medio", 2, "var(--acento)", "6 5"], ["caro", "Más caro", 3, "var(--tinta-3)", "2 4"]];
+  var MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+  function fechaCorta(d) { var x = d.split("-"); return +x[2] + " " + MESES[+x[1] - 1]; }
+  window.pillaoGrafico = function (el, datos, periodo) {
+    var pts = datos.puntos || [];
+    if (pts.length < 2) { el.innerHTML = '<p class="gr-vacio">Todavía no tenemos historial de este producto. Empezamos a guardarlo cada día: vuelve pronto.</p>'; return; }
+    periodo = periodo || "3m";
+    var dias = PERIODOS.filter(function (x) { return x[0] === periodo; })[0][2];
+    var vis = dias ? pts.slice(-dias) : pts; if (vis.length < 2) vis = pts;
+    var una = vis.every(function (q) { return Math.abs(q[3] - q[1]) < 0.005; }); // una sola tienda: una sola línea
+    var ser = una ? [["unico", "Precio", 1, "var(--acento)", ""]] : SERIES;
+    var vals = []; vis.forEach(function (q) { ser.forEach(function (x) { vals.push(q[x[2]]); }); });
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), pad = (mx - mn) * .12 || mx * .06 || 1;
+    var lo = Math.max(0, mn - pad), hi = mx + pad, W = 640, H = 230, L = 46, R = 12, T = 12, Bt = 28;
+    var X = function (i) { return L + (W - L - R) * i / (vis.length - 1); }, Y = function (v) { return T + (H - T - Bt) * (1 - (v - lo) / (hi - lo)); };
+    var rejilla = [0, 1, 2, 3].map(function (k) { var v = lo + (hi - lo) * k / 3, y = Y(v); return '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" class="gr-lin"/><text x="' + (L - 8) + '" y="' + (y + 4) + '" text-anchor="end" class="gr-t">' + Math.round(v).toLocaleString("es-ES") + " €</text>"; }).join("");
+    var lineas = ser.map(function (x) {
+      return '<path d="' + vis.map(function (q, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(q[x[2]]).toFixed(1); }).join("") + '" fill="none" style="stroke:' + x[3] + '" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"' + (x[4] ? ' stroke-dasharray="' + x[4] + '"' : "") + "/>";
+    }).join("");
+    var ejes = '<text x="' + L + '" y="' + (H - 8) + '" class="gr-t">' + fechaCorta(vis[0][0]) + '</text><text x="' + (W - R) + '" y="' + (H - 8) + '" text-anchor="end" class="gr-t">' + fechaCorta(vis[vis.length - 1][0]) + "</text>";
+    el.innerHTML = '<div class="gr"><div class="gr-cab" role="group" aria-label="Periodo">' + PERIODOS.map(function (x) { return '<button type="button" data-per="' + x[0] + '" aria-pressed="' + (x[0] === periodo) + '">' + x[1] + "</button>"; }).join("") + "</div>" +
+      '<p class="gr-lect" aria-live="polite"></p><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Gráfico del historial de precios">' + rejilla + lineas + ejes + '<line class="gr-cur" x1="0" x2="0" y1="' + T + '" y2="' + (H - Bt) + '" hidden/></svg>' +
+      '<ul class="gr-leyenda">' + ser.map(function (x) { return '<li><svg width="26" height="8" aria-hidden="true"><line x1="0" x2="26" y1="4" y2="4" style="stroke:' + x[3] + '" stroke-width="2.4"' + (x[4] ? ' stroke-dasharray="' + x[4] + '"' : "") + "/></svg>" + x[1] + "</li>"; }).join("") + "</ul>" +
+      (datos.ejemplo ? '<p class="gr-ej">Datos de ejemplo para el prototipo: el historial real empieza a guardarse cuando se publique.</p>' : "") + "</div>";
+    var svg = el.querySelector("svg"), lect = el.querySelector(".gr-lect"), cur = el.querySelector(".gr-cur");
+    var lee = function (i) {
+      var q = vis[i]; cur.setAttribute("x1", X(i)); cur.setAttribute("x2", X(i)); cur.removeAttribute("hidden");
+      lect.innerHTML = "<b>" + fechaCorta(q[0]) + "</b> · " + ser.map(function (x) { return x[1] + " <b>" + eur(q[x[2]]) + "</b>"; }).join(" · ");
+    };
+    lee(vis.length - 1);
+    svg.addEventListener("pointermove", function (e) {
+      var r = svg.getBoundingClientRect(), px = (e.clientX - r.left) / r.width * W;
+      lee(Math.max(0, Math.min(vis.length - 1, Math.round((px - L) / (W - L - R) * (vis.length - 1)))));
+    });
+    el.querySelector(".gr-cab").addEventListener("click", function (e) { var b = e.target.closest("[data-per]"); if (b) window.pillaoGrafico(el, datos, b.dataset.per); });
   };
 
   var modal = null, ultimo = null, estado = { p: null, btn: null, msg: "", ok: true, enviando: false, estados: {} };
@@ -104,6 +150,7 @@
       if (e.target.closest("[data-otro]")) { estado.msg = ""; pintarAviso(true); }
     });
     modal.addEventListener("submit", enviar);
+    modal.addEventListener("click", function (e) { var b = e.target.closest("[data-per]"); if (b) estado.periodo = b.dataset.per; });
     document.addEventListener("keydown", function (e) {
       if (modal.hidden) return;
       if (e.key === "Escape") { e.preventDefault(); cerrarAviso(); }
@@ -121,7 +168,8 @@
   function abrirAviso(p, btn) {
     if (!modal) crearModal();
     ultimo = document.activeElement;
-    estado = { p: p, btn: btn, msg: "", ok: true, enviando: false, estados: {} };
+    estado = { p: p, btn: btn, msg: "", ok: true, enviando: false, estados: {}, hist: null, periodo: "3m" };
+    window.pillaoHistorial(p).then(function (h) { if (estado.p !== p) return; estado.hist = h; var g = $("av-graf"); if (g) window.pillaoGrafico(g, h, estado.periodo); });
     modal.hidden = false; B.classList.add("av-abierto");
     pintarAviso(!de(p).length);
     refrescarEstados();
@@ -143,7 +191,7 @@
     var sugerido = ahora ? Math.max(0.5, Math.floor(ahora * 0.9 * 100) / 100) : "";
     var h = '<button type="button" class="av-x" data-cerrar aria-label="Cerrar">' + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' +
       '<h2 id="av-tit">Aviso de precio</h2><p class="av-prod">' + esc(titulo) + "</p>" +
-      '<p class="av-ahora">' + (ahora ? "Ahora, desde <b>" + eur(ahora) + "</b>" : "Ahora mismo no hay stock en ninguna tienda") + "</p>";
+      '<p class="av-ahora">' + (ahora ? "Ahora, desde <b>" + eur(ahora) + "</b>" : "Ahora mismo no hay stock en ninguna tienda") + '</p><div id="av-graf" class="av-graf"></div>';
     if (lista.length) {
       h += '<ul class="av-lista">' + lista.map(function (a) {
         var s = estado.estados[a.id];
@@ -163,6 +211,7 @@
       h += '<button type="button" class="boton boton--sec av-otro" data-otro>Crear otro aviso</button>';
     }
     $("av-in").innerHTML = h;
+    if (estado.hist) window.pillaoGrafico($("av-graf"), estado.hist, estado.periodo);
     if (!mantenerFoco) { var f = $("av-precio") || $("av-in").querySelector(".av-x"); if (f) f.focus({ preventScroll: true }); }
   }
 
@@ -188,8 +237,7 @@
         emailGuardado = email; guardarAvisos();
         estado.ok = true; estado.borrador = null;
         estado.msg = r.d.estado === "pendiente" ? "Aviso creado. Te hemos mandado un email para confirmarlo: míralo también en spam." : "Aviso activo. Te escribiremos cuando baje de " + eur(precio) + ".";
-        if (estado.btn) estado.btn.outerHTML = window.pillaoCampana(+estado.btn.dataset.aviso, p);
-        estado.btn = document.querySelector('[data-aviso="' + estado.btn.dataset.aviso + '"]');
+        if (estado.btn) estado.btn = rehacer(estado.btn, p);
         pintarAviso(false); refrescarEstados();
       })
       .catch(function () { estado.enviando = false; estado.ok = false; estado.msg = "No hay conexión con el servicio de avisos. Prueba otra vez en un rato."; pintarAviso(true); });
@@ -200,7 +248,7 @@
     fetch(BUSCADOR + "/avisos?id=" + encodeURIComponent(id), { method: "DELETE" }).catch(function () {}).then(function () {
       avisos[k] = (avisos[k] || []).filter(function (a) { return a.id !== id; }); if (!avisos[k].length) delete avisos[k];
       guardarAvisos();
-      if (estado.btn) { var i = estado.btn.dataset.aviso; estado.btn.outerHTML = window.pillaoCampana(+i, p); estado.btn = document.querySelector('[data-aviso="' + i + '"]'); }
+      if (estado.btn) estado.btn = rehacer(estado.btn, p);
       estado.msg = "Aviso borrado."; estado.ok = true; pintarAviso(!de(p).length);
     });
   }
