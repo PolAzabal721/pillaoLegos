@@ -181,3 +181,10 @@ main { min-width: 0; }
   .pie { padding: 24px 16px 40px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Buscador centrado en escritorio */
+@media (min-width: 861px) {
+  .cab__in { display: grid; grid-template-columns: 1fr minmax(0, 680px) 1fr; }
+  .busca { grid-column: 2; max-width: none; margin: 0; }
+  .tema { grid-column: 3; justify-self: end; }
+}
