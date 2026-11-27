@@ -1,8 +1,8 @@
 /* Pillao Bloques: papel cálido, tinta, y amarillo de ladrillo solo donde importa (el precio y la acción). */
 :root {
-  --papel: #f5f1e8; --papel-2: #ece6d8; --carta: #fffdf8; --tinta: #17140f; --tinta-2: #57503f; --tinta-3: #6f6754;
-  --linea: #ddd5c3; --ama: #ffc928; --ama-2: #f2b600; --ama-txt: #1a1405; --verde: #1f7a3d; --verde-f: #e3f1e5; --rojo: #a63a22;
-  --foco: #1f5bd6; --sombra: 0 1px 2px rgb(40 30 10 / .06), 0 8px 24px -12px rgb(40 30 10 / .18);
+  --papel: #eef0f5; --papel-2: #e1e5f0; --carta: #ffffff; --tinta: #141a2e; --tinta-2: #4a5273; --tinta-3: #5a6280;
+  --linea: #d9dce8; --linea-f: #8e96b4; --ama: #ffd23f; --ama-2: #f0b800; --ama-txt: #1d1600; --verde: #11804a; --verde-f: #dff3e8; --rojo: #b4233a;
+  --acento: #2741d6; --foco: #2741d6; --sombra: 0 1px 2px rgb(20 26 46 / .06), 0 8px 24px -12px rgb(20 26 46 / .22);
   --r: 14px; --ease: cubic-bezier(.22, 1, .36, 1);
   --f-titulo: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --f-texto: "Figtree", ui-sans-serif, system-ui, sans-serif;
@@ -10,15 +10,15 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --papel: #14120e; --papel-2: #1d1a15; --carta: #1f1c16; --tinta: #f3eee2; --tinta-2: #c2b9a5; --tinta-3: #a49b87;
-    --linea: #343027; --verde: #6fcf8a; --verde-f: #1a2e1f; --sombra: 0 1px 2px rgb(0 0 0 / .4), 0 10px 30px -14px rgb(0 0 0 / .7);
-    --foco: #8db1ff; color-scheme: dark;
+    --papel: #0e1120; --papel-2: #1c2136; --carta: #161a2c; --tinta: #e8ebf6; --tinta-2: #b6bdd8; --tinta-3: #98a0bf;
+    --linea: #2a3150; --linea-f: #6a7396; --verde: #4fd18b; --verde-f: #15301f; --rojo: #ff7d8f; --acento: #8fa0ff; --foco: #8fa0ff;
+    --sombra: 0 1px 2px rgb(0 0 0 / .4), 0 10px 30px -14px rgb(0 0 0 / .7); color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --papel: #14120e; --papel-2: #1d1a15; --carta: #1f1c16; --tinta: #f3eee2; --tinta-2: #c2b9a5; --tinta-3: #a49b87;
-  --linea: #343027; --verde: #6fcf8a; --verde-f: #1a2e1f; --sombra: 0 1px 2px rgb(0 0 0 / .4), 0 10px 30px -14px rgb(0 0 0 / .7);
-  --foco: #8db1ff; color-scheme: dark;
+  --papel: #0e1120; --papel-2: #1c2136; --carta: #161a2c; --tinta: #e8ebf6; --tinta-2: #b6bdd8; --tinta-3: #98a0bf;
+  --linea: #2a3150; --linea-f: #6a7396; --verde: #4fd18b; --verde-f: #15301f; --rojo: #ff7d8f; --acento: #8fa0ff; --foco: #8fa0ff;
+  --sombra: 0 1px 2px rgb(0 0 0 / .4), 0 10px 30px -14px rgb(0 0 0 / .7); color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -66,9 +66,11 @@ main { min-width: 0; }
 .filtros__cab h2 { margin: 0; font: 800 1.125rem/1 var(--f-titulo); letter-spacing: -.01em; }
 .filtros__cab .cerrar, .filtros .aplicar { display: none; }
 .grupo h3 { margin: 0 0 10px; font: 600 .8125rem/1 var(--f-texto); color: var(--tinta-3); }
-.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--papel-2); border-radius: 12px; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--papel-2); border: 1px solid var(--linea); border-radius: 12px; }
 .seg button { height: 36px; border: 0; border-radius: 9px; background: transparent; cursor: pointer; font-size: .875rem; font-weight: 500; color: var(--tinta-2); transition: background .15s, color .15s; }
-.seg button[aria-checked="true"] { background: var(--carta); color: var(--tinta); font-weight: 700; box-shadow: 0 1px 2px rgb(40 30 10 / .12); }
+.seg button[aria-checked="true"] { background: var(--acento); color: #fff; font-weight: 700; }
+:root[data-theme="dark"] .seg button[aria-checked="true"] { color: #0e1120; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .seg button[aria-checked="true"] { color: #0e1120; } }
 .temas { display: grid; gap: 2px; }
 .chip { display: flex; justify-content: space-between; align-items: center; height: 38px; padding: 0 12px; border: 0; border-radius: 9px; background: transparent; cursor: pointer; font-size: .9375rem; font-weight: 500; text-align: left; transition: background .15s; }
 .chip { gap: 10px; }
@@ -77,15 +79,16 @@ main { min-width: 0; }
 .chip[aria-pressed="true"] .chip__ico { color: var(--ama-txt); }
 .chip span { color: var(--tinta-3); font-variant-numeric: tabular-nums; font-size: .8125rem; }
 .chip:hover { background: var(--papel-2); }
+.chip:not([aria-pressed="true"]) .chip__ico { color: var(--acento); }
 .chip[aria-pressed="true"] { background: var(--ama); color: var(--ama-txt); font-weight: 700; }
 .chip[aria-pressed="true"] span { color: var(--ama-txt); }
 .chip:hover .chip__ico { color: var(--tinta); }
 .interruptor { display: flex; align-items: center; gap: 10px; font-size: .9375rem; font-weight: 500; cursor: pointer; white-space: nowrap; }
 .interruptor input { position: absolute; opacity: 0; }
-.interruptor span { width: 38px; height: 22px; border-radius: 99px; background: var(--papel-2); border: 1px solid var(--linea); position: relative; transition: background .2s var(--ease); }
-.interruptor span::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--carta); box-shadow: 0 1px 2px rgb(0 0 0 / .25); transition: transform .2s var(--ease); }
+.interruptor span { width: 40px; height: 24px; border-radius: 99px; background: transparent; border: 2px solid var(--linea-f); position: relative; transition: background .2s var(--ease); }
+.interruptor span::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--tinta-3); transition: transform .2s var(--ease); }
 .interruptor input:checked + span { background: var(--verde); border-color: var(--verde); }
-.interruptor input:checked + span::after { transform: translateX(16px); }
+.interruptor input:checked + span::after { transform: translateX(16px); background: #fff; }
 .interruptor input:focus-visible + span { outline: 2px solid var(--foco); outline-offset: 2px; }
 
 .movbar { display: flex; align-items: center; justify-content: space-between; margin: 20px 0 12px; }
@@ -164,6 +167,8 @@ main { min-width: 0; }
   .filtros__cab .cerrar { display: grid; }
   .filtros .aplicar { display: flex; width: 100%; position: sticky; bottom: 0; }
   .temas { grid-template-columns: 1fr 1fr; }
+  .chip { gap: 8px; padding: 0 10px; }
+  .chip .chip__n { font-size: .875rem; white-space: nowrap; }
   .set__btn { grid-template-columns: 72px 1fr auto; gap: 12px; padding: 8px 12px 8px 8px; }
   .set__foto { width: 72px; height: 72px; }
   .set__flecha { display: none; }
