@@ -66,7 +66,7 @@
 
   function ofertasHtml(p) {
     var ofs = p.ofertas.slice().sort(function (a, b) { return (b.stock - a.stock) || a.total - b.total; });
-    return '<ol class="ofertas">' + ofs.map(function (o, k) {
+    return (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p) : "") + '<ol class="ofertas">' + ofs.map(function (o, k) {
       var top = k === 0 && o.stock;
       return '<li class="of' + (top ? " of--top" : "") + (o.stock ? "" : " of--agot") + '">' +
         '<div class="of__t"><b translate="no">' + esc(tiendaN(o.tienda)) + "</b>" + (top ? '<span class="etq">Más barato</span>' : "") +
@@ -139,9 +139,10 @@
   });
   document.querySelector(".tema").addEventListener("click", function () {
     var r = document.documentElement, osc = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
-    r.dataset.theme = osc ? "light" : "dark"; try { localStorage.setItem("tema", r.dataset.theme); } catch (e) {}
+    r.dataset.theme = osc ? "light" : "dark"; try { if (window.pillaoPrefs && window.pillaoPrefs()) localStorage.setItem("tema", r.dataset.theme); } catch (e) {}
   });
 
+  window.PILLAO = { producto: function (i) { return D && D.productos[i]; }, mejor: mejor, titulo: function (p) { return (p.set ? p.set + " · " : "") + nombreLimpio(p); } };
   fetch("datos/productos.json").then(function (r) { return r.json(); }).then(function (d) {
     D = d;
     var nt = Object.keys(d.tiendas).filter(function (k) { return d.productos.some(function (p) { return tiendas(p).indexOf(k) >= 0; }); }).length;

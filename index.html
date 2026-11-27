@@ -3,18 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pillao Bloques: comparador de precios de sets de construcción</title>
-<meta name="description" content="Compara el precio de cada set de construcción en tiendas de España y elige la oferta más barata con envío incluido.">
+<title>Pillao Bloques</title>
+<meta name="description" content="Pillao Bloques: comparador de precios de sets de construcción. Compara cada set en tiendas de España y elige la oferta más barata con el envío incluido.">
 <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14120e" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="icono-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Pillao Bloques"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Pillao Bloques · Comparador de precios de sets de construcción"><meta property="og:description" content="Compara el precio de cada set en tiendas de España con el envío incluido y encuentra el más barato.">
+<meta property="og:url" content="https://pillaobloques.com/"><meta property="og:image" content="https://pillaobloques.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pillao Bloques · Comparador de precios de sets de construcción"><meta name="twitter:description" content="Compara el precio de cada set en tiendas de España con el envío incluido y encuentra el más barato."><meta name="twitter:image" content="https://pillaobloques.com/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Pillao Bloques","alternateName":["Pillaobloques"],"url":"https://pillaobloques.com/","inLanguage":"es-ES","description":"Compara el precio de cada set en tiendas de España con el envío incluido y encuentra el más barato.","publisher":{"@type":"Person","name":"Pol Azabal Soto"}}]}</script>
 <link rel="canonical" href="https://pillaobloques.com/">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preload" href="datos/productos.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="fonts/fuentes.css">
 <link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="comun.css">
 <script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body>
+<body data-sitio="bloques" data-nombre="Pillao Bloques">
 <a class="salta" href="#contenido">Saltar al contenido</a>
 
 <header class="cab">
@@ -60,8 +71,10 @@
 <footer class="pie">
   <p><b translate="no">Pillao Bloques</b> compara precios: la compra se hace en cada tienda. Algunos enlaces son de afiliado; si compras, la tienda nos paga una comisión y a ti no te cuesta más.</p>
   <p>LEGO es una marca de LEGO Group, que no patrocina ni respalda esta web. Precios con IVA y envío a España.</p>
+  <nav class="pie__legal" aria-label="Información legal"><a href="legal.html#aviso-legal">Aviso legal</a><a href="legal.html#condiciones">Condiciones de uso</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#cookies">Cookies</a><button type="button" data-cookies>Configurar cookies</button></nav>
 </footer>
 
 <script src="app.js"></script>
+<script src="comun.js"></script>
 </body>
 </html>
