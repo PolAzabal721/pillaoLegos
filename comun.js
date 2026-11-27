@@ -10,6 +10,13 @@
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function eur(n) { return n.toLocaleString("es-ES", { style: "currency", currency: "EUR" }); }
 
+  // Altura real de la cabecera (la barra de filtros del móvil se pega debajo)
+  (function () {
+    var cab = document.querySelector(".cab"); if (!cab) return;
+    var med = function () { document.documentElement.style.setProperty("--cabh", cab.offsetHeight + "px"); };
+    med(); addEventListener("resize", med); if (window.ResizeObserver) new ResizeObserver(med).observe(cab);
+  })();
+
   // ---------- Consentimiento ----------
   // Necesarias: solo guardan la elección. Preferencias (opcional): tema claro/oscuro, tus avisos de precio y tu email.
   var consent = (function () {
@@ -256,5 +263,15 @@
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-aviso]"); if (!b || !window.PILLAO) return;
     var p = window.PILLAO.producto(+b.dataset.aviso); if (p) abrirAviso(p, b);
+  });
+
+  // ---------- «Tiendas que comparamos» (ventana del pie) ----------
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("#pie-tiendas"), lista = $("pie-tiendas-lista"); if (!b || !lista) return;
+    if (!modal) crearModal();
+    ultimo = b; estado = { p: null };
+    $("av-in").innerHTML = '<button type="button" class="av-x" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2 id="av-tit">Tiendas que comparamos</h2><p class="av-ahora">Pulsa una tienda para ver todo lo que le comparamos.</p>' + lista.innerHTML;
+    modal.hidden = false; B.classList.add("av-abierto");
+    var x = $("av-in").querySelector(".av-x"); if (x) x.focus({ preventScroll: true });
   });
 })();

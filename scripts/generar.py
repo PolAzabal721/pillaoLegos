@@ -4,7 +4,6 @@ y engancha la campanita (junto al nombre) y el enlace a la ficha en app.js / ind
 import json, re, os, sys, random, hashlib, unicodedata, html, datetime
 
 RAIZ = "/home/claude/"
-AQUI = sys.argv[sys.argv.index("--aqui") + 1] if "--aqui" in sys.argv else None
 HOY = datetime.date.today()
 EJEMPLO = "--sin-ejemplo" not in sys.argv
 
@@ -95,15 +94,37 @@ def cabecera(c, titulo, desc, canon, extra=""):
 </div></header>
 '''
 
-def pie(c, tiendas):
-    links = "".join(f'<a href="/tienda/{t}/">{esc(tiendas[t]["nombre"])}</a>' for t in tiendas)
-    return f'''<footer class="pie">
-  <p class="pie__tiendas"><b>Tiendas que comparamos:</b> {links}</p>
-  <p><b translate="no">{c['nombre']}</b> compara precios: la compra se hace en cada tienda. Algunos enlaces son de afiliado; si compras, la tienda nos paga una comisión y a ti no te cuesta más.</p>
-  <nav class="pie__legal" aria-label="Información legal"><a href="/legal.html#aviso-legal">Aviso legal</a><a href="/legal.html#condiciones">Condiciones de uso</a><a href="/legal.html#privacidad">Privacidad</a><a href="/legal.html#cookies">Cookies</a><button type="button" data-cookies>Configurar cookies</button></nav>
+TIENDA_ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/></svg>'
+ICO_HERMANAS = {
+ "juegos": '<svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".6" fill="currentColor"/><circle cx="18" cy="13.5" r=".6" fill="currentColor"/></svg>',
+ "bloques": '<svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="10" width="19" height="10" rx="2"/><rect x="5.5" y="6" width="5" height="4" rx="1"/><rect x="13.5" y="6" width="5" height="4" rx="1"/></svg>',
+ "cartas": '<svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="11" height="15" rx="2" transform="rotate(-8 8.5 12.5)"/><rect x="10" y="4" width="11" height="15" rx="2" transform="rotate(8 15.5 11.5)"/></svg>',
+}
+HERMANAS = {
+ "juegos": ("Pillao Juegos", "Comparador de precios de videojuegos.", "https://pillaojuegos.com/"),
+ "bloques": ("Pillao Bloques", "Comparador de precios de sets de construcción.", "https://pillaobloques.com/"),
+ "cartas": ("Pillao Cartas", "Comparador de precios de cartas coleccionables.", "https://pillaocartas.com/"),
+}
+TEXTO_PIE = {
+ "bloques": "LEGO es una marca de LEGO Group, que no patrocina ni respalda esta web. Los precios incluyen IVA y envío a España.",
+ "cartas": "Pokémon, Lorcana, Magic, Dragon Ball y el resto de marcas son de sus respectivos dueños, que no patrocinan ni respaldan esta web. Los precios incluyen IVA y envío a España.",
+}
+def pie(c, tiendas, script=True):
+    lista = "".join(f'<li><a href="/tienda/{t}/"><b>{esc(DESC_TIENDA.get(t, (tiendas[t]["nombre"], ""))[0])}</b><span>{esc(DESC_TIENDA.get(t, ("", ""))[1])}</span><i>Ver {c["plural"]} →</i></a></li>' for t in tiendas)
+    otras = [k for k in ("juegos", "bloques", "cartas") if k != c["sitio"]]
+    redes = "".join(f'<a class="pie-tg" href="{HERMANAS[k][2]}">{ICO_HERMANAS[k]}<span><b>{HERMANAS[k][0]}</b>{HERMANAS[k][1]}</span><span class="pie-tg-btn">Visitar →</span></a>' for k in otras)
+    return f'''<footer class="pie"><div class="pie-in">
+    <div class="pie-izq">
+      <p><strong>{c['nombre']}</strong> compara precios de {c['cosa']} y no vende productos. Los precios son orientativos y se actualizan varias veces al día: el precio válido es siempre el de cada tienda. Algunos enlaces son de afiliado: si compras tras pulsarlos, la tienda puede pagarnos una pequeña comisión, sin coste para ti.</p>
+      <p class="pie-marcas">{TEXTO_PIE[c['sitio']]}</p>
+      <button type="button" class="pie-tiendas" id="pie-tiendas" aria-label="Tiendas que comparamos" title="Tiendas que comparamos">{TIENDA_ICO}<span class="txt">Tiendas que comparamos</span></button>
+      <nav aria-label="Información legal"><a href="/legal.html#aviso-legal">Aviso legal</a><a href="/legal.html#condiciones">Condiciones de uso</a><a href="/legal.html#privacidad">Privacidad</a><a href="/legal.html#cookies">Cookies</a><button type="button" data-cookies>Configurar cookies</button></nav>
+    </div>
+    <div class="pie-redes">{redes}</div>
+  </div>
+  <div id="pie-tiendas-lista" hidden><ul class="tl">{lista}</ul></div>
 </footer>
-<script src="/comun.js"></script>
-'''
+''' + ('<script src="/comun.js"></script>\n' if script else "")
 
 def ofertas_html(p, tiendas, cartas):
     ofs = sorted(p["ofertas"], key=lambda o: (not o["stock"], o["total"]))
@@ -120,8 +141,7 @@ def ofertas_html(p, tiendas, cartas):
 def main():
     prods_all = {}
     for repo, c in SITIOS.items():
-        if AQUI and c["sitio"] != AQUI: continue
-        d = (os.getcwd() + "/") if AQUI else RAIZ + repo + "/"
+        d = RAIZ + repo + "/"
         idx = open(d + "index.html", encoding="utf-8").read()
         c["logo"] = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S).group(0)
         datos = json.load(open(d + "datos/productos.json", encoding="utf-8"))
@@ -173,7 +193,7 @@ def main():
 <div class="cta"><span id="campana"></span><a class="boton boton--sec" href="/">Comparar otros {c['plural']}</a></div>
 <section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
 <section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
-{f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="mas">{rel}</ul></section>' if rel else ''}
+{f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="rel">{rel}</ul></section>' if rel else ''}
 </main>
 {pie(c, tiendas)}<script>
 (function(){{var P={pj};
@@ -206,7 +226,7 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
             cuerpo = f'''<main class="ficha">
 <nav class="migas" aria-label="Migas"><a href="/">{c['nombre']}</a><span aria-hidden="true">›</span><span>Tiendas</span><span aria-hidden="true">›</span><span>{esc(nom)}</span></nav>
 <section class="tienda-cab"><h1>{c['cuerpo']} en {esc(nom)}</h1><p>{esc(texto)}</p><p>Ahora comparamos <b>{len(mios)} {c['plural']}</b> de esta tienda. {afil}</p></section>
-<section class="panel"><h2>Todos los {c['plural']} de {esc(nom)}</h2><ul class="mas">{lista}</ul></section>
+<section class="panel"><h2>Todos los {c['plural']} de {esc(nom)}</h2><ul class="rel">{lista}</ul></section>
 </main>
 {pie(c, tiendas)}</body></html>
 '''
@@ -234,9 +254,8 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
             assert "fichaUrl(p)" in js, repo
         open(d + "app.js", "w", encoding="utf-8").write(js)
         idx = open(d + "index.html", encoding="utf-8").read()
-        if "pie__tiendas" not in idx:
-            links = "".join(f'<a href="tienda/{t}/">{esc(tiendas[t]["nombre"])}</a>' for t in tiendas)
-            idx = idx.replace("<footer class=\"pie\">", f'<footer class="pie">\n  <p class="pie__tiendas"><b>Tiendas que comparamos:</b> {links}</p>', 1)
+        idx = re.sub(r'<footer class="pie">.*?</footer>\n', lambda m: pie(c, tiendas, False), idx, count=1, flags=re.S)
+        idx = idx.replace("Ver más sets</button>", f"Ver más {c['plural']}</button>")
         open(d + "index.html", "w", encoding="utf-8").write(idx)
         print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")
 
