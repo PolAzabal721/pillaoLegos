@@ -220,3 +220,5 @@ body.av-abierto { overflow: hidden; }
 .ficha-tec th { font-weight: 600; color: var(--tinta-2); width: 48%; padding-right: 12px; }
 .ficha-tec td { font-variant-numeric: tabular-nums; }
 .fuente { margin: 10px 0 0; font-size: .8125rem; color: var(--tinta-2); }
+
+@media (min-width: 1600px) { html { zoom: 1.15; } }   /* pantallas grandes: todo un 15 % más grande */
