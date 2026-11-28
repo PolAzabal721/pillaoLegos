@@ -1,0 +1,18 @@
+name: Prueba Brickset y Rebrickable
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    env:
+      BK: ${{ secrets.BRICKSET_API_KEY }}
+      RB: ${{ secrets.REBRICKABLE_API_KEY }}
+    steps:
+      - run: |
+          echo "BK len ${#BK}  RB len ${#RB}"
+          echo "== brickset checkKey"; curl -s "https://brickset.com/api/v3.asmx/checkKey?apiKey=$BK"; echo
+          echo "== brickset set"; curl -s "https://brickset.com/api/v3.asmx/getSets?apiKey=$BK&userHash=&params=%7B%22setNumber%22%3A%2275313-1%22%7D" | head -c 2500; echo
+          echo "== rebrickable set"; curl -s -H "Authorization: key $RB" "https://rebrickable.com/api/v3/lego/sets/75313-1/" | head -c 1200; echo
+          echo "== rebrickable count"; curl -s -H "Authorization: key $RB" "https://rebrickable.com/api/v3/lego/sets/?page_size=1&min_year=2024" | head -c 300; echo
