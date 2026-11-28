@@ -6,6 +6,8 @@ import json, re, os, sys, random, hashlib, unicodedata, html, datetime
 RAIZ = "/home/claude/"
 HOY = datetime.date.today()
 EJEMPLO = "--sin-ejemplo" not in sys.argv
+# En GitHub Actions: «--aqui cartas» o «--aqui bloques» genera solo ese sitio, en la carpeta del propio repo
+AQUI = sys.argv[sys.argv.index("--aqui") + 1] if "--aqui" in sys.argv else None
 
 def slug(t, n=80):
     t = unicodedata.normalize("NFD", str(t)); t = re.sub(r"[̀-ͯ]", "", t).lower()
@@ -141,9 +143,10 @@ def ofertas_html(p, tiendas, cartas):
 def main():
     prods_all = {}
     for repo, c in SITIOS.items():
-        d = RAIZ + repo + "/"
+        if AQUI and c["sitio"] != AQUI: continue
+        d = (os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/") if AQUI else RAIZ + repo + "/"
         idx = open(d + "index.html", encoding="utf-8").read()
-        c["logo"] = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S).group(0)
+        m_logo = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S); c["logo"] = m_logo.group(0) if m_logo else ""
         datos = json.load(open(d + "datos/productos.json", encoding="utf-8"))
         prods, tiendas = datos["productos"], datos["tiendas"]
         cartas = c["sitio"] == "cartas"
