@@ -67,16 +67,14 @@
   <section class="sec" id="productos" aria-labelledby="titulo-lista">
     <div class="sec__cab">
       <h2 id="titulo-lista">Todos los sets</h2>
-      <div class="ajustes">
-        <div class="seg" id="orden" role="radiogroup" aria-label="Ordenar">
-          <button type="button" role="radio" aria-checked="true" data-v="ahorro">Más ahorro</button><button type="button" role="radio" aria-checked="false" data-v="precio">Más baratos</button><button type="button" role="radio" aria-checked="false" data-v="pieza">Por pieza</button>
-        </div>
-        <label class="interruptor"><input type="checkbox" id="f-stock"><span aria-hidden="true"></span>Solo en stock</label>
-      </div>
     </div>
     <div class="tdesp">
       <button type="button" class="tsel" id="tbtn" aria-expanded="false" aria-controls="tpanel"><span id="tbtn-t">Todos los temas</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
       <p class="cuenta" id="cuenta" aria-live="polite"></p>
+      <div class="ajustes"><div class="seg" id="orden" role="radiogroup" aria-label="Ordenar">
+          <button type="button" role="radio" aria-checked="true" data-v="ahorro">Más ahorro</button><button type="button" role="radio" aria-checked="false" data-v="precio">Más baratos</button><button type="button" role="radio" aria-checked="false" data-v="pieza">Por pieza</button>
+        </div>
+        <label class="interruptor"><input type="checkbox" id="f-stock"><span aria-hidden="true"></span>Solo en stock</label></div>
     </div>
     <div class="tpanel" id="tpanel" hidden>
       <div class="tpanel__cab"><div><b>Temas</b><small>Toca una pieza para quitarla; tócala abajo para volver a ponerla.</small></div><button type="button" id="todas">Ponerlas todas</button></div>
