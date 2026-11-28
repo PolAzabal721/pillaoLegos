@@ -10,6 +10,7 @@ Uso:  python3 scripts/actualizar.py                 (descarga y procesa)
 """
 import base64, csv, io, json, os, re, statistics, sys, urllib.parse, urllib.request, zipfile, gzip
 from datetime import datetime, timezone
+EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Partner Network
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SALIDA = os.path.join(RAIZ, "datos", "productos.json")
@@ -71,9 +72,9 @@ def descargar():
         for q in dict.fromkeys(nums):
             u = "https://api.ebay.com/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(
                 {"q": f"lego {q}", "limit": "30", "filter": "conditions:{NEW},deliveryCountry:ES,buyingOptions:{FIXED_PRICE}"})
-            r = json.loads(pedir(u, cab={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES"}))
+            r = json.loads(pedir(u, cab={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES", **({"X-EBAY-C-ENDUSERCTX": "affiliateCampaignId=" + EPN_CAMPID} if EPN_CAMPID else {})}))
             for it in r.get("itemSummaries", []):
-                filas.append({"tienda": "ebay", "nombre": it.get("title"), "precio": (it.get("price") or {}).get("value"), "url": it.get("itemWebUrl"),
+                filas.append({"tienda": "ebay", "nombre": it.get("title"), "precio": (it.get("price") or {}).get("value"), "url": it.get("itemAffiliateWebUrl") or it.get("itemWebUrl"),
                               "img": (it.get("image") or {}).get("imageUrl"), "ean": None, "stock": "InStock", "cat": "ebay: lego " + q,
                               "envio": ((it.get("shippingOptions") or [{}])[0].get("shippingCost") or {}).get("value")})
     return filas

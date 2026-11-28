@@ -20,6 +20,7 @@ jobs:
           TRADEDOUBLER_TOKEN: ${{ secrets.TRADEDOUBLER_TOKEN }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
         run: python3 scripts/actualizar.py
       - name: Ficha de cada set (Brickset y Rebrickable)
         continue-on-error: true
