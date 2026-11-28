@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#ffd23f"/>
-  <g transform="translate(8 14.5) scale(1.2)" fill="#141a2e">
-    <rect x="1" y="9" width="38" height="18" rx="3"/>
-    <rect x="6" y="2" width="10" height="8" rx="2"/>
-    <rect x="24" y="2" width="10" height="8" rx="2"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#12151f"/><g transform="translate(-4.86 16.41) scale(1.152)"><polygon points="12.9,21.0 32.0,32.0 32.0,18.8 12.9,7.8" fill="#e3000b"/><polygon points="51.1,21.0 32.0,32.0 32.0,18.8 51.1,7.8" fill="#b10009"/><polygon points="32.0,-3.2 51.1,7.8 32.0,18.8 12.9,7.8" fill="#e82e37"/><path d="M28.0,2.3 v-2.4 a4.0,2.3 0 0 0 8.1,0 v2.4 a4.0,2.3 0 0 1 -8.1,0z" fill="#d1000a"/><ellipse cx="32.0" cy="-0.1" rx="4.0" ry="2.3" fill="#eb4c54"/><path d="M37.5,7.8 v-2.4 a4.0,2.3 0 0 0 8.1,0 v2.4 a4.0,2.3 0 0 1 -8.1,0z" fill="#d1000a"/><ellipse cx="41.5" cy="5.4" rx="4.0" ry="2.3" fill="#eb4c54"/><path d="M18.4,7.8 v-2.4 a4.0,2.3 0 0 0 8.1,0 v2.4 a4.0,2.3 0 0 1 -8.1,0z" fill="#d1000a"/><ellipse cx="22.5" cy="5.4" rx="4.0" ry="2.3" fill="#eb4c54"/><path d="M28.0,13.3 v-2.4 a4.0,2.3 0 0 0 8.1,0 v2.4 a4.0,2.3 0 0 1 -8.1,0z" fill="#d1000a"/><ellipse cx="32.0" cy="10.9" rx="4.0" ry="2.3" fill="#eb4c54"/></g></svg>
