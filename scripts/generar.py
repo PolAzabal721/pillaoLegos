@@ -135,7 +135,7 @@ def ofertas_html(p, tiendas, cartas):
         sobres = p.get("sobres") or 0
         pps = f'<span class="of__ps">{eur(o["total"]/sobres)} por sobre</span>' if cartas and sobres > 1 else ""
         nom = tiendas.get(o["tienda"], {}).get("nombre", o["tienda"])
-        li.append(f'''<li class="of{' of--top' if top else ''}{'' if o['stock'] else ' of--agot'}"><div class="of__t"><b translate="no">{esc(nom)}</b>{'<span class="etq">Más barato</span>' if top else ''}{'<span class="etq etq--gris">Particular o tienda</span>' if o['tienda']=='ebay' else ''}<small>{'En stock' if o['stock'] else 'Agotado'} · {eur(o['precio'])+' + '+eur(o['envio'])+' de envío' if o['envio'] else 'Envío incluido'}</small>{'<small class="of__titulo">'+esc(o['titulo'])+'</small>' if o.get('titulo') else ''}</div><strong class="of__p">{eur(o['total'])}{pps}</strong><a class="boton{'' if top else ' boton--sec'}" href="{esc(o['url'])}" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> {esc(nom)}</span></a></li>''')
+        li.append(f'''<li class="of{' of--top' if top else ''}{'' if o['stock'] else ' of--agot'}"><div class="of__t"><b translate="no">{esc(nom)}</b>{'<span class="etq">Más barato</span>' if top else ''}{'<span class="etq etq--gris">Particular o tienda</span>' if o['tienda']=='ebay' else ''}{'<span class="etq etq--gris">Tienda oficial</span>' if o.get('oficial') else ''}<small>{'Precio oficial de LEGO · comprueba la disponibilidad en su web' if o.get('oficial') else ('En stock' if o['stock'] else 'Agotado') + ' · ' + (eur(o['precio'])+' + '+eur(o['envio'])+' de envío' if o['envio'] else 'Envío incluido')}</small>{'<small class="of__titulo">'+esc(o['titulo'])+'</small>' if o.get('titulo') else ''}</div><strong class="of__p">{eur(o['total'])}{pps}</strong><a class="boton{'' if top else ' boton--sec'}" href="{esc(o['url'])}" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> {esc(nom)}</span></a></li>''')
     return '<ol class="ofertas">' + "".join(li) + "</ol>"
 
 def main():
@@ -157,7 +157,18 @@ def main():
         hist = historial_ejemplo(prods) if EJEMPLO else json.load(open(d + "datos/historial.json"))["p"]
         if EJEMPLO:
             json.dump({"ejemplo": True, "p": hist}, open(d + "datos/historial.json", "w"), separators=(",", ":"))
+        try: FS = {} if cartas else json.load(open(d + "datos/sets.json", encoding="utf-8"))
+        except Exception: FS = {}
         # fichas
+        if FS:
+            tiendas.setdefault("lego", {"nombre": "LEGO (tienda oficial)"})
+            for p in prods:
+                fs0 = FS.get(str(p.get("set") or "")) or {}
+                pvp0 = (fs0.get("pvp") or {}).get("DE")
+                hoy_ok = not fs0.get("retirada") or datetime.date.fromisoformat(fs0["retirada"]) >= HOY
+                if pvp0 and hoy_ok and not any(o["tienda"] == "lego" for o in p["ofertas"]):
+                    p["ofertas"].append({"tienda": "lego", "precio": pvp0, "envio": 0.0, "total": pvp0, "stock": True, "titulo": None, "oficial": True,
+                                         "url": f'https://www.lego.com/es-es/search?q={p["set"]}'})
         for p in prods:
             b = mejor(p); ofs = p["ofertas"]; nt = len({o["tienda"] for o in ofs}); h = hist.get(slug(p["id"]), [])
             mn = min([q[1] for q in h] + [b["total"]]); mx = max([q[1] for q in h] + [b["total"]])
@@ -169,6 +180,35 @@ def main():
             hermanos = sorted(hermanos, key=lambda q: abs(mejor(q)["total"] - b["total"]))[:6]
             rel = "".join(f'<li><a href="{q["_url"]}"><img src="{esc(q["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(q["_titulo"])}</b><small>desde {eur(mejor(q)["total"])}</small></span></a></li>' for q in hermanos)
             nombre_h1 = p["_titulo"]
+            fs = FS.get(str(p.get("set") or "")) or {}
+            pvp = (fs.get("pvp") or {}).get("DE")
+            oficial = ""
+            if pvp:
+                ah = pvp - b["total"]
+                oficial = f'<p class="oficial">Precio oficial de LEGO <b>{eur(pvp)}</b>' + (f' · <span class="ahorro">Ahorras {eur(ah)} (−{round(ah / pvp * 100)} %)</span>' if ah >= 0.5 else (f' · <span class="caro">{eur(-ah)} más caro</span>' if ah <= -0.5 else "")) + "</p>"
+            avisos = ""
+            if fs.get("retirada"):
+                dias = (datetime.date.fromisoformat(fs["retirada"]) - HOY).days
+                if 0 <= dias <= 180: avisos += f'<span class="chipx chipx--aviso">Se retira pronto</span>'
+            if fs.get("salida"):
+                dias = (HOY - datetime.date.fromisoformat(fs["salida"])).days
+                if 0 <= dias <= 90: avisos += '<span class="chipx chipx--nuevo">Novedad</span>'
+            filas = []
+            def fila(k, v):
+                if v not in (None, "", 0): filas.append(f"<tr><th>{k}</th><td>{v}</td></tr>")
+            if fs:
+                fila("Número de set", f'<span translate="no">{esc(p.get("set"))}</span>')
+                fila("Tema", esc(fs.get("tema") or "") + (f' · {esc(fs["subtema"])}' if fs.get("subtema") else ""))
+                fila("Año", fs.get("anio")); fila("Piezas", f'{fs["piezas"]:,}'.replace(",", ".") if fs.get("piezas") else None)
+                fila("Minifiguras", fs.get("minifigs")); fila("Edad recomendada", f'{fs["edad"]}+' if fs.get("edad") else None)
+                if pvp: fila("Precio oficial de LEGO", eur(pvp))
+                if pvp and fs.get("piezas"): fila("Precio por pieza (al mejor precio)", f'{b["total"] / fs["piezas"] * 100:.1f} céntimos'.replace(".", ","))
+                fmt = lambda f: f"{int(f[8:])}/{int(f[5:7])}/{f[:4]}"
+                if fs.get("salida"): fila("A la venta desde", fmt(fs["salida"]))
+                if fs.get("retirada"): fila("Retirada prevista", fmt(fs["retirada"]))
+                if fs.get("nota"): fila("Valoración de los fans", f'{str(fs["nota"]).replace(".", ",")} / 5')
+                if fs.get("ean"): fila("Código de barras (EAN)", f'<span translate="no">{esc(fs["ean"])}</span>')
+            tabla = f'<section class="panel"><h2>Ficha del set</h2><table class="ficha-tec">{"".join(filas)}</table><p class="fuente">Datos del set: <a href="https://brickset.com/sets/{esc(p.get("set"))}-1" rel="nofollow noopener" target="_blank">Brickset</a></p></section>' if filas else ""
             if cartas: desc_corta = f'{p["_limpio"]} ({p["idioma"]}) de {p["juego"]}'
             else: desc_corta = f'LEGO {p["_titulo"]}'
             titulo = f'{desc_corta}: precio y ofertas · {c["nombre"]}'
@@ -181,7 +221,9 @@ def main():
                 {"@type": "ListItem", "position": 2, "name": c["cuerpo"], "item": f'https://{c["dominio"]}/'},
                 {"@type": "ListItem", "position": 3, "name": desc_corta}]}]}
             if p.get("set"): ld["@graph"][0]["sku"] = p["set"]
-            meta = f'<span class="chipx">{esc(p["_tema"])}</span>' + (f'<span class="num">{esc(p["idioma"])}</span>' if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
+            if not cartas: ld["@graph"][0]["brand"] = {"@type": "Brand", "name": "LEGO"}
+            if fs.get("ean"): ld["@graph"][0]["gtin13"] = fs["ean"]
+            meta = avisos + f'<span class="chipx">{esc(p["_tema"])}</span>' + (f'<span class="num">{esc(p["idioma"])}</span>' if cartas else (f'<span class="num" translate="no">{esc(p["set"])}</span>' if p.get("set") else ""))
             if cartas and (p.get("sobres") or 0) > 1: meta += f'<span class="chipx">{p["sobres"]} sobres</span>'
             pj = json.dumps({"id": p["id"], "ofertas": [{"total": o["total"], "stock": o["stock"]} for o in ofs], "_t": p["_titulo"]}, ensure_ascii=False).replace("</", "<\\/")
             cuerpo = f'''<main class="ficha">
@@ -189,9 +231,10 @@ def main():
 <section class="poster"><div class="poster__img"><img src="{esc(p['img'])}" alt="{esc(desc_corta)}" width="600" height="600" referrerpolicy="no-referrer" fetchpriority="high"></div>
 <div><div class="poster__meta">{meta}</div><h1>{esc(nombre_h1)}</h1>
 <p class="poster__res">Comparamos <b>{len(ofs)} oferta{'s' if len(ofs)!=1 else ''}</b> de <b>{nt} tienda{'s' if nt!=1 else ''}</b> · Actualizado el {HOY.day}/{HOY.month}/{HOY.year}</p>
-<div class="precio-fila"><div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div><span id="campana"></span></div>{term}</div></section>
+<div class="precio-fila"><div class="etiqueta"><small>Mejor precio</small><b>{eur(b['total'])}</b><span>{esc(tiendas.get(b['tienda'],{}).get('nombre',b['tienda']))} · {'En stock' if b['stock'] else 'Agotado'}</span></div><span id="campana"></span></div>{oficial}{term}</div></section>
 <section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
 <section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
+{tabla}
 {f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="rel">{rel}</ul></section>' if rel else ''}
 </main>
 {pie(c, tiendas)}<script>

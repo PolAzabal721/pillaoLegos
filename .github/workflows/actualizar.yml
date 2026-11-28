@@ -21,6 +21,12 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python3 scripts/actualizar.py
+      - name: Ficha de cada set (Brickset y Rebrickable)
+        continue-on-error: true
+        env:
+          BRICKSET_API_KEY: ${{ secrets.BRICKSET_API_KEY }}
+          REBRICKABLE_API_KEY: ${{ secrets.REBRICKABLE_API_KEY }}
+        run: python3 scripts/sets_lego.py
       - name: Fichas, páginas de tienda y sitemap
         run: python3 scripts/generar.py --aqui bloques --sin-ejemplo
       - name: Guardar

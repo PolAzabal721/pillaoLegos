@@ -1,0 +1,388 @@
+{
+"21361": {
+"nombre": "Gremlins: Gizmo",
+"anio": 2025,
+"tema": "Ideas",
+"subtema": "Licensed",
+"piezas": 1125,
+"minifigs": null,
+"edad": 18,
+"pvp": {
+"DE": 99.99,
+"US": 109.99,
+"UK": 89.99
+},
+"ean": "5702017829289",
+"salida": "2025-08-30",
+"retirada": "2027-12-31",
+"medidas": null,
+"nota": 4.2,
+"img": "https://images.brickset.com/sets/images/21361-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"21370": {
+"nombre": "E.T. the Extra-Terrestrial",
+"anio": 2026,
+"tema": "Ideas",
+"subtema": "Licensed",
+"piezas": 1226,
+"minifigs": null,
+"edad": 18,
+"pvp": {
+"DE": 129.99,
+"US": 139.99,
+"UK": 119.99
+},
+"ean": "5702018066324",
+"salida": "2026-07-04",
+"retirada": "2028-12-31",
+"medidas": [
+38.2,
+26.2,
+9.4
+],
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21370-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"43017": {
+"nombre": "McLaren Mastercard F1 Team Oscar Piastri Helmet",
+"anio": 2026,
+"tema": "Editions",
+"subtema": "F1 Helmets",
+"piezas": 793,
+"minifigs": 1,
+"edad": 14,
+"pvp": {
+"DE": 89.99,
+"US": 89.99,
+"UK": 79.99
+},
+"ean": "5702018069578",
+"salida": "2026-06-04",
+"retirada": "2027-12-31",
+"medidas": [
+26.2,
+38.2,
+7.1
+],
+"nota": 4.4,
+"img": "https://images.brickset.com/sets/images/43017-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"60442": {
+"nombre": "F1 Driver with McLaren Race Car",
+"anio": 2025,
+"tema": "City",
+"subtema": "Formula 1",
+"piezas": 86,
+"minifigs": 1,
+"edad": 6,
+"pvp": {
+"DE": 12.99,
+"US": 12.99,
+"UK": 10.99
+},
+"ean": "5702017812489",
+"salida": "2024-12-07",
+"retirada": "2027-12-31",
+"medidas": [
+14.1,
+15.7,
+4.5
+],
+"nota": 3.8,
+"img": "https://images.brickset.com/sets/images/60442-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"72150": {
+"nombre": "Munchlax",
+"anio": 2026,
+"tema": "Pokémon",
+"subtema": "Sculptures",
+"piezas": 757,
+"minifigs": null,
+"edad": 18,
+"pvp": {
+"DE": 69.99,
+"US": 69.99,
+"UK": 59.99
+},
+"ean": "5702018069257",
+"salida": "2026-07-08",
+"retirada": "2027-12-31",
+"medidas": [
+26.2,
+28.2,
+7.6
+],
+"nota": 3.9,
+"img": "https://images.brickset.com/sets/images/72150-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"72151": {
+"nombre": "Eevee",
+"anio": 2026,
+"tema": "Pokémon",
+"subtema": "Sculptures",
+"piezas": 587,
+"minifigs": null,
+"edad": 18,
+"pvp": {
+"DE": 59.99,
+"US": 59.99,
+"UK": 54.99
+},
+"ean": "5702018069264",
+"salida": "2026-01-13",
+"retirada": "2027-12-31",
+"medidas": [
+26.2,
+28.2,
+7.6
+],
+"nota": 4.4,
+"img": "https://images.brickset.com/sets/images/72151-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"72152": {
+"nombre": "Pikachu and Poké Ball",
+"anio": 2026,
+"tema": "Pokémon",
+"subtema": "Sculptures",
+"piezas": 2050,
+"minifigs": null,
+"edad": 18,
+"pvp": {
+"DE": 199.99,
+"US": 199.99,
+"UK": 179.99
+},
+"ean": "5702018069271",
+"salida": "2026-01-13",
+"retirada": "2027-12-31",
+"medidas": [
+48.0,
+37.8,
+11.2
+],
+"nota": 3.9,
+"img": "https://images.brickset.com/sets/images/72152-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"75391": {
+"nombre": "Captain Rex Y-wing Microfighter",
+"anio": 2024,
+"tema": "Star Wars",
+"subtema": "Microfighters",
+"piezas": 99,
+"minifigs": 1,
+"edad": null,
+"pvp": {
+"DE": 12.99,
+"US": 12.99,
+"UK": 11.99
+},
+"ean": "5702017584478",
+"salida": "2024-05-03",
+"retirada": "2026-07-31",
+"medidas": [
+12.2,
+14.1,
+4.6
+],
+"nota": 3.9,
+"img": "https://images.brickset.com/sets/images/75391-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"75401": {
+"nombre": "Ahsoka's Jedi Interceptor",
+"anio": 2025,
+"tema": "Star Wars",
+"subtema": "The Clone Wars",
+"piezas": 290,
+"minifigs": 3,
+"edad": 8,
+"pvp": {
+"DE": 44.99,
+"US": 44.99,
+"UK": 39.99
+},
+"ean": "5702017817453",
+"salida": "2024-12-03",
+"retirada": "2026-07-31",
+"medidas": [
+19.1,
+26.2,
+6.1
+],
+"nota": 3.9,
+"img": "https://images.brickset.com/sets/images/75401-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"75411": {
+"nombre": "Darth Maul Mech",
+"anio": 2025,
+"tema": "Star Wars",
+"subtema": "Mechs",
+"piezas": 143,
+"minifigs": 2,
+"edad": 6,
+"pvp": {
+"DE": 14.99,
+"US": 17.99,
+"UK": 12.99
+},
+"ean": "5702017817613",
+"salida": "2025-05-03",
+"retirada": "2027-07-31",
+"medidas": [
+15.7,
+14.1,
+4.5
+],
+"nota": 3.3,
+"img": "https://images.brickset.com/sets/images/75411-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"75444": {
+"nombre": "AT-RT Attack",
+"anio": 2026,
+"tema": "Star Wars",
+"subtema": "The Mandalorian and Grogu",
+"piezas": 297,
+"minifigs": 3,
+"edad": 7,
+"pvp": {
+"DE": 44.99,
+"US": 44.99,
+"UK": 39.99
+},
+"ean": "5702018063026",
+"salida": "2026-02-14",
+"retirada": "2027-12-31",
+"medidas": [
+19.1,
+26.2,
+6.1
+],
+"nota": 3.6,
+"img": "https://images.brickset.com/sets/images/75444-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"75451": {
+"nombre": "Hutt Palace Sentry Droid Showdown",
+"anio": 2026,
+"tema": "Star Wars",
+"subtema": "The Mandalorian and Grogu",
+"piezas": 415,
+"minifigs": 3,
+"edad": 9,
+"pvp": {
+"DE": 49.99,
+"US": 49.99,
+"UK": 44.99
+},
+"ean": "5702018063088",
+"salida": "2026-05-02",
+"retirada": "2027-12-31",
+"medidas": [
+19.1,
+26.2,
+6.1
+],
+"nota": 3.5,
+"img": "https://images.brickset.com/sets/images/75451-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"75642": {
+"nombre": "Showdown with Captain Smoker",
+"anio": 2026,
+"tema": "One Piece",
+"subtema": "Season 2",
+"piezas": 547,
+"minifigs": 4,
+"edad": 9,
+"pvp": {
+"DE": 59.99,
+"US": 69.99,
+"UK": 54.99
+},
+"ean": "5702018067345",
+"salida": "2026-04-10",
+"retirada": "2027-12-31",
+"medidas": [
+22.2,
+26.2,
+7.6
+],
+"nota": 3.8,
+"img": "https://images.brickset.com/sets/images/75642-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"76308": {
+"nombre": "Spider-Man Mech vs. Anti-Venom",
+"anio": 2025,
+"tema": "Marvel Super Heroes",
+"subtema": "Spider-Man",
+"piezas": 107,
+"minifigs": 2,
+"edad": 6,
+"pvp": {
+"DE": 14.99,
+"US": 14.99,
+"UK": 12.99
+},
+"ean": "5702017817811",
+"salida": "2024-12-03",
+"retirada": "2026-12-31",
+"medidas": [
+15.7,
+14.1,
+4.5
+],
+"nota": 3.4,
+"img": "https://images.brickset.com/sets/images/76308-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+},
+"76336": {
+"nombre": "Spider-Man Car vs. Venomized Wolverine",
+"anio": 2026,
+"tema": "Marvel Super Heroes",
+"subtema": "Spider-Man",
+"piezas": 134,
+"minifigs": 2,
+"edad": 7,
+"pvp": {
+"DE": 19.99,
+"US": 19.99,
+"UK": 17.99
+},
+"ean": "5702018063194",
+"salida": "2025-11-02",
+"retirada": "2027-07-31",
+"medidas": [
+14.1,
+19.1,
+6.1
+],
+"nota": 3.4,
+"img": "https://images.brickset.com/sets/images/76336-1.jpg",
+"fuente": "brickset",
+"_t": 1795880682.001817
+}
+}

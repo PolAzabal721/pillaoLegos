@@ -207,3 +207,16 @@ body.av-abierto { overflow: hidden; }
 .precio-fila .campana { width: 56px; height: 56px; min-height: 0; padding: 0; justify-content: center; gap: 0; position: relative; flex: none; }
 .precio-fila .campana svg { width: 26px; height: 26px; }
 .precio-fila .campana > span:not(.n) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Ficha del set (Brickset): precio oficial, avisos y ficha técnica */
+.oficial { margin: 10px 0 0; font-size: .9375rem; color: var(--tinta-2); }
+.oficial b { color: var(--tinta); font-variant-numeric: tabular-nums; }
+.oficial .ahorro { color: #0f8a4a; font-weight: 700; }
+.oficial .caro { color: #c0392b; font-weight: 700; }
+.chipx--aviso { background: #ffe1d6; color: #9a2b0c; border-color: #ffc2ad; }
+.chipx--nuevo { background: #dff5e6; color: #0f6b3a; border-color: #b9e8c8; }
+.ficha-tec { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.ficha-tec th, .ficha-tec td { text-align: left; padding: 9px 0; border-bottom: 1px solid var(--linea, #e6e6ea); vertical-align: top; }
+.ficha-tec th { font-weight: 600; color: var(--tinta-2); width: 48%; padding-right: 12px; }
+.ficha-tec td { font-variant-numeric: tabular-nums; }
+.fuente { margin: 10px 0 0; font-size: .8125rem; color: var(--tinta-2); }
