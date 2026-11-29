@@ -149,7 +149,7 @@ if __name__ == "__main__":
         filas = descargar()
     datos = procesar(filas)
     # Seguro: si esta vez salen muchos menos productos que antes (una tienda o un secreto que falla), no se pisa la web
-    try: antes = len(json.load(open(SALIDA, encoding="utf-8"))["productos"])
+    try: antes = len([p for p in json.load(open(SALIDA, encoding="utf-8"))["productos"] if not p.get("catalogo")])
     except Exception: antes = 0
     if len(datos["productos"]) < max(1, antes // 2):
         sys.exit(f"Solo salen {len(datos['productos'])} productos (antes {antes}): no guardo nada para no vaciar la web.")

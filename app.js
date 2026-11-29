@@ -19,10 +19,17 @@
     ["Disney", /disney/i], ["Fórmula 1", /f[oó]rmula 1|\bf1\b|mclaren|mercedes-amg/i], ["Harry Potter", /harry potter|hogwarts/i],
     ["One Piece", /one piece/i], ["Icons", /icons|e\.t\.|gremlins/i], ["City", /\bcity\b/i], ["Friends", /friends/i]];
   var COLOR = { "Star Wars": "#3a5bdc", "Marvel": "#e3262d", "Technic": "#6b7a90", "Pokémon": "#f5c400", "Animal Crossing": "#1fae63", "Super Mario": "#e8352b",
-    "Ninjago": "#14977a", "Disney": "#1893e0", "Fórmula 1": "#f2641a", "Harry Potter": "#8a5a2b", "One Piece": "#d9483b", "Icons": "#7c58e6", "City": "#2f7fd8", "Friends": "#d94f9c", "Otros": "#6b7a90" };
+    "Ninjago": "#14977a", "Disney": "#1893e0", "Fórmula 1": "#f2641a", "Harry Potter": "#8a5a2b", "One Piece": "#d9483b", "Icons": "#7c58e6", "City": "#2f7fd8", "Friends": "#d94f9c", "Otros": "#6b7a90",
+    "Speed Champions": "#e0601c", "Creator": "#e8a317", "Ideas": "#c9a227", "Botanicals": "#3f9d4a", "Architecture": "#8792a6", "Duplo": "#e2382f", "DC": "#2f5fcf", "Jurassic World": "#5c8a2e",
+    "Minecraft": "#6f9b3b", "Sonic the Hedgehog": "#2a6be0", "Avatar": "#2aa6b8", "Wicked": "#3b9e5a", "Art": "#b04aa8", "Dreamzzz": "#8a5ae6", "Fortnite": "#7b4fd8", "Wednesday": "#4a4a5a" };
   var CLARO = { "Pokémon": 1 };
   function color(t) { return COLOR[t] || COLOR.Otros; }
-  function tema(p) { for (var i = 0; i < TEMAS.length; i++) if (TEMAS[i][1].test(p.nombre)) return TEMAS[i][0]; return "Otros"; }
+  var TEMA_BS = { "Marvel Super Heroes": "Marvel", "DC Comics Super Heroes": "DC", "Disney": "Disney", "Speed Champions": "Speed Champions", "Harry Potter": "Harry Potter" };
+  function tema(p) {
+    for (var i = 0; i < TEMAS.length; i++) if (TEMAS[i][1].test(p.nombre)) return TEMAS[i][0];
+    var t = p.tema || (FS[p.set] || {}).tema;   // los sets del catálogo traen el tema de Brickset
+    return t ? (TEMA_BS[t] || t) : "Otros";
+  }
 
   // Quita el prefijo del tema del nombre: «Star Wars Interceptor…» → «Interceptor…»
   function nombreLimpio(p) {
