@@ -55,7 +55,10 @@ def descargar():
                               "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": cat})
     t = (os.environ.get("TRADEDOUBLER_TOKEN") or "").strip()
     if t:
-        d = json.loads(descomprimir(pedir(f"https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid=24915?token={t}")))
+        try:
+            d = json.loads(descomprimir(pedir(f"https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid=24915?token={t}")))
+        except Exception as e:
+            print("MediaMarkt (Tradedoubler) falla, sigo sin ella:", e); d = {}
         for p in d.get("products", []):
             cat = " / ".join(c.get("name", "") for c in p.get("categories") or [])
             if not es_lego(p.get("name", ""), cat): continue
