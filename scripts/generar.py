@@ -111,10 +111,13 @@ TEXTO_PIE = {
  "bloques": "LEGO es una marca de LEGO Group, que no patrocina ni respalda esta web. Los precios incluyen IVA y envío a España.",
  "cartas": "Pokémon, Lorcana, Magic, Dragon Ball y el resto de marcas son de sus respectivos dueños, que no patrocinan ni respaldan esta web. Los precios incluyen IVA y envío a España.",
 }
+TELEGRAM = '<a class="pie-tg" href="https://t.me/pillaobloques" target="_blank" rel="noopener" aria-label="Telegram de ofertas: Pillao Bloques" title="Telegram de ofertas: Pillao Bloques"><svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg><span><b>Telegram de ofertas: Pillao Bloques</b>Te avisamos de los chollos de sets de LEGO en cuanto aparecen. Gratis y sin spam.</span><span class="pie-tg-btn">Unirme →</span></a>'
+# TikTok: con el enlace vacío el botón queda oculto (hidden) hasta que exista la cuenta
+TIKTOK = '<a class="pie-tg" href="https://www.tiktok.com/@pillao_bloques" target="_blank" rel="noopener" aria-label="TikTok: @pillao_bloques" title="TikTok: @pillao_bloques"><svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span><b>TikTok: @pillao_bloques</b>Vídeos de los mejores chollos y novedades de LEGO, cada día.</span><span class="pie-tg-btn">Seguir →</span></a>'
 def pie(c, tiendas, script=True):
     lista = "".join(f'<li><a href="/tienda/{t}/"><b>{esc(DESC_TIENDA.get(t, (tiendas[t]["nombre"], ""))[0])}</b><span>{esc(DESC_TIENDA.get(t, ("", ""))[1])}</span><i>Ver {c["plural"]} →</i></a></li>' for t in tiendas)
     otras = [k for k in ("juegos", "bloques", "cartas") if k != c["sitio"]]
-    redes = "".join(f'<a class="pie-tg" href="{HERMANAS[k][2]}">{ICO_HERMANAS[k]}<span><b>{HERMANAS[k][0]}</b>{HERMANAS[k][1]}</span><span class="pie-tg-btn">Visitar →</span></a>' for k in otras)
+    redes = TELEGRAM + TIKTOK + "".join(f'<a class="pie-tg" href="{HERMANAS[k][2]}">{ICO_HERMANAS[k]}<span><b>{HERMANAS[k][0]}</b>{HERMANAS[k][1]}</span><span class="pie-tg-btn">Visitar →</span></a>' for k in otras)
     return f'''<footer class="pie"><div class="pie-in">
     <div class="pie-izq">
       <p><strong>{c['nombre']}</strong> compara precios de {c['cosa']} y no vende productos. Los precios son orientativos y se actualizan varias veces al día: el precio válido es siempre el de cada tienda. Algunos enlaces son de afiliado: si compras tras pulsarlos, la tienda puede pagarnos una pequeña comisión, sin coste para ti.</p>
