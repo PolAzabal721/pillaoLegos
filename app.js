@@ -18,13 +18,45 @@
     ["Pokémon", /pok[eé]mon/i], ["Animal Crossing", /animal crossing/i], ["Super Mario", /super mario/i], ["Ninjago", /ninjago/i],
     ["Disney", /disney/i], ["Fórmula 1", /f[oó]rmula 1|\bf1\b|mclaren|mercedes-amg/i], ["Harry Potter", /harry potter|hogwarts/i],
     ["One Piece", /one piece/i], ["Icons", /icons|e\.t\.|gremlins/i], ["City", /\bcity\b/i], ["Friends", /friends/i]];
-  var COLOR = { "Star Wars": "#3a5bdc", "Marvel": "#e3262d", "Technic": "#6b7a90", "Pokémon": "#f5c400", "Animal Crossing": "#1fae63", "Super Mario": "#e8352b",
-    "Ninjago": "#14977a", "Disney": "#1893e0", "Fórmula 1": "#f2641a", "Harry Potter": "#8a5a2b", "One Piece": "#d9483b", "Icons": "#7c58e6", "City": "#2f7fd8", "Friends": "#d94f9c", "Otros": "#6b7a90",
-    "Speed Champions": "#e0601c", "Creator": "#e8a317", "Ideas": "#c9a227", "Botanicals": "#3f9d4a", "Architecture": "#8792a6", "Duplo": "#e2382f", "DC": "#2f5fcf", "Jurassic World": "#5c8a2e",
-    "Minecraft": "#6f9b3b", "Sonic the Hedgehog": "#2a6be0", "Avatar": "#2aa6b8", "Wicked": "#3b9e5a", "Art": "#b04aa8", "Dreamzzz": "#8a5ae6", "Fortnite": "#7b4fd8", "Wednesday": "#4a4a5a" };
-  var CLARO = { "Pokémon": 1 };
-  function color(t) { return COLOR[t] || COLOR.Otros; }
-  var TEMA_BS = { "Marvel Super Heroes": "Marvel", "DC Comics Super Heroes": "DC", "Disney": "Disney", "Speed Champions": "Speed Champions", "Harry Potter": "Harry Potter" };
+  // Colores de los temas: unos fijos para los conocidos y, para el resto, se generan solos en OKLCH
+  // eligiendo siempre el que más se aleja de todos los ya usados (nunca gris, nunca dos iguales).
+  var FIJOS = { "Star Wars": "#3a5bdc", "Marvel": "#e3262d", "Pokémon": "#f5c400", "Animal Crossing": "#1fae63", "Fórmula 1": "#f2641a", "Icons": "#7c58e6" };
+  var COLOR = {}, CLARO = {};
+  function oklch2rgb(L, C, h) {
+    var a = C * Math.cos(h * Math.PI / 180), b = C * Math.sin(h * Math.PI / 180);
+    var l = Math.pow(L + .3963377774 * a + .2158037573 * b, 3), m = Math.pow(L - .1055613458 * a - .0638541728 * b, 3), s = Math.pow(L - .0894841775 * a - 1.291485548 * b, 3);
+    var rgb = [4.0767416621 * l - 3.3077115913 * m + .2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - .3413193965 * s, -.0041960863 * l - .7034186147 * m + 1.707614701 * s];
+    var ok = rgb.every(function (v) { return v >= -.002 && v <= 1.002; });
+    rgb = rgb.map(function (v) { v = Math.min(1, Math.max(0, v)); return Math.round(255 * (v <= .0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - .055)); });
+    return ok ? rgb : null;
+  }
+  function hex2lab(h) {
+    var c = [1, 3, 5].map(function (i) { var v = parseInt(h.substr(i, 2), 16) / 255; return v <= .04045 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); });
+    var l = Math.cbrt(.4122214708 * c[0] + .5363325363 * c[1] + .0514459929 * c[2]), m = Math.cbrt(.2119034982 * c[0] + .6806995451 * c[1] + .1073969566 * c[2]), s = Math.cbrt(.0883024619 * c[0] + .2817188376 * c[1] + .6299787005 * c[2]);
+    return [.2104542553 * l + .793617785 * m - .0040720468 * s, 1.9779984951 * l - 2.428592205 * m + .4505937099 * s, .0259040371 * l + .7827717662 * m - .808675766 * s];
+  }
+  var hex = function (r) { return "#" + r.map(function (v) { return ("0" + v.toString(16)).slice(-2); }).join(""); };
+  var dist = function (a, b) { return Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]); };
+  var CANDIDATOS = (function () {   // colores vivos (sin grises): varias luces y croma alto, cada 6 grados de tono
+    var out = [];
+    [.5, .58, .66, .74, .82].forEach(function (L) { [.2, .16, .13].forEach(function (C) {
+      for (var h = 0; h < 360; h += 6) { var r = oklch2rgb(L, C, h); if (r) { var x = hex(r); out.push([x, hex2lab(x)]); } }
+    }); });
+    return out;
+  })();
+  function asignarColores(temas) {
+    var usados = [];
+    temas.forEach(function (t) { if (FIJOS[t]) { COLOR[t] = FIJOS[t]; usados.push(hex2lab(FIJOS[t])); } });
+    temas.slice().sort(function (a, b) { return a.localeCompare(b, "es"); }).forEach(function (t) {
+      if (COLOR[t]) return;
+      var mejorC = null, mejorD = -1;
+      CANDIDATOS.forEach(function (c) { var d = usados.length ? Math.min.apply(0, usados.map(function (u) { return dist(u, c[1]); })) : 1; if (d > mejorD) { mejorD = d; mejorC = c; } });
+      COLOR[t] = mejorC[0]; usados.push(mejorC[1]);
+    });
+    Object.keys(COLOR).forEach(function (t) { CLARO[t] = hex2lab(COLOR[t])[0] > .72; });
+  }
+  function color(t) { return COLOR[t] || "#3a5bdc"; }
+  var TEMA_BS = { "DUPLO": "Duplo", "Marvel Super Heroes": "Marvel", "DC Comics Super Heroes": "DC", "Disney": "Disney", "Speed Champions": "Speed Champions", "Harry Potter": "Harry Potter" };
   function tema(p) {
     for (var i = 0; i < TEMAS.length; i++) if (TEMAS[i][1].test(p.nombre)) return TEMAS[i][0];
     var t = p.tema || (FS[p.set] || {}).tema;   // los sets del catálogo traen el tema de Brickset
@@ -238,6 +270,7 @@
     fetch("datos/sets.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
     D = res[0]; FS = res[1] || {};
+    var ts = {}; D.productos.forEach(function (p) { ts[tema(p)] = 1; }); asignarColores(Object.keys(ts));
     portada(); montarTemas(); pintar();
   }).catch(function () { $("lista").innerHTML = '<li class="vacio"><p>No se han podido cargar los precios. Recarga la página en un momento.</p></li>'; });
 })();
