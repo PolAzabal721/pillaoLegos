@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T07:27:12+00:00",
+ "actualizado": "2026-11-29T11:40:21+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -132,21 +132,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 71.92,
-     "envio": 16.32,
-     "total": 88.24,
-     "url": "https://www.ebay.es/itm/236925774952?_skw=lego+43017&hash=item3729e06c68%3Ag%3AWhAAAeSw38VqTspU&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n6SDiQwBZ3HXhiYzkqHI5Iat1nVJdlnTFeW%2FtwLqsbDQ7MlazMwpmmwbK%2Fv7F7WkIfBNgUAQA0Tmvs7DTpqfm2SlX6NY%2F3A0GLXKFJkuwLIyIX%2BhIym589LF6xBXS5eEOJtGeUG3xEEfK2wIikdWRDu8jyXfA6m40PElNWcdEDx33RH9zDMpsNbkgiH21awOhSslBG%2Bh%2Fpnv5AFjlZ1qc%2BeXBMZwjgwoc3w3i%2BlVJKHvUxLplnfgdLIDGNBndl6vguCx3fAuo%2FYLuHh07DHJ79BGHZIZVykcd0Rx3sJWpXNg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Ediciones: McLaren Mastercard F1 Team Oscar Piastri (#43017) | *NUEVO*"
-    },
-    {
-     "tienda": "ebay",
      "precio": 49.79,
      "envio": 39.85,
      "total": 89.64,
      "url": "https://www.ebay.es/itm/900129943897?_skw=lego+43017&hash=itemd193ecf159%3Ag%3AZZAAAeSw6eRrCxiD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Lego McLaren Mastercard Oscar Piastri Juego Casco 43017 Totalmente Nuevo En Caja."
+    },
+    {
+     "tienda": "ebay",
+     "precio": 60.85,
+     "envio": 37.55,
+     "total": 98.4,
+     "url": "https://www.ebay.es/itm/407125685458?_skw=lego+43017&hash=item5eca94f4d2%3Ag%3AiK0AAeSwT4dqdQ0z&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43017 McLaren Mastercard F1 Oscar Piastri Casco 793 piezas"
     }
    ]
   },
@@ -170,7 +170,7 @@
      "precio": 88.38,
      "envio": 16.43,
      "total": 104.81,
-     "url": "https://www.ebay.es/itm/336817454639?_skw=lego+21361&hash=item4e6be27e2f%3Ag%3AUOoAAeSwo29qurKt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kGkd8Ieh4IExJDCWeORzyK%2FoEPdI0ma%2BY0uNJvSa2XGdM8Fvmul%2FzFZS44P96V1XPfOtiQKO3LW1FWqt6XWyeENeYcS0thdbG6vrVJLjWqsMedsRqu%2Fc7xKs79WyxlLQ96IAxvy1IqsQPXFfbwX7%2BmLoYDnpPoUCwvk4Glm7uXgq%2FWz50km%2BlHgFNKT2cnWFUdo76sBdmlLZFyhiIfdl%2BCmZ%2FQULsRA%2FsQIN0r2jNg%2Fi%2BnhAgFfgZyAHagDFqvyOcV%2F3JQFB9I%2FmFtqHm9RPCVe8SoGHeyAXGC--7k4e1MAA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/336817454639?_skw=lego+21361&hash=item4e6be27e2f%3Ag%3AUOoAAeSwo29qurKt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kGkd8Ieh4IExJDCWeORzyK%2FoEPdI0ma%2BY0uNJvSa2XGdM8Fvmul%2FzFZS44P96V1XPfOtiQKO3LW1FWqt6XWyeENeYcS0thdbG6vrVJLjWqsMedsRqu%2Fc7xKs79WyxlLQ%2Bt0VKF6ggCABEdUqbfNIpJo9NFAkQEK%2BvOoyTBRFZ4qYXK3ZnFB9RzC7MCglbdXJE%2Bn0EnmaEM44KOATUZg5mNVDB7eph84OMBS%2B%2BHKdckPzaa6FEfXxF5OdESx4XfnA29lN%2FkVIWz2evi0p3F1McX1QsQjGhOcTNl%2FR%2F%2B5XQBOg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "Nuevos bloques de construcción Gremlins Gizmo 21361 1125 piezas"
     },
@@ -381,7 +381,7 @@
      "precio": 80.77,
      "envio": 28.77,
      "total": 109.54,
-     "url": "https://www.ebay.es/itm/880087328386?_skw=lego+72152&hash=itemcce94ae682%3Ag%3Ae%7EMAAeSwOYxq7SBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l5v1AY2Ppwm0MGU6x2M3%2BO4SDJt8US4cJC2V%2FoK4PjpwcyDvoqA67xaH9hLakcwWJebM2psUWOUjS2V3T7%2BPP%2FoQ0DzIq%2FA43VR%2BqQBspmq66gnBpvcbviRESe8BmVTfc4ZVnRegy53tGEp6Cv3OvBmXjj%2Fz9th9KkEhbkOnbyQWJNLslRvejIkzLaOVuXHEFOLSRBbfw32gVsDiZswp7nhTZ1LG3eUQ1Bi7qZ30JY2gTOmOm5PCmCAUkFuwImeolYfHQJ26Yyv%2BD6JeNNTYJiY77B9tIOh8G%2BdW0HuH7S3A%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/880087328386?_skw=lego+72152&hash=itemcce94ae682%3Ag%3Ae%7EMAAeSwOYxq7SBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l5v1AY2Ppwm0MGU6x2M3%2BO4SDJt8US4cJC2V%2FoK4PjpwcyDvoqA67xaH9hLakcwWJebM2psUWOUjS2V3T7%2BPP%2FoQ0DzIq%2FA43VR%2BqQBspmq66gnBpvcbviRESe8BmVTfctA496%2BqAkD9GMc%2BxnQio%2F0BeMmDfiMO44HjjGu5scKwDwBNQNaFT%2BktufwmSffGCu%2F5rkQ7FAxEXfTwD0pV1wDdNHI8x%2BBZYMhw0nU%2BDMszYbjKMGliYvLcCxrGR5P51SGKYjNKmgdOQFb8lg0DACeGp3uw%2Fz%2Bu757s%2BoXM40pA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "72152 Pikachu y Poké Ball Bloques de Construcción 2050 piezas Buen Regalo para Niño"
     },
@@ -540,7 +540,7 @@
      "precio": 39.24,
      "envio": 12.0,
      "total": 51.24,
-     "url": "https://www.ebay.es/itm/336920328944?_skw=lego+75401&hash=item4e72043af0%3Ag%3AZgkAAeSwMsVrCeq9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m5CsWWi4NhLTGcWcyiSpv6n%2BW8RmZVR9jLUe7LFRZrCjayrjXecm9MK60bLMu4vVi2pwDt8vAHGyrJt3cj0cg0bel4g5azvzyiQtK%2FPAqnMO4LeHry5YiTGziFdSg0dbXDcJTtuxFuixRSCMv8hIDjQ4CuWC%2B55p8Ridf5Lq04cbGM4%2BQ4jhaPZTNS0kqO1vkOm8KKVPpaRYHShETxUpWHI2fPImwB4pQOx%2B9i%2Bm3bl%2FeRPgIIGfAzdvdzSkKAh3ltKBo8apNbiXe3L7QnlZcE04IvmlGDamgc3626m1TdRw%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/336920328944?_skw=lego+75401&hash=item4e72043af0%3Ag%3AZgkAAeSwMsVrCeq9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m5CsWWi4NhLTGcWcyiSpv6n%2BW8RmZVR9jLUe7LFRZrCjayrjXecm9MK60bLMu4vVi2pwDt8vAHGyrJt3cj0cg0bel4g5azvzyiQtK%2FPAqnMO4LeHry5YiTGziFdSg0dbVpNv44of7e8m017Gf84WByx1qTD9Xvom7VYDtDY4zywTe0BGQtOYb4iMkJYbGtQWFE2umyMT7GH2cnBVyknVPRaX7VwAxEz%2FNHiuucxBz8BmIrua6JY%2B0GI9kqpy2ofWugtGXL%2BLjLHKH2oX68z%2FMDNYGAJi8sy7V3GsOwzNhpjw%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75401 El Jedi Interceptor de Ahsoka - Nuevo"
     }
