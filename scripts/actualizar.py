@@ -51,7 +51,7 @@ def descargar():
         for r in csv.DictReader(io.StringIO(txt)):
             n, cat = r.get("product_name", ""), (r.get("merchant_category") or "") + " " + (r.get("category_name") or "")
             if es_lego(n, cat):
-                filas.append({"tienda": "todoconsolas", "nombre": n, "precio": r.get("search_price"), "url": r.get("aw_deep_link"),
+                filas.append({"tienda": "todoconsolas", "nombre": n, "precio": r.get("search_price"), "url": (r.get("aw_deep_link") or "") + ("&clickref=bloques" if r.get("aw_deep_link") else ""),
                               "img": r.get("merchant_image_url") or r.get("aw_image_url"), "ean": r.get("ean"), "stock": r.get("in_stock"), "cat": cat})
     t = (os.environ.get("TRADEDOUBLER_TOKEN") or "").strip()
     if t:
@@ -75,7 +75,7 @@ def descargar():
         for q in dict.fromkeys(nums):
             u = "https://api.ebay.com/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(
                 {"q": f"lego {q}", "limit": "30", "filter": "conditions:{NEW},deliveryCountry:ES,buyingOptions:{FIXED_PRICE}"})
-            r = json.loads(pedir(u, cab={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES", **({"X-EBAY-C-ENDUSERCTX": "affiliateCampaignId=" + EPN_CAMPID} if EPN_CAMPID else {})}))
+            r = json.loads(pedir(u, cab={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES", **({"X-EBAY-C-ENDUSERCTX": "affiliateCampaignId=" + EPN_CAMPID + ",affiliateReferenceId=bloques"} if EPN_CAMPID else {})}))
             for it in r.get("itemSummaries", []):
                 filas.append({"tienda": "ebay", "nombre": it.get("title"), "precio": (it.get("price") or {}).get("value"), "url": it.get("itemAffiliateWebUrl") or it.get("itemWebUrl"),
                               "img": (it.get("image") or {}).get("imageUrl"), "ean": None, "stock": "InStock", "cat": "ebay: lego " + q,

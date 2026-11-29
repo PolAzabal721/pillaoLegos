@@ -275,3 +275,20 @@
     var x = $("av-in").querySelector(".av-x"); if (x) x.focus({ preventScroll: true });
   });
 })();
+
+// Contador propio de visitas y clics (el mismo de Pillao Juegos): sin cookies, sin robots, una visita por pestaña
+(function () {
+  var API = "https://pillao-buscador.pillao-bb5842.workers.dev", WEB = "b";
+  var contar = function (r) { try { new Image().src = API + r + "&s=" + WEB; } catch (e) {} };
+  if (navigator.webdriver || /bot|crawl|spider|headless|lighthouse|inspectiontool|preview/i.test(navigator.userAgent || "")) return;
+  setTimeout(function () {
+    try { if (sessionStorage.getItem("pillao-visita")) return; sessionStorage.setItem("pillao-visita", "1"); } catch (e) {}
+    var de = ""; try { de = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+    if (de === location.hostname) de = "";
+    contar("/v?p=" + encodeURIComponent(location.pathname.slice(0, 60)) + (de ? "&r=" + encodeURIComponent(de) : ""));
+  }, 1500);
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[data-t]") : null;
+    if (a) contar("/c?t=" + encodeURIComponent(a.dataset.t) + "&j=" + encodeURIComponent(a.dataset.j || ""));
+  }, true);
+})();

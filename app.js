@@ -127,7 +127,7 @@
         "<small>" + (o.stock ? "En stock" : "Agotado") + " · " + (o.envio ? eur(o.precio) + " + " + eur(o.envio) + " de envío" : "Envío incluido") + "</small>" +
         (o.titulo ? '<small class="of__titulo">' + esc(o.titulo) + "</small>" : "") + "</div>" +
         '<strong class="of__p">' + eur(o.total) + "</strong>" +
-        '<a class="boton' + (top ? "" : " boton--sec") + '" href="' + esc(o.url) + '" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> ' + esc(tiendaN(o.tienda)) + "</span></a></li>";
+        '<a class="boton' + (top ? "" : " boton--sec") + '" href="' + esc(o.url) + '" data-t="' + esc(o.tienda) + '" data-j="' + esc(String(p.id)) + '" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> ' + esc(tiendaN(o.tienda)) + "</span></a></li>";
     }).join("");
   }
   function cerrarDesp() {

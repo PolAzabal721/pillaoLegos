@@ -120,6 +120,7 @@ def pie(c, tiendas, script=True):
       <p><strong>{c['nombre']}</strong> compara precios de {c['cosa']} y no vende productos. Los precios son orientativos y se actualizan varias veces al día: el precio válido es siempre el de cada tienda. Algunos enlaces son de afiliado: si compras tras pulsarlos, la tienda puede pagarnos una pequeña comisión, sin coste para ti.</p>
       <p class="pie-marcas">{TEXTO_PIE[c['sitio']]}</p>
       <button type="button" class="pie-tiendas" id="pie-tiendas" aria-label="Tiendas que comparamos" title="Tiendas que comparamos">{TIENDA_ICO}<span class="txt">Tiendas que comparamos</span></button>
+      <nav aria-label="Explorar"><a href="/explorar/">Explorar por {'juego' if c['sitio'] == 'cartas' else 'tema'}</a><a href="/comprar/">Comprar en tu comunidad</a></nav>
       <nav aria-label="Información legal"><a href="/legal.html#aviso-legal">Aviso legal</a><a href="/legal.html#condiciones">Condiciones de uso</a><a href="/legal.html#privacidad">Privacidad</a><a href="/legal.html#cookies">Cookies</a><button type="button" data-cookies>Configurar cookies</button></nav>
     </div>
     <div class="pie-redes">{redes}</div>
@@ -137,7 +138,7 @@ def ofertas_html(p, tiendas, cartas):
         sobres = p.get("sobres") or 0
         pps = f'<span class="of__ps">{eur(o["total"]/sobres)} por sobre</span>' if cartas and sobres > 1 else ""
         nom = tiendas.get(o["tienda"], {}).get("nombre", o["tienda"])
-        li.append(f'''<li class="of{' of--top' if top else ''}{'' if o['stock'] else ' of--agot'}"><div class="of__t"><b translate="no">{esc(nom)}</b>{'<span class="etq">Más barato</span>' if top else ''}{'<span class="etq etq--gris">Particular o tienda</span>' if o['tienda']=='ebay' else ''}{'<span class="etq etq--gris">Tienda oficial</span>' if o.get('oficial') else ''}<small>{'Precio oficial de LEGO · comprueba la disponibilidad en su web' if o.get('oficial') else ('En stock' if o['stock'] else 'Agotado') + ' · ' + (eur(o['precio'])+' + '+eur(o['envio'])+' de envío' if o['envio'] else 'Envío incluido')}</small>{'<small class="of__titulo">'+esc(o['titulo'])+'</small>' if o.get('titulo') else ''}</div><strong class="of__p">{eur(o['total'])}{pps}</strong><a class="boton{'' if top else ' boton--sec'}" href="{esc(o['url'])}" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> {esc(nom)}</span></a></li>''')
+        li.append(f'''<li class="of{' of--top' if top else ''}{'' if o['stock'] else ' of--agot'}"><div class="of__t"><b translate="no">{esc(nom)}</b>{'<span class="etq">Más barato</span>' if top else ''}{'<span class="etq etq--gris">Particular o tienda</span>' if o['tienda']=='ebay' else ''}{'<span class="etq etq--gris">Tienda oficial</span>' if o.get('oficial') else ''}<small>{'Precio oficial de LEGO · comprueba la disponibilidad en su web' if o.get('oficial') else ('En stock' if o['stock'] else 'Agotado') + ' · ' + (eur(o['precio'])+' + '+eur(o['envio'])+' de envío' if o['envio'] else 'Envío incluido')}</small>{'<small class="of__titulo">'+esc(o['titulo'])+'</small>' if o.get('titulo') else ''}</div><strong class="of__p">{eur(o['total'])}{pps}</strong><a class="boton{'' if top else ' boton--sec'}" href="{esc(o['url'])}" data-t="{esc(o['tienda'])}" data-j="{esc(str(p['id']))}" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> {esc(nom)}</span></a></li>''')
     return '<ol class="ofertas">' + "".join(li) + "</ol>"
 
 def main():
@@ -279,6 +280,8 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
             open(d + f"tienda/{tid}/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, f"/tienda/{tid}/", ldtag) + cuerpo)
             urls.append(f"/tienda/{tid}/")
         urls += [p["_url"] for p in prods]
+        import seo
+        urls += seo.generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, slug, HOY)
         open(d + "sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
             "".join(f'  <url>\n    <loc>https://{c["dominio"]}{u}</loc>\n    <lastmod>{HOY.isoformat()}</lastmod>\n  </url>\n' for u in urls) + "</urlset>\n")
 
