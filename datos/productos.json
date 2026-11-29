@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T11:40:21+00:00",
+ "actualizado": "2026-11-29T12:44:08+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -29,7 +29,7 @@
      "precio": 14.95,
      "envio": 0.0,
      "total": 14.95,
-     "url": "https://www.awin1.com/pclick.php?p=45519418604&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=45519418604&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -38,7 +38,7 @@
      "precio": 19.0,
      "envio": 9.0,
      "total": 28.0,
-     "url": "https://www.ebay.es/itm/336920052335?_skw=lego+76336&hash=item4e7200026f%3Ag%3AccYAAeSwVJJrCepa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/336920052335?_skw=lego+76336&hash=item4e7200026f%3Ag%3AccYAAeSwVJJrCepa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Marvel 76336 Spider-Man y su coche contra Wolverine - Nuevo"
     },
@@ -47,7 +47,7 @@
      "precio": 20.15,
      "envio": 9.0,
      "total": 29.15,
-     "url": "https://www.ebay.es/itm/920192925468?_skw=lego+76336&hash=itemd63fc5bf1c%3Ag%3AccYAAeSwVJJrCepa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/920192925468?_skw=lego+76336&hash=itemd63fc5bf1c%3Ag%3AccYAAeSwVJJrCepa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Marvel 76336 Spider-Man Y Su Coche Contra Wolverine Venomizado - Nuevo"
     },
@@ -56,7 +56,7 @@
      "precio": 19.8,
      "envio": 15.0,
      "total": 34.8,
-     "url": "https://www.ebay.es/itm/205988109353?_skw=lego+76336&hash=item2ff5d91c29%3Ag%3AzvEAAeSw0UVpYktw&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/205988109353?_skw=lego+76336&hash=item2ff5d91c29%3Ag%3AzvEAAeSw0UVpYktw&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO 76336 COCHE DE SPEDER MAN VS WOLVERINE VENOMIZED SUPER HÉROES"
     }
@@ -73,7 +73,7 @@
      "precio": 85.0,
      "envio": 10.0,
      "total": 95.0,
-     "url": "https://www.ebay.es/itm/860168679037?_skw=lego+21370&hash=itemc8460c6e7d%3Ag%3A18MAAeSwvURrA3%7E1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/860168679037?_skw=lego+21370&hash=itemc8460c6e7d%3Ag%3A18MAAeSwvURrA3%7E1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Ideas E.T. The Extra-Terrestrial 21370 Set Completo 1226 Piezas 18+"
     },
@@ -82,7 +82,7 @@
      "precio": 95.0,
      "envio": 0.0,
      "total": 95.0,
-     "url": "https://www.ebay.es/itm/327437970037?_skw=lego+21370&hash=item4c3cd2ea75%3Ag%3AqD4AAeSwSk1q6lLA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/327437970037?_skw=lego+21370&hash=item4c3cd2ea75%3Ag%3AqD4AAeSwSk1q6lLA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO® Ideas™ E.T. el Extra-Terrestre 21370 ¡NUEVO! Envío 24h"
     },
@@ -91,7 +91,7 @@
      "precio": 99.9,
      "envio": 0.0,
      "total": 99.9,
-     "url": "https://www.ebay.es/itm/168665807503?_skw=lego+21370&hash=item274543fa8f%3Ag%3AnJcAAeSwRUZqm-iq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/168665807503?_skw=lego+21370&hash=item274543fa8f%3Ag%3AnJcAAeSwRUZqm-iq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "Lego 21370 Ideas E.T. The Extra-Terrestrial 1226 Piezas"
     },
@@ -100,7 +100,7 @@
      "precio": 99.95,
      "envio": 0.0,
      "total": 99.95,
-     "url": "https://www.awin1.com/pclick.php?p=46842994209&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46842994209&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     }
@@ -117,7 +117,7 @@
      "precio": 64.95,
      "envio": 0.0,
      "total": 64.95,
-     "url": "https://www.awin1.com/pclick.php?p=46168666164&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46168666164&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -126,7 +126,7 @@
      "precio": 72.0,
      "envio": 10.5,
      "total": 82.5,
-     "url": "https://www.ebay.es/itm/800871256134?_skw=lego+43017&hash=itemba77a59046%3Ag%3AVL4AAeSw64pq6dH3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/800871256134?_skw=lego+43017&hash=itemba77a59046%3Ag%3AVL4AAeSw64pq6dH3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Editions 43017 Casco de Oscar Placas McLaren Mastercard F1 Team Nuevo Coche"
     },
@@ -135,18 +135,18 @@
      "precio": 49.79,
      "envio": 39.85,
      "total": 89.64,
-     "url": "https://www.ebay.es/itm/900129943897?_skw=lego+43017&hash=itemd193ecf159%3Ag%3AZZAAAeSw6eRrCxiD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/900129943897?_skw=lego+43017&hash=itemd193ecf159%3Ag%3AZZAAAeSw6eRrCxiD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "Lego McLaren Mastercard Oscar Piastri Juego Casco 43017 Totalmente Nuevo En Caja."
     },
     {
      "tienda": "ebay",
-     "precio": 60.85,
-     "envio": 37.55,
-     "total": 98.4,
-     "url": "https://www.ebay.es/itm/407125685458?_skw=lego+43017&hash=item5eca94f4d2%3Ag%3AiK0AAeSwT4dqdQ0z&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "precio": 81.12,
+     "envio": 15.5,
+     "total": 96.62,
+     "url": "https://www.ebay.es/itm/366825132069?_skw=lego+43017&hash=item55687b5025%3Ag%3AWIkAAeSwWhlrB5HL&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
-     "titulo": "LEGO 43017 McLaren Mastercard F1 Oscar Piastri Casco 793 piezas"
+     "titulo": "LEGO Ediciones Vehículos 43017 McLaren Mastercard F1 Team Oscar Piastri Casco 43017"
     }
    ]
   },
@@ -161,7 +161,7 @@
      "precio": 99.95,
      "envio": 0.0,
      "total": 99.95,
-     "url": "https://www.awin1.com/pclick.php?p=46842994357&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46842994357&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -170,7 +170,7 @@
      "precio": 88.38,
      "envio": 16.43,
      "total": 104.81,
-     "url": "https://www.ebay.es/itm/336817454639?_skw=lego+21361&hash=item4e6be27e2f%3Ag%3AUOoAAeSwo29qurKt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kGkd8Ieh4IExJDCWeORzyK%2FoEPdI0ma%2BY0uNJvSa2XGdM8Fvmul%2FzFZS44P96V1XPfOtiQKO3LW1FWqt6XWyeENeYcS0thdbG6vrVJLjWqsMedsRqu%2Fc7xKs79WyxlLQ%2Bt0VKF6ggCABEdUqbfNIpJo9NFAkQEK%2BvOoyTBRFZ4qYXK3ZnFB9RzC7MCglbdXJE%2Bn0EnmaEM44KOATUZg5mNVDB7eph84OMBS%2B%2BHKdckPzaa6FEfXxF5OdESx4XfnA29lN%2FkVIWz2evi0p3F1McX1QsQjGhOcTNl%2FR%2F%2B5XQBOg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/336817454639?_skw=lego+21361&hash=item4e6be27e2f%3Ag%3AUOoAAeSwo29qurKt&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kGkd8Ieh4IExJDCWeORzyK%2FoEPdI0ma%2BY0uNJvSa2XGdM8Fvmul%2FzFZS44P96V1XPfOtiQKO3LW1FWqt6XWyeENeYcS0thdbG6vrVJLjWqsMedsRqu%2Fc7xKs79WyxlLQ%2BO%2Fzp9GjpTWAypTBgDQwOGCylinhvG9395xU%2BBAa0Q8DBxP%2FS8waJmtYFIEx4DXeZZwYDQPoHEc6XvZsivbKbePRFQVhc0ike2BBYPn%2FwexjJKlPmjjOPF6lCXXLONnL6kEHx%2FySX1jGdCwswVaQhnVY8B2o%2BFi%2Fm3z8pRCYkdOA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "Nuevos bloques de construcción Gremlins Gizmo 21361 1125 piezas"
     },
@@ -179,7 +179,7 @@
      "precio": 109.89,
      "envio": 15.0,
      "total": 124.89,
-     "url": "https://www.ebay.es/itm/206030394798?_skw=lego+21361&hash=item2ff85e55ae%3Ag%3AucwAAeSwU%7EBpePHX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/206030394798?_skw=lego+21361&hash=item2ff85e55ae%3Ag%3AucwAAeSwU%7EBpePHX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO 21361 GREMLINS GIZMO IDEAS"
     },
@@ -188,7 +188,7 @@
      "precio": 119.99,
      "envio": 10.0,
      "total": 129.99,
-     "url": "https://www.ebay.es/itm/286895465233?_skw=lego+21361&hash=item42cc4d6311%3Ag%3AbzMAAeSwI95o-1vd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/286895465233?_skw=lego+21361&hash=item42cc4d6311%3Ag%3AbzMAAeSwI95o-1vd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "Lego ideas 21361 Gremlins Gizmo NUEVO EXCLUSIVO"
     }
@@ -205,7 +205,7 @@
      "precio": 44.95,
      "envio": 0.0,
      "total": 44.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820820&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46680820820&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -214,7 +214,7 @@
      "precio": 56.99,
      "envio": 5.0,
      "total": 61.99,
-     "url": "https://www.ebay.es/itm/128194964630?_skw=lego+75642&hash=item1dd903ec96%3Ag%3A7UgAAeSw-Xtq-KfZ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/128194964630?_skw=lego+75642&hash=item1dd903ec96%3Ag%3A7UgAAeSw-Xtq-KfZ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO ONE PIECE 75642 Rendición de cuentas con capitán fumador 547 piezas nuevo sellado"
     },
@@ -223,7 +223,7 @@
      "precio": 52.0,
      "envio": 10.9,
      "total": 62.9,
-     "url": "https://www.ebay.es/itm/800540602200?_skw=lego+75642&hash=itemba63f02f58%3Ag%3A3S8AAeSwVZ5qhyES&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/800540602200?_skw=lego+75642&hash=itemba63f02f58%3Ag%3A3S8AAeSwVZ5qhyES&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO One Piece 75642 Cuentas con Capitán Fumador Nuevo Sellado Hobby"
     },
@@ -232,7 +232,7 @@
      "precio": 54.24,
      "envio": 15.5,
      "total": 69.74,
-     "url": "https://www.ebay.es/itm/366825132047?_skw=lego+75642&hash=item55687b500f%3Ag%3AYYsAAeSwTN9rB5HK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/366825132047?_skw=lego+75642&hash=item55687b500f%3Ag%3AYYsAAeSwTN9rB5HK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO One Piece 75642 Showdown con Capitán Fumador 75642"
     }
@@ -249,7 +249,7 @@
      "precio": 11.95,
      "envio": 0.0,
      "total": 11.95,
-     "url": "https://www.awin1.com/pclick.php?p=46014136409&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46014136409&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -258,7 +258,7 @@
      "precio": 12.95,
      "envio": 3.0,
      "total": 15.95,
-     "url": "https://www.ebay.es/itm/317656515092?_skw=lego+60442&hash=item49f5cdc214%3Ag%3AUfYAAeSwCQBpPapd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/317656515092?_skw=lego+60442&hash=item49f5cdc214%3Ag%3AUfYAAeSwCQBpPapd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO CITY | Piloto de F1® con Coche McLaren - 60442"
     },
@@ -267,7 +267,7 @@
      "precio": 15.99,
      "envio": 5.49,
      "total": 21.48,
-     "url": "https://www.ebay.es/itm/128142406426?_skw=lego+60442&hash=item1dd5e1f31a%3Ag%3ABnQAAeSw7fVq2TVK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/128142406426?_skw=lego+60442&hash=item1dd5e1f31a%3Ag%3ABnQAAeSw7fVq2TVK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO 60442 City F1 Driver with McLaren Race Car - Nuevo Precintado"
     },
@@ -276,7 +276,7 @@
      "precio": 14.98,
      "envio": 6.99,
      "total": 21.97,
-     "url": "https://www.ebay.es/itm/406039115785?_skw=lego+60442&hash=item5e89d13809%3Ag%3AyxUAAeSw5EJocShB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/406039115785?_skw=lego+60442&hash=item5e89d13809%3Ag%3AyxUAAeSw5EJocShB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "60442 LEGO® CITY F1® piloto con coche de carreras McLaren \"Acción rápida con la F1®\""
     }
@@ -293,7 +293,7 @@
      "precio": 38.0,
      "envio": 11.99,
      "total": 49.99,
-     "url": "https://www.ebay.es/itm/366801656896?_skw=lego+72151&hash=item5567151c40%3Ag%3AP-UAAeSwyOBq9Gnh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/366801656896?_skw=lego+72151&hash=item5567151c40%3Ag%3AP-UAAeSwyOBq9Gnh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO POKEMON (72151) EEVEE NUEVO"
     },
@@ -302,7 +302,7 @@
      "precio": 38.99,
      "envio": 20.0,
      "total": 58.99,
-     "url": "https://www.ebay.es/itm/377564658929?_skw=lego+72151&hash=item57e89b7cf1%3Ag%3AjmYAAeSwKnRqzOwd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/377564658929?_skw=lego+72151&hash=item57e89b7cf1%3Ag%3AjmYAAeSwKnRqzOwd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "48608115 LEGO® Evoli (72151), LEGO Pokémon Piedras de Construcción (587 uds) Nuevo"
     },
@@ -311,7 +311,7 @@
      "precio": 59.95,
      "envio": 0.0,
      "total": 59.95,
-     "url": "https://www.awin1.com/pclick.php?p=44795754935&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=44795754935&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -320,7 +320,7 @@
      "precio": 45.0,
      "envio": 14.99,
      "total": 59.99,
-     "url": "https://www.ebay.es/itm/860143664005?_skw=lego+72151&hash=itemc8448ebb85%3Ag%3AoHwAAeSwgI9q-JC4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/860143664005?_skw=lego+72151&hash=itemc8448ebb85%3Ag%3AoHwAAeSwgI9q-JC4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokémon Eevee 72151 Nuevo"
     }
@@ -337,7 +337,7 @@
      "precio": 54.95,
      "envio": 0.0,
      "total": 54.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820780&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46680820780&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -346,7 +346,7 @@
      "precio": 52.9,
      "envio": 6.67,
      "total": 59.57,
-     "url": "https://www.ebay.es/itm/960238341182?_skw=lego+72150&hash=itemdf92aa4c3e%3Ag%3AR5cAAeSw80xrBXgw&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/960238341182?_skw=lego+72150&hash=itemdf92aa4c3e%3Ag%3AR5cAAeSw80xrBXgw&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokémon 72150 • Mampfaxo • Bloques de terminales Kit"
     },
@@ -355,7 +355,7 @@
      "precio": 49.99,
      "envio": 13.12,
      "total": 63.11,
-     "url": "https://www.ebay.es/itm/128202963749?_skw=lego+72150&hash=item1dd97dfb25%3Ag%3A3bwAAeSw6DFq%7Ebb3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/128202963749?_skw=lego+72150&hash=item1dd97dfb25%3Ag%3A3bwAAeSw6DFq%7Ebb3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO 72150 Pokémon Mampfaxo Nuevo EMBALAJE ORIGINAL"
     },
@@ -364,7 +364,7 @@
      "precio": 63.24,
      "envio": 15.5,
      "total": 78.74,
-     "url": "https://www.ebay.es/itm/366825132193?_skw=lego+72150&hash=item55687b50a1%3Ag%3AeQ8AAeSw49RrBjx3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/366825132193?_skw=lego+72150&hash=item55687b50a1%3Ag%3AeQ8AAeSw49RrBjx3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokémon 72150 Mampfaxo 72150"
     }
@@ -381,7 +381,7 @@
      "precio": 80.77,
      "envio": 28.77,
      "total": 109.54,
-     "url": "https://www.ebay.es/itm/880087328386?_skw=lego+72152&hash=itemcce94ae682%3Ag%3Ae%7EMAAeSwOYxq7SBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l5v1AY2Ppwm0MGU6x2M3%2BO4SDJt8US4cJC2V%2FoK4PjpwcyDvoqA67xaH9hLakcwWJebM2psUWOUjS2V3T7%2BPP%2FoQ0DzIq%2FA43VR%2BqQBspmq66gnBpvcbviRESe8BmVTfctA496%2BqAkD9GMc%2BxnQio%2F0BeMmDfiMO44HjjGu5scKwDwBNQNaFT%2BktufwmSffGCu%2F5rkQ7FAxEXfTwD0pV1wDdNHI8x%2BBZYMhw0nU%2BDMszYbjKMGliYvLcCxrGR5P51SGKYjNKmgdOQFb8lg0DACeGp3uw%2Fz%2Bu757s%2BoXM40pA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/880087328386?_skw=lego+72152&hash=itemcce94ae682%3Ag%3Ae%7EMAAeSwOYxq7SBk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l5v1AY2Ppwm0MGU6x2M3%2BO4SDJt8US4cJC2V%2FoK4PjpwcyDvoqA67xaH9hLakcwWJebM2psUWOUjS2V3T7%2BPP%2FoQ0DzIq%2FA43VR%2BqQBspmq66gnBpvcbviRESe8BmVTfdPukLo4V9NDTNDc7zya3hh4eO6Ud6pbaHscC8QPIl0zOh13FBBNEqkn%2BLkfzzRENOhsGalwZsZj5I90IOQaRJbBAn5JQuOQ8QYqC%2B9PFUjbRj%2B1ym2pfZYQyBFYvc80MZgufRYvb1FNNoPHRa56gjDTkwjHQYW31VCYCcbzW9G%2FQ%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "72152 Pikachu y Poké Ball Bloques de Construcción 2050 piezas Buen Regalo para Niño"
     },
@@ -390,7 +390,7 @@
      "precio": 134.98,
      "envio": 13.88,
      "total": 148.86,
-     "url": "https://www.ebay.es/itm/117514616267?_skw=lego+72152&hash=item1b5c6abdcb%3Ag%3AnmkAAeSw8nxq83Eo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/117514616267?_skw=lego+72152&hash=item1b5c6abdcb%3Ag%3AnmkAAeSw8nxq83Eo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO® Pokémon 72152 Pikachu y Pokéball Nuevo y EMBALAJE ORIGINAL"
     },
@@ -399,7 +399,7 @@
      "precio": 130.41,
      "envio": 23.04,
      "total": 153.45,
-     "url": "https://www.ebay.es/itm/407386049943?_skw=lego+72152&hash=item5eda19cd97%3Ag%3AWn4AAeSw8-Jq-4sr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/407386049943?_skw=lego+72152&hash=item5eda19cd97%3Ag%3AWn4AAeSw8-Jq-4sr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO 72152 Pokemon Pikachu y Pokeball Nuevo sin caja"
     },
@@ -408,7 +408,7 @@
      "precio": 199.95,
      "envio": 0.0,
      "total": 199.95,
-     "url": "https://www.awin1.com/pclick.php?p=44795754861&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=44795754861&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     }
@@ -425,7 +425,7 @@
      "precio": 29.95,
      "envio": 0.0,
      "total": 29.95,
-     "url": "https://www.awin1.com/pclick.php?p=45778525697&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=45778525697&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -434,7 +434,7 @@
      "precio": 17.5,
      "envio": 13.91,
      "total": 31.41,
-     "url": "https://www.ebay.es/itm/137592574745?_skw=lego+75444&hash=item2009281319%3Ag%3A3hgAAeSwy-Zqgu-1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/137592574745?_skw=lego+75444&hash=item2009281319%3Ag%3A3hgAAeSwy-Zqgu-1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75444 Ataque Del AT-RT - Modelismo Con Caminante Imperial, Torre,"
     },
@@ -443,7 +443,7 @@
      "precio": 25.0,
      "envio": 12.51,
      "total": 37.51,
-     "url": "https://www.ebay.es/itm/237213984537?_skw=lego+75444&hash=item373b0e2719%3Ag%3ANUIAAeSwf09rCxTU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/237213984537?_skw=lego+75444&hash=item373b0e2719%3Ag%3ANUIAAeSwf09rCxTU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75444 AT-RT™ Juego de Ataque. SIN driver At-Rt."
     },
@@ -452,7 +452,7 @@
      "precio": 34.76,
      "envio": 14.59,
      "total": 49.35,
-     "url": "https://www.ebay.es/itm/377402267431?_skw=lego+75444&hash=item57deed9727%3Ag%3Ag5MAAeSwMcpqdls6&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/377402267431?_skw=lego+75444&hash=item57deed9727%3Ag%3Ag5MAAeSwMcpqdls6&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars | AT-RT Attack (75444)7+ Nuevo y precintado 297 piezas"
     }
@@ -469,7 +469,7 @@
      "precio": 17.93,
      "envio": 12.3,
      "total": 30.23,
-     "url": "https://www.ebay.es/itm/188760861392?_skw=lego+75451&hash=item2bf3062ad0%3Ag%3AkUYAAeSwjgRqdvtg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/188760861392?_skw=lego+75451&hash=item2bf3062ad0%3Ag%3AkUYAAeSwjgRqdvtg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "Lego Star Wars Hutt Palace Sentry Droid del set 75451"
     },
@@ -478,7 +478,7 @@
      "precio": 39.95,
      "envio": 0.0,
      "total": 39.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820868&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46680820868&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -487,7 +487,7 @@
      "precio": 30.97,
      "envio": 12.75,
      "total": 43.72,
-     "url": "https://www.ebay.es/itm/188760813176?_skw=lego+75451&hash=item2bf3056e78%3Ag%3AfUEAAeSwU21qdvhd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/188760813176?_skw=lego+75451&hash=item2bf3056e78%3Ag%3AfUEAAeSwU21qdvhd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars Embo del set 75451"
     },
@@ -496,7 +496,7 @@
      "precio": 22.12,
      "envio": 24.66,
      "total": 46.78,
-     "url": "https://www.ebay.es/itm/257876889823?_skw=lego+75451&hash=item3c0aa910df%3Ag%3A97kAAeSw%7ExtrC1lw&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/257876889823?_skw=lego+75451&hash=item3c0aa910df%3Ag%3A97kAAeSw%7ExtrC1lw&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "**LEER** Lego Star Wars Hutt Palace Sentry Droid Showdown 75451"
     }
@@ -513,7 +513,7 @@
      "precio": 34.95,
      "envio": 0.0,
      "total": 34.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820138&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46680820138&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -522,7 +522,7 @@
      "precio": 32.49,
      "envio": 12.6,
      "total": 45.09,
-     "url": "https://www.ebay.es/itm/206469736954?_skw=lego+75401&hash=item30128e29fa%3Ag%3A1xYAAeSwT55qdFBP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/206469736954?_skw=lego+75401&hash=item30128e29fa%3Ag%3A1xYAAeSwT55qdFBP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75401 Ahsokas Jedi Interceptor NUEVO EMBALAJE ORIGINAL Ahsoka Anakin EOL"
     },
@@ -531,7 +531,7 @@
      "precio": 37.0,
      "envio": 12.0,
      "total": 49.0,
-     "url": "https://www.ebay.es/itm/336920054098?_skw=lego+75401&hash=item4e72000952%3Ag%3AZgkAAeSwMsVrCeq9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/336920054098?_skw=lego+75401&hash=item4e72000952%3Ag%3AZgkAAeSwMsVrCeq9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75401 El Interceptor Jedi de Ahsoka - Nuevo"
     },
@@ -540,7 +540,7 @@
      "precio": 39.24,
      "envio": 12.0,
      "total": 51.24,
-     "url": "https://www.ebay.es/itm/336920328944?_skw=lego+75401&hash=item4e72043af0%3Ag%3AZgkAAeSwMsVrCeq9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m5CsWWi4NhLTGcWcyiSpv6n%2BW8RmZVR9jLUe7LFRZrCjayrjXecm9MK60bLMu4vVi2pwDt8vAHGyrJt3cj0cg0bel4g5azvzyiQtK%2FPAqnMO4LeHry5YiTGziFdSg0dbVpNv44of7e8m017Gf84WByx1qTD9Xvom7VYDtDY4zywTe0BGQtOYb4iMkJYbGtQWFE2umyMT7GH2cnBVyknVPRaX7VwAxEz%2FNHiuucxBz8BmIrua6JY%2B0GI9kqpy2ofWugtGXL%2BLjLHKH2oX68z%2FMDNYGAJi8sy7V3GsOwzNhpjw%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/336920328944?_skw=lego+75401&hash=item4e72043af0%3Ag%3AZgkAAeSwMsVrCeq9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m5CsWWi4NhLTGcWcyiSpv6n%2BW8RmZVR9jLUe7LFRZrCjayrjXecm9MK60bLMu4vVi2pwDt8vAHGyrJt3cj0cg0bel4g5azvzyiQtK%2FPAqnMO4LeHry5YiTGziFdSg0dbUYwmAoSm5uORGvquZni4aQrXSvfuTjTJfnxMvx1VE%2B3vqT2PMdINEcfH8qg%2BXE0ofbmjKE4qqqIQq%2FrQYNOHnn61MksJVEliTNrIjZrOtKWwSAchDzJKTkOSQkaaK9%2FeZ1YO46O7c2GiWTKWJaNxBWM3RznP7mUYeWE5Cvy9QaNg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75401 El Jedi Interceptor de Ahsoka - Nuevo"
     }
@@ -557,7 +557,7 @@
      "precio": 7.95,
      "envio": 0.0,
      "total": 7.95,
-     "url": "https://www.awin1.com/pclick.php?p=45849012617&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=45849012617&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -566,7 +566,7 @@
      "precio": 10.18,
      "envio": 8.0,
      "total": 18.18,
-     "url": "https://www.ebay.es/itm/366835401141?_skw=lego+75391&hash=item55691801b5%3Ag%3AHy4AAeSw16pp%7EuO%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/366835401141?_skw=lego+75391&hash=item55691801b5%3Ag%3AHy4AAeSw16pp%7EuO%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
     },
@@ -575,7 +575,7 @@
      "precio": 10.18,
      "envio": 8.0,
      "total": 18.18,
-     "url": "https://www.ebay.es/itm/137968869462?_skw=lego+75391&hash=item201f95e056%3Ag%3AxnkAAeSwd29pEaOq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/137968869462?_skw=lego+75391&hash=item201f95e056%3Ag%3AxnkAAeSwd29pEaOq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
     },
@@ -584,7 +584,7 @@
      "precio": 10.99,
      "envio": 8.0,
      "total": 18.99,
-     "url": "https://www.ebay.es/itm/287486766114?_skw=lego+75391&hash=item42ef8bec22%3Ag%3ABKgAAeSwb81pDLiO&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/287486766114?_skw=lego+75391&hash=item42ef8bec22%3Ag%3ABKgAAeSwb81pDLiO&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "CAJA SELLADA LEGO STAR WARS NAVE 75391 CAPITÁN REX Y-WING Y WING"
     }
@@ -601,7 +601,7 @@
      "precio": 11.95,
      "envio": 0.0,
      "total": 11.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680819586&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46680819586&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -610,7 +610,7 @@
      "precio": 12.05,
      "envio": 8.0,
      "total": 20.05,
-     "url": "https://www.ebay.es/itm/366835473318?_skw=lego+75411&hash=item5569191ba6%3Ag%3A8UgAAeSw5LNrBdK3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/366835473318?_skw=lego+75411&hash=item5569191ba6%3Ag%3A8UgAAeSw5LNrBdK3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "DE LEGO Star Wars 75411 Armadura de Dark Maul Darth Maul Mech"
     },
@@ -619,7 +619,7 @@
      "precio": 9.34,
      "envio": 16.08,
      "total": 25.42,
-     "url": "https://www.ebay.es/itm/307306828690?_skw=lego+75411&hash=item478cea1392%3Ag%3A3v4AAeSwgqVq-t2X&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/307306828690?_skw=lego+75411&hash=item478cea1392%3Ag%3A3v4AAeSwgqVq-t2X&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75411 Darth Maul Mech Juego Completo 143 piezas Nuevo y Precintado"
     },
@@ -628,7 +628,7 @@
      "precio": 11.65,
      "envio": 13.98,
      "total": 25.63,
-     "url": "https://www.ebay.es/itm/117006633758?_skw=lego+75411&hash=item1b3e238b1e%3Ag%3A6ZQAAeSw-ghperIn&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/117006633758?_skw=lego+75411&hash=item1b3e238b1e%3Ag%3A6ZQAAeSw-ghperIn&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars: Darth Maul Mech 75411 NEW / SEALED - 3 Available"
     }
@@ -645,7 +645,7 @@
      "precio": 11.95,
      "envio": 0.0,
      "total": 11.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820158&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46680820158&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     },
@@ -654,7 +654,7 @@
      "precio": 13.92,
      "envio": 8.0,
      "total": 21.92,
-     "url": "https://www.ebay.es/itm/147668053581?_skw=lego+76308&hash=item2261b3ae4d%3Ag%3AILAAAeSwZbdq7Nd4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/147668053581?_skw=lego+76308&hash=item2261b3ae4d%3Ag%3AILAAAeSwZbdq7Nd4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "DE CAJA LEGO MARVEL AVENGERS 76308 armadura araña-hombre mech vs anti-veneno"
     },
@@ -663,7 +663,7 @@
      "precio": 16.5,
      "envio": 8.9,
      "total": 25.4,
-     "url": "https://www.ebay.es/itm/317572753181?_skw=lego+76308&hash=item49f0cfa71d%3Ag%3AHLgAAeSwrWlq8twz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/317572753181?_skw=lego+76308&hash=item49f0cfa71d%3Ag%3AHLgAAeSwrWlq8twz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Marvel Mech Spider-Man Contra Anti-Venom 76308 LEGO"
     },
@@ -672,7 +672,7 @@
      "precio": 10.14,
      "envio": 19.52,
      "total": 29.66,
-     "url": "https://www.ebay.es/itm/287762441836?_skw=lego+76308&hash=item42fffa666c%3Ag%3APfsAAeSwoG9rCUaP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=&toolid=10049",
+     "url": "https://www.ebay.es/itm/287762441836?_skw=lego+76308&hash=item42fffa666c%3Ag%3APfsAAeSwoG9rCUaP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
      "titulo": "LEGO Marvel Spider-Man Mech vs Anti-Venom Set 76308 107 Piezas Sellado"
     }
@@ -689,7 +689,7 @@
      "precio": 17.95,
      "envio": 0.0,
      "total": 17.95,
-     "url": "https://www.awin1.com/pclick.php?p=45129502940&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=45129502940&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     }
@@ -706,7 +706,7 @@
      "precio": 13.95,
      "envio": 0.0,
      "total": 13.95,
-     "url": "https://www.awin1.com/pclick.php?p=45782238102&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=45782238102&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     }
@@ -723,7 +723,7 @@
      "precio": 34.95,
      "envio": 0.0,
      "total": 34.95,
-     "url": "https://www.awin1.com/pclick.php?p=46268665737&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46268665737&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     }
@@ -740,7 +740,7 @@
      "precio": 49.95,
      "envio": 0.0,
      "total": 49.95,
-     "url": "https://www.awin1.com/pclick.php?p=46168666195&a=3149016&m=106903",
+     "url": "https://www.awin1.com/pclick.php?p=46168666195&a=3149016&m=106903&clickref=bloques",
      "stock": true,
      "titulo": null
     }
