@@ -145,6 +145,11 @@ if __name__ == "__main__":
     else:
         filas = descargar()
     datos = procesar(filas)
+    # Seguro: si esta vez salen muchos menos productos que antes (una tienda o un secreto que falla), no se pisa la web
+    try: antes = len(json.load(open(SALIDA, encoding="utf-8"))["productos"])
+    except Exception: antes = 0
+    if len(datos["productos"]) < max(1, antes // 2):
+        sys.exit(f"Solo salen {len(datos['productos'])} productos (antes {antes}): no guardo nada para no vaciar la web.")
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
     guardar_historial(datos)

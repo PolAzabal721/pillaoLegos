@@ -36,4 +36,4 @@ jobs:
           git add -A datos tienda sitemap.xml; for d in set producto; do [ -d $d ] && git add -A $d; done
           git diff --cached --quiet && exit 0
           git commit -m "Precios actualizados"
-          git pull --rebase origin main && git push
+          git pull --rebase --autostash origin main && git push
