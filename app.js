@@ -109,7 +109,7 @@
       '<div class="t__img"><img src="' + esc(foto(p)) + '" alt="" loading="' + (i < 8 ? "eager" : "lazy") + '" decoding="async" referrerpolicy="no-referrer">' +
       (d >= 3 ? '<span class="dto">−' + d + " %</span>" : "") + (b.stock ? "" : '<span class="agot">Agotado</span>') + "</div>" +
       '<div class="t__c"><p class="t__m"><span class="tema-n">' + esc(t) + "</span>" + (p.set ? '<span class="num" translate="no">' + esc(p.set) + "</span>" : "") + "</p>" +
-      '<h3><a class="t__nom" href="' + fichaUrl(p) + '">' + esc(nombreLimpio(p)) + '<span class="sr">, ver ficha</span></a></h3>' +
+      '<h3><span class="t__nom">' + esc(nombreLimpio(p)) + '</span></h3>' +
       '<p class="t__d">' + (meta || (tiendas(p).length === 1 ? "En " + esc(tiendaN(b.tienda)) : tiendas(p).length + " tiendas")) + "</p>" +
       '<div class="t__p">' + precio(b.total) + (o && d >= 3 ? "<s>" + eur(o) + "</s>" : "") + "</div>" +
       (pp ? '<span class="pp">' + (pp * 100).toLocaleString("es-ES", { maximumFractionDigits: 1 }) + " cts/pieza</span>" : "") + "</div></div>" +
@@ -139,8 +139,8 @@
     var p = D.productos[+li.dataset.k], nt = tiendas(p).length, t = tema(p), fila = li, top = li.offsetTop;
     while (fila.nextElementSibling && fila.nextElementSibling.classList.contains("set") && fila.nextElementSibling.offsetTop === top) fila = fila.nextElementSibling;
     var d = document.createElement("li"); d.className = "desp"; d.id = "desp";
-    d.innerHTML = '<div class="desp__cab"><div><p class="t__m" style="--cl:' + color(t) + '"><span class="tema-n">' + esc(t) + "</span>" + (p.set ? '<span class="num">' + esc(p.set) + "</span>" : "") + "</p>" +
-      "<h3>" + esc(nombreLimpio(p)) + '</h3><p class="desp__n">' + p.ofertas.length + " oferta" + (p.ofertas.length > 1 ? "s" : "") + " de " + nt + " tienda" + (nt > 1 ? "s" : "") + ", con el envío incluido</p></div>" +
+    d.innerHTML = '<div class="desp__cab"><a class="desp__foto" href="' + fichaUrl(p) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(foto(p)) + '" alt="" referrerpolicy="no-referrer"></a><div><p class="t__m" style="--cl:' + color(t) + '"><span class="tema-n">' + esc(t) + "</span>" + (p.set ? '<span class="num">' + esc(p.set) + "</span>" : "") + "</p>" +
+      "<h3><a class=\"desp__nom\" href=\"" + fichaUrl(p) + "\">" + esc(nombreLimpio(p)) + '</a></h3><p class="desp__n">' + p.ofertas.length + " oferta" + (p.ofertas.length > 1 ? "s" : "") + " de " + nt + " tienda" + (nt > 1 ? "s" : "") + ", con el envío incluido</p></div>" +
       '<a class="desp__ficha" href="' + fichaUrl(p) + '">Ver ficha y gráfico de precios<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>' +
       '<button type="button" class="desp__x" aria-label="Cerrar">' + X + "</button></div>" + '<ol class="ofertas">' + ofertasHtml(p) + "</ol>";
     fila.after(d);
