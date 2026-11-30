@@ -225,6 +225,18 @@ body.buscando .sec { padding-top: 22px; }
 .of__t .of__titulo { color: var(--tinta-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .etq { font: 800 .6875rem/1 var(--f-texto); padding: 4px 7px; border-radius: 99px; background: var(--ama); color: #12151f; }
 .etq--gris { background: var(--papel-2); color: var(--tinta-2); }
+.cupones { grid-column: 1 / -1; margin-top: -4px; flex-basis: 100%; padding: 9px 11px; border-radius: 12px; border: 1px dashed color-mix(in srgb, var(--verde) 60%, transparent); background: color-mix(in srgb, var(--verde-f) 70%, transparent); font-size: .8125rem; }
+.cupones summary { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; cursor: pointer; } .cupones summary::-webkit-details-marker { display: none; }
+.cupones__con { color: var(--tinta-2); } .cupones__con b { color: var(--verde); }
+.cupones__fl { margin-left: auto; transition: transform .2s; } .cupones[open] .cupones__fl { transform: rotate(180deg); }
+.cupones code { font-weight: 800; letter-spacing: .04em; padding: 2px 7px; border-radius: 6px; background: var(--ama); color: #12151f; }
+.cupones ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.cupones li { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "cod dto copiar" "que que que" "cond cond cond"; gap: 3px 10px; align-items: center; padding: 9px 0; }
+.cupones li + li { border-top: 1px solid var(--linea); } .cupones li.no { opacity: .6; }
+.cupones li code { grid-area: cod; } .cupones__dto { grid-area: dto; font-weight: 800; color: var(--verde); }
+.cupones__copiar { grid-area: copiar; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--linea-f); background: var(--carta); color: var(--tinta); font: 700 .75rem/1 var(--f-texto); cursor: pointer; }
+.cupones__copiar:hover { border-color: var(--ama); }
+.cupones__que { grid-area: que; font-weight: 700; color: var(--tinta); } .cupones__cond { grid-area: cond; color: var(--tinta-3); font-size: .75rem; }
 .of__p { font: 400 1.25rem/1 var(--f-titulo); white-space: nowrap; text-align: right; }
 .of--top .of__p { color: var(--ama); }
 :root[data-theme="light"] .of--top .of__p { color: var(--tinta); }

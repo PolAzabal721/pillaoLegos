@@ -142,7 +142,25 @@ def procesar(filas):
         if not ofertas: continue
         salida.append({"id": clave, "set": f["set"], "nombre": f["nombre"] or clave, "img": f["img"], "ofertas": ofertas})
     salida.sort(key=lambda p: (-len({o["tienda"] for o in p["ofertas"]}), p["nombre"]))
-    return {"actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tiendas": TIENDAS, "productos": salida}
+    return {"actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tiendas": TIENDAS, "productos": salida, "cupones": cupones()}
+
+
+def cupones():
+    """Cupones de Admitad de las tiendas de Bloques (Miravia): los baja cada día el workflow «Cupones de las tiendas» de Pillao Juegos."""
+    try:
+        todos = json.loads(pedir("https://raw.githubusercontent.com/PolAzabal721/GameCheaper/main/config/cupones-auto.json", tiempo=60))
+    except Exception as e:
+        print("Cupones: no se pudieron leer:", e); return []
+    hoy, out = datetime.now(timezone.utc).date().isoformat(), []
+    for c in todos:
+        if c.get("t") not in TIENDAS or (c.get("hasta") and c["hasta"] < hoy): continue
+        n = c.get("nombre") or ""
+        m = re.search(r"€\s?(\d+(?:[.,]\d+)?)\s*discount[^€]*€\s?(\d+(?:[.,]\d+)?)", n, re.I)
+        dto, minimo = (float(m.group(1).replace(",", ".")), float(m.group(2).replace(",", "."))) if m else (None, 0)
+        out.append({"tienda": c["t"], "codigo": c["c"], "euros": dto, "minimo": minimo, "hasta": c.get("hasta"),
+                    "txt": (f"{dto:g} € de descuento a partir de {minimo:g} €" if dto else "Descuento con código")})
+    print(f"Cupones: {len(out)}")
+    return out
 
 
 def guardar_historial(datos):

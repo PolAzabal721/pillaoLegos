@@ -118,6 +118,30 @@
 
   // ---------- Ofertas desplegadas bajo la fila del set pulsado ----------
   var X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  // Cupones de la tienda (Miravia…) que valen para esta oferta: el que más ahorra primero; solo si la oferta llega al mínimo de compra
+  function cuponesHtml(o) {
+    var hoy = new Date().toISOString().slice(0, 10);
+    var cs = (D.cupones || []).filter(function (c) { return c.tienda === o.tienda && (!c.hasta || c.hasta >= hoy); })
+      .sort(function (a, b) { return (b.euros || 0) - (a.euros || 0); });
+    if (!cs.length) return "";
+    var vale = cs.filter(function (c) { return o.precio >= (c.minimo || 0); })[0];
+    return '<details class="cupones"><summary><b>🎟️ ' + cs.length + (cs.length === 1 ? " cupón" : " cupones") + " de " + esc(tiendaN(o.tienda)) + "</b>" +
+      (vale && vale.euros ? '<span class="cupones__con">Con <code>' + esc(vale.codigo) + "</code>: <b>" + eur(Math.max(0, o.total - vale.euros)) + "</b></span>" : "") +
+      '<span class="cupones__fl" aria-hidden="true">▾</span></summary><ul>' + cs.map(function (c) {
+        var ok = o.precio >= (c.minimo || 0);
+        return '<li' + (ok ? "" : ' class="no"') + '><code>' + esc(c.codigo) + "</code>" + (c.euros ? '<span class="cupones__dto">−' + eur(c.euros) + "</span>" : "") +
+          '<button type="button" class="cupones__copiar" data-cod="' + esc(c.codigo) + '">Copiar</button>' +
+          '<span class="cupones__que">' + esc(c.txt) + "</span>" +
+          '<span class="cupones__cond">' + (c.hasta ? "Hasta el " + new Date(c.hasta + "T12:00:00").toLocaleDateString("es-ES", { day: "numeric", month: "long" }) : "Sin fecha de fin") +
+          (ok ? "" : " · a este set le faltan " + eur((c.minimo || 0) - o.precio) + " para usarlo") + "</span></li>";
+      }).join("") + "</ul></details>";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".cupones__copiar"); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    try { navigator.clipboard.writeText(b.dataset.cod); } catch (x) {}
+    b.textContent = "¡Copiado!"; setTimeout(function () { b.textContent = "Copiar"; }, 1600);
+  });
   function ofertasHtml(p) {
     var ofs = p.ofertas.slice().sort(function (a, b) { return (b.stock - a.stock) || a.total - b.total; });
     return ofs.map(function (o, n) {
@@ -127,7 +151,7 @@
         "<small>" + (o.stock ? "En stock" : "Agotado") + " · " + (o.envio ? eur(o.precio) + " + " + eur(o.envio) + " de envío" : "Envío incluido") + "</small>" +
         (o.titulo ? '<small class="of__titulo">' + esc(o.titulo) + "</small>" : "") + "</div>" +
         '<strong class="of__p">' + eur(o.total) + "</strong>" +
-        '<a class="boton' + (top ? "" : " boton--sec") + '" href="' + esc(o.url) + '" data-t="' + esc(o.tienda) + '" data-j="' + esc(String(p.id)) + '" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> ' + esc(tiendaN(o.tienda)) + "</span></a></li>";
+        '<a class="boton' + (top ? "" : " boton--sec") + '" href="' + esc(o.url) + '" data-t="' + esc(o.tienda) + '" data-j="' + esc(String(p.id)) + '" target="_blank" rel="nofollow sponsored noopener">Ir a la tienda<span class="sr"> ' + esc(tiendaN(o.tienda)) + "</span></a>" + cuponesHtml(o) + "</li>";
     }).join("");
   }
   function cerrarDesp() {
