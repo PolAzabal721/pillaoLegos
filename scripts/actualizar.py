@@ -22,7 +22,7 @@ TIENDAS = {
     "ebay": {"nombre": "eBay", "afiliado": False},
 }
 JUEGO = re.compile(r"\b(ps5|ps4|playstation|switch|xbox|nintendo|wii|3ds|vita|videojuego|monedas|coins)\b", re.I)
-NO_SET = re.compile(r"minifig|figura|figur\b|\bled\b|iluminaci|light ?kit|luces|instrucciones|instructions|piezas sueltas|compatible|adecuado|bolsa|polybag|sticker|pegatina|vitrina|display|dvd|blu-?ray|pel[ií]cula|libro|book|funda|acr[ií]lic|expositor|soporte|plexigl|showcase|teca\b|kit de actualizaci|upgrade|cuerpo|torso|unbespielt|minifigura|personaje|\b(sw|op|sh|col|njo|hp|sp|lor)\d{3,4}\b|\d+pb\d+", re.I)
+NO_SET = re.compile(r"minifig|figura|figur\b|\bled\b|iluminaci|light ?kit|luces|\bluz\b|\blights?\b|lighting|brickbling|briksmax|lightailing|vonado|game of bricks|instrucciones|instructions|piezas sueltas|compatible|adecuado|bolsa|polybag|sticker|pegatina|vitrina|display|dvd|blu-?ray|pel[ií]cula|libro|book|funda|acr[ií]lic|expositor|soporte|plexigl|showcase|teca\b|kit de actualizaci|upgrade|cuerpo|torso|unbespielt|minifigura|personaje|\b(sw|op|sh|col|njo|hp|sp|lor)\d{3,4}\b|\d+pb\d+", re.I)
 NUM = re.compile(r"\b(\d{4,6})\b")
 
 
@@ -138,6 +138,10 @@ def procesar(filas):
         if eb and tiendas:
             ref = statistics.median([o["total"] for o in tiendas])
             eb = [o for o in eb if o["total"] >= 0.45 * ref][:3]  # fuera piezas sueltas y anuncios raros
+        # Una sola oferta por tienda (menos eBay, donde cada anuncio es de un vendedor distinto): la más barata con stock; si ninguna tiene, la más barata
+        una = {}
+        for o in sorted(tiendas, key=lambda o: (not o["stock"], o["total"])): una.setdefault(o["tienda"], o)
+        tiendas = list(una.values())
         ofertas = sorted(tiendas + eb, key=lambda o: (not o["stock"], o["total"]))
         if not ofertas: continue
         salida.append({"id": clave, "set": f["set"], "nombre": f["nombre"] or clave, "img": f["img"], "ofertas": ofertas})
