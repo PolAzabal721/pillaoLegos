@@ -151,12 +151,14 @@ def pie(c, tiendas, script=True):
                 + f'<div class="ti-pie"><span>{f"{n:,}".replace(",", ".") + " " + c["plural"] + " ahora" if n else ""}</span><a href="/tienda/{t}/">Ver {c["plural"]} →</a></div></li>')
     lista = "".join(tarjeta(t) for t in tiendas)
     otras = [k for k in ("juegos", "bloques", "cartas") if k != c["sitio"]]
-    redes = TELEGRAM + TIKTOK + "".join(f'<a class="pie-tg" href="{HERMANAS[k][2]}">{ICO_HERMANAS[k]}<span><b>{HERMANAS[k][0]}</b>{HERMANAS[k][1]}</span><span class="pie-tg-btn">Visitar →</span></a>' for k in otras)
+    que = "de LEGO" if c["sitio"] == "bloques" else "de cartas"
+    redes = (f'<a class="pie-tg" href="/chollos/"><span class="pie-tg-ico pie-fuego" aria-hidden="true">🔥</span><span><b>Chollos</b>Los mejores chollos {que} de hoy, por precio y por tienda.</span><span class="pie-tg-btn">Ver →</span></a>'
+             + '<button type="button" class="pie-tg" id="pie-tiendas">' + TIENDA_ICO.replace("<svg ", '<svg class="pie-tg-ico" ', 1) + '<span><b>Tiendas que comparamos</b>Qué es cada una, lo bueno, lo malo y sus cupones.</span><span class="pie-tg-btn">Ver →</span></button>'
+             + TELEGRAM + TIKTOK)
     return f'''<footer class="pie"><div class="pie-in">
     <div class="pie-izq">
       <p><strong>{c['nombre']}</strong> compara precios de {c['cosa']} y no vende productos. Los precios son orientativos y se actualizan varias veces al día: el precio válido es siempre el de cada tienda. Algunos enlaces son de afiliado: si compras tras pulsarlos, la tienda puede pagarnos una pequeña comisión, sin coste para ti.</p>
       <p class="pie-marcas">{TEXTO_PIE[c['sitio']]}</p>
-      <button type="button" class="pie-tiendas" id="pie-tiendas" aria-label="Tiendas que comparamos" title="Tiendas que comparamos">{TIENDA_ICO}<span class="txt">Tiendas que comparamos</span></button>
       <nav aria-label="Explorar"><a href="/explorar/">Explorar por {'juego' if c['sitio'] == 'cartas' else 'tema'}</a><a href="/comprar/">Comprar en tu comunidad</a></nav>
       <nav aria-label="Información legal"><a href="/legal.html#aviso-legal">Aviso legal</a><a href="/legal.html#condiciones">Condiciones de uso</a><a href="/legal.html#privacidad">Privacidad</a><a href="/legal.html#cookies">Cookies</a><button type="button" data-cookies>Configurar cookies</button></nav>
     </div>

@@ -148,10 +148,10 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
                    l3, [(jg, f'/juego/{slug(jg)}/'), (col, None)])
 
     # ---------- Búsquedas típicas
-    intenciones = []
+    intenciones = []; LISTAS = {}
     def intencion(ruta, h1, titulo, desc, intro, lista, extra=lambda p: "", preguntas=()):
         if len(lista) >= 3:
-            pagina(ruta, h1, titulo, desc, intro, lista, [(h1, None)], preguntas, extra); intenciones.append((h1, ruta))
+            pagina(ruta, h1, titulo, desc, intro, lista, [(h1, None)], preguntas, extra); intenciones.append((h1, ruta)); LISTAS[ruta] = lista
     baratos = por_precio(con_stock)
     tope = 20 if not cartas else 10
     l = [p for p in baratos if mejor(p)["total"] <= tope]
@@ -207,6 +207,19 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
         intencion("/elite-trainer-box-baratas/", "Elite Trainer Box más baratas", f"Elite Trainer Box baratas: {len(etb)} comparadas · {c['nombre']}",
                   f"Las {len(etb)} Elite Trainer Box que comparamos, ordenadas por precio con envío.", "<p>Cada ETB trae 9 sobres, fundas, dados y una caja para guardar las cartas.</p>", etb)
 
+    # ---------- En su mínimo histórico (con al menos una semana de historial)
+    try: HIST = json.load(open(d + "datos/historial.json", encoding="utf-8")).get("p", {})
+    except Exception: HIST = {}
+    mins = []
+    for p in con_stock:
+        h = HIST.get(slug(p["id"]), [])
+        if len(h) >= 7:
+            ahora = mejor(p)["total"]; antes = min(q[1] for q in h[:-1])
+            if ahora <= antes + 0.01 and max(q[1] for q in h) > ahora + 0.5: mins.append(p)
+    intencion("/minimo-historico/", f'{c["cuerpo"]} en su mínimo histórico', f'{frase.capitalize()} en su mínimo histórico hoy · {c["nombre"]}',
+              f'{len(mins)} {c["plural"]} que hoy están al precio más bajo que hemos visto, con el envío incluido, en tiendas de España.',
+              f'<p>{c["cuerpo"]} que hoy cuestan lo menos que hemos visto desde que los seguimos. Buen momento para comprarlos.</p>', por_precio(mins))
+
     # ---------- Comunidades autónomas
     top = por_precio(con_stock)[:12]
     for nom, sl, zona, ciudades, nota in COMUNIDADES:
@@ -232,4 +245,36 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
              f'<main class="ficha"><nav class="migas" aria-label="Migas"><a href="/">{c["nombre"]}</a><span aria-hidden="true">›</span><span>Explorar</span></nav>'
              f'<section class="tienda-cab"><h1>Explorar {c["plural"]}</h1></section>{ex}</main>\n',
              {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Explorar {c['plural']}"})
+    # ---------- Chollos de hoy (/chollos/): una tarjeta por búsqueda y por tienda, con el diseño de Pillao Juegos
+    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es"}
+    def cov(l): return [p for p in l if p.get("img")][:3]
+    BAN = [("/baratos/", "#b45309", "#7c2d12", "💶", "Los más baratos de hoy"), ("/minimo-historico/", "#0f766e", "#134e4a", "📉", "Nunca habían estado tan baratos"),
+           ("/ofertas/", "#c2410c", "#7c2d12", "🏷️", "Al menos un 15 % por debajo del precio oficial"), ("/se-retiran/", "#7c3aed", "#4c1d95", "⏳", "Píllalos antes de que LEGO los retire"),
+           ("/novedades/", "#0891b2", "#164e63", "✨", "Los últimos sets al mejor precio"), ("/precio-por-pieza/", "#0369a1", "#0c4a6e", "🧱", "Ranking de céntimos por pieza"),
+           ("/regalos-menos-de-30-euros/", "#be123c", "#881337", "🎁", "Ideas para regalar"), ("/regalos-menos-de-50-euros/", "#9d174d", "#500724", "🎁", "Ideas para regalar"),
+           ("/precio-por-sobre/", "#0369a1", "#0c4a6e", "🃏", "Dónde sale más barato cada sobre"), ("/elite-trainer-box-baratas/", "#7c3aed", "#4c1d95", "📦", "Todas las ETB ordenadas por precio"),
+           ("/cartas-en-espanol/", "#c2410c", "#7c2d12", "🇪🇸", "Producto sellado en español"), ("/cartas-en-ingles/", "#1d4ed8", "#1e3a8a", "🇬🇧", "Producto sellado en inglés"),
+           ("/cartas-en-japones/", "#be123c", "#881337", "🇯🇵", "Producto sellado en japonés")]
+    nom_i = dict((r, t) for t, r in intenciones)
+    tarjetas_b = []
+    def tarjeta_b(href, tit, sub, c1, c2, ico, l):
+        des = min(mejor(p)["total"] for p in l)
+        return (f'<a class="banner" href="{href}" style="--c1:{c1};--c2:{c2}"><span class="b-logo">{ico}</span><span class="b-txt"><b>{esc(tit)}</b>'
+                f'<small>{esc(sub)}<span class="b-cnt"> · {len(l)} chollos hoy, desde {eur(des)}</span></small><span class="b-num">{len(l)} chollos<small>desde {eur(des)}</small></span>'
+                f'<span class="b-ir">Ver chollos →</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' for p in cov(l)) + "</span></a>")
+    for r, c1, c2, emo, sub in BAN:
+        if r in LISTAS: tarjetas_b.append(tarjeta_b(r, nom_i[r], sub, c1, c2, f'<span class="b-emo">{emo}</span>', LISTAS[r]))
+    for t, inf in tiendas.items():
+        l = por_precio([p for p in con_stock if mejor(p)["tienda"] == t])
+        if len(l) < 3: continue
+        ico = f'<img src="/logos/{LOGOS_T[t]}.png" alt="">' if t in LOGOS_T else f'<span class="b-emo">{esc(inf.get("nombre", t)[:1])}</span>'
+        tarjetas_b.append(tarjeta_b(f"/tienda/{t}/", f'Chollos de {inf.get("nombre", t)}', "Donde es la tienda más barata", "#1f2937", "#111827" if t not in LOGOS_T else "#374151", ico, l))
+    if tarjetas_b:
+        qu = "sets de LEGO" if not cartas else "cartas coleccionables (sobres, cajas y ETB)"
+        escribir("/chollos/", f'Chollos de {"LEGO" if not cartas else "cartas"} hoy: ofertas por precio y por tienda · {c["nombre"]}',
+                 f'Los mejores chollos de {qu} de hoy en tiendas de España: por menos de {tope} €, en su mínimo histórico y por tienda. Se actualizan varias veces al día.',
+                 f'<main class="ficha"><section class="tienda-cab"><h1>🔥 Chollos de {"LEGO" if not cartas else "cartas"} de hoy</h1><p>Las mejores ofertas de {qu} de hoy, por precio y por tienda. Se actualizan solas varias veces al día.</p></section>'
+                 f'<div class="banners">{"".join(tarjetas_b)}</div></main>\n',
+                 {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Chollos de {'LEGO' if not cartas else 'cartas'} de hoy",
+                  "hasPart": [{"@type": "WebPage", "url": f'https://{c["dominio"]}{r}', "name": nom_i[r]} for r, *_ in BAN if r in LISTAS]})
     return urls
