@@ -9,6 +9,8 @@ Fuentes (sin pedir permiso a nadie):
 Uso:  python3 scripts/actualizar.py                 (descarga y procesa)
       python3 scripts/actualizar.py --desde f.jsonl (procesa un volcado ya descargado)
 """
+EBAY_FRENADO = []
+import urllib.error
 import base64, csv, io, json, os, re, statistics, sys, urllib.parse, urllib.request, zipfile, gzip
 from datetime import datetime, timezone
 EPN_CAMPID = (os.environ.get("EPN_CAMPID") or "").strip()  # afiliado de eBay Partner Network
@@ -97,7 +99,11 @@ def descargar():
         for q in dict.fromkeys(nums):
             u = "https://api.ebay.com/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(
                 {"q": f"lego {q}", "limit": "30", "filter": "conditions:{NEW},deliveryCountry:ES,buyingOptions:{FIXED_PRICE}"})
-            r = json.loads(pedir(u, cab={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES", **({"X-EBAY-C-ENDUSERCTX": "affiliateCampaignId=" + EPN_CAMPID + ",affiliateReferenceId=bloques"} if EPN_CAMPID else {})}))
+            try:
+                r = json.loads(pedir(u, cab={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES", **({"X-EBAY-C-ENDUSERCTX": "affiliateCampaignId=" + EPN_CAMPID + ",affiliateReferenceId=bloques"} if EPN_CAMPID else {})}))
+            except urllib.error.HTTPError as e:
+                if e.code != 429: raise
+                print("eBay nos frena (429): dejo sus ofertas de la última vez"); EBAY_FRENADO.append(1); filas[:] = [x for x in filas if x["tienda"] != "ebay"]; break
             for it in r.get("itemSummaries", []):
                 filas.append({"tienda": "ebay", "nombre": it.get("title"), "precio": (it.get("price") or {}).get("value"), "url": it.get("itemAffiliateWebUrl") or it.get("itemWebUrl"),
                               "img": (it.get("image") or {}).get("imageUrl"), "ean": None, "stock": "InStock", "cat": "ebay: lego " + q,
@@ -192,6 +198,19 @@ if __name__ == "__main__":
     else:
         filas = descargar()
     datos = procesar(filas)
+    # Si eBay nos ha frenado, se quedan sus ofertas de la última vez (no desaparecen de la web)
+    if EBAY_FRENADO:
+        try:
+            ant = json.load(open(SALIDA, encoding="utf-8"))["productos"]
+            viejo = {p["id"]: [o for o in p["ofertas"] if o["tienda"] == "ebay"] for p in ant}
+            ids = set()
+            for p in datos["productos"]:
+                ids.add(p["id"])
+                if not any(o["tienda"] == "ebay" for o in p["ofertas"]): p["ofertas"] += viejo.get(p["id"], [])
+            for p in ant:   # los que solo tenían eBay
+                if p["id"] not in ids and viejo.get(p["id"]) and not p.get("catalogo"):
+                    p["ofertas"] = viejo[p["id"]]; datos["productos"].append(p)
+        except Exception as e: print("No pude recuperar las ofertas de eBay:", e)
     # Seguro: si esta vez salen muchos menos productos que antes (una tienda o un secreto que falla), no se pisa la web
     try: antes = len([p for p in json.load(open(SALIDA, encoding="utf-8"))["productos"] if not p.get("catalogo")])
     except Exception: antes = 0

@@ -199,6 +199,13 @@ def main():
             p["_tema"] = p["juego"] if cartas else tema_b(p)
             p["_url"] = f'/{c["ruta"]}/' + (slug(p["id"]) if cartas else slug(f'{p["id"]}-{p["_limpio"].replace(p["id"], "")}', 70)) + "/"
             p["_titulo"] = p["_limpio"] + (f' ({p["idioma"]})' if cartas and p.get("idioma") else "") if cartas else ((p["set"] + " · " if p.get("set") else "") + p["_limpio"])
+        # La web (app.js) enlaza a cada ficha con la misma dirección que se genera aquí: así nunca da 404
+        try:
+            rp = d + "datos/productos.json"; bruto = json.load(open(rp, encoding="utf-8")); us = {q["id"]: q["_url"] for q in prods}
+            for q in bruto["productos"]:
+                if q["id"] in us: q["u"] = us[q["id"]]
+            json.dump(bruto, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        except Exception as e: print("No pude guardar las direcciones de las fichas:", e)
         # historial
         hist = historial_ejemplo(prods) if EJEMPLO else json.load(open(d + "datos/historial.json"))["p"]
         if EJEMPLO:
@@ -273,7 +280,7 @@ def main():
             if cartas and (p.get("sobres") or 0) > 1: meta += f'<span class="chipx">{p["sobres"]} sobres</span>'
             pj = json.dumps({"id": p["id"], "ofertas": [{"total": o["total"], "stock": o["stock"]} for o in ofs], "_t": p["_titulo"]}, ensure_ascii=False).replace("</", "<\\/")
             cuerpo = f'''<main class="ficha">
-<nav class="migas" aria-label="Migas"><a href="/">{c['nombre']}</a><span aria-hidden="true">›</span><a href="/">{c['cuerpo']}</a><span aria-hidden="true">›</span><span>{esc(p['_tema'])}</span></nav>
+
 <section class="poster"><div class="poster__img"><img src="{esc(p['img'])}" alt="{esc(desc_corta)}" width="600" height="600" referrerpolicy="no-referrer" fetchpriority="high"></div>
 <div><div class="poster__meta">{meta}</div><h1>{esc(nombre_h1)}</h1>
 <p class="poster__res">Comparamos <b>{len(ofs)} oferta{'s' if len(ofs)!=1 else ''}</b> de <b>{nt} tienda{'s' if nt!=1 else ''}</b> · Actualizado el {HOY.day}/{HOY.month}/{HOY.year}</p>

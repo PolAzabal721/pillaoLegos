@@ -99,7 +99,7 @@
   };
 
   function slug(t, n) { t = String(t).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }
-  function fichaUrl(p) { return "set/" + slug(p.id + "-" + nombreLimpio(p).replace(p.id, ""), 70) + "/"; }
+  function fichaUrl(p) { if (p.u) return p.u; return "set/" + slug(p.id + "-" + nombreLimpio(p).replace(p.id, ""), 70) + "/"; }
 
   function tarjeta(p, i) {
     var b = mejor(p), k = D.productos.indexOf(p), t = tema(p), d = pct(p), o = pvp(p), n = piezas(p), ed = info(p).edad, pp = porPieza(p);
