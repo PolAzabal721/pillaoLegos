@@ -1,0 +1,33 @@
+name: Relanzar si falla por algo pasajero
+# Cuando una actualización falla, mira por qué:
+#   - Si es algo pasajero (dos ejecuciones guardando a la vez, GitHub caído un momento, error de red…), la relanza sola (como mucho 2 veces más).
+#   - Si es culpa de una tienda (ha dejado de dar precios, su feed falla…), NO la relanza: la web se queda con el catálogo que ya tenía y se arregla en la siguiente.
+on:
+  workflow_run:
+    workflows: ["Actualizar precios"]
+    types: [completed]
+permissions:
+  actions: write
+  contents: read
+jobs:
+  mirar:
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ID: ${{ github.event.workflow_run.id }}
+      NOMBRE: ${{ github.event.workflow_run.name }}
+    steps:
+      - run: |
+          gh run view "$ID" -R "$GITHUB_REPOSITORY" --log-failed > fallo.txt 2>/dev/null || true
+          tail -c 4000 fallo.txt | sed -E 's/(token|key|apikey)=[^& "]+/\1=***/g' || true
+          # Culpa de una tienda: no se relanza
+          if grep -qiE "Alguna tienda ha dejado de dar precios|FUENTES_CON_PROBLEMAS: [1-9]" fallo.txt; then echo "Fallo de una tienda: se queda el catálogo de antes, sin relanzar"; exit 0; fi
+          # Algo pasajero: se relanza
+          if grep -qiE "CONFLICT|Could not apply|fetch first|failed to push|rejected|cannot lock ref|HTTP 50[0-9]|50[234] (Bad Gateway|Service Unavailable|Gateway Time)|Internal Server Error|No artifacts named|Fetching artifact metadata failed|ECONNRESET|ETIMEDOUT|EAI_AGAIN|Connection reset|timed out|lost communication|shutdown signal|Could not resolve host|The runner has received" fallo.txt; then
+            echo "Fallo pasajero en «$NOMBRE»: se relanza"
+            sleep 60
+            gh run rerun "$ID" -R "$GITHUB_REPOSITORY" --failed
+          else
+            echo "Fallo desconocido: no se relanza solo (hay que mirarlo)"
+          fi
