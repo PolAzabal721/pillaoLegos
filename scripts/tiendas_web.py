@@ -64,7 +64,7 @@ def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
             x = _get(s, 180)
         except Exception as e:
             print(f"{tienda}: no se pudo leer {s}: {e}"); continue
-        hijos = [u for u in _locs(x) if u.endswith(".xml")] if "<sitemapindex" in x else []
+        hijos = [u for u in _locs(x) if ".xml" in u] if "<sitemapindex" in x else []
         for h in hijos:
             try: x2 = _get(h, 180)
             except Exception as e: print(f"{tienda}: no se pudo leer {h}: {e}"); continue
