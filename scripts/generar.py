@@ -127,6 +127,12 @@ TELEGRAM = '<a class="pie-tg" href="https://t.me/pillaobloques" target="_blank" 
 # TikTok: con el enlace vacío el botón queda oculto (hidden) hasta que exista la cuenta
 TIKTOK = '<a class="pie-tg" href="https://www.tiktok.com/@pillao_bloques" target="_blank" rel="noopener" aria-label="TikTok: @pillao_bloques" title="TikTok: @pillao_bloques"><svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span><b>TikTok: @pillao_bloques</b>Vídeos de los mejores chollos y novedades de LEGO, cada día.</span><span class="pie-tg-btn">Seguir →</span></a>'
 def pie(c, tiendas, script=True):
+    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es"}
+    def logo_tienda(t, nom):
+        d = LOGOS_T.get(t)
+        if d and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logos", d + ".png")):
+            return f'<img class="ti-logo" src="/logos/{d}.png" alt="" width="38" height="38" loading="lazy">'
+        return f'<span class="ti-ini" aria-hidden="true">{esc(nom[:1])}</span>'
     def tarjeta(t):
         nom, desc = DESC_TIENDA.get(t, (tiendas[t]["nombre"], ""))
         si, no = INFO_TIENDA.get(t, ([], []))
@@ -138,7 +144,7 @@ def pie(c, tiendas, script=True):
                 f'<li><code>{esc(x["codigo"])}</code>' + (f'<span class="ti-dto">−{x["euros"]:g} €</span>' if x.get("euros") else "") +
                 f'<button type="button" class="ti-copiar" data-cod="{esc(x["codigo"])}">Copiar</button><span class="ti-que">{esc(x["txt"])}</span>' +
                 (f'<span class="ti-cond">Hasta el {int(x["hasta"][8:10])} de {MESES[int(x["hasta"][5:7]) - 1]}</span>' if x.get("hasta") else "") + "</li>" for x in cus) + "</ul></details>"
-        return (f'<li class="ti" data-n="{esc(nom.lower())}" data-cu="{1 if cus else 0}"><div class="ti-cab"><span class="ti-ini" aria-hidden="true">{esc(nom[:1])}</span><div class="ti-nom"><b>{esc(nom)}</b>'
+        return (f'<li class="ti" data-n="{esc(nom.lower())}" data-cu="{1 if cus else 0}"><div class="ti-cab">{logo_tienda(t, nom)}<div class="ti-nom"><b>{esc(nom)}</b>'
                 f'<small>{"Tienda oficial" if t == "lego" else ("Particulares y tiendas" if t == "ebay" else "Tienda online")}</small></div></div>'
                 + (f'<p>{esc(desc)}</p>' if desc else "") + ('<ul class="si">' + "".join(f"<li>{esc(x)}</li>" for x in si) + "</ul>" if si else "")
                 + ('<ul class="no">' + "".join(f"<li>{esc(x)}</li>" for x in no) + "</ul>" if no else "") + cu
