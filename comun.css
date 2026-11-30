@@ -13,7 +13,7 @@
 .av { position: fixed; inset: 0; z-index: 80; display: grid; align-items: end; justify-items: center; }
 .av[hidden] { display: none; }
 .av-velo { position: absolute; inset: 0; background: rgb(8 10 20 / .55); }
-.av-in { position: relative; width: 100%; max-width: 440px; max-height: 92dvh; overflow: auto; background: var(--carta); color: var(--tinta); border: 1px solid var(--linea); border-radius: 20px 20px 0 0; padding: 22px 20px calc(20px + env(safe-area-inset-bottom, 0px)); box-shadow: var(--sombra); animation: avSube .22s var(--ease); }
+.av-in { position: relative; width: 100%; max-width: 440px; max-height: calc(92dvh / var(--z, 1)); overflow: auto; background: var(--carta); color: var(--tinta); border: 1px solid var(--linea); border-radius: 20px 20px 0 0; padding: 22px 20px calc(20px + env(safe-area-inset-bottom, 0px)); box-shadow: var(--sombra); animation: avSube .22s var(--ease); }
 @media (min-width: 560px) { .av { align-items: center; } .av-in { border-radius: 20px; padding-bottom: 22px; animation-name: avEntra; } }
 @keyframes avSube { from { transform: translateY(24px); opacity: 0; } }
 @keyframes avEntra { from { transform: scale(.97); opacity: 0; } }
@@ -173,7 +173,8 @@ body.av-abierto { overflow: hidden; }
 .pie-marcas { font-size: .78rem; }
 .pie-tiendas { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--linea); border-radius: 999px; background: var(--papel); color: var(--tinta); font: inherit; font-weight: 600; cursor: pointer; min-height: 40px; }
 .pie-tiendas:hover { border-color: var(--acento); }
-.pie-tiendas svg { width: 18px; height: 18px; color: var(--acento); }
+.pie-tiendas svg { width: 18px; height: 18px; color: var(--acento); flex: none; }
+.pie-tiendas .txt { display: inline; flex: none; padding: 0; }   /* la clase .txt de las tarjetas no le afecta */
 .pie-in nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .pie-in nav a, .pie-in nav button { color: var(--tinta); font-weight: 600; text-decoration: none; background: none; border: 0; padding: 0; font: inherit; font-weight: 600; cursor: pointer; min-height: 28px; }
 .pie-in nav a:hover, .pie-in nav button:hover { color: var(--acento); text-decoration: underline; }
@@ -221,7 +222,7 @@ body.av-abierto { overflow: hidden; }
 .ficha-tec td { font-variant-numeric: tabular-nums; }
 .fuente { margin: 10px 0 0; font-size: .8125rem; color: var(--tinta-2); }
 
-@media (min-width: 1280px) { html { zoom: 1.15; } }   /* ordenador: todo un 15 % más grande */
+@media (min-width: 1280px) { html { zoom: 1.15; --z: 1.15; } }   /* ordenador: todo un 15 % más grande */
 
 /* «Tiendas que comparamos»: tarjetas como en Pillao Juegos, con buscador, filtro de cupones y cupones de cada tienda */
 .ti-barra { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 4px 0 14px; }
