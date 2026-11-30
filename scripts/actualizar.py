@@ -3,6 +3,7 @@
 Fuentes (sin pedir permiso a nadie):
   - Todo Consolas: feed de Awin (afiliados aprobados).           Secreto: AWIN_TODOCONSOLAS_FEED
   - MediaMarkt: feed de Tradedoubler (afiliados aprobados).       Secreto: TRADEDOUBLER_TOKEN
+  - Miravia: feed de Admitad (afiliados aprobados).              Secreto: ADMITAD_MIRAVIA_FEED
   - eBay España: API Browse (solo artículos nuevos, precio fijo).  Secretos: EBAY_CLIENT_ID, EBAY_CLIENT_SECRET
 
 Uso:  python3 scripts/actualizar.py                 (descarga y procesa)
@@ -17,6 +18,7 @@ SALIDA = os.path.join(RAIZ, "datos", "productos.json")
 TIENDAS = {
     "todoconsolas": {"nombre": "Todo Consolas", "afiliado": True},
     "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True},
+    "miravia": {"nombre": "Miravia", "afiliado": True},
     "ebay": {"nombre": "eBay", "afiliado": False},
 }
 JUEGO = re.compile(r"\b(ps5|ps4|playstation|switch|xbox|nintendo|wii|3ds|vita|videojuego|monedas|coins)\b", re.I)
@@ -65,6 +67,26 @@ def descargar():
             of = (p.get("offers") or [{}])[0]; pr = (of.get("priceHistory") or [{}])[0].get("price", {})
             filas.append({"tienda": "mediamarkt", "nombre": p.get("name"), "precio": pr.get("value"), "url": of.get("productUrl"),
                           "img": (p.get("productImage") or {}).get("url"), "ean": (p.get("identifiers") or {}).get("ean"), "stock": of.get("availability"), "cat": cat})
+    m = (os.environ.get("ADMITAD_MIRAVIA_FEED") or "").strip()
+    if m:
+        # Feed enorme (casi 900.000 productos de todo tipo): se baja a disco y se lee línea a línea; solo sets de LEGO de la categoría de construcción
+        try:
+            import tempfile, shutil
+            tmp = tempfile.NamedTemporaryFile(delete=False, suffix=".csv")
+            with urllib.request.urlopen(urllib.request.Request(m, headers={"User-Agent": "PillaoBloques/1.0"}), timeout=1200) as r: shutil.copyfileobj(r, tmp)
+            tmp.close()
+            with open(tmp.name, encoding="utf-8", errors="replace", newline="") as fh:
+                d = csv.Sniffer().sniff(fh.read(5000)).delimiter; fh.seek(0)
+                n0 = len(filas)
+                for x in csv.DictReader(fh, delimiter=d):
+                    n, cat = x.get("name") or "", x.get("category_name") or x.get("categoryId") or ""
+                    if not re.search(r"building|construcci", cat, re.I) or not es_lego(n, cat): continue
+                    filas.append({"tienda": "miravia", "nombre": n, "precio": x.get("price"), "url": x.get("url"), "img": x.get("picture"), "ean": None,
+                                  "stock": "InStock" if (x.get("available") or "").lower() in ("available", "true", "1") else "0", "cat": cat})
+            os.unlink(tmp.name)
+            print(f"Miravia: {len(filas) - n0} sets de LEGO")
+        except Exception as e:
+            print("Miravia (Admitad) falla, sigo sin ella:", e)
     cid, sec = (os.environ.get("EBAY_CLIENT_ID") or "").strip(), (os.environ.get("EBAY_CLIENT_SECRET") or "").strip()
     if cid and sec:
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",

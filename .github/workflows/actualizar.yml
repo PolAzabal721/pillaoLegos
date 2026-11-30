@@ -11,7 +11,7 @@ concurrency: { group: actualizar, cancel-in-progress: false }
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Bajar y procesar
@@ -21,6 +21,7 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
+          ADMITAD_MIRAVIA_FEED: ${{ secrets.ADMITAD_MIRAVIA_FEED }}
         run: python3 scripts/actualizar.py
       - name: Ficha de cada set (Brickset y Rebrickable)
         continue-on-error: true

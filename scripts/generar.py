@@ -23,6 +23,7 @@ TEMAS = [("Star Wars", r"star wars"), ("Marvel", r"marvel|spider-?man|super hero
 DESC_TIENDA = {
   "todoconsolas": ("Todo Consolas", "Tienda online española de videojuegos, consolas y coleccionismo. Sus precios llegan a Pillao directamente de su catálogo, con el envío incluido cuando lo conocemos."),
   "mediamarkt": ("MediaMarkt", "Cadena de electrónica y tecnología con tiendas y venta online en España. Sus precios llegan a Pillao directamente de su catálogo."),
+  "miravia": ("Miravia", "Marketplace online de España donde venden muchas tiendas. Sus precios llegan a Pillao directamente de su catálogo."),
   "ebay": ("eBay", "Mercado online donde venden tanto tiendas como particulares. En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa."),
 }
 
