@@ -11,7 +11,7 @@ concurrency: { group: actualizar, cancel-in-progress: false }
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Bajar y procesar
@@ -29,6 +29,12 @@ jobs:
           BRICKSET_API_KEY: ${{ secrets.BRICKSET_API_KEY }}
           REBRICKABLE_API_KEY: ${{ secrets.REBRICKABLE_API_KEY }}
         run: python3 scripts/sets_lego.py
+      - name: Logos de tiendas que falten
+        continue-on-error: true
+        run: |
+          for d in game.es tcgacademy.es dracotienda.com; do
+            [ -s "logos/$d.png" ] || curl -sSL --max-time 30 -o "logos/$d.png" "https://www.google.com/s2/favicons?domain=$d&sz=128" || rm -f "logos/$d.png"
+          done
       - name: Fichas, páginas de tienda y sitemap
         run: python3 scripts/generar.py --aqui bloques --sin-ejemplo
       - name: Guardar

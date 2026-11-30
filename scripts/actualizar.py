@@ -22,6 +22,7 @@ TIENDAS = {
     "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True},
     "miravia": {"nombre": "Miravia", "afiliado": True},
     "ebay": {"nombre": "eBay", "afiliado": False},
+    "game": {"nombre": "GAME", "afiliado": False},
 }
 JUEGO = re.compile(r"\b(ps5|ps4|playstation|switch|xbox|nintendo|wii|3ds|vita|videojuego|monedas|coins)\b", re.I)
 NO_SET = re.compile(r"minifig|figura|figur\b|\bled\b|iluminaci|light ?kit|luces|\bluz\b|\blights?\b|lighting|brickbling|briksmax|lightailing|vonado|game of bricks|instrucciones|instructions|piezas sueltas|compatible|adecuado|bolsa|polybag|sticker|pegatina|hojas? adhesivas?|sticker ?sheet|adhesive sheet|aufkleberbogen|calcoman|\d{4,6}stk\d|\d+stk\d+|vitrina|display|dvd|blu-?ray|pel[ií]cula|libro|book|funda|acr[ií]lic|expositor|soporte|plexigl|showcase|teca\b|kit de actualizaci|upgrade|cuerpo|torso|unbespielt|minifigura|personaje|\b(sw|op|sh|col|njo|hp|sp|lor)\d{3,4}\b|\d+pb\d+", re.I)
@@ -89,13 +90,25 @@ def descargar():
             print(f"Miravia: {len(filas) - n0} sets de LEGO")
         except Exception as e:
             print("Miravia (Admitad) falla, sigo sin ella:", e)
+    # GAME: sin feed, se leen sus fichas públicas de LEGO (su robots.txt lo permite)
+    try:
+        from tiendas_web import leer_todas
+        web = leer_todas([("game", ["https://www.game.es/sitemap/sitemap_productos.xml"], lambda u: "/lego-" in u.lower())])
+        n0 = len(filas)
+        for x in web:
+            # Si el nombre no lleva el número del set, se coge de la referencia de la ficha
+            if not NUM.search(x["nombre"]) and re.fullmatch(r"\d{4,6}", x.get("mpn") or ""): x["nombre"] += " " + x["mpn"]
+            if es_lego(x["nombre"]): filas.append(x)
+        print("GAME:", len(filas) - n0, "LEGO (de", len(web), "fichas leídas)")
+    except Exception as e:
+        print("GAME falla, sigo sin ella:", e)
     cid, sec = (os.environ.get("EBAY_CLIENT_ID") or "").strip(), (os.environ.get("EBAY_CLIENT_SECRET") or "").strip()
     if cid and sec:
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",
                                ("grant_type=client_credentials&scope=" + urllib.parse.quote("https://api.ebay.com/oauth/api_scope")).encode(),
                                {"Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode(), "Content-Type": "application/x-www-form-urlencoded"}))["access_token"]
         # Los sets que ya tenemos en tiendas, más los más buscados
-        nums = sorted({m.group(1) for x in filas for m in [NUM.search(x["nombre"] or "")] if m}) + ["10316", "42143", "75313", "10311", "21348", "10318"]
+        nums = sorted({m.group(1) for x in filas if x["tienda"] != "game" for m in [NUM.search(x["nombre"] or "")] if m}) + ["10316", "42143", "75313", "10311", "21348", "10318"]
         for q in dict.fromkeys(nums):
             u = "https://api.ebay.com/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(
                 {"q": f"lego {q}", "limit": "30", "filter": "conditions:{NEW},deliveryCountry:ES,buyingOptions:{FIXED_PRICE}"})

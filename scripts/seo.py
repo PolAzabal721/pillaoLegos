@@ -301,7 +301,7 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
              f'<section class="tienda-cab"><h1>Explorar {c["plural"]}</h1></section>{ex}</main>\n',
              {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Explorar {c['plural']}"})
     # ---------- Chollos de hoy (/chollos/): una tarjeta por búsqueda y por tienda, con el diseño de Pillao Juegos
-    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es"}
+    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es", "game": "game.es", "tcgacademy": "tcgacademy.es", "dracotienda": "dracotienda.com"}
     def cov(l): return [p for p in l if p.get("img")][:3]
     BAN = [("/baratos/", "#b45309", "#7c2d12", "💶", "Los más baratos de hoy"), ("/minimo-historico/", "#0f766e", "#134e4a", "📉", "Nunca habían estado tan baratos"),
            ("/ofertas/", "#c2410c", "#7c2d12", "🏷️", "Al menos un 15 % por debajo del precio oficial"), ("/se-retiran/", "#7c3aed", "#4c1d95", "⏳", "Píllalos antes de que LEGO los retire"),
