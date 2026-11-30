@@ -27,6 +27,17 @@ DESC_TIENDA = {
   "ebay": ("eBay", "Mercado online donde venden tanto tiendas como particulares. En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa."),
 }
 
+# Lo bueno y lo malo de cada tienda (como en «Tiendas que comparamos» de Pillao Juegos)
+INFO_TIENDA = {
+  "todoconsolas": (["Tienda española con envío rápido", "Precios con el envío incluido cuando lo conocemos"], ["Catálogo más corto que los grandes almacenes"]),
+  "mediamarkt": (["Gran cadena con tiendas físicas y devolución fácil", "Recogida gratis en tienda"], ["Tiene pocas referencias en su catálogo online"]),
+  "miravia": (["Muchas tiendas vendiendo en un solo sitio", "Cupones frecuentes en sus campañas"], ["Vende cada tienda: mira la valoración del vendedor antes de comprar"]),
+  "ebay": (["Precios muy variados, a veces por debajo de las tiendas", "Protección al comprador de eBay"], ["Venden tiendas y particulares: revisa el estado y al vendedor", "El envío se paga aparte"]),
+  "lego": (["Tienda oficial: todos los sets y exclusivos", "Puntos LEGO Insiders en cada compra"], ["Casi siempre al precio oficial, sin descuento"]),
+}
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+EXTRA = {"cupones": [], "conteo": {}}   # lo rellena main() con datos/productos.json
+
 SITIOS = {
  "pillaolegos": dict(sitio="bloques", nombre="Pillao Bloques", dominio="pillaobloques.com", ruta="set", plural="sets", cosa="sets de construcción", marca="LEGO", cuerpo="Sets"),
  "pillaocartas": dict(sitio="cartas", nombre="Pillao Cartas", dominio="pillaocartas.com", ruta="producto", plural="productos", cosa="cartas coleccionables", marca="", cuerpo="Productos"),
@@ -116,7 +127,23 @@ TELEGRAM = '<a class="pie-tg" href="https://t.me/pillaobloques" target="_blank" 
 # TikTok: con el enlace vacío el botón queda oculto (hidden) hasta que exista la cuenta
 TIKTOK = '<a class="pie-tg" href="https://www.tiktok.com/@pillao_bloques" target="_blank" rel="noopener" aria-label="TikTok: @pillao_bloques" title="TikTok: @pillao_bloques"><svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span><b>TikTok: @pillao_bloques</b>Vídeos de los mejores chollos y novedades de LEGO, cada día.</span><span class="pie-tg-btn">Seguir →</span></a>'
 def pie(c, tiendas, script=True):
-    lista = "".join(f'<li><a href="/tienda/{t}/"><b>{esc(DESC_TIENDA.get(t, (tiendas[t]["nombre"], ""))[0])}</b><span>{esc(DESC_TIENDA.get(t, ("", ""))[1])}</span><i>Ver {c["plural"]} →</i></a></li>' for t in tiendas)
+    def tarjeta(t):
+        nom, desc = DESC_TIENDA.get(t, (tiendas[t]["nombre"], ""))
+        si, no = INFO_TIENDA.get(t, ([], []))
+        cus = [x for x in EXTRA["cupones"] if x.get("tienda") == t]
+        n = EXTRA["conteo"].get(t, 0)
+        cu = ""
+        if cus:
+            cu = f'<details class="ti-cupones"><summary><b>🎟️ Cupones activos ({len(cus)})</b><span aria-hidden="true">▾</span></summary><ul>' + "".join(
+                f'<li><code>{esc(x["codigo"])}</code>' + (f'<span class="ti-dto">−{x["euros"]:g} €</span>' if x.get("euros") else "") +
+                f'<button type="button" class="ti-copiar" data-cod="{esc(x["codigo"])}">Copiar</button><span class="ti-que">{esc(x["txt"])}</span>' +
+                (f'<span class="ti-cond">Hasta el {int(x["hasta"][8:10])} de {MESES[int(x["hasta"][5:7]) - 1]}</span>' if x.get("hasta") else "") + "</li>" for x in cus) + "</ul></details>"
+        return (f'<li class="ti" data-n="{esc(nom.lower())}" data-cu="{1 if cus else 0}"><div class="ti-cab"><span class="ti-ini" aria-hidden="true">{esc(nom[:1])}</span><div class="ti-nom"><b>{esc(nom)}</b>'
+                f'<small>{"Tienda oficial" if t == "lego" else ("Particulares y tiendas" if t == "ebay" else "Tienda online")}</small></div></div>'
+                + (f'<p>{esc(desc)}</p>' if desc else "") + ('<ul class="si">' + "".join(f"<li>{esc(x)}</li>" for x in si) + "</ul>" if si else "")
+                + ('<ul class="no">' + "".join(f"<li>{esc(x)}</li>" for x in no) + "</ul>" if no else "") + cu
+                + f'<div class="ti-pie"><span>{f"{n:,}".replace(",", ".") + " " + c["plural"] + " ahora" if n else ""}</span><a href="/tienda/{t}/">Ver {c["plural"]} →</a></div></li>')
+    lista = "".join(tarjeta(t) for t in tiendas)
     otras = [k for k in ("juegos", "bloques", "cartas") if k != c["sitio"]]
     redes = TELEGRAM + TIKTOK + "".join(f'<a class="pie-tg" href="{HERMANAS[k][2]}">{ICO_HERMANAS[k]}<span><b>{HERMANAS[k][0]}</b>{HERMANAS[k][1]}</span><span class="pie-tg-btn">Visitar →</span></a>' for k in otras)
     return f'''<footer class="pie"><div class="pie-in">
@@ -129,7 +156,7 @@ def pie(c, tiendas, script=True):
     </div>
     <div class="pie-redes">{redes}</div>
   </div>
-  <div id="pie-tiendas-lista" hidden><ul class="tl">{lista}</ul></div>
+  <div id="pie-tiendas-lista" hidden><ul class="tl ti-lista">{lista}</ul></div>
 </footer>
 ''' + ('<script src="/comun.js"></script>\n' if script else "")
 
@@ -154,6 +181,11 @@ def main():
         m_logo = re.search(r'<svg class="marca__ico".*?</svg>', idx, re.S); c["logo"] = m_logo.group(0) if m_logo else ""
         datos = json.load(open(d + "datos/productos.json", encoding="utf-8"))
         prods, tiendas = datos["productos"], datos["tiendas"]
+        hoy = datetime.date.today().isoformat()
+        EXTRA["cupones"] = [x for x in datos.get("cupones", []) if not x.get("hasta") or x["hasta"] >= hoy]
+        EXTRA["conteo"] = {}
+        for pr in prods:
+            for t in {o["tienda"] for o in pr["ofertas"]}: EXTRA["conteo"][t] = EXTRA["conteo"].get(t, 0) + 1
         cartas = c["sitio"] == "cartas"
         for i, p in enumerate(prods):
             p["_i"] = i

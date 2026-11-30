@@ -222,3 +222,33 @@ body.av-abierto { overflow: hidden; }
 .fuente { margin: 10px 0 0; font-size: .8125rem; color: var(--tinta-2); }
 
 @media (min-width: 1280px) { html { zoom: 1.15; } }   /* ordenador: todo un 15 % más grande */
+
+/* «Tiendas que comparamos»: tarjetas como en Pillao Juegos, con buscador, filtro de cupones y cupones de cada tienda */
+.ti-barra { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 4px 0 14px; }
+.ti-filtro { display: flex; gap: 6px; flex-wrap: wrap; }
+.ti-filtro button { border: 1px solid var(--linea); background: var(--papel); color: var(--tinta-2); border-radius: 99px; padding: 7px 12px; font: 700 .8125rem/1 inherit; font-family: inherit; cursor: pointer; }
+.ti-filtro button[aria-pressed="true"] { background: var(--tinta); color: var(--papel); border-color: var(--tinta); }
+.ti-busca { position: relative; flex: 1 1 200px; max-width: 280px; }
+.ti-busca svg { position: absolute; left: 11px; top: 50%; width: 17px; height: 17px; transform: translateY(-50%); color: var(--tinta-3); }
+.ti-busca input { width: 100%; box-sizing: border-box; height: 38px; padding: 0 12px 0 34px; border: 1px solid var(--linea); border-radius: 99px; background: var(--papel); color: var(--tinta); font: inherit; font-size: .875rem; }
+.ti-lista { gap: 10px; }
+.ti { border: 1px solid var(--linea); border-radius: 14px; background: var(--papel); padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.ti[hidden] { display: none; }
+.ti-cab { display: flex; gap: 10px; align-items: center; }
+.ti-ini { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--acento); color: #12151f !important; font-weight: 800; font-size: 1.1rem; flex: none; }
+.ti-nom { display: grid; } .ti-nom small { color: var(--tinta-3); font-size: .75rem; }
+.ti p { margin: 0; color: var(--tinta-2); font-size: .875rem; }
+.ti ul.si, .ti ul.no { margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; font-size: .8125rem; }
+.ti ul.si li::before { content: "✓ "; color: var(--verde, #4fd18b); font-weight: 800; } .ti ul.no li::before { content: "✕ "; color: var(--rojo, #ff6b6b); font-weight: 800; }
+.ti-cupones { padding: 9px 11px; border-radius: 12px; border: 1px dashed color-mix(in srgb, var(--verde, #4fd18b) 60%, transparent); background: color-mix(in srgb, var(--verde-f, #16352a) 70%, transparent); font-size: .8125rem; }
+.ti-cupones summary { list-style: none; display: flex; justify-content: space-between; cursor: pointer; } .ti-cupones summary::-webkit-details-marker { display: none; }
+.ti-cupones ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.ti-cupones li { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "cod dto copiar" "que que que" "cond cond cond"; gap: 3px 10px; align-items: center; padding: 8px 0; }
+.ti-cupones li + li { border-top: 1px solid var(--linea); }
+.ti-cupones code { grid-area: cod; font-weight: 800; padding: 2px 7px; border-radius: 6px; background: var(--acento); color: #12151f; }
+.ti-dto { grid-area: dto; font-weight: 800; color: var(--verde, #4fd18b); }
+.ti-copiar { grid-area: copiar; padding: 5px 12px; border-radius: 99px; border: 1px solid var(--linea); background: var(--papel); color: var(--tinta); font: 700 .75rem/1 inherit; font-family: inherit; cursor: pointer; }
+.ti-que { grid-area: que; font-weight: 700; color: var(--tinta); } .ti-cond { grid-area: cond; color: var(--tinta-3); font-size: .75rem; }
+.ti-pie { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: auto; font-size: .8125rem; color: var(--tinta-3); }
+.ti-pie a { font-weight: 700; color: var(--acento); text-decoration: none; }
+.ti-vacio { color: var(--tinta-2); text-align: center; }

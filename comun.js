@@ -265,12 +265,35 @@
     var p = window.PILLAO.producto(+b.dataset.aviso); if (p) abrirAviso(p, b);
   });
 
+  // ---------- «Tiendas que comparamos» (ventana del pie): buscador, filtro de cupones y copiar código ----------
+  var tiCu = "todas";
+  function filtrarTiendas() {
+    var caja = $("av-in"); if (!caja) return;
+    var q = (($("ti-q") || {}).value || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(), n = 0;
+    [].forEach.call(caja.querySelectorAll(".ti"), function (a) {
+      var ok = (!q || a.dataset.n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").indexOf(q) >= 0) && (tiCu === "todas" || (tiCu === "con") === (a.dataset.cu === "1"));
+      a.hidden = !ok; if (ok) n++;
+    });
+    var v = caja.querySelector(".ti-vacio"); if (v) { v.hidden = !!n; v.textContent = q ? "No hay ninguna tienda que se llame «" + $("ti-q").value + "»" + (tiCu !== "todas" ? " con este filtro." : ".") : "No hay tiendas con este filtro."; }
+    [].forEach.call(caja.querySelectorAll("[data-ticu]"), function (b) { b.setAttribute("aria-pressed", b.dataset.ticu === tiCu); });
+  }
+  document.addEventListener("input", function (e) { if (e.target.id === "ti-q") filtrarTiendas(); });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-ticu]"); if (b) { tiCu = b.dataset.ticu; filtrarTiendas(); return; }
+    var c = e.target.closest(".ti-copiar"); if (!c) return;
+    e.preventDefault(); try { navigator.clipboard.writeText(c.dataset.cod); } catch (x) {}
+    c.textContent = "¡Copiado!"; setTimeout(function () { c.textContent = "Copiar"; }, 1600);
+  });
   // ---------- «Tiendas que comparamos» (ventana del pie) ----------
   document.addEventListener("click", function (e) {
     var b = e.target.closest("#pie-tiendas"), lista = $("pie-tiendas-lista"); if (!b || !lista) return;
     if (!modal) crearModal();
     ultimo = b; estado = { p: null };
-    $("av-in").innerHTML = '<button type="button" class="av-x" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2 id="av-tit">Tiendas que comparamos</h2><p class="av-ahora">Pulsa una tienda para ver todo lo que le comparamos.</p>' + lista.innerHTML;
+    $("av-in").innerHTML = '<button type="button" class="av-x" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2 id="av-tit">Tiendas que comparamos</h2><p class="av-ahora">Qué es cada una, lo bueno, lo malo y sus cupones.</p>' +
+      '<div class="ti-barra"><div class="ti-filtro" role="group" aria-label="Filtrar por cupones"><button type="button" data-ticu="todas" aria-pressed="true">Todas</button><button type="button" data-ticu="con" aria-pressed="false">🎟️ Con cupones</button><button type="button" data-ticu="sin" aria-pressed="false">Sin cupones</button></div>' +
+      '<label class="ti-busca"><span class="sr">Buscar una tienda</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="ti-q" placeholder="Busca una tienda…" autocomplete="off" spellcheck="false"></label></div>' +
+      lista.innerHTML + '<p class="ti-vacio" hidden></p>';
+    tiCu = "todas"; filtrarTiendas();
     modal.hidden = false; B.classList.add("av-abierto");
     var x = $("av-in").querySelector(".av-x"); if (x) x.focus({ preventScroll: true });
   });
