@@ -38,4 +38,8 @@ jobs:
           lego=[r for r in rows if re.search(r'\blego\b',r.get(name,''),re.I)]; poke=[r for r in rows if re.search(r'pok[eé]mon|tcg',r.get(name,''),re.I)]
           print('LEGO',len(lego),'POKE',len(poke))
           for r in lego[:4]+poke[:3]: print({k:(v[:90]) for k,v in r.items() if v})
+          for col in ('merchant_name','brand_name','brand','vendor','merchant_category','category_name','categoryId'):
+            if col in rows[0]: print(col, collections.Counter(r[col][:40] for r in rows).most_common(30))
+          lb=[r for r in rows if re.search(r'lego|pok[eé]mon',' '.join(r.values()),re.I)]; print('MENCIONAN LEGO/POKEMON',len(lb))
+          for r in lb[:5]: print(r.get(name,'')[:100], '|', r.get('brand_name',''), r.get('search_price') or r.get('price'))
           PY
