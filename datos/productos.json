@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T17:59:54+00:00",
+ "actualizado": "2026-11-30T23:10:45+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -15,6 +15,10 @@
   },
   "ebay": {
    "nombre": "eBay",
+   "afiliado": false
+  },
+  "game": {
+   "nombre": "GAME",
    "afiliado": false
   },
   "lego": {
@@ -3086,51 +3090,6 @@
     }
    ],
    "u": "/set/40747-narcisos/"
-  },
-  {
-   "id": "40779",
-   "set": "40779",
-   "nombre": "40779: Año del Caballo (Edición Especial)",
-   "img": "https://img3.slatic.net/g/fb/kf/E632d45c5d82347fe843a8e92e70d8deew.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 19.95,
-     "envio": 0.0,
-     "total": 19.95,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374861746991287-s6188183812161719.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 8.05,
-     "envio": 5.0,
-     "total": 13.05,
-     "url": "https://www.ebay.es/itm/860182244599?_skw=lego+40779&hash=itemc846db6cf7%3Ai%3A860182244599&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "GWP – LEGO® 40779 Year of the Horse – Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 4.99,
-     "envio": 8.77,
-     "total": 13.76,
-     "url": "https://www.ebay.es/itm/407364595595?_skw=lego+40779&hash=item5ed8d26f8b%3Ag%3APqEAAeSw7t5q-ZlD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 40779 Año del Caballo - Nuevo + EMBALAJE ORIGINAL"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 5.99,
-     "envio": 8.98,
-     "total": 14.97,
-     "url": "https://www.ebay.es/itm/236964045540?_skw=lego+40779&hash=item372c2862e4%3Ag%3AuRgAAeSwWkBqZfwX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 40779 - Año del Caballo - GWP Set de 133 Piezas - Nuevo y EMBALAJE ORIGINAL"
-    }
-   ],
-   "u": "/set/40779-ano-del-caballo-edicion-especial/"
   },
   {
    "id": "40807",
@@ -6731,61 +6690,6 @@
     }
    ],
    "u": "/set/40728-brickheadz-fortnite-bombardera-brillante/"
-  },
-  {
-   "id": "40924",
-   "set": "40924",
-   "nombre": "BRICKHEADZ 40924: Megatron Robot y Vehículo",
-   "img": "https://img3.slatic.net/g/fb/kf/Eefc055c030e14700adfced5e88434edbI.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 34.95,
-     "envio": 0.0,
-     "total": 34.95,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374879252248327-s6188232747869959.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 27.99,
-     "envio": 6.35,
-     "total": 34.34,
-     "url": "https://www.ebay.es/itm/257868099322?_skw=lego+40924&hash=item3c0a22eefa%3Ag%3ALC8AAeSwTUhrBI1B&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® BrickHeadz 40924 Megatron: Robot y vehículo ¡EXCLUSIVO!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.14,
-     "envio": 11.99,
-     "total": 36.13,
-     "url": "https://www.ebay.es/itm/860174671645?_skw=lego+40924&hash=itemc84667df1d%3Ag%3AbBAAAeSwuNdrBhmt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO BrickHeadz 40924 Transformers Megatron Robot y Vehículo - Nuevo y Sellado - Reino Unido"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.47,
-     "envio": 17.71,
-     "total": 40.18,
-     "url": "https://www.ebay.es/itm/257870428054?_skw=lego+40924&hash=item3c0a467796%3Ag%3AjWoAAeSwc5Jq67py&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 40924 BrickHeadz Transformers Megatron Nuevo Precintado"
-    },
-    {
-     "tienda": "lego",
-     "precio": 24.99,
-     "envio": 0.0,
-     "total": 24.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=40924"
-    }
-   ],
-   "u": "/set/40924-brickheadz-megatron-robot-y-vehiculo/"
   },
   {
    "id": "41592",
@@ -15819,24 +15723,6 @@
    "u": "/set/n-lego-jurassic-world-huida-por-el-r-o-y-t-rex-a-la-caza-jurassic-worl/"
   },
   {
-   "id": "n:lego k pop demon hunters derpy tiger y sussie bird juguetes lego",
-   "set": null,
-   "nombre": "K-Pop Demon Hunters Derpy Tiger y Sussie Bird Juguetes LEGO",
-   "img": "https://img3.slatic.net/g/fb/kf/E7bd4091cdaf943cc85a6665ab5f13350D.jpg",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 78.28,
-     "envio": 0.0,
-     "total": 78.28,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374866515534938-s6188193855607898.html",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/set/n-lego-k-pop-demon-hunters-derpy-tiger-y-sussie-bird-juguetes-lego-k-p/"
-  },
-  {
    "id": "10788",
    "set": "10788",
    "nombre": "La Casa de Muñecas de Gabby 10788 Juguetes LEGO",
@@ -16857,61 +16743,6 @@
     }
    ],
    "u": "/set/n-lego-minecraft-estaci-n-de-ghasts-lego-minecraft-lego-minecraft-esta/"
-  },
-  {
-   "id": "21582",
-   "set": "21582",
-   "nombre": "Minecraft Jinete de Gallina con 344 piezas Lego",
-   "img": "https://img3.slatic.net/g/fb/kf/E9ddcbe8fdb59414e9b439c33024ed4a4M.jpg",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 35.2,
-     "envio": 0.0,
-     "total": 35.2,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374882036487753-s6188230381803081.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.48,
-     "envio": 15.0,
-     "total": 41.48,
-     "url": "https://www.ebay.es/itm/206448268221?_skw=lego+21582&hash=item30114693bd%3Ag%3AkwQAAeSwqdZq6JzD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21582 Minecraft Fantasín de Pollo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 27.0,
-     "envio": 15.5,
-     "total": 42.5,
-     "url": "https://www.ebay.es/itm/366825132185?_skw=lego+21582&hash=item55687b5099%3Ag%3ASMYAAeSwdmZrDNU3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21582 jinete de pollo 21582"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 34.49,
-     "envio": 9.99,
-     "total": 44.48,
-     "url": "https://www.ebay.es/itm/267847756113?_skw=lego+21582&hash=item3e5cf86951%3Ag%3AOZMAAeSwdwtrDQ5b&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21582 Jinete de Gallina"
-    },
-    {
-     "tienda": "lego",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21582"
-    }
-   ],
-   "u": "/set/21582-minecraft-jinete-de-gallina-con-344-piezas-lego/"
   },
   {
    "id": "n:lego minecraft la casa champi aca lego minecraft lego",
@@ -17951,51 +17782,6 @@
     }
    ],
    "u": "/set/40776-promo-puesto-de-chocolate-caliente/"
-  },
-  {
-   "id": "40782",
-   "set": "40782",
-   "nombre": "PROMO 40782: Diorama: Selva Tropical",
-   "img": "https://img3.slatic.net/g/fb/kf/E08297fac79464b5fba97acbd120a12a4L.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 34.99,
-     "envio": 0.0,
-     "total": 34.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374856207224212-s6188183812832660.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.0,
-     "envio": 20.0,
-     "total": 30.0,
-     "url": "https://www.ebay.es/itm/376039315482?_skw=lego+40782&hash=item578db0981a%3Ag%3AI2wAAOSwsuFnxg43&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 40782 (Special) Rainforest / Dschungel Diorama | NEU & OVP | New & Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.99,
-     "envio": 6.34,
-     "total": 33.33,
-     "url": "https://www.ebay.es/itm/267745721567?_skw=lego+40782&hash=item3e56e37cdf%3Ag%3ADAQAAeSwtPhqb4oU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 40782 selva tropical diorama selva tropical NUEVO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 21.99,
-     "envio": 12.47,
-     "total": 34.46,
-     "url": "https://www.ebay.es/itm/318703249724?_skw=lego+40782&hash=item4a3431a93c%3Ag%3Al-EAAeSwS4pqeMcu&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO - 40782 - Diorama de la selva tropical / Diorama de la selva tropical NUEVO Y EMBALAJE ORIGINAL"
-    }
-   ],
-   "u": "/set/40782-promo-diorama-selva-tropical/"
   },
   {
    "id": "40786",
@@ -25707,61 +25493,6 @@
    "u": "/set/43287-disney-frozen-divertido-picnic-de-olaf-y-bruni-set-de-construcci/"
   },
   {
-   "id": "43304",
-   "set": "43304",
-   "nombre": "® 43304 Disney Pixar Toy Story 5 Rancho Ecuestre de Blaze, Set de Construcción de Juguetes, Juego con Establo Construible, Woody y Jessie para Niñas y Niños",
-   "img": "https://img3.slatic.net/g/fb/kf/Ea2a2376721c145b4b065d78ca30c17e0i.jpg",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374872811374728-s6188211699370120.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.0,
-     "envio": 12.49,
-     "total": 51.49,
-     "url": "https://www.ebay.es/itm/137970674326?_skw=lego+43304&hash=item201fb16a96%3Ag%3Ans0AAeSwODBrCwac&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 43304 Toy Story 5 Blazes rancho de caballos Woody Jessie NUEVO EMBALAJE ORIGINAL Disney Pixar 4+"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.93,
-     "envio": 28.41,
-     "total": 55.34,
-     "url": "https://www.ebay.es/itm/307308736692?_skw=lego+43304&hash=item478d0730b4%3Ag%3AmPwAAeSwJRFrDEzJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEER DESCRIPCIÓN Lego Disney Pixar Toy Story 5 43304 Blaze's Horse Ranch"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 45.24,
-     "envio": 15.5,
-     "total": 60.74,
-     "url": "https://www.ebay.es/itm/366825131966?_skw=lego+43304&hash=item55687b4fbe%3Ag%3AXLsAAeSwaaRrB5HJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney 43304 Rancho de caballos Blazes 43304"
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43304"
-    }
-   ],
-   "u": "/set/43304-disney-pixar-toy-story-5-rancho-ecuestre-de-blaze-set-de-constru/"
-  },
-  {
    "id": "60478",
    "set": "60478",
    "nombre": "® 60478 City Hormigonera Gran Camión de Obra de Juguete con Tambor Giratorio y Cabina Basculante para Niñas y Niños de 7 Años o Más",
@@ -27391,6 +27122,216 @@
     }
    ],
    "u": "/set/31218-art-paisaje-japones-con-cerezos-en-flor-set-de-arte-mural-3d-y-o/"
+  },
+  {
+   "id": "40779",
+   "set": "40779",
+   "nombre": "40779: Año del Caballo (Edición Especial)",
+   "img": "https://img3.slatic.net/g/fb/kf/E632d45c5d82347fe843a8e92e70d8deew.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 8.05,
+     "envio": 5.0,
+     "total": 13.05,
+     "url": "https://www.ebay.es/itm/860182244599?_skw=lego+40779&hash=itemc846db6cf7%3Ai%3A860182244599&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "GWP – LEGO® 40779 Year of the Horse – Sealed"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 4.99,
+     "envio": 8.77,
+     "total": 13.76,
+     "url": "https://www.ebay.es/itm/407364595595?_skw=lego+40779&hash=item5ed8d26f8b%3Ag%3APqEAAeSw7t5q-ZlD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 40779 Año del Caballo - Nuevo + EMBALAJE ORIGINAL"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 5.99,
+     "envio": 8.98,
+     "total": 14.97,
+     "url": "https://www.ebay.es/itm/236964045540?_skw=lego+40779&hash=item372c2862e4%3Ag%3AuRgAAeSwWkBqZfwX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 40779 - Año del Caballo - GWP Set de 133 Piezas - Nuevo y EMBALAJE ORIGINAL"
+    }
+   ],
+   "u": "/set/40779-ano-del-caballo-edicion-especial/"
+  },
+  {
+   "id": "40924",
+   "set": "40924",
+   "nombre": "BRICKHEADZ 40924: Megatron Robot y Vehículo",
+   "img": "https://img3.slatic.net/g/fb/kf/Eefc055c030e14700adfced5e88434edbI.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 27.99,
+     "envio": 6.35,
+     "total": 34.34,
+     "url": "https://www.ebay.es/itm/257868099322?_skw=lego+40924&hash=item3c0a22eefa%3Ag%3ALC8AAeSwTUhrBI1B&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® BrickHeadz 40924 Megatron: Robot y vehículo ¡EXCLUSIVO!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.14,
+     "envio": 11.99,
+     "total": 36.13,
+     "url": "https://www.ebay.es/itm/860174671645?_skw=lego+40924&hash=itemc84667df1d%3Ag%3AbBAAAeSwuNdrBhmt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO BrickHeadz 40924 Transformers Megatron Robot y Vehículo - Nuevo y Sellado - Reino Unido"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.47,
+     "envio": 17.71,
+     "total": 40.18,
+     "url": "https://www.ebay.es/itm/257870428054?_skw=lego+40924&hash=item3c0a467796%3Ag%3AjWoAAeSwc5Jq67py&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 40924 BrickHeadz Transformers Megatron Nuevo Precintado"
+    },
+    {
+     "tienda": "lego",
+     "precio": 24.99,
+     "envio": 0.0,
+     "total": 24.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=40924"
+    }
+   ],
+   "u": "/set/40924-brickheadz-megatron-robot-y-vehiculo/"
+  },
+  {
+   "id": "21582",
+   "set": "21582",
+   "nombre": "Minecraft Jinete de Gallina con 344 piezas Lego",
+   "img": "https://img3.slatic.net/g/fb/kf/E9ddcbe8fdb59414e9b439c33024ed4a4M.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 26.48,
+     "envio": 15.0,
+     "total": 41.48,
+     "url": "https://www.ebay.es/itm/206448268221?_skw=lego+21582&hash=item30114693bd%3Ag%3AkwQAAeSwqdZq6JzD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21582 Minecraft Fantasín de Pollo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 27.0,
+     "envio": 15.5,
+     "total": 42.5,
+     "url": "https://www.ebay.es/itm/366825132185?_skw=lego+21582&hash=item55687b5099%3Ag%3ASMYAAeSwdmZrDNU3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21582 jinete de pollo 21582"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 34.49,
+     "envio": 9.99,
+     "total": 44.48,
+     "url": "https://www.ebay.es/itm/267847756113?_skw=lego+21582&hash=item3e5cf86951%3Ag%3AOZMAAeSwdwtrDQ5b&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21582 Jinete de Gallina"
+    },
+    {
+     "tienda": "lego",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21582"
+    }
+   ],
+   "u": "/set/21582-minecraft-jinete-de-gallina-con-344-piezas-lego/"
+  },
+  {
+   "id": "40782",
+   "set": "40782",
+   "nombre": "PROMO 40782: Diorama: Selva Tropical",
+   "img": "https://img3.slatic.net/g/fb/kf/E08297fac79464b5fba97acbd120a12a4L.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 10.0,
+     "envio": 20.0,
+     "total": 30.0,
+     "url": "https://www.ebay.es/itm/376039315482?_skw=lego+40782&hash=item578db0981a%3Ag%3AI2wAAOSwsuFnxg43&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 40782 (Special) Rainforest / Dschungel Diorama | NEU & OVP | New & Sealed"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.99,
+     "envio": 6.34,
+     "total": 33.33,
+     "url": "https://www.ebay.es/itm/267745721567?_skw=lego+40782&hash=item3e56e37cdf%3Ag%3ADAQAAeSwtPhqb4oU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 40782 selva tropical diorama selva tropical NUEVO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 21.99,
+     "envio": 12.47,
+     "total": 34.46,
+     "url": "https://www.ebay.es/itm/318703249724?_skw=lego+40782&hash=item4a3431a93c%3Ag%3Al-EAAeSwS4pqeMcu&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO - 40782 - Diorama de la selva tropical / Diorama de la selva tropical NUEVO Y EMBALAJE ORIGINAL"
+    }
+   ],
+   "u": "/set/40782-promo-diorama-selva-tropical/"
+  },
+  {
+   "id": "43304",
+   "set": "43304",
+   "nombre": "® 43304 Disney Pixar Toy Story 5 Rancho Ecuestre de Blaze, Set de Construcción de Juguetes, Juego con Establo Construible, Woody y Jessie para Niñas y Niños",
+   "img": "https://img3.slatic.net/g/fb/kf/Ea2a2376721c145b4b065d78ca30c17e0i.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 39.0,
+     "envio": 12.49,
+     "total": 51.49,
+     "url": "https://www.ebay.es/itm/137970674326?_skw=lego+43304&hash=item201fb16a96%3Ag%3Ans0AAeSwODBrCwac&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 43304 Toy Story 5 Blazes rancho de caballos Woody Jessie NUEVO EMBALAJE ORIGINAL Disney Pixar 4+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.93,
+     "envio": 28.41,
+     "total": 55.34,
+     "url": "https://www.ebay.es/itm/307308736692?_skw=lego+43304&hash=item478d0730b4%3Ag%3AmPwAAeSwJRFrDEzJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEER DESCRIPCIÓN Lego Disney Pixar Toy Story 5 43304 Blaze's Horse Ranch"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.24,
+     "envio": 15.5,
+     "total": 60.74,
+     "url": "https://www.ebay.es/itm/366825131966?_skw=lego+43304&hash=item55687b4fbe%3Ag%3AXLsAAeSwaaRrB5HJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney 43304 Rancho de caballos Blazes 43304"
+    },
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43304"
+    }
+   ],
+   "u": "/set/43304-disney-pixar-toy-story-5-rancho-ecuestre-de-blaze-set-de-constru/"
   },
   {
    "id": "10344",
