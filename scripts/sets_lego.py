@@ -81,6 +81,16 @@ def anadir_catalogo(fichas):
     hoy = datetime.now(timezone.utc).date().isoformat()
     ya = {str(p.get("set")) for p in datos["productos"]}
     datos["tiendas"].setdefault("lego", {"nombre": "LEGO (tienda oficial)"})
+    # Todo set que LEGO aún vende lleva su precio oficial como oferta de «LEGO (tienda oficial)», aunque lo tengan otras tiendas
+    m = 0
+    for p in datos["productos"]:
+        f = fichas.get(str(p.get("set") or "")) or {}
+        pvp = (f.get("pvp") or {}).get("DE")
+        if not pvp or (f.get("retirada") and f["retirada"] < hoy) or any(o["tienda"] == "lego" for o in p["ofertas"]): continue
+        p["ofertas"].append({"tienda": "lego", "precio": pvp, "envio": 0.0, "total": pvp, "stock": True, "titulo": None, "oficial": True,
+                             "url": f'https://www.lego.com/es-es/search?q={p["set"]}'})
+        m += 1
+    print(f"Precio oficial de LEGO añadido a {m} sets que ya tenían otras tiendas")
     n = 0
     for num, s in catalogo().items():
         if num in ya or (s.get("retirada") and s["retirada"] < hoy): continue
