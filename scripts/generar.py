@@ -364,6 +364,7 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
                 if not f.endswith(".html"): continue
                 ruta = os.path.join(raiz, f); h = open(ruta, encoding="utf-8").read()
                 h2 = re.sub(r'((?:href|src)="/?(?:estilos|comun)\.(?:css|js)|src="/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
+                h2 = re.sub(r'<nav class="migas"[^>]*>.*?</nav>', "", h2, flags=re.S)   # sin migas: solo el botón «Todos los …» para volver
                 if h2 != h: open(ruta, "w", encoding="utf-8").write(h2)
         print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")
 

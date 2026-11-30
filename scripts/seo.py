@@ -147,6 +147,57 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
                    f'<p>De la colección <b>{esc(col)}</b> de {esc(jg)} comparamos {", ".join(t.lower() for t in tipos)} en {", ".join(idiomas) or "varios idiomas"}. Lo más barato: <a href="{b3["_url"]}">{esc(b3["_titulo"])}</a>, {eur(mejor(b3)["total"])}.</p>',
                    l3, [(jg, f'/juego/{slug(jg)}/'), (col, None)])
 
+    # ---------- Más páginas para Google: cada tema/juego por precio, por tienda e idioma; LEGO por edad, tamaño y año
+    MAS = []   # (sección, texto, ruta) para enlazarlas desde «Explorar»
+    def mas_pagina(seccion, ruta, h1, titulo, desc, intro, lista, migas):
+        if len(lista) < 3: return
+        lista = por_precio(lista)
+        pagina(ruta, h1, titulo, desc, intro, lista, migas); MAS.append((seccion, h1, ruta))
+    for t, lista in sorted(grupos.items(), key=lambda x: -len(x[1])):
+        if len(lista) < 3: continue
+        base = f'/{"juego" if cartas else "tema"}/{slug(t)}/'; nombre = t if cartas else f"LEGO {t}"
+        for tope in ((10, 30, 60) if cartas else (20, 50, 100)):
+            l = [p for p in lista if any(o["stock"] for o in p["ofertas"]) and mejor(p)["total"] <= tope]
+            if len(l) == len([p for p in lista if any(o["stock"] for o in p["ofertas"])]): continue
+            mas_pagina(nombre, f"{base}menos-de-{tope}-euros/", f"{nombre} por menos de {tope} €", f"{nombre} por menos de {tope} €: {len(l)} {c['plural']} baratos · {c['nombre']}",
+                       f"{len(l)} {c['plural']} de {nombre} por menos de {tope} € con el envío incluido, comparados en tiendas de España.",
+                       f"<p>Todos los {c['plural']} de {esc(nombre)} que hoy cuestan {tope} € o menos con el envío incluido, del más barato al más caro.</p>",
+                       l, [(nombre, base), (f"Menos de {tope} €", None)])
+        for tid, inf in tiendas.items():
+            l = [p for p in lista if any(o["tienda"] == tid and o["stock"] for o in p["ofertas"])]
+            tn = inf.get("nombre", tid)
+            mas_pagina(nombre, f"{base}{slug(tid)}/", f"{nombre} en {tn}", f"{nombre} en {tn}: precios y ofertas · {c['nombre']}",
+                       f"{len(l)} {c['plural']} de {nombre} en {tn}, con su precio de hoy y si es la tienda más barata.",
+                       f"<p>Los {c['plural']} de {esc(nombre)} que vende {esc(tn)}. En cada uno ves si {esc(tn)} es la más barata o dónde está mejor.</p>",
+                       l, [(nombre, base), (tn, None)])
+        if cartas:
+            for idi, nom_i in (("ES", "en español"), ("EN", "en inglés"), ("JP", "en japonés")):
+                l = [p for p in lista if p.get("idioma") == idi]
+                if len(l) == len(lista): continue
+                mas_pagina(nombre, f"{base}{slug(nom_i)}/", f"{nombre} {nom_i}", f"{nombre} {nom_i}: sobres, cajas y ETB baratos · {c['nombre']}",
+                           f"{len(l)} productos sellados de {nombre} {nom_i}, comparados en tiendas de España con el envío incluido.",
+                           f"<p>Solo producto sellado de {esc(nombre)} {nom_i}.</p>", l, [(nombre, base), (nom_i.capitalize(), None)])
+    if not cartas:
+        fsd = lambda p: FS.get(str(p.get("set") or "")) or {}
+        for a, b_, txt, sl in ((1, 3, "de 1 a 3 años", "1-a-3-anos"), (4, 5, "de 4 y 5 años", "4-y-5-anos"), (6, 7, "de 6 y 7 años", "6-y-7-anos"), (8, 9, "de 8 y 9 años", "8-y-9-anos"),
+                               (10, 11, "de 10 y 11 años", "10-y-11-anos"), (12, 17, "de 12 años o más", "12-anos-o-mas"), (18, 99, "para adultos (18+)", "adultos")):
+            l = [p for p in con_stock if fsd(p).get("edad") and a <= fsd(p)["edad"] <= b_]
+            h1 = f"LEGO para niños {txt}" if a < 18 else "LEGO para adultos (18+)"
+            mas_pagina("Por edad", f"/edad/{sl}/", h1, f"{h1}: {len(l)} sets al mejor precio · {c['nombre']}",
+                       f"{len(l)} sets de LEGO recomendados {txt if a < 18 else 'para adultos'}, con el precio más barato de hoy en España.",
+                       f"<p>Sets cuya edad recomendada por LEGO es {txt if a < 18 else '18 años o más'}, del más barato al más caro.</p>", l, [("Por edad", None), (h1, None)])
+        for a, b_, txt, sl in ((1, 99, "de menos de 100 piezas", "menos-de-100"), (100, 299, "de 100 a 299 piezas", "100-a-299"), (300, 499, "de 300 a 499 piezas", "300-a-499"),
+                               (500, 999, "de 500 a 999 piezas", "500-a-999"), (1000, 1999, "de 1.000 a 1.999 piezas", "1000-a-1999"), (2000, 99999, "de 2.000 piezas o más", "2000-o-mas")):
+            l = [p for p in con_stock if fsd(p).get("piezas") and a <= fsd(p)["piezas"] <= b_]
+            mas_pagina("Por tamaño", f"/piezas/{sl}/", f"Sets de LEGO {txt}", f"Sets de LEGO {txt}: {len(l)} al mejor precio · {c['nombre']}",
+                       f"{len(l)} sets de LEGO {txt}, comparados en tiendas de España con el envío incluido.",
+                       f"<p>Sets de LEGO {txt}, del más barato al más caro.</p>", l, [("Por tamaño", None), (txt.capitalize(), None)])
+        for anio in sorted({fsd(p).get("anio") for p in con_stock if fsd(p).get("anio")}, reverse=True)[:8]:
+            l = [p for p in con_stock if fsd(p).get("anio") == anio]
+            mas_pagina("Por año", f"/ano/{anio}/", f"Sets de LEGO de {anio}", f"Sets de LEGO de {anio}: {len(l)} al mejor precio · {c['nombre']}",
+                       f"Los {len(l)} sets de LEGO que salieron en {anio}, con el precio más barato de hoy en España.",
+                       f"<p>Sets que LEGO sacó en {anio}, del más barato al más caro.</p>", l, [("Por año", None), (str(anio), None)])
+
     # ---------- Búsquedas típicas
     intenciones = []; LISTAS = {}
     def intencion(ruta, h1, titulo, desc, intro, lista, extra=lambda p: "", preguntas=()):
@@ -241,6 +292,10 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
     # índice general «Explorar» (temas + búsquedas): enlazado desde el pie de todas las páginas
     ex = '<section class="panel"><h2>' + ("Juegos" if cartas else "Temas") + '</h2><ul class="rel">' + "".join(f'<li><a href="{r}"><span><b>{esc(t)}</b><small>{n} {c["plural"]}</small></span></a></li>' for t, r, n in enlaces_temas) + "</ul></section>"
     ex += '<section class="panel"><h2>Búsquedas populares</h2><ul class="rel">' + "".join(f'<li><a href="{r}"><span><b>{esc(t)}</b></span></a></li>' for t, r in intenciones) + '<li><a href="/comprar/"><span><b>Comprar en tu comunidad</b></span></a></li></ul></section>'
+    secs = {}
+    for sec, t, r in MAS: secs.setdefault(sec, []).append((t, r))
+    for sec, ls in secs.items():
+        ex += f'<section class="panel"><h2>{esc(sec)}</h2><p>' + " · ".join(f'<a href="{r}">{esc(t)}</a>' for t, r in ls) + "</p></section>"
     escribir("/explorar/", f'Explorar {c["plural"]} por {"juego" if cartas else "tema"} · {c["nombre"]}', f'Todos los {"juegos" if cartas else "temas"} y búsquedas de {c["nombre"]}.',
              f'<main class="ficha"><nav class="migas" aria-label="Migas"><a href="/">{c["nombre"]}</a><span aria-hidden="true">›</span><span>Explorar</span></nav>'
              f'<section class="tienda-cab"><h1>Explorar {c["plural"]}</h1></section>{ex}</main>\n',
