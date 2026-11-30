@@ -12,7 +12,8 @@ NAV = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.
 def _get(url, tiempo=90):
     for i in range(3):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=NAV), timeout=tiempo) as r:
+            cab = {**NAV, "Accept": "*/*"} if re.search(r"\.xml(\.gz)?($|\?)", url) else NAV  # GAME da 406 a los mapas si se pide HTML
+            with urllib.request.urlopen(urllib.request.Request(url, headers=cab), timeout=tiempo) as r:
                 b = r.read()
             return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
