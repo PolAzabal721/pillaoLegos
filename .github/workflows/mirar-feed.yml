@@ -42,4 +42,8 @@ jobs:
             if col in rows[0]: print(col, collections.Counter(r[col][:40] for r in rows).most_common(30))
           lb=[r for r in rows if re.search(r'lego|pok[eé]mon',' '.join(r.values()),re.I)]; print('MENCIONAN LEGO/POKEMON',len(lb))
           for r in lb[:5]: print(r.get(name,'')[:100], '|', r.get('brand_name',''), r.get('search_price') or r.get('price'))
+          CARTAS=re.compile(r'(sobres?|booster|blister|elite trainer|caja de entrenador|baraja|mazo|lata|tin|display|colecci[oó]n|starter|deck|cartas?)\b.*(pok[eé]mon|magic|one piece|yu-?gi-?oh|lorcana|dragon ball|digimon)|(pok[eé]mon|magic the gathering|one piece|yu-?gi-?oh|lorcana|dragon ball super|digimon).*(sobres?|booster|blister|elite trainer|baraja|mazo|tcg|card game|juego de cartas|cartas?)\b',re.I)
+          tc=[r for r in rows if CARTAS.search(r.get(name,''))]; print('CARTAS TCG',len(tc))
+          print('CATS CARTAS', collections.Counter((r.get('category_name') or r.get('merchant_category') or '')[:70] for r in tc).most_common(12))
+          for r in tc[:25]: print('  ·', r.get(name,'')[:110], '|', r.get('search_price') or r.get('price'))
           PY
