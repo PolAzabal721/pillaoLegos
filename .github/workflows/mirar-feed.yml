@@ -45,5 +45,8 @@ jobs:
           CARTAS=re.compile(r'(sobres?|booster|blister|elite trainer|caja de entrenador|baraja|mazo|lata|tin|display|colecci[oó]n|starter|deck|cartas?)\b.*(pok[eé]mon|magic|one piece|yu-?gi-?oh|lorcana|dragon ball|digimon)|(pok[eé]mon|magic the gathering|one piece|yu-?gi-?oh|lorcana|dragon ball super|digimon).*(sobres?|booster|blister|elite trainer|baraja|mazo|tcg|card game|juego de cartas|cartas?)\b',re.I)
           tc=[r for r in rows if CARTAS.search(r.get(name,''))]; print('CARTAS TCG',len(tc))
           print('CATS CARTAS', collections.Counter((r.get('category_name') or r.get('merchant_category') or '')[:70] for r in tc).most_common(12))
+          tg=[r for r in rows if 'Trading Card' in (r.get('category_name') or '')]; print('CATEGORIA TCG',len(tg))
+          print('VENDEDORES', collections.Counter(r.get('vendor','') for r in tg).most_common(10))
+          for r in tg[:60]: print('  #', r.get(name,'')[:110], '|', r.get('price'))
           for r in tc[:25]: print('  ·', r.get(name,'')[:110], '|', r.get('search_price') or r.get('price'))
           PY
