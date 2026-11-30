@@ -356,6 +356,15 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
         idx = re.sub(r'<footer class="pie">.*?</footer>\n', lambda m: pie(c, tiendas, False), idx, count=1, flags=re.S)
         idx = idx.replace("Ver más sets</button>", f"Ver más {c['plural']}</button>")
         open(d + "index.html", "w", encoding="utf-8").write(idx)
+        # Versión en los CSS/JS (?v=…): así los móviles no se quedan con estilos o iconos antiguos en caché
+        ver = hashlib.md5(b"".join(open(d + f, "rb").read() for f in ("estilos.css", "comun.css", "comun.js", "app.js") if os.path.exists(d + f))).hexdigest()[:8]
+        for raiz, _, fs in os.walk(d):
+            if "/." in raiz or "/scripts" in raiz or "/datos" in raiz: continue
+            for f in fs:
+                if not f.endswith(".html"): continue
+                ruta = os.path.join(raiz, f); h = open(ruta, encoding="utf-8").read()
+                h2 = re.sub(r'((?:href|src)="/?(?:estilos|comun)\.(?:css|js)|src="/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
+                if h2 != h: open(ruta, "w", encoding="utf-8").write(h2)
         print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")
 
 main()
