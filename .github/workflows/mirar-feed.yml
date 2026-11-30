@@ -1,0 +1,41 @@
+name: Mirar un feed
+# Descarga un feed (por nombre de secreto) y enseña su formato, columnas y productos de LEGO y cartas (para preparar su lector)
+on:
+  workflow_dispatch:
+    inputs:
+      secreto: { description: "Nombre del secreto con el enlace del feed", required: true, default: "ADMITAD_MIRAVIA_FEED" }
+permissions:
+  contents: read
+jobs:
+  mirar:
+    runs-on: ubuntu-latest
+    env:
+      F: ${{ secrets[inputs.secreto] }}
+    steps:
+      - run: |
+          [ -n "$F" ] || { echo "SECRETO VACÍO"; exit 1; }
+          U=$(printf '%s' "$F" | tr -d '[:space:]')
+          curl -sSL --max-time 900 -o f.bin "$U"; ls -la f.bin; file f.bin; head -c 600 f.bin | tr -d '\0' | sed -E 's/(token|key|apikey|code)=[^&" ]+/\1=***/g'; echo
+          python3 - <<'PY'
+          import csv, collections, zipfile, gzip, io, re
+          csv.field_size_limit(10**9)
+          b=open('f.bin','rb').read()
+          if b[:2]==b'PK': z=zipfile.ZipFile(io.BytesIO(b)); b=z.read(z.namelist()[0])
+          elif b[:2]==b'\x1f\x8b': b=gzip.decompress(b)
+          t=b.decode('utf-8','replace')
+          if t.lstrip().startswith('<'):
+            print('XML'); print(len(re.findall(r'<offer\b',t)),'offers')
+            ofs=re.findall(r'<offer\b.*?</offer>',t,flags=re.S)
+            lego=[o for o in ofs if re.search(r'\blego\b',o,re.I)]; poke=[o for o in ofs if re.search(r'pok[eé]mon|tcg|magic the|one piece card',o,re.I)]
+            print('LEGO',len(lego),'POKE',len(poke))
+            for o in lego[:3]+poke[:2]: print(re.sub(r'\s+',' ',o)[:900])
+            cats=re.findall(r'<category id="([^"]+)"[^>]*>([^<]*)',t); print('CATS',len(cats),cats[:40])
+            raise SystemExit
+          d=csv.Sniffer().sniff(t[:5000]).delimiter
+          rows=list(csv.DictReader(io.StringIO(t),delimiter=d))
+          print('FILAS',len(rows)); print('COLUMNAS',list(rows[0].keys()) if rows else None)
+          name=next((k for k in rows[0] if k.lower() in ('name','product_name','title','model')),None)
+          lego=[r for r in rows if re.search(r'\blego\b',r.get(name,''),re.I)]; poke=[r for r in rows if re.search(r'pok[eé]mon|tcg',r.get(name,''),re.I)]
+          print('LEGO',len(lego),'POKE',len(poke))
+          for r in lego[:4]+poke[:3]: print({k:(v[:90]) for k,v in r.items() if v})
+          PY
