@@ -40,6 +40,17 @@ def _producto(h):
             if "@graph" in x: pila.extend(x["@graph"])
             t = x.get("@type"); t = t if isinstance(t, list) else [t]
             if "Product" in t: return x
+            if "ProductGroup" in t and x.get("hasVariant"):  # Shopify: el producto con sus variantes
+                v = x["hasVariant"]; v = v[0] if isinstance(v, list) and v else v
+                if isinstance(v, dict): return {**x, "offers": v.get("offers"), "gtin13": v.get("gtin13") or v.get("gtin"), "image": x.get("image") or v.get("image")}
+    # Sin JSON-LD: microdatos y etiquetas Open Graph (PrestaShop y otros)
+    pr = re.search(r'itemprop="price"[^>]*content="([\d.,]+)"', h) or re.search(r'property="product:price:amount"[^>]*content="([\d.,]+)"', h)
+    nom = re.search(r'property="og:title"[^>]*content="([^"]+)"', h) or re.search(r"<h1[^>]*>([^<]+)</h1>", h)
+    if pr and nom:
+        img = re.search(r'property="og:image"[^>]*content="([^"]+)"', h)
+        disp = re.search(r'itemprop="availability"[^>]*(?:content|href)="([^"]+)"', h) or re.search(r'property="product:availability"[^>]*content="([^"]+)"', h)
+        return {"name": nom.group(1), "image": img.group(1) if img else None, "offers": {"price": pr.group(1).replace(",", "."), "priceCurrency": "EUR",
+                "availability": (disp.group(1) if disp else "InStock").replace("instock", "InStock").replace("in stock", "InStock")}}
     return None
 
 
