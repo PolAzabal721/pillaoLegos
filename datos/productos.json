@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T23:43:38+00:00",
+ "actualizado": "2026-12-01T00:50:42+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -26,79 +26,6 @@
   }
  },
  "productos": [
-  {
-   "id": "75642",
-   "set": "75642",
-   "nombre": "One Piece Duelo Contra el Capitan Smoker",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259713.png",
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 44.95,
-     "envio": 0.0,
-     "total": 44.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820820&a=3149016&m=106903&clickref=bloques",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 56.99,
-     "envio": 0.0,
-     "total": 56.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374737407737231-s6187852843363727.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://www.game.es/lego-one-piece-duelo-contra-el-capitan-smoker-75642/259713",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 56.99,
-     "envio": 5.0,
-     "total": 61.99,
-     "url": "https://www.ebay.es/itm/128194964630?_skw=lego+75642&hash=item1dd903ec96%3Ag%3A7UgAAeSw-Xtq-KfZ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ONE PIECE 75642 Rendición de cuentas con capitán fumador 547 piezas nuevo sellado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 52.0,
-     "envio": 10.9,
-     "total": 62.9,
-     "url": "https://www.ebay.es/itm/800540602200?_skw=lego+75642&hash=itemba63f02f58%3Ag%3A3S8AAeSwVZ5qhyES&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO One Piece 75642 Cuentas con Capitán Fumador Nuevo Sellado Hobby"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 55.79,
-     "envio": 15.0,
-     "total": 70.79,
-     "url": "https://www.ebay.es/itm/206448268594?_skw=lego+75642&hash=item3011469532%3Ag%3A2g0AAeSwn5pq9DEC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 75642 One Piece Rendición de cuentas con capitán fumador"
-    },
-    {
-     "tienda": "lego",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75642"
-    }
-   ],
-   "u": "/set/75642-duelo-contra-el-capitan-smoker/"
-  },
   {
    "id": "75451",
    "set": "75451",
@@ -173,74 +100,10 @@
    "u": "/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/"
   },
   {
-   "id": "10330",
-   "set": "10330",
-   "nombre": "10330 Icons McLaren MP4/4 y Ayrton Senna Maqueta de coche para adultos",
-   "img": "https://media.game.es/COVERV2/3D_L/269/269896.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 75.99,
-     "envio": 0.0,
-     "total": 75.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1358386064620951-s2073751742586263.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://www.game.es/lego-mclaren-mp4-4-y-ayrton-senna-10330/269896",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.14,
-     "envio": 17.27,
-     "total": 41.41,
-     "url": "https://www.ebay.es/itm/286403991857?_skw=lego+10330&hash=item42af021931%3Ag%3Af-4AAOSwxTRn0J00&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Pantalla de pared ÚNICA para LEGO 10330 McLaren MP4/4 y Ayrton Senna"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.0,
-     "envio": 15.0,
-     "total": 44.0,
-     "url": "https://www.ebay.es/itm/156316792393?_skw=lego+10330&hash=item246534f649%3Ag%3AXkkAAOSwdhJmnsuD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 10330 McLaren & Senna realistic wheels - LEGO Icons. You will get 1x4 set"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 30.0,
-     "envio": 15.0,
-     "total": 45.0,
-     "url": "https://www.ebay.es/itm/156148256811?_skw=lego+10330&hash=item245b29502b%3Ag%3AdXUAAOSwfQBmCrrD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 10330 McLaren & Senna realistic wheels - LEGO Icons. You will get 1x4 set"
-    },
-    {
-     "tienda": "lego",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10330"
-    }
-   ],
-   "u": "/set/10330-icons-mclaren-mp4-4-y-ayrton-senna-maqueta-de-coche-para-adultos/"
-  },
-  {
    "id": "10343",
    "set": "10343",
    "nombre": "10343 Botanical Miniorquídea, Orquídea Flor y Planta Artificial para Decoración del Hogar y Salón, Maqueta para Construir para Adultos, Regalo para Esposas, Mujeres, Madres, Colección Botánica",
-   "img": "https://media.game.es/COVERV2/3D_L/263/263762.png",
+   "img": "https://media.game.es/COVERV2/3D_L/253/253276.png",
    "ofertas": [
     {
      "tienda": "miravia",
@@ -683,70 +546,6 @@
     }
    ],
    "u": "/set/21583-la-aventura-de-steve-en-la-taiga-lego-minecraft/"
-  },
-  {
-   "id": "21584",
-   "set": "21584",
-   "nombre": "21584 El viaje por el Nether y el Portal al End Lego Minecraft",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251576.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 22.4,
-     "envio": 0.0,
-     "total": 22.4,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374574656352703-s6187327916667327.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-minecraft-el-viaje-por-el-nether-y-el-portal-al-end-21584/251576",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 13.0,
-     "envio": 11.36,
-     "total": 24.36,
-     "url": "https://www.ebay.es/itm/900122852644?_skw=lego+21584&hash=itemd19380bd24%3Ag%3A8GQAAeSwm6prB-di&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Minecraft™ 21584 Viaje a través de Nether y portal final"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.89,
-     "envio": 12.0,
-     "total": 28.89,
-     "url": "https://www.ebay.es/itm/860144196530?_skw=lego+21584&hash=itemc84496dbb2%3Ag%3AzcwAAeSwpZxq-NF3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21584 Viaje por el portal inferior y final, 192 piezas"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 14.75,
-     "envio": 15.0,
-     "total": 29.75,
-     "url": "https://www.ebay.es/itm/206089216155?_skw=lego+21584&hash=item2ffbdfe09b%3Ag%3A9rEAAeSw-wFpnIuk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21584 VIAJE EN EL PORTAL DEL INFRAMUNDO Y DEL FIN MINECRAFT"
-    },
-    {
-     "tienda": "lego",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21584"
-    }
-   ],
-   "u": "/set/21584-el-viaje-por-el-nether-y-el-portal-al-end-lego-minecraft/"
   },
   {
    "id": "21586",
@@ -1884,7 +1683,7 @@
    "id": "77049",
    "set": "77049",
    "nombre": "ANIMAL CROSSING 77049: La visita de Canela",
-   "img": "https://media.game.es/COVERV2/3D_L/237/237917.png",
+   "img": "https://media.game.es/COVERV2/3D_L/226/226267.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -1933,70 +1732,6 @@
     }
    ],
    "u": "/set/77049-la-visita-de-canela/"
-  },
-  {
-   "id": "77053",
-   "set": "77053",
-   "nombre": "ANIMAL CROSSING 77053: Mirando las estrellas con Estela",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242120.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374391118730913-s2091144618251937.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 4.99,
-     "envio": 0.0,
-     "total": 4.99,
-     "url": "https://www.game.es/lego-animal-crossing-mirando-las-estrellas-con-estela-77053-reacondicionado/242120",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 6.9,
-     "envio": 12.28,
-     "total": 19.18,
-     "url": "https://www.ebay.es/itm/800649993658?_skw=lego+77053&hash=itemba6a755dba%3Ag%3AFAgAAeSwr9JqpTkW&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 77053 Observación de estrellas con Eufemia"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 13.77,
-     "envio": 12.15,
-     "total": 25.92,
-     "url": "https://www.ebay.es/itm/900014004566?_skw=lego+77053&hash=itemd18d03d956%3Ag%3A3dYAAeSwJiJqyQry&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kwiDWu1BMNVacOCRLeeLUF%2FXe2y0FboTFeGlkR%2FlgcAH0ShRTVq0CQVir7aTRZ5ZFsDZ1aybClKRvCU3pjq10QcC%2FkMPHwRJyeilrtT%2BUWg16xnneSjnoJF6NhO4blf7v99VBDCLHtEXYOYccf%2FFaUGgpBtcuix3QdJgeXskwc7X6%2FaZ%2F3Usam49qcczNRYrRIo%2F3gQWDz%2BckLZ%2FAyfZlIAvi0%2Br0CX8pqgrQxr3tEkG%2FXl28auG2rdN33X8MO7hCSpBZtSezt%2BpFRUCHljFbs7vzsGZ80fOORjBHMZcGWOA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing 77053 Stargazing with Celeste 78 piezas Edad 6+ Set"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 14.99,
-     "envio": 11.99,
-     "total": 26.98,
-     "url": "https://www.ebay.es/itm/860164854649?_skw=lego+77053&hash=itemc845d21379%3Ag%3A0TcAAeSw98NrAZzg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Animal Crossing 77053 Stargazing with Celeste Nuevo EMBALAJE ORIGINAL (!)"
-    },
-    {
-     "tienda": "lego",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=77053"
-    }
-   ],
-   "u": "/set/77053-mirando-las-estrellas-con-estela/"
   },
   {
    "id": "31214",
@@ -2181,198 +1916,6 @@
    "u": "/set/76336-coche-de-spider-man-vs-lobezno-venomizado/"
   },
   {
-   "id": "31380",
-   "set": "31380",
-   "nombre": "Creator Consola de Videojuegos Retro -",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253200.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 26.9,
-     "envio": 0.0,
-     "total": 26.9,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374574960862246-s6187327899927590.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-creator-consola-de-videojuegos-retro-31380/253200",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.0,
-     "envio": 9.0,
-     "total": 21.0,
-     "url": "https://www.ebay.es/itm/336918395268?_skw=lego+31380&hash=item4e71e6b984%3Ag%3AX-YAAeSwNPZrCHgK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Creator 31380 La consola de juegos retro - Nuevo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.73,
-     "envio": 9.0,
-     "total": 21.73,
-     "url": "https://www.ebay.es/itm/336919884540?_skw=lego+31380&hash=item4e71fd72fc%3Ag%3AX-YAAeSwNPZrCHgK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Creator 31380 Consola De Juego Retro - Nuevo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.99,
-     "envio": 9.99,
-     "total": 32.98,
-     "url": "https://www.ebay.es/itm/267847755787?_skw=lego+31380&hash=item3e5cf8680b%3Ai%3A267847755787&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 31380 Consola de Videojuegos Retro"
-    },
-    {
-     "tienda": "lego",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=31380"
-    }
-   ],
-   "u": "/set/31380-creator-consola-de-videojuegos-retro/"
-  },
-  {
-   "id": "10281",
-   "set": "10281",
-   "nombre": "Creator ExpertBotanicals Bonsai 10281 Juguetes LEGO",
-   "img": "https://media.game.es/COVERV2/3D_L/269/269898.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 58.93,
-     "envio": 0.0,
-     "total": 58.93,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1360549194778436-s2077379006330692.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-bonsai-10281/269898",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.99,
-     "envio": 11.99,
-     "total": 41.98,
-     "url": "https://www.ebay.es/itm/860157530485?_skw=lego+10281&hash=itemc845625175%3Ag%3A8DkAAeSw98BrCHIu&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Icons 10281 Bonsai Baum Botanical Collection Kirschblüten NEU OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 31.91,
-     "envio": 12.9,
-     "total": 44.81,
-     "url": "https://www.ebay.es/itm/257878080017?_skw=lego+10281&hash=item3c0abb3a11%3Ag%3ARNEAAeSw3YRrDIaF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Botanicals: Bonsai Tree (10281) - ¡como nuevo!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 34.0,
-     "envio": 12.62,
-     "total": 46.62,
-     "url": "https://www.ebay.es/itm/960191387733?_skw=lego+10281&hash=itemdf8fddd855%3Ag%3A3OEAAeSwDjxq9zjr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10281 Botanicals Bonsai Árbol, Juego de Plantas Artificiales"
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10281"
-    }
-   ],
-   "u": "/set/10281-creator-expertbotanicals-bonsai-juguetes-lego/"
-  },
-  {
-   "id": "76304",
-   "set": "76304",
-   "nombre": "DC Batman Batmóvil de Batman Forever - Coche de Superhéroe 76304 Lego",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262250.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 109.6,
-     "envio": 0.0,
-     "total": 109.6,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374824482975482-s6188135746232058.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://www.game.es/lego-batmovil-de-batman-forever-76304-reacondicionado/262250",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 84.99,
-     "envio": 10.0,
-     "total": 94.99,
-     "url": "https://www.ebay.es/itm/377040008352?_skw=lego+76304&hash=item57c955f4a0%3Ag%3ABZwAAeSwH4RpuHxG&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 76304 Batimóvil Batman Forever - Lego DC - Nuevo Sellado Original Set"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 74.99,
-     "envio": 20.0,
-     "total": 94.99,
-     "url": "https://www.ebay.es/itm/800973499192?_skw=lego+76304&hash=itemba7dbdab38%3Ag%3A94AAAeSwux5rCXyH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "45807242 LEGO® Batman Forever Batmóvil (76304), LEGO Super Heroes"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 78.0,
-     "envio": 19.9,
-     "total": 97.9,
-     "url": "https://www.ebay.es/itm/278341645724?_skw=lego+76304&hash=item40ce74759c%3Ag%3AEPwAAeSwFHNqmm-3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 76304 Batimóvil Batman Forever - Lego DC - Nuevo Sellado Original Set"
-    },
-    {
-     "tienda": "lego",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76304"
-    }
-   ],
-   "u": "/set/76304-dc-batman-batmovil-de-batman-forever-coche-de-superheroe-lego/"
-  },
-  {
    "id": "43249",
    "set": "43249",
    "nombre": "DISNEY 43249: Stitch - Juego de Construcción 730 Piezas",
@@ -2435,134 +1978,6 @@
     }
    ],
    "u": "/set/43249-stitch-juego-de-construccion-730-piezas/"
-  },
-  {
-   "id": "43292",
-   "set": "43292",
-   "nombre": "Disney Princess Vaiana Pua -",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259179.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 82.99,
-     "envio": 0.0,
-     "total": 82.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374690376067242-s6187712468789418.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 69.99,
-     "envio": 0.0,
-     "total": 69.99,
-     "url": "https://www.game.es/lego-disney-princess-pua-43292/259179",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 43.47,
-     "envio": 21.79,
-     "total": 65.26,
-     "url": "https://www.ebay.es/itm/327485031062?_skw=lego+43292&hash=item4c3fa10296%3Ag%3AkJ8AAeSw-0NrDXp0&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney 43292 Pua Juego Construible 885 piezas En Caja 9+ Separador de Ladrillos Moana"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 53.6,
-     "envio": 18.42,
-     "total": 72.02,
-     "url": "https://www.ebay.es/itm/366824519835?_skw=lego+43292&hash=item556871f89b%3Ag%3ARM0AAeSwQatrABUV&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney Moana Pua Juguete Animal Construible 43292 Regalo para Niños 9+"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 60.35,
-     "envio": 11.81,
-     "total": 72.16,
-     "url": "https://www.ebay.es/itm/366427095567?_skw=lego+43292&hash=item5550c1c20f%3Ag%3A%7EMkAAeSwkuBrCbBd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney Moana Pua Juguete Animal Construible 43292 Regalo para Niños 9+"
-    },
-    {
-     "tienda": "lego",
-     "precio": 69.99,
-     "envio": 0.0,
-     "total": 69.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43292"
-    }
-   ],
-   "u": "/set/43292-princess-vaiana-pua/"
-  },
-  {
-   "id": "21370",
-   "set": "21370",
-   "nombre": "E.T. El Extraterrestre",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262797.png",
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 99.95,
-     "envio": 0.0,
-     "total": 99.95,
-     "url": "https://www.awin1.com/pclick.php?p=46842994209&a=3149016&m=106903&clickref=bloques",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 89.95,
-     "envio": 0.0,
-     "total": 89.95,
-     "url": "https://www.game.es/lego-ideas-e-t-el-extra-terrestre-21370/262797",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 85.0,
-     "envio": 10.0,
-     "total": 95.0,
-     "url": "https://www.ebay.es/itm/860168679037?_skw=lego+21370&hash=itemc8460c6e7d%3Ag%3A18MAAeSwvURrA3%7E1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas E.T. The Extra-Terrestrial 21370 Set Completo 1226 Piezas 18+"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 119.0,
-     "envio": 7.49,
-     "total": 126.49,
-     "url": "https://www.ebay.es/itm/287758162969?_skw=lego+21370&hash=item42ffb91c19%3Ag%3A%7EdQAAeSwoGVrBv%7Eo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas 21370 E.T. The Extra-Terrestrial 1226 Piezas a partir de 18+ ¡NUEVO Y PRECINTADO!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 133.0,
-     "envio": 0.0,
-     "total": 133.0,
-     "url": "https://www.ebay.es/itm/840138084800?_skw=lego+21370&hash=itemc39c21d1c0%3Ag%3AvBIAAeSwJ3tq%7EE4R&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas 21370 E.T. el Extraterrestre - Nuevo y Precintado"
-    },
-    {
-     "tienda": "lego",
-     "precio": 129.99,
-     "envio": 0.0,
-     "total": 129.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21370"
-    }
-   ],
-   "u": "/set/21370-e-t-el-extraterrestre/"
   },
   {
    "id": "43019",
@@ -2691,70 +2106,6 @@
     }
    ],
    "u": "/set/43013-editions-football-kylian-mbappe-fenomenos-del-futbol/"
-  },
-  {
-   "id": "43011",
-   "set": "43011",
-   "nombre": "Editions Football Lionel Messi: Fenómenos del Fúbol -",
-   "img": "https://media.game.es/COVERV2/3D_L/254/254692.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 37.99,
-     "envio": 0.0,
-     "total": 37.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374673309013057-s6187633729070145.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-editions-football-lionel-messi-fenomenos-del-futbol-43011/254692",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.76,
-     "envio": 10.49,
-     "total": 33.25,
-     "url": "https://www.ebay.es/itm/860144134545?_skw=lego+43011&hash=itemc84495e991%3Ag%3AW-EAAeSw5L5q-MpN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k2fqdOfvSQy4tVgAGwJn%2Bl0S7YUBgL%2Fq6h0aeJy6JvBGuwX1rrZsnaMBZZpqSBi0wg7dYqZHrmNN2F4JF%2Bav9eol0xf4EonEeC1ITGQMgO9xTKGG%2FaNf%2FCCqLVHUA%2F5u5%2FmJaCMmQlQd25DgnCH5UC9GflEUmBxI05exMckOclbaZ6BGQZlXs%2FSi9RVDFeoGQfbYIpwRfyLntlcboCXZS452ZpTSEVM1I4TsCV4G%2BEV6uhA%2BpaxexeLf%2Beu0RG21o7twH8OWSn%2BFk8LfbWJa%2FbWwbFGr76rxOtFuizvFH30A%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 43011 BrickHeadz Lionel Messi Football Highlights Edición Limitada 500 Piezas"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 34.95,
-     "envio": 4.89,
-     "total": 39.84,
-     "url": "https://www.ebay.es/itm/960031754368?_skw=lego+43011&hash=itemdf865a0880%3Ag%3A1RUAAeSwhLpqzWqp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Lionel Messi — Fenómenos del Fútbol 43011 Sets Juego de Construcción"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.9,
-     "envio": 10.0,
-     "total": 39.9,
-     "url": "https://www.ebay.es/itm/860005320670?_skw=lego+43011&hash=itemc83c4fc7de%3Ag%3AnWIAAeSwSEpqwYUp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 43011 LIONEL MESSI - DESTACADOS FÚTBOL - EDICIONES"
-    },
-    {
-     "tienda": "lego",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43011"
-    }
-   ],
-   "u": "/set/43011-editions-football-lionel-messi-fenomenos-del-fubol/"
   },
   {
    "id": "43027",
@@ -3461,70 +2812,6 @@
    "u": "/set/21273-minecraft-el-ataque-a-la-aldea-del-globo-de-ghast/"
   },
   {
-   "id": "21279",
-   "set": "21279",
-   "nombre": "MINECRAFT TORRE DEL ENDERMAN",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242951.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370675587327938-s2087853032687554.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "url": "https://www.game.es/lego-minecraft-la-torre-del-enderman-21279/242951",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 93.0,
-     "envio": 15.0,
-     "total": 108.0,
-     "url": "https://www.ebay.es/itm/205518812478?_skw=lego+21279&hash=item2fd9e0353e%3Ag%3A0kcAAeSwW2dqql8k&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21279 Minecraft La Torre de Enderman"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 102.63,
-     "envio": 16.37,
-     "total": 119.0,
-     "url": "https://www.ebay.es/itm/227134331442?_skw=lego+21279&hash=item34e242da32%3Ag%3A9yAAAeSwEcxpQX84&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21279 Minecraft 2 en 1 La Torre Enderman."
-    },
-    {
-     "tienda": "ebay",
-     "precio": 104.71,
-     "envio": 15.5,
-     "total": 120.21,
-     "url": "https://www.ebay.es/itm/366825278015?_skw=lego+21279&hash=item55687d8a3f%3Ag%3AIP4AAeSwsttrBO6G&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21279 La Torre Enderman 21279"
-    },
-    {
-     "tienda": "lego",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21279"
-    }
-   ],
-   "u": "/set/21279-minecraft-torre-del-enderman/"
-  },
-  {
    "id": "2099",
    "set": "2099",
    "nombre": "Marvel Armadura Robótica de Miles Morales vs. Spider-Man",
@@ -3762,6 +3049,70 @@
    "u": "/set/75639-barco-pirata-going-merry/"
   },
   {
+   "id": "75642",
+   "set": "75642",
+   "nombre": "One Piece Duelo Contra el Capitan Smoker",
+   "img": "https://img3.slatic.net/g/fb/kf/E0c7db5e727f942bdb654121375eefb58k.jpg",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 44.95,
+     "envio": 0.0,
+     "total": 44.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820820&a=3149016&m=106903&clickref=bloques",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "miravia",
+     "precio": 56.99,
+     "envio": 0.0,
+     "total": 56.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374737407737231-s6187852843363727.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 56.99,
+     "envio": 5.0,
+     "total": 61.99,
+     "url": "https://www.ebay.es/itm/128194964630?_skw=lego+75642&hash=item1dd903ec96%3Ag%3A7UgAAeSw-Xtq-KfZ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO ONE PIECE 75642 Rendición de cuentas con capitán fumador 547 piezas nuevo sellado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 52.0,
+     "envio": 10.9,
+     "total": 62.9,
+     "url": "https://www.ebay.es/itm/800540602200?_skw=lego+75642&hash=itemba63f02f58%3Ag%3A3S8AAeSwVZ5qhyES&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO One Piece 75642 Cuentas con Capitán Fumador Nuevo Sellado Hobby"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 55.79,
+     "envio": 15.0,
+     "total": 70.79,
+     "url": "https://www.ebay.es/itm/206448268594?_skw=lego+75642&hash=item3011469532%3Ag%3A2g0AAeSwn5pq9DEC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 75642 One Piece Rendición de cuentas con capitán fumador"
+    },
+    {
+     "tienda": "lego",
+     "precio": 59.99,
+     "envio": 0.0,
+     "total": 59.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75642"
+    }
+   ],
+   "u": "/set/75642-duelo-contra-el-capitan-smoker/"
+  },
+  {
    "id": "60442",
    "set": "60442",
    "nombre": "Piloto Formula 1 McLaren",
@@ -3824,70 +3175,6 @@
     }
    ],
    "u": "/set/60442-piloto-formula-1-mclaren/"
-  },
-  {
-   "id": "72151",
-   "set": "72151",
-   "nombre": "Pokemon Eevee",
-   "img": "https://media.game.es/COVERV2/3D_L/254/254698.png",
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 59.95,
-     "envio": 0.0,
-     "total": 59.95,
-     "url": "https://www.awin1.com/pclick.php?p=44795754935&a=3149016&m=106903&clickref=bloques",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://www.game.es/lego-pokemon-eevee-72151/254698",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 38.0,
-     "envio": 11.99,
-     "total": 49.99,
-     "url": "https://www.ebay.es/itm/366801656896?_skw=lego+72151&hash=item5567151c40%3Ag%3AP-UAAeSwyOBq9Gnh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO POKEMON (72151) EEVEE NUEVO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 44.18,
-     "envio": 12.75,
-     "total": 56.93,
-     "url": "https://www.ebay.es/itm/117482924868?_skw=lego+72151&hash=item1b5a872b44%3Ag%3A0TMAAeSwxZVq21V1&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nL2H7kZmchURDN%2FOOiKfuCZEN64S5jHgRxcQnSNOpM4cvyp8sCVR%2FAhAuhPYnUu%2FdyybSR02P29TSL260%2B1N8VW4nrRoP7uaIWPiSkV6KsSbiKHo7S%2Fx%2B4oxGo3IRqFCZeMqODVwKHy9QLKP86Y0okjwbbcL0soOz3ZNtQdwmOSJfedOdLihJO2EgchwH2Mow31AUZfVKZ5ksTsqQ%2Bp5%2B10g96Gxr%2FiTbT4I5kwhqz23s2u4iOdzfPfqmKewYO4s1A3GXTy6H9xSAiHTS3VZDOP57S6jpistrdspBRp6L0uQ%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Pokémon 72151 Evoli bloques de terminales kit"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 38.99,
-     "envio": 20.0,
-     "total": 58.99,
-     "url": "https://www.ebay.es/itm/377564658929?_skw=lego+72151&hash=item57e89b7cf1%3Ag%3AjmYAAeSwKnRqzOwd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "48608115 LEGO® Evoli (72151), LEGO Pokémon Piedras de Construcción (587 uds) Nuevo"
-    },
-    {
-     "tienda": "lego",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=72151"
-    }
-   ],
-   "u": "/set/72151-eevee/"
   },
   {
    "id": "72150",
@@ -4146,70 +3433,6 @@
    "u": "/set/77242-speed-champions-coche-de-carreras-ferrari-sf-24-f1/"
   },
   {
-   "id": "77243",
-   "set": "77243",
-   "nombre": "SPEED CHAMPIONS 77243: Coche de Carreras Oracle Red Bull Racing RB20 F1®",
-   "img": "https://media.game.es/COVERV2/3D_L/238/238971.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 37.99,
-     "envio": 0.0,
-     "total": 37.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370081192766702-s2087277396421870.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 26.99,
-     "envio": 0.0,
-     "total": 26.99,
-     "url": "https://www.game.es/lego-speed-champions-coche-de-carreras-oracle-red-bull-racing-rb20-f1-77243/238971",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 25.18,
-     "envio": 6.99,
-     "total": 32.17,
-     "url": "https://www.ebay.es/itm/407369882988?_skw=lego+77243&hash=item5ed9231d6c%3Ag%3A5QEAAeSwZB9qcHQA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions 77243 Fórmula 1 Oracle Red Bull Racing RB20 nuevo sellado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.9,
-     "envio": 5.99,
-     "total": 32.89,
-     "url": "https://www.ebay.es/itm/237084240646?_skw=lego+77243&hash=item3733526b06%3Ag%3A2fIAAeSwWQxqsq1q&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 77243 Oracle Red Bull™ Racing RB20 F1™ coche de carreras"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.9,
-     "envio": 11.9,
-     "total": 36.8,
-     "url": "https://www.ebay.es/itm/197673537763?_skw=lego+77243&hash=item2e0642d0e3%3Ag%3AsIYAAeSwb-xouq%7EF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO SPEED CHAMPIONS Set 77243 Oracle Red Bull Racing Rb20 F1 coche de carreras"
-    },
-    {
-     "tienda": "lego",
-     "precio": 26.99,
-     "envio": 0.0,
-     "total": 26.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=77243"
-    }
-   ],
-   "u": "/set/77243-speed-champions-coche-de-carreras-oracle-red-bull-racing-rb20-f1/"
-  },
-  {
    "id": "77244",
    "set": "77244",
    "nombre": "SPEED CHAMPIONS 77244: Coche de Carreras Mercedes-AMG F1® W15",
@@ -4338,70 +3561,6 @@
    "u": "/set/77251-speed-champions-coche-de-carreras-mclaren-f1-team-mcl38/"
   },
   {
-   "id": "77255",
-   "set": "77255",
-   "nombre": "SPEED CHAMPIONS 77255: Rayo McQueen",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253198.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 32.99,
-     "envio": 0.0,
-     "total": 32.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374673354907654-s6187633751515142.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 27.99,
-     "envio": 0.0,
-     "total": 27.99,
-     "url": "https://www.game.es/lego-speed-champions-rayo-mcqueen-77255/253198",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 25.0,
-     "envio": 4.5,
-     "total": 29.5,
-     "url": "https://www.ebay.es/itm/398123538475?_skw=lego+77255&hash=item5cb203182b%3Ag%3AAO4AAeSw8z5qQ6c5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nGVH9JpdL5%2BLeDBE7L0UHIkPZqYH1BAqiytu3pcz2EjO9PnE1bamtSvDbmx961MtoZmVljDEwaBqQUI9kymN2Fc7%2F5QGehVVzpSzOluhib%2F7gQmBG5A%2FAEyARoXXytXYklvrBioHfTaD0dyu6Mt12OQJ8mfujFuu5cFjUM1%2FdJnCLJIJKo9PKRgdIUqeewFZFOsLVT3GPpE9d6nlmwJEgMhcZkiyGX90DEJKcOjq2AUKnydjrZ8ZfEXqFXwBGaxokT%2BtGCnKx974Pcr9R8nCkPmf4r2jj9OPJ13XClrSAD5w%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Speed Champions 77255 Rayo McQueen Pixar Disney Cars"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.15,
-     "envio": 6.99,
-     "total": 33.14,
-     "url": "https://www.ebay.es/itm/407369905911?_skw=lego+77255&hash=item5ed92376f7%3Ag%3AXfQAAeSwWXRqadPp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions 77255 - Lightning McQueen - Disney - nuevo sellado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.0,
-     "envio": 4.99,
-     "total": 33.99,
-     "url": "https://www.ebay.es/itm/206161382338?_skw=lego+77255&hash=item30002d0bc2%3Ag%3A3nkAAeSwVQlpjfMo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Speed Champions 77255 Rayo McQueen Pixar Disney Cars"
-    },
-    {
-     "tienda": "lego",
-     "precio": 27.99,
-     "envio": 0.0,
-     "total": 27.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=77255"
-    }
-   ],
-   "u": "/set/77255-speed-champions-rayo-mcqueen/"
-  },
-  {
    "id": "77256",
    "set": "77256",
    "nombre": "SPEED CHAMPIONS 77256: Máquina del Tiempo de Regreso al Futuro",
@@ -4528,70 +3687,6 @@
     }
    ],
    "u": "/set/75375-halcon-milenario/"
-  },
-  {
-   "id": "75398",
-   "set": "75398",
-   "nombre": "STAR WARS 75398: C-3PO™",
-   "img": "https://media.game.es/COVERV2/3D_L/264/264053.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 149.99,
-     "envio": 0.0,
-     "total": 149.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370077915916258-s2087274106562530.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 139.99,
-     "envio": 0.0,
-     "total": 139.99,
-     "url": "https://www.game.es/lego-star-wars-c-3po-75398-reacondicionado/264053",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 95.0,
-     "envio": 14.88,
-     "total": 109.88,
-     "url": "https://www.ebay.es/itm/237190560442?_skw=lego+75398&hash=item3739a8baba%3Ag%3A4i0AAOSwloJmq6Vq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Star Wars 75398 - Kit C-3PO - NUEVO/EMBALAJE ORIGINAL - Liquidación coleccionista"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 90.0,
-     "envio": 20.0,
-     "total": 110.0,
-     "url": "https://www.ebay.es/itm/900057575597?_skw=lego+75398&hash=itemd18f9cb0ad%3Ag%3AbnQAAeSwfgxq57wL&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego C-3PO Star Wars 75398 Disney Nuevo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 108.97,
-     "envio": 13.56,
-     "total": 122.53,
-     "url": "https://www.ebay.es/itm/377293461878?_skw=lego+75398&hash=item57d8715976%3Ag%3A4%7E8AAeSw1%7ExqPD%7E5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75398 C-3PO Nuevo Y Embalaje Original"
-    },
-    {
-     "tienda": "lego",
-     "precio": 139.99,
-     "envio": 0.0,
-     "total": 139.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75398"
-    }
-   ],
-   "u": "/set/75398-c-3po/"
   },
   {
    "id": "72423",
@@ -4904,188 +3999,6 @@
    "u": "/set/75381-25-aniversario-droideka-lego-star-wars/"
   },
   {
-   "id": "75400",
-   "set": "75400",
-   "nombre": "Star Wars 75400 Microfighters del caza estelar Jedi de Plo Koon Lego",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242960.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 21.3,
-     "envio": 0.0,
-     "total": 21.3,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370662037868028-s2087842236640764.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 12.99,
-     "envio": 0.0,
-     "total": 12.99,
-     "url": "https://www.game.es/lego-star-wars-microfighter-caza-estelar-jedi-de-plo-koon-75400/242960",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 9.71,
-     "envio": 8.0,
-     "total": 17.71,
-     "url": "https://www.ebay.es/itm/366835397111?_skw=lego+75400&hash=item556917f1f7%3Ag%3A5wIAAeSwldpp%7EuQG&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "DE CAJA LEGO STAR WARS BARCO 75400 plo koon 's jedi microfighters"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.18,
-     "envio": 8.0,
-     "total": 18.18,
-     "url": "https://www.ebay.es/itm/137968871139?_skw=lego+75400&hash=item201f95e6e3%3Ag%3A3CkAAeSwHb1pEaNk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "DE CAJA LEGO STAR WARS BARCO 75400 plo koon 's jedi microfighters"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.0,
-     "envio": 9.95,
-     "total": 21.95,
-     "url": "https://www.ebay.es/itm/860004361946?_skw=lego+75400&hash=itemc83c4126da%3Ag%3AqJIAAeSwbzBqwRY-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l3si5c5%2FI%2FgQ9aZ5xA9nwFAqiBCh4mxS1Hlq93rDAUHLMyVjNgDZNubAjIf2WMXdJn0XusEhSSWck656iTRCaPZ42hauGwcvy1A8Kv1FWteN60Q6JstWBI0hRfuPiXlIRoip3mqET4TWo0qQb2RTThGNmluckqv2tTb1YyaDWfoedXAQICJdOWCiJFrlQm996RAQr5HJjIB6KVYpwc99tK4ZdcOPZ7H%2BJrystA0k5%2Bv3f%2BRcBk8e9oLr2wjb1%2Bxn3u752SZ9mZO4LVzoYJBovKuoEXVMpUhjpDpR5fhuOhJg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75400 Plo Koons Jedi Starfighter Microfighter"
-    },
-    {
-     "tienda": "lego",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75400"
-    }
-   ],
-   "u": "/set/75400-microfighters-del-caza-estelar-jedi-de-plo-koon-lego/"
-  },
-  {
-   "id": "75404",
-   "set": "75404",
-   "nombre": "Star Wars 75404 Nave de Asalto Clase Acclamator",
-   "img": "https://media.game.es/COVERV2/3D_L/245/245530.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 49.9,
-     "envio": 0.0,
-     "total": 49.9,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1367910844870626-s2085554078584802.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-star-wars-nave-de-asalto-clase-acclamator-75404-reacondicionado/245530",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 20.27,
-     "envio": 12.37,
-     "total": 32.64,
-     "url": "https://www.ebay.es/itm/316575225621?_skw=lego+75404&hash=item49b55a9715%3Ag%3AfZcAAOSwsD5n59Yf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "de montaje en pared para LEGO Star Wars (75404) nave de asalto clase aclamador"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 40.45,
-     "envio": 14.49,
-     "total": 54.94,
-     "url": "https://www.ebay.es/itm/127899724219?_skw=lego+75404&hash=item1dc76ae9bb%3Ag%3Ar%7EUAAOSwEGlnhRMg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars: Assault Ship clase Acclamator (75404)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 34.99,
-     "envio": 19.99,
-     "total": 54.98,
-     "url": "https://www.ebay.es/itm/137947911989?_skw=lego+75404&hash=item201e561735%3Ag%3AcoIAAeSw6iJrAIvD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75404 Set Nuevo Sin Abrir ⚡ Envío"
-    }
-   ],
-   "u": "/set/75404-nave-de-asalto-clase-acclamator/"
-  },
-  {
-   "id": "75439",
-   "set": "75439",
-   "nombre": "Star Wars 75439 Darth Vader Bust Star Wars",
-   "img": "https://media.game.es/COVERV2/3D_L/254/254682.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 58.99,
-     "envio": 0.0,
-     "total": 58.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374663796679830-s6187603878745238.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-star-wars-busto-de-darth-vader-75439/254682",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.0,
-     "envio": 6.0,
-     "total": 45.0,
-     "url": "https://www.ebay.es/itm/860102567703?_skw=lego+75439&hash=itemc8421ba717%3Ag%3A8oIAAeSwVnJq5uxD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75439 busto de Darth Vader"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 45.0,
-     "envio": 9.9,
-     "total": 54.9,
-     "url": "https://www.ebay.es/itm/137585096055?_skw=lego+75439&hash=item2008b5f577%3Ag%3ACu4AAeSwcUpqcfQS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 75439 Star Wars - busto de Darth Vader"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 34.9,
-     "envio": 20.0,
-     "total": 54.9,
-     "url": "https://www.ebay.es/itm/800813250497?_skw=lego+75439&hash=itemba743077c1%3Ag%3AgYsAAeSwJFFqnTqa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "31297853 LEGO Darth Vader Busto (75439), LEGO Star Wars *NUEVO*"
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75439"
-    }
-   ],
-   "u": "/set/75439-darth-vader-bust-star-wars/"
-  },
-  {
    "id": "75440",
    "set": "75440",
    "nombre": "Star Wars AT-AT nave coleccionable 75440 Lego",
@@ -5221,9 +4134,9 @@
    "ofertas": [
     {
      "tienda": "game",
-     "precio": 12.95,
+     "precio": 19.99,
      "envio": 0.0,
-     "total": 12.95,
+     "total": 19.99,
      "url": "https://www.game.es/lego-star-wars-hogar-de-grogu-75443/251567",
      "stock": true,
      "titulo": null
@@ -5276,60 +4189,6 @@
     }
    ],
    "u": "/set/75443-hogar-de-grogu/"
-  },
-  {
-   "id": "75391",
-   "set": "75391",
-   "nombre": "Star Wars Microfighter: Ala-Y Del Capitán Rex",
-   "img": "https://img3.slatic.net/g/fb/kf/E6226ab77dfdc4ee895183d602148545bK.jpeg",
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 7.95,
-     "envio": 0.0,
-     "total": 7.95,
-     "url": "https://www.awin1.com/pclick.php?p=45849012617&a=3149016&m=106903&clickref=bloques",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 19.5,
-     "envio": 0.0,
-     "total": 19.5,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370661454537134-s2087842156044718.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.18,
-     "envio": 8.0,
-     "total": 18.18,
-     "url": "https://www.ebay.es/itm/366835401141?_skw=lego+75391&hash=item55691801b5%3Ag%3AHy4AAeSw16pp%7EuO%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.18,
-     "envio": 8.0,
-     "total": 18.18,
-     "url": "https://www.ebay.es/itm/137968869462?_skw=lego+75391&hash=item201f95e056%3Ag%3AxnkAAeSwd29pEaOq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.99,
-     "envio": 8.0,
-     "total": 18.99,
-     "url": "https://www.ebay.es/itm/287486766114?_skw=lego+75391&hash=item42ef8bec22%3Ag%3ABKgAAeSwb81pDLiO&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "CAJA SELLADA LEGO STAR WARS NAVE 75391 CAPITÁN REX Y-WING Y WING"
-    }
-   ],
-   "u": "/set/75391-microfighter-ala-y-del-capitan-rex/"
   },
   {
    "id": "75372",
@@ -5588,70 +4447,6 @@
    "u": "/set/75411-tm-meca-de-darth-maul/"
   },
   {
-   "id": "76308",
-   "set": "76308",
-   "nombre": "Super Heroes Marvel Armadura Robotica de Spider-Man vs. el Anti-Venom",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235966.png",
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 11.95,
-     "envio": 0.0,
-     "total": 11.95,
-     "url": "https://www.awin1.com/pclick.php?p=46680820158&a=3149016&m=106903&clickref=bloques",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-super-heroes-marvel-armadura-robotica-de-spider-man-vs-el-anti-venom-76308/235966",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 13.92,
-     "envio": 8.0,
-     "total": 21.92,
-     "url": "https://www.ebay.es/itm/147668053581?_skw=lego+76308&hash=item2261b3ae4d%3Ag%3AILAAAeSwZbdq7Nd4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "DE CAJA LEGO MARVEL AVENGERS 76308 armadura araña-hombre mech vs anti-veneno"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.5,
-     "envio": 8.9,
-     "total": 25.4,
-     "url": "https://www.ebay.es/itm/317572753181?_skw=lego+76308&hash=item49f0cfa71d%3Ag%3AHLgAAeSwrWlq8twz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Mech Spider-Man Contra Anti-Venom 76308 LEGO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.14,
-     "envio": 19.52,
-     "total": 29.66,
-     "url": "https://www.ebay.es/itm/287762441836?_skw=lego+76308&hash=item42fffa666c%3Ag%3APfsAAeSwoG9rCUaP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Spider-Man Mech vs Anti-Venom Set 76308 107 Piezas Sellado"
-    },
-    {
-     "tienda": "lego",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76308"
-    }
-   ],
-   "u": "/set/76308-armadura-robotica-de-spider-man-vs-el-anti-venom/"
-  },
-  {
    "id": "76334",
    "set": "76334",
    "nombre": "Súper Héroes Batalla Legendaria: Spider-Man vs. Sandman -",
@@ -5778,70 +4573,6 @@
     }
    ],
    "u": "/set/76338-super-heroes-batalla-de-armaduras-roboticas-spider-man-vs-doc-oc/"
-  },
-  {
-   "id": "42206",
-   "set": "42206",
-   "nombre": "Technic 42206 Coche Oracle Red Bull Racing RB20 F1",
-   "img": "https://media.game.es/COVERV2/3D_L/246/246526.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 229.9,
-     "envio": 0.0,
-     "total": 229.9,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1373118939789887-s2089796349102655.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 149.99,
-     "envio": 0.0,
-     "total": 149.99,
-     "url": "https://www.game.es/lego-technic-coche-oracle-red-bull-racing-rb20-f1-42206-reacondicionado/246526",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 82.62,
-     "envio": 26.24,
-     "total": 108.86,
-     "url": "https://www.ebay.es/itm/257876277540?_skw=lego+42206&hash=item3c0a9fb924%3Ag%3As2kAAeSwtWRrCtR4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Bloques de construcción de automóviles Red Bull RB19 F1 42206 SIN USAR, EN CAJA 1639 piezas Technic - ¡EN CAJA!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 169.95,
-     "envio": 0.0,
-     "total": 169.95,
-     "url": "https://www.ebay.es/itm/840071895031?_skw=lego+42206&hash=itemc3982fd7f7%3Ag%3AKG0AAeSwdxZq42xz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO TECHNIC `` ORACLE RED BULL RACING RB20 F1 ´´ Ref 42206 NUEVO A ESTRENAR"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 150.0,
-     "envio": 25.0,
-     "total": 175.0,
-     "url": "https://www.ebay.es/itm/800981453715?_skw=lego+42206&hash=itemba7e370b93%3Ag%3Aln8AAeSwh3drDEo8&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42206 Oracle Red Bull Racing coche de carreras 1639 piezas caja 18+"
-    },
-    {
-     "tienda": "lego",
-     "precio": 229.99,
-     "envio": 0.0,
-     "total": 229.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42206"
-    }
-   ],
-   "u": "/set/42206-coche-oracle-red-bull-racing-rb20-f1/"
   },
   {
    "id": "42225",
@@ -5972,70 +4703,6 @@
    "u": "/set/42214-superdeportivo-lamborghini-revuelto/"
   },
   {
-   "id": "11373",
-   "set": "11373",
-   "nombre": "® 11373 Icons El Señor de los Anillos: Casco de Sauron Kit de Construcción y Decoración Coleccionable con Base de Exposición para Adultos a partir de 18 Años",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253751.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374528587531032-s6187238091633432.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 74.99,
-     "envio": 0.0,
-     "total": 74.99,
-     "url": "https://www.game.es/lego-icons-el-senor-de-los-anillos-casco-de-sauron-11373/253751",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.0,
-     "envio": 14.27,
-     "total": 60.27,
-     "url": "https://www.ebay.es/itm/860079611134?_skw=lego+11373&hash=itemc840bd5cfe%3Ag%3AGzIAAeSwmOtq3N%7E9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Icons 11373 El Señor de los Anillos: Casco de Sauron ¡NUEVO EMBALAJE ORIGINAL!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 59.0,
-     "envio": 12.99,
-     "total": 71.99,
-     "url": "https://www.ebay.es/itm/377601959340?_skw=lego+11373&hash=item57ead4a5ac%3Ag%3AWEMAAeSwYXRq4Qtm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7krHtpAb1QvqD8iC45RMKTvi8h2c7yUzCPADPWcrVyV7vxArR%2FfqBD3zYmNV0UCsBYzqj97f%2BawzY9sSM%2BTu1Q1EQ2tMQh2ONUArJTwRAgmUVczB7MfOIRlohY2LqXdxQOvAOdpsg0%2B%2FlqC7aw9OX4j7CI7NBwjEpzmytwj2YEu5%2BWp41zK1PNDUC7D--jSFxhTtv7rJR%2Bz23TJdrV7Xr6VrEkWWPUqFzE8O2nFbQKd0iFTsX6Wdj9iDo420%2FiGaex82O4wVUKBm6YK3aqWdoTuomMUYDgsPE08SlOjNnBOrg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Icons 11373 El Señor de los Anillos: Casco de Sauron ¡NUEVO EMBALAJE ORIGINAL!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 69.75,
-     "envio": 15.0,
-     "total": 84.75,
-     "url": "https://www.ebay.es/itm/206093145270?_skw=lego+11373&hash=item2ffc1bd4b6%3Ag%3AAFQAAeSwJfhqjxPm&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 11373 Iconos El Señor de los Anillos: Casco de Sauron"
-    },
-    {
-     "tienda": "lego",
-     "precio": 74.99,
-     "envio": 0.0,
-     "total": 74.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=11373"
-    }
-   ],
-   "u": "/set/11373-icons-el-senor-de-los-anillos-casco-de-sauron-kit-de-construccio/"
-  },
-  {
    "id": "11501",
    "set": "11501",
    "nombre": "® 11501 Botanicals Ramo de Tulipanes - Kit de Maquetas para Adultos de Flores Artificiales - Centro de Mesa Decorativo para Salón con 14 Tulipanes en 5 Colores",
@@ -6162,70 +4829,6 @@
     }
    ],
    "u": "/set/11502-botanicals-ramo-de-girasoles-adorno-floral-decoracion-para-salon/"
-  },
-  {
-   "id": "11505",
-   "set": "11505",
-   "nombre": "® 11505 Botanicals Setas del Bosque – Kit de Construcción para Decoración",
-   "img": "https://media.game.es/COVERV2/3D_L/269/269899.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 67.9,
-     "envio": 0.0,
-     "total": 67.9,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374649268106511-s6187577404917007.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://www.game.es/lego-setas-del-bosque-11505/269899",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 68.0,
-     "envio": 10.9,
-     "total": 78.9,
-     "url": "https://www.ebay.es/itm/800880709496?_skw=lego+11505&hash=itemba7835cf78%3Ag%3AazsAAeSw3P5q7Hp5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Botanicals 11505 Setas del Bosque NUEVO SELLADO 🙂 🙂"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 70.88,
-     "envio": 15.5,
-     "total": 86.38,
-     "url": "https://www.ebay.es/itm/366825132103?_skw=lego+11505&hash=item55687b5047%3Ag%3AP1AAAeSw08RrBjx6&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Botanicals 11505 setas del bosque 11505"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 72.97,
-     "envio": 15.0,
-     "total": 87.97,
-     "url": "https://www.ebay.es/itm/206302839197?_skw=lego+11505&hash=item30089b819d%3Ag%3AW5AAAeSwJHRq6J6o&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 11505 Flores Botánica Setas del Bosque"
-    },
-    {
-     "tienda": "lego",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=11505"
-    }
-   ],
-   "u": "/set/11505-botanicals-setas-del-bosque-kit-de-construccion-para-decoracion/"
   },
   {
    "id": "11507",
@@ -6482,70 +5085,6 @@
     }
    ],
    "u": "/set/21368-ideas-peanuts-la-caseta-de-snoopy-maqueta-para-adultos/"
-  },
-  {
-   "id": "21372",
-   "set": "21372",
-   "nombre": "® 21372 Ideas La Catrina – Set de Construcción – Decoración para el Día de Muertos",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262798.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 113.99,
-     "envio": 0.0,
-     "total": 113.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374741377587073-s6187867521501057.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "url": "https://www.game.es/lego-ideas-la-catrina-21372/262798",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 89.99,
-     "envio": 20.0,
-     "total": 109.99,
-     "url": "https://www.ebay.es/itm/800892115836?_skw=lego+21372&hash=itemba78e3db7c%3Ag%3AueAAAeSwBvtq8FAT&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "22916938 LEGO® La Catrina (21372), LEGO Ideas nuevo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 109.99,
-     "envio": 10.0,
-     "total": 119.99,
-     "url": "https://www.ebay.es/itm/287768395388?_skw=lego+21372&hash=item4300553e7c%3Ag%3AWlEAAeSwaBRrDLvB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas 21372 La Catrina NUEVO SELLADO IDEA REGALO NUEVO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 99.98,
-     "envio": 20.92,
-     "total": 120.9,
-     "url": "https://www.ebay.es/itm/840054781392?_skw=lego+21372&hash=itemc3972ab5d0%3Ag%3AsdIAAeSw-bJq3Itt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas - La Catrina Nuevo Sellado Embalaje Seguro (21372)"
-    },
-    {
-     "tienda": "lego",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21372"
-    }
-   ],
-   "u": "/set/21372-ideas-la-catrina-set-de-construccion-decoracion-para-el-dia-de-m/"
   },
   {
    "id": "40806",
@@ -6868,70 +5407,6 @@
    "u": "/set/42229-technic-coche-mitsubishi-eclipse-de-fast-and-furious-maqueta-de/"
   },
   {
-   "id": "42231",
-   "set": "42231",
-   "nombre": "® 42231 Technic Coche Dodge Charger R/T de Fast and Furious - Kit de Maquetas",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259202.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 142.49,
-     "envio": 0.0,
-     "total": 142.49,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374649302152583-s6187571780101511.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 149.99,
-     "envio": 0.0,
-     "total": 149.99,
-     "url": "https://www.game.es/lego-dodge-charger-r-t-de-fast-and-furious-42231/259202",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 115.0,
-     "envio": 12.0,
-     "total": 127.0,
-     "url": "https://www.ebay.es/itm/860166100933?_skw=lego+42231&hash=itemc845e517c5%3Ag%3AsL4AAeSw1OVrAi8d&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic Fast & Furious Dodge Charger R/T 42231 Juego completo 1516 piezas"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 115.92,
-     "envio": 26.62,
-     "total": 142.54,
-     "url": "https://www.ebay.es/itm/800981682999?_skw=lego+42231&hash=itemba7e3a8b37%3Ag%3AussAAeSwBMBrCv-K&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Technic 42231 Coche Dodge Charger Rápido y Furioso R/T"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 140.0,
-     "envio": 15.5,
-     "total": 155.5,
-     "url": "https://www.ebay.es/itm/366825132183?_skw=lego+42231&hash=item55687b5097%3Ag%3A5skAAeSwN85rAkOC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42231 Rápido y Furioso Dodge Charger R/T Auto 42231"
-    },
-    {
-     "tienda": "lego",
-     "precio": 149.99,
-     "envio": 0.0,
-     "total": 149.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42231"
-    }
-   ],
-   "u": "/set/42231-technic-coche-dodge-charger-r-t-de-fast-and-furious-kit-de-maque/"
-  },
-  {
    "id": "42234",
    "set": "42234",
    "nombre": "® 42234 Technic Deportivo Dodge Viper GTS-R – Coche de Carreras de Juguete",
@@ -7252,70 +5727,6 @@
    "u": "/set/43014-editions-scuderia-ferrari-hp-casco-de-charles-leclerc-casco-de-f/"
   },
   {
-   "id": "43015",
-   "set": "43015",
-   "nombre": "® 43015 | Editions Lionel Messi: Leyenda del Fútbol de Juguete - Maqueta 3D",
-   "img": "https://media.game.es/COVERV2/3D_L/254/254686.png",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 75.99,
-     "envio": 0.0,
-     "total": 75.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374620107830183-s6187474217055143.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://www.game.es/lego-editions-football-lionel-messi-leyenda-del-futbol-43015/254686",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 55.9,
-     "envio": 20.0,
-     "total": 75.9,
-     "url": "https://www.ebay.es/itm/377667450008?_skw=lego+43015&hash=item57eebbf498%3Ag%3AXlIAAeSwpfRqXL-3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "15954545 LEGO® Lionel Messi - Leyenda del fútbol (43015), LEGO Editions Football"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 55.9,
-     "envio": 20.0,
-     "total": 75.9,
-     "url": "https://www.ebay.es/itm/800984768581?_skw=lego+43015&hash=itemba7e69a045%3Ag%3AXlIAAeSwpfRqXL-3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "15954545 LEGO® Lionel Messi - Leyenda del fútbol (43015), LEGO Editions Football nuevo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 62.89,
-     "envio": 17.98,
-     "total": 80.87,
-     "url": "https://www.ebay.es/itm/406890784907?_skw=lego+43015&hash=item5ebc94a88b%3Ag%3AufUAAeSwNBlp8NEE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 43015 EDITIONSS Lionel Messi - Kit leyenda del fútbol NUEVO"
-    },
-    {
-     "tienda": "lego",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43015"
-    }
-   ],
-   "u": "/set/43015-editions-lionel-messi-leyenda-del-futbol-de-juguete-maqueta-3d/"
-  },
-  {
    "id": "43018",
    "set": "43018",
    "nombre": "® 43018 Editions Lionel Messi: Celebración - Decoración para la Pared",
@@ -7514,20 +5925,20 @@
    "img": "https://media.game.es/COVERV2/3D_L/262/262816.png",
    "ofertas": [
     {
-     "tienda": "game",
-     "precio": 199.99,
-     "envio": 0.0,
-     "total": 199.99,
-     "url": "https://www.game.es/lego-pokemon-poke-ball-grandes-momentos-del-entrenador-72154/262816",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 246.99,
      "envio": 0.0,
      "total": 246.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374821108157568-s6188118299327616.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "game",
+     "precio": 259.99,
+     "envio": 0.0,
+     "total": 259.99,
+     "url": "https://www.game.es/lego-pokemon-poke-ball-grandes-momentos-del-entrenador-72154/262816",
      "stock": true,
      "titulo": null
     },
@@ -8641,6 +7052,61 @@
    "u": "/set/41707-juego-de-construccion-friends-vehiculo-de-plantacion-de-arboles/"
   },
   {
+   "id": "10330",
+   "set": "10330",
+   "nombre": "10330 Icons McLaren MP4/4 y Ayrton Senna Maqueta de coche para adultos",
+   "img": "https://img3.slatic.net/g/fb/kf/E058f85b59089462986c581fe1f58c4e9C.png",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 75.99,
+     "envio": 0.0,
+     "total": 75.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1358386064620951-s2073751742586263.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.14,
+     "envio": 17.27,
+     "total": 41.41,
+     "url": "https://www.ebay.es/itm/286403991857?_skw=lego+10330&hash=item42af021931%3Ag%3Af-4AAOSwxTRn0J00&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Pantalla de pared ÚNICA para LEGO 10330 McLaren MP4/4 y Ayrton Senna"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 29.0,
+     "envio": 15.0,
+     "total": 44.0,
+     "url": "https://www.ebay.es/itm/156316792393?_skw=lego+10330&hash=item246534f649%3Ag%3AXkkAAOSwdhJmnsuD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 10330 McLaren & Senna realistic wheels - LEGO Icons. You will get 1x4 set"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 30.0,
+     "envio": 15.0,
+     "total": 45.0,
+     "url": "https://www.ebay.es/itm/156148256811?_skw=lego+10330&hash=item245b29502b%3Ag%3AdXUAAOSwfQBmCrrD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 10330 McLaren & Senna realistic wheels - LEGO Icons. You will get 1x4 set"
+    },
+    {
+     "tienda": "lego",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10330"
+    }
+   ],
+   "u": "/set/10330-icons-mclaren-mp4-4-y-ayrton-senna-maqueta-de-coche-para-adultos/"
+  },
+  {
    "id": "10342",
    "set": "10342",
    "nombre": "10342 Botanical Ramo de Flores Fantasía en Rosa, Maqueta para Adultos, Decoración Floral para el Hogar y Oficina con Margaritas, Eucalipto Artificial y Rosas, Regalo para Mujeres, Hombres y Madres",
@@ -9666,58 +8132,59 @@
    "u": "/set/21345-ideas-camara-polaroid-onestep-sx-70-regalo-para-fotografos/"
   },
   {
-   "id": "215609",
-   "set": "215609",
-   "nombre": "2K Drive",
-   "img": "https://media.game.es/COVERV2/3D_L/215/215609.png",
+   "id": "21584",
+   "set": "21584",
+   "nombre": "21584 El viaje por el Nether y el Portal al End Lego Minecraft",
+   "img": "https://img3.slatic.net/g/fb/kf/E0780d322db8541439fbd63c81eb67aebE.jpg",
    "ofertas": [
     {
-     "tienda": "game",
-     "precio": 9.99,
+     "tienda": "miravia",
+     "precio": 22.4,
      "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-2k-drive/215609",
-     "stock": false,
+     "total": 22.4,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374574656352703-s6187327916667327.html",
+     "stock": true,
      "titulo": null
-    }
-   ],
-   "u": "/set/215609-2k-drive/"
-  },
-  {
-   "id": "220666",
-   "set": "220666",
-   "nombre": "2K Drive",
-   "img": "https://media.game.es/COVERV2/3D_L/220/220666.png",
-   "ofertas": [
+    },
     {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-2k-drive-seminuevo/220666",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/220666-2k-drive/"
-  },
-  {
-   "id": "215612",
-   "set": "215612",
-   "nombre": "2K Drive Awesome Edition CIAB",
-   "img": "https://media.game.es/COVERV2/3D_L/215/215612.png",
-   "ofertas": [
+     "tienda": "ebay",
+     "precio": 13.0,
+     "envio": 11.36,
+     "total": 24.36,
+     "url": "https://www.ebay.es/itm/900122852644?_skw=lego+21584&hash=itemd19380bd24%3Ag%3A8GQAAeSwm6prB-di&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Minecraft™ 21584 Viaje a través de Nether y portal final"
+    },
     {
-     "tienda": "game",
-     "precio": 22.99,
+     "tienda": "ebay",
+     "precio": 16.89,
+     "envio": 12.0,
+     "total": 28.89,
+     "url": "https://www.ebay.es/itm/860144196530?_skw=lego+21584&hash=itemc84496dbb2%3Ag%3AzcwAAeSwpZxq-NF3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21584 Viaje por el portal inferior y final, 192 piezas"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 14.75,
+     "envio": 15.0,
+     "total": 29.75,
+     "url": "https://www.ebay.es/itm/206089216155?_skw=lego+21584&hash=item2ffbdfe09b%3Ag%3A9rEAAeSw-wFpnIuk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21584 VIAJE EN EL PORTAL DEL INFRAMUNDO Y DEL FIN MINECRAFT"
+    },
+    {
+     "tienda": "lego",
+     "precio": 14.99,
      "envio": 0.0,
-     "total": 22.99,
-     "url": "https://www.game.es/lego-2k-drive-awesome-edition-ciab/215612",
-     "stock": false,
-     "titulo": null
+     "total": 14.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21584"
     }
    ],
-   "u": "/set/215612-2k-drive-awesome-edition-ciab/"
+   "u": "/set/21584-el-viaje-por-el-nether-y-el-portal-al-end-lego-minecraft/"
   },
   {
    "id": "31169",
@@ -12632,6 +11099,61 @@
    "u": "/set/77050-mininook-y-casa-de-minina/"
   },
   {
+   "id": "77053",
+   "set": "77053",
+   "nombre": "ANIMAL CROSSING 77053: Mirando las estrellas con Estela",
+   "img": "https://img3.slatic.net/g/fb/kf/E2a1d563fa3b546b5af7e4a469b2d0896e.png",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 14.99,
+     "envio": 0.0,
+     "total": 14.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374391118730913-s2091144618251937.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 6.9,
+     "envio": 12.28,
+     "total": 19.18,
+     "url": "https://www.ebay.es/itm/800649993658?_skw=lego+77053&hash=itemba6a755dba%3Ag%3AFAgAAeSwr9JqpTkW&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 77053 Observación de estrellas con Eufemia"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 13.77,
+     "envio": 12.15,
+     "total": 25.92,
+     "url": "https://www.ebay.es/itm/900014004566?_skw=lego+77053&hash=itemd18d03d956%3Ag%3A3dYAAeSwJiJqyQry&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kwiDWu1BMNVacOCRLeeLUF%2FXe2y0FboTFeGlkR%2FlgcAH0ShRTVq0CQVir7aTRZ5ZFsDZ1aybClKRvCU3pjq10QcC%2FkMPHwRJyeilrtT%2BUWg16xnneSjnoJF6NhO4blf7v99VBDCLHtEXYOYccf%2FFaUGgpBtcuix3QdJgeXskwc7X6%2FaZ%2F3Usam49qcczNRYrRIo%2F3gQWDz%2BckLZ%2FAyfZlIAvi0%2Br0CX8pqgrQxr3tEkG%2FXl28auG2rdN33X8MO7hCSpBZtSezt%2BpFRUCHljFbs7vzsGZ80fOORjBHMZcGWOA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing 77053 Stargazing with Celeste 78 piezas Edad 6+ Set"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 14.99,
+     "envio": 11.99,
+     "total": 26.98,
+     "url": "https://www.ebay.es/itm/860164854649?_skw=lego+77053&hash=itemc845d21379%3Ag%3A0TcAAeSw98NrAZzg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Animal Crossing 77053 Stargazing with Celeste Nuevo EMBALAJE ORIGINAL (!)"
+    },
+    {
+     "tienda": "lego",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=77053"
+    }
+   ],
+   "u": "/set/77053-mirando-las-estrellas-con-estela/"
+  },
+  {
    "id": "75573",
    "set": "75573",
    "nombre": "AVATAR 75573: Montañas Flotantes: Sector 26 y Samson de la RDA",
@@ -12739,24 +11261,6 @@
     }
    ],
    "u": "/set/n-lego-altar-de-muertos-juguetes-lego-altar-de-muertos-juguetes-lego/"
-  },
-  {
-   "id": "77054",
-   "set": "77054",
-   "nombre": "Animal Crossing Caravana de Gandulio y tienda de jardinería 77054 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/258/258907.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-animal-crossing-caravana-de-gandulio-y-tienda-de-jardineria-77054-reacondicionado/258907",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/77054-caravana-de-gandulio-y-tienda-de-jardineria-reacondicionado/"
   },
   {
    "id": "77058",
@@ -12905,24 +11409,6 @@
    "u": "/set/n-lego-animal-crossing-tienda-de-ropa-de-las-hermanas-manitas-juguetes/"
   },
   {
-   "id": "77055",
-   "set": "77055",
-   "nombre": "Animal Crossing Tienda de ropa de las Hermanas Manitas 77055 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/256/256963.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 12.99,
-     "envio": 0.0,
-     "total": 12.99,
-     "url": "https://www.game.es/lego-animal-crossing-tienda-de-ropa-de-las-hermanas-manitas-77055-reacondicionado/256963",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/77055-tienda-de-ropa-de-las-hermanas-manitas-reacondicionado/"
-  },
-  {
    "id": "77059",
    "set": "77059",
    "nombre": "Animal Crossing Un día divertido con Tendo y Nendo",
@@ -12949,24 +11435,6 @@
     }
    ],
    "u": "/set/77059-un-dia-divertido-con-tendo-y-nendo/"
-  },
-  {
-   "id": "77051",
-   "set": "77051",
-   "nombre": "Animal Crossing Vuelo con Dodo Airlines",
-   "img": "https://media.game.es/COVERV2/3D_L/243/243144.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 12.99,
-     "envio": 0.0,
-     "total": 12.99,
-     "url": "https://www.game.es/lego-animal-crossing-vuelo-con-dodo-airlines-77051-reacondicionado/243144",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/77051-vuelo-con-dodo-airlines/"
   },
   {
    "id": "n:lego animal crossing el acogedor hogar de tere",
@@ -13869,60 +12337,6 @@
    "u": "/set/064615-batman/"
   },
   {
-   "id": "099913",
-   "set": "099913",
-   "nombre": "Batman",
-   "img": "https://media.game.es/COVERV2/3D_L/099/099913.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 12.95,
-     "envio": 0.0,
-     "total": 12.95,
-     "url": "https://www.game.es/lego-batman-ps3/099913",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/099913-batman/"
-  },
-  {
-   "id": "080961",
-   "set": "080961",
-   "nombre": "Batman",
-   "img": "https://media.game.es/COVERV2/3D_L/080/080961.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 6.95,
-     "envio": 0.0,
-     "total": 6.95,
-     "url": "https://www.game.es/lego-batman-xbox-360/080961",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/080961-batman/"
-  },
-  {
-   "id": "100664",
-   "set": "100664",
-   "nombre": "Batman 2: DC Superheroes",
-   "img": "https://media.game.es/COVERV2/3D_L/100/100664.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 6.95,
-     "envio": 0.0,
-     "total": 6.95,
-     "url": "https://www.game.es/lego-batman-2-dc-superheroes-seminuevo/100664",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/100664-batman-2-dc-superheroes/"
-  },
-  {
    "id": "106063",
    "set": "106063",
    "nombre": "Batman 3: Más allá de Gotham",
@@ -13957,42 +12371,6 @@
     }
    ],
    "u": "/set/104549-batman-3-mas-alla-de-gotham/"
-  },
-  {
-   "id": "104547",
-   "set": "104547",
-   "nombre": "Batman 3: Más allá de Gotham",
-   "img": "https://media.game.es/COVERV2/3D_L/104/104547.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-batman-3-mas-alla-de-gotham-seminuevo/104547",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/104547-batman-3-mas-alla-de-gotham/"
-  },
-  {
-   "id": "106020",
-   "set": "106020",
-   "nombre": "Batman 3: Más allá de Gotham",
-   "img": "https://media.game.es/COVERV2/3D_L/106/106020.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 6.99,
-     "envio": 0.0,
-     "total": 6.99,
-     "url": "https://www.game.es/lego-batman-3-mas-alla-de-gotham-seminuevo-ps4/106020",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/106020-batman-3-mas-alla-de-gotham/"
   },
   {
    "id": "n:lego batman batm vil de batman forever juguetes lego",
@@ -14031,42 +12409,6 @@
    "u": "/set/n-lego-batman-dc-logotipo-de-batman-juguetes-lego-batman-dc-logotipo-d/"
   },
   {
-   "id": "265017",
-   "set": "265017",
-   "nombre": "Batman El Legado del Caballero Oscuro",
-   "img": "https://media.game.es/COVERV2/3D_L/265/265017.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-batman-el-legado-del-caballero-oscuro/265017",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/265017-batman-el-legado-del-caballero-oscuro/"
-  },
-  {
-   "id": "254989",
-   "set": "254989",
-   "nombre": "Batman El Legado del Caballero Oscuro",
-   "img": "https://media.game.es/COVERV2/3D_L/254/254989.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 39.95,
-     "envio": 0.0,
-     "total": 39.95,
-     "url": "https://www.game.es/lego-batman-el-legado-del-caballero-oscuro/254989",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/254989-batman-el-legado-del-caballero-oscuro/"
-  },
-  {
    "id": "n:lego bluey excursi n familiar a la playa de bluey juguetes lego",
    "set": null,
    "nombre": "Bluey Excursión Familiar a la Playa de Bluey Juguetes LEGO",
@@ -14101,34 +12443,6 @@
     }
    ],
    "u": "/set/n-lego-bluey-excursi-n-a-la-helader-a-con-bluey-bluey-excursion-a-la-h/"
-  },
-  {
-   "id": "10348",
-   "set": "10348",
-   "nombre": "Bonsái de Arce Rojo Japonés",
-   "img": "https://media.game.es/COVERV2/3D_L/269/269900.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://www.game.es/lego-bonsai-de-arce-rojo-japones-10348/269900",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10348"
-    }
-   ],
-   "u": "/set/10348-bonsai-de-arce-rojo-japones/"
   },
   {
    "id": "10369",
@@ -14554,34 +12868,6 @@
    "u": "/set/n-lego-botanicals-miniorqu-dea-san-valent-n-lego-botanicals-miniorquid/"
   },
   {
-   "id": "10311",
-   "set": "10311",
-   "nombre": "Botanicals Orquídeas",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253283.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-botanicals-orquideas-10311/253283",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10311"
-    }
-   ],
-   "u": "/set/10311-botanicals-orquideas/"
-  },
-  {
    "id": "11506",
    "set": "11506",
    "nombre": "Botanicals Plantas Bailarinas",
@@ -14854,52 +13140,6 @@
     }
    ],
    "u": "/set/219484-brawls/"
-  },
-  {
-   "id": "204112",
-   "set": "204112",
-   "nombre": "Brawls",
-   "img": "https://media.game.es/COVERV2/3D_L/204/204112.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-brawls/204112",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/204112-brawls/"
-  },
-  {
-   "id": "76326",
-   "set": "76326",
-   "nombre": "Busto de Iron Spider-Man",
-   "img": "https://media.game.es/COVERV2/3D_L/244/244765.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://www.game.es/lego-busto-de-iron-spider-man-76326/244765",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76326"
-    }
-   ],
-   "u": "/set/76326-busto-de-iron-spider-man/"
   },
   {
    "id": "n:lego b squeda de huevos de pascua del conejo y el pollito juguetes lego",
@@ -16391,24 +14631,6 @@
    "u": "/set/60205-trains-vias-lego-city-lego/"
   },
   {
-   "id": "147284",
-   "set": "147284",
-   "nombre": "City Undercover",
-   "img": "https://media.game.es/COVERV2/3D_L/147/147284.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-city-undercover-seminuevo-ps4/147284",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/147284-undercover/"
-  },
-  {
    "id": "60485",
    "set": "60485",
    "nombre": "City coche Deportivo Clásico 60485 Lego",
@@ -17472,6 +15694,116 @@
    "u": "/set/31152-creator-3-1-astronauta-espacial/"
   },
   {
+   "id": "31380",
+   "set": "31380",
+   "nombre": "Creator Consola de Videojuegos Retro -",
+   "img": "https://img3.slatic.net/g/fb/kf/Ea3e146beb88646a2b3ab8560b23104a3T.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 26.9,
+     "envio": 0.0,
+     "total": 26.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374574960862246-s6187327899927590.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.0,
+     "envio": 9.0,
+     "total": 21.0,
+     "url": "https://www.ebay.es/itm/336918395268?_skw=lego+31380&hash=item4e71e6b984%3Ag%3AX-YAAeSwNPZrCHgK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 31380 La consola de juegos retro - Nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.73,
+     "envio": 9.0,
+     "total": 21.73,
+     "url": "https://www.ebay.es/itm/336919884540?_skw=lego+31380&hash=item4e71fd72fc%3Ag%3AX-YAAeSwNPZrCHgK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 31380 Consola De Juego Retro - Nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.99,
+     "envio": 9.99,
+     "total": 32.98,
+     "url": "https://www.ebay.es/itm/267847755787?_skw=lego+31380&hash=item3e5cf8680b%3Ai%3A267847755787&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 31380 Consola de Videojuegos Retro"
+    },
+    {
+     "tienda": "lego",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=31380"
+    }
+   ],
+   "u": "/set/31380-creator-consola-de-videojuegos-retro/"
+  },
+  {
+   "id": "10281",
+   "set": "10281",
+   "nombre": "Creator ExpertBotanicals Bonsai 10281 Juguetes LEGO",
+   "img": "https://img3.slatic.net/g/fb/kf/E59b1a3a99b144f879b61aa9cb57065edI.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 58.93,
+     "envio": 0.0,
+     "total": 58.93,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1360549194778436-s2077379006330692.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 29.99,
+     "envio": 11.99,
+     "total": 41.98,
+     "url": "https://www.ebay.es/itm/860157530485?_skw=lego+10281&hash=itemc845625175%3Ag%3A8DkAAeSw98BrCHIu&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Icons 10281 Bonsai Baum Botanical Collection Kirschblüten NEU OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 31.91,
+     "envio": 12.9,
+     "total": 44.81,
+     "url": "https://www.ebay.es/itm/257878080017?_skw=lego+10281&hash=item3c0abb3a11%3Ag%3ARNEAAeSw3YRrDIaF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals: Bonsai Tree (10281) - ¡como nuevo!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 34.0,
+     "envio": 12.62,
+     "total": 46.62,
+     "url": "https://www.ebay.es/itm/960191387733?_skw=lego+10281&hash=itemdf8fddd855%3Ag%3A3OEAAeSwDjxq9zjr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10281 Botanicals Bonsai Árbol, Juego de Plantas Artificiales"
+    },
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10281"
+    }
+   ],
+   "u": "/set/10281-creator-expertbotanicals-bonsai-juguetes-lego/"
+  },
+  {
    "id": "31384",
    "set": "31384",
    "nombre": "Creator Fauna Salvaje: Colibrí de Colores -",
@@ -17809,6 +16141,61 @@
    "u": "/set/31140-creator-unicornio-magico-lego-creator-lego/"
   },
   {
+   "id": "76304",
+   "set": "76304",
+   "nombre": "DC Batman Batmóvil de Batman Forever - Coche de Superhéroe 76304 Lego",
+   "img": "https://img3.slatic.net/g/fb/kf/Ec4d75515d50246b79a0f3d2219d88f40Y.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 109.6,
+     "envio": 0.0,
+     "total": 109.6,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374824482975482-s6188135746232058.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 84.99,
+     "envio": 10.0,
+     "total": 94.99,
+     "url": "https://www.ebay.es/itm/377040008352?_skw=lego+76304&hash=item57c955f4a0%3Ag%3ABZwAAeSwH4RpuHxG&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 76304 Batimóvil Batman Forever - Lego DC - Nuevo Sellado Original Set"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 74.99,
+     "envio": 20.0,
+     "total": 94.99,
+     "url": "https://www.ebay.es/itm/800973499192?_skw=lego+76304&hash=itemba7dbdab38%3Ag%3A94AAAeSwux5rCXyH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "45807242 LEGO® Batman Forever Batmóvil (76304), LEGO Super Heroes"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 78.0,
+     "envio": 19.9,
+     "total": 97.9,
+     "url": "https://www.ebay.es/itm/278341645724?_skw=lego+76304&hash=item40ce74759c%3Ag%3AEPwAAeSwFHNqmm-3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 76304 Batimóvil Batman Forever - Lego DC - Nuevo Sellado Original Set"
+    },
+    {
+     "tienda": "lego",
+     "precio": 99.99,
+     "envio": 0.0,
+     "total": 99.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76304"
+    }
+   ],
+   "u": "/set/76304-dc-batman-batmovil-de-batman-forever-coche-de-superheroe-lego/"
+  },
+  {
    "id": "41233",
    "set": "41233",
    "nombre": "DC SUPERHERO GIRLS 41233: Tanque de Lashina™",
@@ -18104,24 +16491,6 @@
     }
    ],
    "u": "/set/n-lego-dreamzzz-tanque-tibur-n-tigre-dreamzzz-tanque-tiburon-tigre/"
-  },
-  {
-   "id": "154852",
-   "set": "154852",
-   "nombre": "Dimensions Starter Pack",
-   "img": "https://media.game.es/COVERV2/3D_L/154/154852.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-dimensions-starter-pack-reacondicionado/154852",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/154852-dimensions-starter-pack/"
   },
   {
    "id": "n:lego disney 101 d lmatas lucky y penny cachorros de 101 d lmatas",
@@ -18908,60 +17277,59 @@
    "u": "/set/n-lego-disney-pixar-up-kevin-y-dug-lego-pixar-up-kevin-y-dug-lego/"
   },
   {
-   "id": "43272",
-   "set": "43272",
-   "nombre": "Disney Princess Heihei",
-   "img": "https://media.game.es/COVERV2/3D_L/238/238966.png",
+   "id": "43292",
+   "set": "43292",
+   "nombre": "Disney Princess Vaiana Pua -",
+   "img": "https://img3.slatic.net/g/fb/kf/E9d7e43a742f448e38422a719aa0f106fq.jpg",
    "ofertas": [
     {
-     "tienda": "game",
-     "precio": 39.99,
+     "tienda": "miravia",
+     "precio": 82.99,
      "envio": 0.0,
-     "total": 39.99,
-     "url": "https://www.game.es/lego-disney-princess-heihei-43272/238966",
-     "stock": false,
+     "total": 82.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374690376067242-s6187712468789418.html",
+     "stock": true,
      "titulo": null
     },
     {
-     "tienda": "lego",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
+     "tienda": "ebay",
+     "precio": 43.47,
+     "envio": 21.79,
+     "total": 65.26,
+     "url": "https://www.ebay.es/itm/327485031062?_skw=lego+43292&hash=item4c3fa10296%3Ag%3AkJ8AAeSw-0NrDXp0&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43272"
-    }
-   ],
-   "u": "/set/43272-princess-heihei/"
-  },
-  {
-   "id": "43293",
-   "set": "43293",
-   "nombre": "Disney Princess Kakamoras",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259177.png",
-   "ofertas": [
+     "titulo": "LEGO Disney 43292 Pua Juego Construible 885 piezas En Caja 9+ Separador de Ladrillos Moana"
+    },
     {
-     "tienda": "game",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
-     "url": "https://www.game.es/lego-disney-princess-kakamoras-43293/259177",
-     "stock": false,
-     "titulo": null
+     "tienda": "ebay",
+     "precio": 53.6,
+     "envio": 18.42,
+     "total": 72.02,
+     "url": "https://www.ebay.es/itm/366824519835?_skw=lego+43292&hash=item556871f89b%3Ag%3ARM0AAeSwQatrABUV&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney Moana Pua Juguete Animal Construible 43292 Regalo para Niños 9+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 60.35,
+     "envio": 11.81,
+     "total": 72.16,
+     "url": "https://www.ebay.es/itm/366427095567?_skw=lego+43292&hash=item5550c1c20f%3Ag%3A%7EMkAAeSwkuBrCbBd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney Moana Pua Juguete Animal Construible 43292 Regalo para Niños 9+"
     },
     {
      "tienda": "lego",
-     "precio": 39.99,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 39.99,
+     "total": 69.99,
      "stock": true,
      "titulo": null,
      "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43293"
+     "url": "https://www.lego.com/es-es/search?q=43292"
     }
    ],
-   "u": "/set/43293-princess-kakamoras/"
+   "u": "/set/43292-princess-vaiana-pua/"
   },
   {
    "id": "n:lego disney pua lego",
@@ -20277,6 +18645,61 @@
    "u": "/set/10475-duplo-vehiculos-de-construccion-3-en-1/"
   },
   {
+   "id": "21370",
+   "set": "21370",
+   "nombre": "E.T. El Extraterrestre",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283807-specific_photo1.jpg?20261114193434",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 99.95,
+     "envio": 0.0,
+     "total": 99.95,
+     "url": "https://www.awin1.com/pclick.php?p=46842994209&a=3149016&m=106903&clickref=bloques",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 85.0,
+     "envio": 10.0,
+     "total": 95.0,
+     "url": "https://www.ebay.es/itm/860168679037?_skw=lego+21370&hash=itemc8460c6e7d%3Ag%3A18MAAeSwvURrA3%7E1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas E.T. The Extra-Terrestrial 21370 Set Completo 1226 Piezas 18+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 119.0,
+     "envio": 7.49,
+     "total": 126.49,
+     "url": "https://www.ebay.es/itm/287758162969?_skw=lego+21370&hash=item42ffb91c19%3Ag%3A%7EdQAAeSwoGVrBv%7Eo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas 21370 E.T. The Extra-Terrestrial 1226 Piezas a partir de 18+ ¡NUEVO Y PRECINTADO!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 133.0,
+     "envio": 0.0,
+     "total": 133.0,
+     "url": "https://www.ebay.es/itm/840138084800?_skw=lego+21370&hash=itemc39c21d1c0%3Ag%3AvBIAAeSwJ3tq%7EE4R&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas 21370 E.T. el Extraterrestre - Nuevo y Precintado"
+    },
+    {
+     "tienda": "lego",
+     "precio": 129.99,
+     "envio": 0.0,
+     "total": 129.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21370"
+    }
+   ],
+   "u": "/set/21370-e-t-el-extraterrestre/"
+  },
+  {
    "id": "n:lego editions almac n secreto de olivia rodrigo juguetes lego",
    "set": null,
    "nombre": "Editions Almacén Secreto de Olivia Rodrigo Juguetes LEGO",
@@ -20293,34 +18716,6 @@
     }
    ],
    "u": "/set/n-lego-editions-almac-n-secreto-de-olivia-rodrigo-juguetes-lego-editio/"
-  },
-  {
-   "id": "43012",
-   "set": "43012",
-   "nombre": "Editions Football Cristiano Ronaldo: Fenómenos del Fútbol",
-   "img": "https://media.game.es/COVERV2/3D_L/254/254695.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-editions-football-cristiano-ronaldo-fenomenos-del-futbol-43012/254695",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43012"
-    }
-   ],
-   "u": "/set/43012-editions-football-cristiano-ronaldo-fenomenos-del-futbol/"
   },
   {
    "id": "43016",
@@ -20351,10 +18746,65 @@
    "u": "/set/43016-editions-football-cristiano-ronaldo-leyenda-del-futbol/"
   },
   {
+   "id": "43011",
+   "set": "43011",
+   "nombre": "Editions Football Lionel Messi: Fenómenos del Fúbol -",
+   "img": "https://img3.slatic.net/g/fb/kf/E44dcd8c307b246688798e46538bc446bg.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 37.99,
+     "envio": 0.0,
+     "total": 37.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374673309013057-s6187633729070145.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.76,
+     "envio": 10.49,
+     "total": 33.25,
+     "url": "https://www.ebay.es/itm/860144134545?_skw=lego+43011&hash=itemc84495e991%3Ag%3AW-EAAeSw5L5q-MpN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k2fqdOfvSQy4tVgAGwJn%2Bl0S7YUBgL%2Fq6h0aeJy6JvBGuwX1rrZsnaMBZZpqSBi0wg7dYqZHrmNN2F4JF%2Bav9eol0xf4EonEeC1ITGQMgO9xTKGG%2FaNf%2FCCqLVHUA%2F5u5%2FmJaCMmQlQd25DgnCH5UC9GflEUmBxI05exMckOclbaZ6BGQZlXs%2FSi9RVDFeoGQfbYIpwRfyLntlcboCXZS452ZpTSEVM1I4TsCV4G%2BEV6uhA%2BpaxexeLf%2Beu0RG21o7twH8OWSn%2BFk8LfbWJa%2FbWwbFGr76rxOtFuizvFH30A%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43011 BrickHeadz Lionel Messi Football Highlights Edición Limitada 500 Piezas"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 34.95,
+     "envio": 4.89,
+     "total": 39.84,
+     "url": "https://www.ebay.es/itm/960031754368?_skw=lego+43011&hash=itemdf865a0880%3Ag%3A1RUAAeSwhLpqzWqp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Lionel Messi — Fenómenos del Fútbol 43011 Sets Juego de Construcción"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 29.9,
+     "envio": 10.0,
+     "total": 39.9,
+     "url": "https://www.ebay.es/itm/860005320670?_skw=lego+43011&hash=itemc83c4fc7de%3Ag%3AnWIAAeSwSEpqwYUp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43011 LIONEL MESSI - DESTACADOS FÚTBOL - EDICIONES"
+    },
+    {
+     "tienda": "lego",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43011"
+    }
+   ],
+   "u": "/set/43011-editions-football-lionel-messi-fenomenos-del-fubol/"
+  },
+  {
    "id": "2026",
    "set": "2026",
    "nombre": "Editions Football Trofeo Oficial de la Copa Mundial de la FIFA 2026",
-   "img": "https://media.game.es/COVERV2/3D_L/265/265632.png",
+   "img": "https://media.game.es/COVERV2/3D_L/253/253750.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -20433,34 +18883,6 @@
    "u": "/set/43030-editions-music-almacen-secreto-de-olivia-rodrigo/"
   },
   {
-   "id": "43029",
-   "set": "43029",
-   "nombre": "Editions Music Luna de Concierto de Olivia Rodrigo",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262794.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-editions-music-luna-de-concierto-de-olivia-rodrigo-43029/262794",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43029"
-    }
-   ],
-   "u": "/set/43029-editions-music-luna-de-concierto-de-olivia-rodrigo/"
-  },
-  {
    "id": "43028",
    "set": "43028",
    "nombre": "Editions Music Vinilo de Olivia Rodrigo",
@@ -20505,24 +18927,6 @@
     }
    ],
    "u": "/set/n-lego-editions-vini-jr-fen-menos-del-f-tbol-juguetes-lego-editions-vi/"
-  },
-  {
-   "id": "100539",
-   "set": "100539",
-   "nombre": "El Señor de los Anillos",
-   "img": "https://media.game.es/COVERV2/3D_L/100/100539.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.95,
-     "envio": 0.0,
-     "total": 9.95,
-     "url": "https://www.game.es/lego-el-senor-de-los-anillos-seminuevo/100539",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/100539-el-senor-de-los-anillos/"
   },
   {
    "id": "31207",
@@ -20940,34 +19344,6 @@
    "u": "/set/853778-stephanie-s-pool-pod-blister-pack/"
   },
   {
-   "id": "11376",
-   "set": "11376",
-   "nombre": "Ford Model T",
-   "img": "https://media.game.es/COVERV2/3D_L/269/269897.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 129.99,
-     "envio": 0.0,
-     "total": 129.99,
-     "url": "https://www.game.es/lego-ford-model-t-11376/269897",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 129.99,
-     "envio": 0.0,
-     "total": 129.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=11376"
-    }
-   ],
-   "u": "/set/11376-ford-model-t/"
-  },
-  {
    "id": "n:lego fortnite campamento de banano y buj a",
    "set": null,
    "nombre": "Fortnite Campamento de Banano y Bujía",
@@ -21068,24 +19444,6 @@
     }
    ],
    "u": "/set/77080-fortnite-entrega-de-suministros/"
-  },
-  {
-   "id": "77070",
-   "set": "77070",
-   "nombre": "Fortnite Hamburrrguesa",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242705.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 8.99,
-     "envio": 0.0,
-     "total": 8.99,
-     "url": "https://www.game.es/lego-fortnite-hamburrrguesa-77070-reacondicionado/242705",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/77070-fortnite-hamburrrguesa/"
   },
   {
    "id": "77081",
@@ -21193,7 +19551,7 @@
    "id": "77076",
    "set": "77076",
    "nombre": "Fortnite Restaurante Hamburrrguesa",
-   "img": "https://media.game.es/COVERV2/3D_L/250/250453.png",
+   "img": "https://media.game.es/COVERV2/3D_L/242/242964.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -21225,9 +19583,9 @@
    "ofertas": [
     {
      "tienda": "game",
-     "precio": 9.95,
+     "precio": 14.99,
      "envio": 0.0,
-     "total": 9.95,
+     "total": 14.99,
      "url": "https://www.game.es/lego-fortnite-tomatoide-77079/259180",
      "stock": true,
      "titulo": null
@@ -22753,60 +21111,6 @@
    "u": "/set/156675-collection/"
   },
   {
-   "id": "133011",
-   "set": "133011",
-   "nombre": "Harry Potter Collection",
-   "img": "https://media.game.es/COVERV2/3D_L/133/133011.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 6.99,
-     "envio": 0.0,
-     "total": 6.99,
-     "url": "https://www.game.es/lego-harry-potter-collection-seminuevo/133011",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/133011-collection/"
-  },
-  {
-   "id": "176673",
-   "set": "176673",
-   "nombre": "Harry Potter Collection",
-   "img": "https://media.game.es/COVERV2/3D_L/176/176673.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 16.99,
-     "envio": 0.0,
-     "total": 16.99,
-     "url": "https://www.game.es/lego-harry-potter-collection-seminuevo/176673",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/176673-collection/"
-  },
-  {
-   "id": "235351",
-   "set": "235351",
-   "nombre": "Harry Potter Collection",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235351.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-harry-potter-collection/235351",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/235351-collection/"
-  },
-  {
    "id": "n:lego harry potter duendecillo de cornualles juguetes lego",
    "set": null,
    "nombre": "Harry Potter Duendecillo de Cornualles Juguetes LEGO",
@@ -22991,34 +21295,6 @@
    "u": "/set/76482-sala-comun-de-gryffindor/"
   },
   {
-   "id": "76444",
-   "set": "76444",
-   "nombre": "Harry Potter TM Tiendas Mágicas del Callejón Diagon",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235954.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 199.99,
-     "envio": 0.0,
-     "total": 199.99,
-     "url": "https://www.game.es/lego-harry-potter-tm-tiendas-magicas-del-callejon-diagon-76444/235954",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 199.99,
-     "envio": 0.0,
-     "total": 199.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76444"
-    }
-   ],
-   "u": "/set/76444-tm-tiendas-magicas-del-callejon-diagon/"
-  },
-  {
    "id": "n:lego harry potter tiendas m gicas del callej n knockturn juguetes lego",
    "set": null,
    "nombre": "Harry Potter Tiendas Mágicas del Callejón Knockturn Juguetes LEGO",
@@ -23035,42 +21311,6 @@
     }
    ],
    "u": "/set/n-lego-harry-potter-tiendas-m-gicas-del-callej-n-knockturn-juguetes-le/"
-  },
-  {
-   "id": "76443",
-   "set": "76443",
-   "nombre": "Harry Potter Viaje en Moto de Hagrid y Harry",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235953.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
-     "url": "https://www.game.es/lego-harry-potter-viaje-en-moto-de-hagrid-y-harry-76443/235953",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76443-viaje-en-moto-de-hagrid-y-harry/"
-  },
-  {
-   "id": "266139",
-   "set": "266139",
-   "nombre": "Harry Potter. La guía mágica de las casas de Hogwarts",
-   "img": "https://media.game.es/COVERV2/3D_L/266/266139.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 19.9,
-     "envio": 0.0,
-     "total": 19.9,
-     "url": "https://www.game.es/lego-harry-potter-la-guia-magica-de-las-casas-de-hogwarts/266139",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/266139-harry-potter-la-guia-magica-de-las-casas-de-hogwarts/"
   },
   {
    "id": "100347",
@@ -23091,24 +21331,6 @@
    "u": "/set/100347-anos-5-7/"
   },
   {
-   "id": "76427",
-   "set": "76427",
-   "nombre": "Harry Potter: Buckbeak 76427 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/257/257574.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
-     "url": "https://www.game.es/lego-harry-potter-buckbeak-76427-reacondicionado/257574",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76427-buckbeak-reacondicionado/"
-  },
-  {
    "id": "76428",
    "set": "76428",
    "nombre": "Harry Potter: Cabaña de Hagrid Una Visita Inesperada",
@@ -23127,70 +21349,6 @@
    "u": "/set/76428-cabana-de-hagrid-una-visita-inesperada/"
   },
   {
-   "id": "76407",
-   "set": "76407",
-   "nombre": "Harry Potter: Casa de los Gritos y Sauce Boxeador",
-   "img": "https://media.game.es/COVERV2/3D_L/202/202735.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-harry-potter-casa-de-los-gritos-y-sauce-boxeador-reacondicionado/210905",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76407-casa-de-los-gritos-y-sauce-boxeador/"
-  },
-  {
-   "id": "76424",
-   "set": "76424",
-   "nombre": "Harry Potter: Ford Anglia Volador",
-   "img": "https://media.game.es/COVERV2/3D_L/227/227355.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-harry-potter-ford-anglia-volador-76424/227355",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76424"
-    }
-   ],
-   "u": "/set/76424-ford-anglia-volador/"
-  },
-  {
-   "id": "76433",
-   "set": "76433",
-   "nombre": "Harry Potter: Mandrágora 76433 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235794.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-harry-potter-mandragora-76433-reacondicionado/235794",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76433-mandragora-reacondicionado/"
-  },
-  {
    "id": "n:lego horizon adventures aloy y varl vs cangrejo y dientes serrados",
    "set": null,
    "nombre": "Horizon Adventures Aloy y Varl vs. Cangrejo y Dientes Serrados",
@@ -23207,52 +21365,6 @@
     }
    ],
    "u": "/set/n-lego-horizon-adventures-aloy-y-varl-vs-cangrejo-y-dientes-serrados-h/"
-  },
-  {
-   "id": "239101",
-   "set": "239101",
-   "nombre": "Horizon Adventures·",
-   "img": "https://media.game.es/COVERV2/3D_L/239/239101.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-horizon-adventures/239101",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/239101-horizon-adventures/"
-  },
-  {
-   "id": "77037",
-   "set": "77037",
-   "nombre": "Horizon Aloy y Varl vs. Cangrejo y Dientes Serrados",
-   "img": "https://media.game.es/COVERV2/3D_L/238/238965.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.95,
-     "envio": 0.0,
-     "total": 29.95,
-     "url": "https://www.game.es/lego-horizon-aloy-y-varl-vs-cangrejo-y-dientes-serrados-77037/238965",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 44.99,
-     "envio": 0.0,
-     "total": 44.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=77037"
-    }
-   ],
-   "u": "/set/77037-horizon-aloy-y-varl-vs-cangrejo-y-dientes-serrados/"
   },
   {
    "id": "n:lego huevo de pascua decorativo juguetes lego",
@@ -23820,24 +21932,6 @@
    "u": "/set/072883-indiana-jones-2/"
   },
   {
-   "id": "061600",
-   "set": "061600",
-   "nombre": "Indiana Jones: La Trilogía Original",
-   "img": "https://media.game.es/COVERV2/3D_L/061/061600.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 4.95,
-     "envio": 0.0,
-     "total": 4.95,
-     "url": "https://www.game.es/lego-indiana-jones-la-trilogia-original/061600",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/061600-indiana-jones-la-trilogia-original/"
-  },
-  {
    "id": "116302",
    "set": "116302",
    "nombre": "Jurassic World",
@@ -23872,24 +21966,6 @@
     }
    ],
    "u": "/set/116394-jurassic-world/"
-  },
-  {
-   "id": "207222",
-   "set": "207222",
-   "nombre": "Jurassic World CIAB",
-   "img": "https://media.game.es/COVERV2/3D_L/207/207222.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 4.99,
-     "envio": 0.0,
-     "total": 4.99,
-     "url": "https://www.game.es/lego-jurassic-world-ciab/207222",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/207222-jurassic-world-ciab/"
   },
   {
    "id": "n:lego jurassic world cami n de transporte del t rex joven juguetes lego",
@@ -24388,6 +22464,61 @@
    "u": "/set/76311-multiverso-aracnido-miles-morales-vs-mancha/"
   },
   {
+   "id": "21279",
+   "set": "21279",
+   "nombre": "MINECRAFT TORRE DEL ENDERMAN",
+   "img": "https://img3.slatic.net/g/fb/kf/Ecb9c1b0454074abfa61254c12eb0630bp.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 119.99,
+     "envio": 0.0,
+     "total": 119.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370675587327938-s2087853032687554.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 93.0,
+     "envio": 15.0,
+     "total": 108.0,
+     "url": "https://www.ebay.es/itm/205518812478?_skw=lego+21279&hash=item2fd9e0353e%3Ag%3A0kcAAeSwW2dqql8k&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21279 Minecraft La Torre de Enderman"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 102.63,
+     "envio": 16.37,
+     "total": 119.0,
+     "url": "https://www.ebay.es/itm/227134331442?_skw=lego+21279&hash=item34e242da32%3Ag%3A9yAAAeSwEcxpQX84&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21279 Minecraft 2 en 1 La Torre Enderman."
+    },
+    {
+     "tienda": "ebay",
+     "precio": 104.71,
+     "envio": 15.5,
+     "total": 120.21,
+     "url": "https://www.ebay.es/itm/366825278015?_skw=lego+21279&hash=item55687d8a3f%3Ag%3AIP4AAeSwsttrBO6G&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21279 La Torre Enderman 21279"
+    },
+    {
+     "tienda": "lego",
+     "precio": 99.99,
+     "envio": 0.0,
+     "total": 99.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21279"
+    }
+   ],
+   "u": "/set/21279-minecraft-torre-del-enderman/"
+  },
+  {
    "id": "n:lego mario kart castillo de bowser",
    "set": null,
    "nombre": "Mario Kart™ – Castillo de Bowser",
@@ -24587,24 +22718,6 @@
     }
    ],
    "u": "/set/178511-coleccion/"
-  },
-  {
-   "id": "200535",
-   "set": "200535",
-   "nombre": "Marvel Colección",
-   "img": "https://media.game.es/COVERV2/3D_L/200/200535.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 6.99,
-     "envio": 0.0,
-     "total": 6.99,
-     "url": "https://www.game.es/lego-marvel-coleccion-seminuevo/200535",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/200535-coleccion/"
   },
   {
    "id": "67005",
@@ -24946,24 +23059,6 @@
    "u": "/set/11198-spin-y-electro-duelo-de-vehiculos-dinosaurios-lego/"
   },
   {
-   "id": "205922",
-   "set": "205922",
-   "nombre": "Marvel Super Heroes",
-   "img": "https://media.game.es/COVERV2/3D_L/205/205922.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-marvel-super-heroes-seminuevo/205922",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/205922-super-heroes/"
-  },
-  {
    "id": "144765",
    "set": "144765",
    "nombre": "Marvel Super Heroes 2",
@@ -24982,42 +23077,6 @@
    "u": "/set/144765-super-heroes-2/"
   },
   {
-   "id": "139146",
-   "set": "139146",
-   "nombre": "Marvel Super Heroes 2",
-   "img": "https://media.game.es/COVERV2/3D_L/139/139146.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-marvel-super-heroes-2/139146",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/139146-super-heroes-2/"
-  },
-  {
-   "id": "145122",
-   "set": "145122",
-   "nombre": "Marvel Super Heroes 2",
-   "img": "https://media.game.es/COVERV2/3D_L/145/145122.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 7.99,
-     "envio": 0.0,
-     "total": 7.99,
-     "url": "https://www.game.es/lego-marvel-super-heroes-2-seminuevo/145122",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/145122-super-heroes-2/"
-  },
-  {
    "id": "76279",
    "set": "76279",
    "nombre": "Marvel Super Heroes: Spiderman Car",
@@ -25034,24 +23093,6 @@
     }
    ],
    "u": "/set/76279-super-heroes-spiderman-car/"
-  },
-  {
-   "id": "76277",
-   "set": "76277",
-   "nombre": "Marvel Super Heroes: Warmachine Mech 76277 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/255/255178.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-marvel-super-heroes-warmachine-mech-76277-reacondicionado/255178",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76277-super-heroes-warmachine-mech-reacondicionado/"
   },
   {
    "id": "106117",
@@ -25088,60 +23129,6 @@
     }
    ],
    "u": "/set/105893-superheroes/"
-  },
-  {
-   "id": "096711",
-   "set": "096711",
-   "nombre": "Marvel Superheroes",
-   "img": "https://media.game.es/COVERV2/3D_L/096/096711.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-marvel-superheroes/096711",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/096711-superheroes/"
-  },
-  {
-   "id": "100761",
-   "set": "100761",
-   "nombre": "Marvel Superheroes",
-   "img": "https://media.game.es/COVERV2/3D_L/100/100761.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-marvel-superheroes-seminuevo-xbox-360/100761",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/100761-superheroes/"
-  },
-  {
-   "id": "100804",
-   "set": "100804",
-   "nombre": "Marvel Superheroes",
-   "img": "https://media.game.es/COVERV2/3D_L/100/100804.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 7.99,
-     "envio": 0.0,
-     "total": 7.99,
-     "url": "https://www.game.es/lego-marvel-superheroes-seminuevo/100804",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/100804-superheroes/"
   },
   {
    "id": "n:lego marvel thor de vengadores endgame vs chitauri juguetes lego",
@@ -25377,7 +23364,7 @@
    "id": "21594",
    "set": "21594",
    "nombre": "Minecraft El Esqueleto",
-   "img": "https://media.game.es/COVERV2/3D_L/263/263765.png",
+   "img": "https://media.game.es/COVERV2/3D_L/259/259186.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -25418,34 +23405,6 @@
     }
    ],
    "u": "/set/n-lego-minecraft-el-jard-n-p-lido-lego-minecraft-lego-minecraft-el-jar/"
-  },
-  {
-   "id": "21278",
-   "set": "21278",
-   "nombre": "Minecraft El Puesto de Avanzada de los Saqueadores y el Devastador",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242950.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
-     "url": "https://www.game.es/lego-minecraft-el-puesto-de-avanzada-de-los-saqueadores-y-el-devastador-21278/242950",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21278"
-    }
-   ],
-   "u": "/set/21278-minecraft-el-puesto-de-avanzada-de-los-saqueadores-y-el-devastad/"
   },
   {
    "id": "n:lego minecraft el ring de combate de la mansi n del bosque lego minecraft lego",
@@ -25510,34 +23469,6 @@
     }
    ],
    "u": "/set/n-lego-minecraft-estaci-n-de-ghasts-lego-minecraft-lego-minecraft-esta/"
-  },
-  {
-   "id": "21266",
-   "set": "21266",
-   "nombre": "Minecraft La Batalla de Lava del Inframundo",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235974.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-minecraft-la-batalla-de-lava-del-inframundo-21266/235974",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21266"
-    }
-   ],
-   "u": "/set/21266-minecraft-la-batalla-de-lava-del-inframundo/"
   },
   {
    "id": "n:lego minecraft la casa champi aca lego minecraft lego",
@@ -25749,9 +23680,9 @@
    "ofertas": [
     {
      "tienda": "game",
-     "precio": 49.95,
+     "precio": 59.99,
      "envio": 0.0,
-     "total": 49.95,
+     "total": 59.99,
      "url": "https://www.game.es/lego-minecraft-minibiomas-21589/251556",
      "stock": true,
      "titulo": null
@@ -25816,28 +23747,10 @@
    "u": "/set/21272-minecraft-el-ring-de-combate-de-la-mansion-del-bosque/"
   },
   {
-   "id": "21254",
-   "set": "21254",
-   "nombre": "Minecraft: La Casa Tortuga de la Playa",
-   "img": "https://media.game.es/COVERV2/3D_L/232/232773.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-minecraft-la-casa-tortuga-de-la-playa-21254-reacondicionado/232773",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/21254-minecraft-la-casa-tortuga-de-la-playa/"
-  },
-  {
    "id": "21251",
    "set": "21251",
    "nombre": "Minecraft: La Expedición de Steve al Desierto",
-   "img": "https://media.game.es/COVERV2/3D_L/245/245535.png",
+   "img": "https://media.game.es/COVERV2/3D_L/223/223510.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -25859,9 +23772,9 @@
    "ofertas": [
     {
      "tienda": "game",
-     "precio": 49.99,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 49.99,
+     "total": 69.99,
      "url": "https://www.game.es/lego-miercoles-academia-nunca-mas-76788/263808",
      "stock": true,
      "titulo": null
@@ -26503,9 +24416,9 @@
    "ofertas": [
     {
      "tienda": "game",
-     "precio": 119.99,
+     "precio": 169.99,
      "envio": 0.0,
-     "total": 119.99,
+     "total": 169.99,
      "url": "https://www.game.es/lego-one-piece-barco-de-la-marina-de-garp-75646/259717",
      "stock": true,
      "titulo": null
@@ -26542,34 +24455,6 @@
    "u": "/set/n-lego-one-piece-batalla-en-el-castillo-de-drum-juguetes-lego-batalla/"
   },
   {
-   "id": "75636",
-   "set": "75636",
-   "nombre": "One Piece Cabaña del Pueblo Molino",
-   "img": "https://media.game.es/COVERV2/3D_L/245/245456.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 22.95,
-     "envio": 0.0,
-     "total": 22.95,
-     "url": "https://www.game.es/lego-one-piece-cabana-del-pueblo-molino-75636/245456",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75636"
-    }
-   ],
-   "u": "/set/75636-cabana-del-pueblo-molino/"
-  },
-  {
    "id": "n:lego one piece carpa de circo de buggy el payaso juguetes lego",
    "set": null,
    "nombre": "One Piece Carpa de Circo de Buggy el Payaso Juguetes LEGO",
@@ -26586,34 +24471,6 @@
     }
    ],
    "u": "/set/n-lego-one-piece-carpa-de-circo-de-buggy-el-payaso-juguetes-lego-carpa/"
-  },
-  {
-   "id": "75644",
-   "set": "75644",
-   "nombre": "One Piece Dorry vs. Brogy: Gigantes de Little Garden",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259715.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://www.game.es/lego-one-piece-dorry-vs-brogy-gigantes-de-little-garden-75644/259715",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75644"
-    }
-   ],
-   "u": "/set/75644-dorry-vs-brogy-gigantes-de-little-garden/"
   },
   {
    "id": "75641",
@@ -26706,34 +24563,6 @@
     }
    ],
    "u": "/set/n-lego-one-piece-restaurante-flotante-baratie-juguetes-lego-restaurant/"
-  },
-  {
-   "id": "75643",
-   "set": "75643",
-   "nombre": "One Piece Tony Tony Chopper",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259714.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 69.99,
-     "envio": 0.0,
-     "total": 69.99,
-     "url": "https://www.game.es/lego-one-piece-tony-tony-chopper-75643/259714",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 69.99,
-     "envio": 0.0,
-     "total": 69.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75643"
-    }
-   ],
-   "u": "/set/75643-tony-tony-chopper/"
   },
   {
    "id": "40602",
@@ -27204,6 +25033,61 @@
    "u": "/set/n-lego-promo-6471611-buildable-cassette-player-promo-6471611-buildable/"
   },
   {
+   "id": "72151",
+   "set": "72151",
+   "nombre": "Pokemon Eevee",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/267722-specific_photo1.jpg?20260522123744",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 59.95,
+     "envio": 0.0,
+     "total": 59.95,
+     "url": "https://www.awin1.com/pclick.php?p=44795754935&a=3149016&m=106903&clickref=bloques",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 38.0,
+     "envio": 11.99,
+     "total": 49.99,
+     "url": "https://www.ebay.es/itm/366801656896?_skw=lego+72151&hash=item5567151c40%3Ag%3AP-UAAeSwyOBq9Gnh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO POKEMON (72151) EEVEE NUEVO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 44.18,
+     "envio": 12.75,
+     "total": 56.93,
+     "url": "https://www.ebay.es/itm/117482924868?_skw=lego+72151&hash=item1b5a872b44%3Ag%3A0TMAAeSwxZVq21V1&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nL2H7kZmchURDN%2FOOiKfuCZEN64S5jHgRxcQnSNOpM4cvyp8sCVR%2FAhAuhPYnUu%2FdyybSR02P29TSL260%2B1N8VW4nrRoP7uaIWPiSkV6KsSbiKHo7S%2Fx%2B4oxGo3IRqFCZeMqODVwKHy9QLKP86Y0okjwbbcL0soOz3ZNtQdwmOSJfedOdLihJO2EgchwH2Mow31AUZfVKZ5ksTsqQ%2Bp5%2B10g96Gxr%2FiTbT4I5kwhqz23s2u4iOdzfPfqmKewYO4s1A3GXTy6H9xSAiHTS3VZDOP57S6jpistrdspBRp6L0uQ%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Pokémon 72151 Evoli bloques de terminales kit"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 38.99,
+     "envio": 20.0,
+     "total": 58.99,
+     "url": "https://www.ebay.es/itm/377564658929?_skw=lego+72151&hash=item57e89b7cf1%3Ag%3AjmYAAeSwKnRqzOwd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "48608115 LEGO® Evoli (72151), LEGO Pokémon Piedras de Construcción (587 uds) Nuevo"
+    },
+    {
+     "tienda": "lego",
+     "precio": 59.99,
+     "envio": 0.0,
+     "total": 59.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=72151"
+    }
+   ],
+   "u": "/set/72151-eevee/"
+  },
+  {
    "id": "72160",
    "set": "72160",
    "nombre": "Pokémon Arcanine",
@@ -27235,7 +25119,7 @@
    "id": "72168",
    "set": "72168",
    "nombre": "Pokémon Rayquaza",
-   "img": "https://media.game.es/COVERV2/3D_L/270/270318.png",
+   "img": "https://media.game.es/COVERV2/3D_L/262/262801.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -27513,6 +25397,61 @@
    "u": "/set/76934-speed-champions-supercoche-ferrari-f40/"
   },
   {
+   "id": "77243",
+   "set": "77243",
+   "nombre": "SPEED CHAMPIONS 77243: Coche de Carreras Oracle Red Bull Racing RB20 F1®",
+   "img": "https://img3.slatic.net/g/fb/kf/E625ad927d4914021b250a8a88719044bf.png",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 37.99,
+     "envio": 0.0,
+     "total": 37.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370081192766702-s2087277396421870.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.18,
+     "envio": 6.99,
+     "total": 32.17,
+     "url": "https://www.ebay.es/itm/407369882988?_skw=lego+77243&hash=item5ed9231d6c%3Ag%3A5QEAAeSwZB9qcHQA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77243 Fórmula 1 Oracle Red Bull Racing RB20 nuevo sellado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.9,
+     "envio": 5.99,
+     "total": 32.89,
+     "url": "https://www.ebay.es/itm/237084240646?_skw=lego+77243&hash=item3733526b06%3Ag%3A2fIAAeSwWQxqsq1q&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 77243 Oracle Red Bull™ Racing RB20 F1™ coche de carreras"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.9,
+     "envio": 11.9,
+     "total": 36.8,
+     "url": "https://www.ebay.es/itm/197673537763?_skw=lego+77243&hash=item2e0642d0e3%3Ag%3AsIYAAeSwb-xouq%7EF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO SPEED CHAMPIONS Set 77243 Oracle Red Bull Racing Rb20 F1 coche de carreras"
+    },
+    {
+     "tienda": "lego",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=77243"
+    }
+   ],
+   "u": "/set/77243-speed-champions-coche-de-carreras-oracle-red-bull-racing-rb20-f1/"
+  },
+  {
    "id": "77246",
    "set": "77246",
    "nombre": "SPEED CHAMPIONS 77246: Coche de Carreras Visa Cash App RB VCARB 01 F1®",
@@ -27566,6 +25505,61 @@
     }
    ],
    "u": "/set/77246-speed-champions-coche-de-carreras-visa-cash-app-rb-vcarb-01-f1/"
+  },
+  {
+   "id": "77255",
+   "set": "77255",
+   "nombre": "SPEED CHAMPIONS 77255: Rayo McQueen",
+   "img": "https://img3.slatic.net/g/fb/kf/Efec66ad9f0b54f03843d0848a48085e8p.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 32.99,
+     "envio": 0.0,
+     "total": 32.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374673354907654-s6187633751515142.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.0,
+     "envio": 4.5,
+     "total": 29.5,
+     "url": "https://www.ebay.es/itm/398123538475?_skw=lego+77255&hash=item5cb203182b%3Ag%3AAO4AAeSw8z5qQ6c5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nGVH9JpdL5%2BLeDBE7L0UHIkPZqYH1BAqiytu3pcz2EjO9PnE1bamtSvDbmx961MtoZmVljDEwaBqQUI9kymN2Fc7%2F5QGehVVzpSzOluhib%2F7gQmBG5A%2FAEyARoXXytXYklvrBioHfTaD0dyu6Mt12OQJ8mfujFuu5cFjUM1%2FdJnCLJIJKo9PKRgdIUqeewFZFOsLVT3GPpE9d6nlmwJEgMhcZkiyGX90DEJKcOjq2AUKnydjrZ8ZfEXqFXwBGaxokT%2BtGCnKx974Pcr9R8nCkPmf4r2jj9OPJ13XClrSAD5w%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Speed Champions 77255 Rayo McQueen Pixar Disney Cars"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.15,
+     "envio": 6.99,
+     "total": 33.14,
+     "url": "https://www.ebay.es/itm/407369905911?_skw=lego+77255&hash=item5ed92376f7%3Ag%3AXfQAAeSwWXRqadPp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77255 - Lightning McQueen - Disney - nuevo sellado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 29.0,
+     "envio": 4.99,
+     "total": 33.99,
+     "url": "https://www.ebay.es/itm/206161382338?_skw=lego+77255&hash=item30002d0bc2%3Ag%3A3nkAAeSwVQlpjfMo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Speed Champions 77255 Rayo McQueen Pixar Disney Cars"
+    },
+    {
+     "tienda": "lego",
+     "precio": 27.99,
+     "envio": 0.0,
+     "total": 27.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=77255"
+    }
+   ],
+   "u": "/set/77255-speed-champions-rayo-mcqueen/"
   },
   {
    "id": "10240",
@@ -27926,6 +25920,61 @@
     }
    ],
    "u": "/set/75380-diorama-carrera-de-vainas-de-mos-espa/"
+  },
+  {
+   "id": "75398",
+   "set": "75398",
+   "nombre": "STAR WARS 75398: C-3PO™",
+   "img": "https://img3.slatic.net/g/fb/kf/E436b8c940f6448d0b173e35fc792bd21s.png",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 149.99,
+     "envio": 0.0,
+     "total": 149.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370077915916258-s2087274106562530.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 95.0,
+     "envio": 14.88,
+     "total": 109.88,
+     "url": "https://www.ebay.es/itm/237190560442?_skw=lego+75398&hash=item3739a8baba%3Ag%3A4i0AAOSwloJmq6Vq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Star Wars 75398 - Kit C-3PO - NUEVO/EMBALAJE ORIGINAL - Liquidación coleccionista"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 90.0,
+     "envio": 20.0,
+     "total": 110.0,
+     "url": "https://www.ebay.es/itm/900057575597?_skw=lego+75398&hash=itemd18f9cb0ad%3Ag%3AbnQAAeSwfgxq57wL&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego C-3PO Star Wars 75398 Disney Nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 108.97,
+     "envio": 13.56,
+     "total": 122.53,
+     "url": "https://www.ebay.es/itm/377293461878?_skw=lego+75398&hash=item57d8715976%3Ag%3A4%7E8AAeSw1%7ExqPD%7E5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75398 C-3PO Nuevo Y Embalaje Original"
+    },
+    {
+     "tienda": "lego",
+     "precio": 139.99,
+     "envio": 0.0,
+     "total": 139.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75398"
+    }
+   ],
+   "u": "/set/75398-c-3po/"
   },
   {
    "id": "71365",
@@ -28598,42 +26647,6 @@
    "u": "/set/77260-speed-champions-toyota-supra-mk4-de-a-todo-gas/"
   },
   {
-   "id": "76935",
-   "set": "76935",
-   "nombre": "Speed Champions: Nascar Next Gen Chevrolet Camaro Zl1",
-   "img": "https://media.game.es/COVERV2/3D_L/232/232639.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 26.99,
-     "envio": 0.0,
-     "total": 26.99,
-     "url": "https://www.game.es/lego-speed-champions-nascar-next-gen-chevrolet-camaro-zl1-76935/232639",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76935-speed-champions-nascar-next-gen-chevrolet-camaro-zl1/"
-  },
-  {
-   "id": "059967",
-   "set": "059967",
-   "nombre": "Star Wars (Platinum)",
-   "img": "https://media.game.es/COVERV2/3D_L/059/059967.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 4.95,
-     "envio": 0.0,
-     "total": 4.95,
-     "url": "https://www.game.es/lego-star-wars-platinum/059967",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/059967-platinum/"
-  },
-  {
    "id": "n:lego star wars dise o de cabeza de darth vader",
    "set": null,
    "nombre": "Star Wars - Diseño de cabeza de Darth Vader",
@@ -28650,6 +26663,61 @@
     }
    ],
    "u": "/set/n-lego-star-wars-dise-o-de-cabeza-de-darth-vader-diseno-de-cabeza-de-d/"
+  },
+  {
+   "id": "75400",
+   "set": "75400",
+   "nombre": "Star Wars 75400 Microfighters del caza estelar Jedi de Plo Koon Lego",
+   "img": "https://img3.slatic.net/g/fb/kf/E8f17ea93abd246c9a64de97a9126e804l.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 21.3,
+     "envio": 0.0,
+     "total": 21.3,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370662037868028-s2087842236640764.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 9.71,
+     "envio": 8.0,
+     "total": 17.71,
+     "url": "https://www.ebay.es/itm/366835397111?_skw=lego+75400&hash=item556917f1f7%3Ag%3A5wIAAeSwldpp%7EuQG&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "DE CAJA LEGO STAR WARS BARCO 75400 plo koon 's jedi microfighters"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.18,
+     "envio": 8.0,
+     "total": 18.18,
+     "url": "https://www.ebay.es/itm/137968871139?_skw=lego+75400&hash=item201f95e6e3%3Ag%3A3CkAAeSwHb1pEaNk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "DE CAJA LEGO STAR WARS BARCO 75400 plo koon 's jedi microfighters"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.0,
+     "envio": 9.95,
+     "total": 21.95,
+     "url": "https://www.ebay.es/itm/860004361946?_skw=lego+75400&hash=itemc83c4126da%3Ag%3AqJIAAeSwbzBqwRY-&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l3si5c5%2FI%2FgQ9aZ5xA9nwFAqiBCh4mxS1Hlq93rDAUHLMyVjNgDZNubAjIf2WMXdJn0XusEhSSWck656iTRCaPZ42hauGwcvy1A8Kv1FWteN60Q6JstWBI0hRfuPiXlIRoip3mqET4TWo0qQb2RTThGNmluckqv2tTb1YyaDWfoedXAQICJdOWCiJFrlQm996RAQr5HJjIB6KVYpwc99tK4ZdcOPZ7H%2BJrystA0k5%2Bv3f%2BRcBk8e9oLr2wjb1%2Bxn3u752SZ9mZO4LVzoYJBovKuoEXVMpUhjpDpR5fhuOhJg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75400 Plo Koons Jedi Starfighter Microfighter"
+    },
+    {
+     "tienda": "lego",
+     "precio": 14.99,
+     "envio": 0.0,
+     "total": 14.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75400"
+    }
+   ],
+   "u": "/set/75400-microfighters-del-caza-estelar-jedi-de-plo-koon-lego/"
   },
   {
    "id": "75403",
@@ -28705,6 +26773,106 @@
     }
    ],
    "u": "/set/75403-grogu-con-aerocuna/"
+  },
+  {
+   "id": "75404",
+   "set": "75404",
+   "nombre": "Star Wars 75404 Nave de Asalto Clase Acclamator",
+   "img": "https://img3.slatic.net/g/fb/kf/Ea36ae29822d345caaa40ed7b750ffa8aH.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 49.9,
+     "envio": 0.0,
+     "total": 49.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1367910844870626-s2085554078584802.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 20.27,
+     "envio": 12.37,
+     "total": 32.64,
+     "url": "https://www.ebay.es/itm/316575225621?_skw=lego+75404&hash=item49b55a9715%3Ag%3AfZcAAOSwsD5n59Yf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "de montaje en pared para LEGO Star Wars (75404) nave de asalto clase aclamador"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 40.45,
+     "envio": 14.49,
+     "total": 54.94,
+     "url": "https://www.ebay.es/itm/127899724219?_skw=lego+75404&hash=item1dc76ae9bb%3Ag%3Ar%7EUAAOSwEGlnhRMg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars: Assault Ship clase Acclamator (75404)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 34.99,
+     "envio": 19.99,
+     "total": 54.98,
+     "url": "https://www.ebay.es/itm/137947911989?_skw=lego+75404&hash=item201e561735%3Ag%3AcoIAAeSw6iJrAIvD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75404 Set Nuevo Sin Abrir ⚡ Envío"
+    }
+   ],
+   "u": "/set/75404-nave-de-asalto-clase-acclamator/"
+  },
+  {
+   "id": "75439",
+   "set": "75439",
+   "nombre": "Star Wars 75439 Darth Vader Bust Star Wars",
+   "img": "https://img3.slatic.net/g/fb/kf/E81c0adc51f0f4c65811f36595de95640s.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 58.99,
+     "envio": 0.0,
+     "total": 58.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374663796679830-s6187603878745238.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.0,
+     "envio": 6.0,
+     "total": 45.0,
+     "url": "https://www.ebay.es/itm/860102567703?_skw=lego+75439&hash=itemc8421ba717%3Ag%3A8oIAAeSwVnJq5uxD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75439 busto de Darth Vader"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.0,
+     "envio": 9.9,
+     "total": 54.9,
+     "url": "https://www.ebay.es/itm/137585096055?_skw=lego+75439&hash=item2008b5f577%3Ag%3ACu4AAeSwcUpqcfQS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 75439 Star Wars - busto de Darth Vader"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 34.9,
+     "envio": 20.0,
+     "total": 54.9,
+     "url": "https://www.ebay.es/itm/800813250497?_skw=lego+75439&hash=itemba743077c1%3Ag%3AgYsAAeSwJFFqnTqa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "31297853 LEGO Darth Vader Busto (75439), LEGO Star Wars *NUEVO*"
+    },
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75439"
+    }
+   ],
+   "u": "/set/75439-darth-vader-bust-star-wars/"
   },
   {
    "id": "n:lego star wars at at lego star wars lego",
@@ -28851,24 +27019,6 @@
     }
    ],
    "u": "/set/n-lego-star-wars-c-3po-c-3po/"
-  },
-  {
-   "id": "75418",
-   "set": "75418",
-   "nombre": "Star Wars Calendario de Adviento",
-   "img": "https://media.game.es/COVERV2/3D_L/244/244796.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 24.99,
-     "envio": 0.0,
-     "total": 24.99,
-     "url": "https://www.game.es/lego-star-wars-calendario-de-adviento-75418/244796",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/75418-calendario-de-adviento/"
   },
   {
    "id": "n:lego star wars caminante at at de pan de jengibre juguetes lego",
@@ -29795,6 +27945,51 @@
    "u": "/set/n-lego-star-wars-meca-de-soldado-clon-de-choque-lego-star-wars-lego-me/"
   },
   {
+   "id": "75391",
+   "set": "75391",
+   "nombre": "Star Wars Microfighter Ala-Y del Capitan Rex Lego",
+   "img": "https://img3.slatic.net/g/fb/kf/E6226ab77dfdc4ee895183d602148545bK.jpeg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 19.5,
+     "envio": 0.0,
+     "total": 19.5,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1370661454537134-s2087842156044718.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.18,
+     "envio": 8.0,
+     "total": 18.18,
+     "url": "https://www.ebay.es/itm/366835401141?_skw=lego+75391&hash=item55691801b5%3Ag%3AHy4AAeSw16pp%7EuO%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.18,
+     "envio": 8.0,
+     "total": 18.18,
+     "url": "https://www.ebay.es/itm/137968869462?_skw=lego+75391&hash=item201f95e056%3Ag%3AxnkAAeSwd29pEaOq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "DE CAJA LEGO STAR WARS NAVSEAU 75391 CAPITÁN REX Y WING Y MICROFIGHTERS"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.99,
+     "envio": 8.0,
+     "total": 18.99,
+     "url": "https://www.ebay.es/itm/287486766114?_skw=lego+75391&hash=item42ef8bec22%3Ag%3ABKgAAeSwb81pDLiO&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "CAJA SELLADA LEGO STAR WARS NAVE 75391 CAPITÁN REX Y-WING Y WING"
+    }
+   ],
+   "u": "/set/75391-microfighter-ala-y-del-capitan-rex-lego/"
+  },
+  {
    "id": "n:lego star wars microfighter caza estelar jedi de plo koon lego star wars lego",
    "set": null,
    "nombre": "Star Wars Microfighter: Caza Estelar Jedi de Plo Koon Lego star wars LEGO",
@@ -29959,34 +28154,6 @@
    "u": "/set/n-lego-star-wars-pack-de-combate-asedio-de-mandalore-lego-star-wars-le/"
   },
   {
-   "id": "75412",
-   "set": "75412",
-   "nombre": "Star Wars Pack de Combate: Soldado de la Muerte y Soldado de la Noche",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242962.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-star-wars-pack-de-combate-soldado-de-la-muerte-y-soldado-de-la-noche-75412/242962",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75412"
-    }
-   ],
-   "u": "/set/75412-pack-de-combate-soldado-de-la-muerte-y-soldado-de-la-noche/"
-  },
-  {
    "id": "n:lego star wars rebuild the galaxy speeder de nieve force burner",
    "set": null,
    "nombre": "Star Wars Rebuild The Galaxy Speeder de Nieve Force Burner",
@@ -30089,7 +28256,7 @@
    "id": "75414",
    "set": "75414",
    "nombre": "Star Wars Speeder de Nieve Force Burner",
-   "img": "https://media.game.es/COVERV2/3D_L/258/258910.png",
+   "img": "https://media.game.es/COVERV2/3D_L/245/245361.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -30250,24 +28417,6 @@
    "u": "/set/n-lego-star-wars-the-razor-crest-lego-star-wars-lego-the-razor-crest-l/"
   },
   {
-   "id": "75386",
-   "set": "75386",
-   "nombre": "Star Wars: Batalla Entre Paz Vizsla Y Moff Gideon",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251435.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 24.99,
-     "envio": 0.0,
-     "total": 24.99,
-     "url": "https://www.game.es/lego-star-wars-batalla-entre-paz-vizsla-y-moff-gideon-75386-reacondicionado/251435",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/75386-batalla-entre-paz-vizsla-y-moff-gideon/"
-  },
-  {
    "id": "75328",
    "set": "75328",
    "nombre": "Star Wars: Casco de Mandalorian",
@@ -30294,42 +28443,6 @@
     }
    ],
    "u": "/set/75328-casco-de-mandalorian/"
-  },
-  {
-   "id": "75388",
-   "set": "75388",
-   "nombre": "Star Wars: Caza Estelar del Jedi Bob",
-   "img": "https://media.game.es/COVERV2/3D_L/231/231721.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-star-wars-caza-estelar-del-jedi-bob-75388/231721",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/75388-caza-estelar-del-jedi-bob/"
-  },
-  {
-   "id": "75393",
-   "set": "75393",
-   "nombre": "Star Wars: Caza TIE y Ala-X Fusionados 75393 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/260/260244.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://www.game.es/lego-star-wars-caza-tie-y-ala-x-fusionados-75393-reacondicionado/260244",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/75393-caza-tie-y-ala-x-fusionados-reacondicionado/"
   },
   {
    "id": "143468",
@@ -30366,42 +28479,6 @@
     }
    ],
    "u": "/set/151931-el-despertar-de-la-fuerza/"
-  },
-  {
-   "id": "137912",
-   "set": "137912",
-   "nombre": "Star Wars: El Despertar de la Fuerza",
-   "img": "https://media.game.es/COVERV2/3D_L/137/137912.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-star-wars-el-despertar-de-la-fuerza-seminuevo/137912",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/137912-el-despertar-de-la-fuerza/"
-  },
-  {
-   "id": "143590",
-   "set": "143590",
-   "nombre": "Star Wars: El Despertar de la Fuerza",
-   "img": "https://media.game.es/COVERV2/3D_L/143/143590.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 12.95,
-     "envio": 0.0,
-     "total": 12.95,
-     "url": "https://www.game.es/lego-star-wars-el-despertar-de-la-fuerza-seminuevo/143590",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/143590-el-despertar-de-la-fuerza/"
   },
   {
    "id": "75389",
@@ -30450,64 +28527,10 @@
    "u": "/set/207678-la-saga-skywalker/"
   },
   {
-   "id": "168967",
-   "set": "168967",
-   "nombre": "Star Wars: La Saga Skywalker",
-   "img": "https://media.game.es/COVERV2/3D_L/168/168967.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-star-wars-la-saga-skywalker/168967",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/168967-la-saga-skywalker/"
-  },
-  {
-   "id": "182839",
-   "set": "182839",
-   "nombre": "Star Wars: La Saga Skywalker",
-   "img": "https://media.game.es/COVERV2/3D_L/182/182839.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-star-wars-la-saga-skywalker/182839",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/182839-la-saga-skywalker/"
-  },
-  {
-   "id": "205685",
-   "set": "205685",
-   "nombre": "Star Wars: La Saga Skywalker",
-   "img": "https://media.game.es/COVERV2/3D_L/205/205685.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-star-wars-la-saga-skywalker-seminuevo/205685",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/205685-la-saga-skywalker/"
-  },
-  {
    "id": "75373",
    "set": "75373",
    "nombre": "Star Wars: Pack De Combate: Emboscada En Mandalore",
-   "img": "https://media.game.es/COVERV2/3D_L/230/230605.png",
+   "img": "https://media.game.es/COVERV2/3D_L/245/245509.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -30652,19 +28675,46 @@
    "u": "/set/76330-dc-logotipo-de-batman/"
   },
   {
-   "id": "76307",
-   "set": "76307",
-   "nombre": "Super Heroes Marvel Armadura Robótica de Iron Man vs. Ultrón",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251846.png",
+   "id": "76308",
+   "set": "76308",
+   "nombre": "Super Heroes Marvel Armadura Robotica de Spider-Man vs. el Anti-Venom",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/281779-specific_photo1.jpg?20261024102820",
    "ofertas": [
     {
-     "tienda": "game",
-     "precio": 8.99,
+     "tienda": "todoconsolas",
+     "precio": 11.95,
      "envio": 0.0,
-     "total": 8.99,
-     "url": "https://www.game.es/lego-super-heroes-marvel-armadura-robotica-de-iron-man-vs-ultron-76307-reacondicionado/251846",
-     "stock": false,
+     "total": 11.95,
+     "url": "https://www.awin1.com/pclick.php?p=46680820158&a=3149016&m=106903&clickref=bloques",
+     "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 13.92,
+     "envio": 8.0,
+     "total": 21.92,
+     "url": "https://www.ebay.es/itm/147668053581?_skw=lego+76308&hash=item2261b3ae4d%3Ag%3AILAAAeSwZbdq7Nd4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "DE CAJA LEGO MARVEL AVENGERS 76308 armadura araña-hombre mech vs anti-veneno"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.5,
+     "envio": 8.9,
+     "total": 25.4,
+     "url": "https://www.ebay.es/itm/317572753181?_skw=lego+76308&hash=item49f0cfa71d%3Ag%3AHLgAAeSwrWlq8twz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Mech Spider-Man Contra Anti-Venom 76308 LEGO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.14,
+     "envio": 19.52,
+     "total": 29.66,
+     "url": "https://www.ebay.es/itm/287762441836?_skw=lego+76308&hash=item42fffa666c%3Ag%3APfsAAeSwoG9rCUaP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Spider-Man Mech vs Anti-Venom Set 76308 107 Piezas Sellado"
     },
     {
      "tienda": "lego",
@@ -30674,10 +28724,10 @@
      "stock": true,
      "titulo": null,
      "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76307"
+     "url": "https://www.lego.com/es-es/search?q=76308"
     }
    ],
-   "u": "/set/76307-armadura-robotica-de-iron-man-vs-ultron/"
+   "u": "/set/76308-armadura-robotica-de-spider-man-vs-el-anti-venom/"
   },
   {
    "id": "76343",
@@ -30820,62 +28870,6 @@
    "u": "/set/76325-quinjet-de-vengadores-la-era-de-ultron/"
   },
   {
-   "id": "76321",
-   "set": "76321",
-   "nombre": "Super Heroes Marvel Spider-Man Vs. Doc Ock: Escena Del Tren Subterráneo",
-   "img": "https://media.game.es/COVERV2/3D_L/244/244786.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-super-heroes-marvel-spider-man-vs-doc-ock-escena-del-tren-subterraneo-76321/244786",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76321"
-    }
-   ],
-   "u": "/set/76321-spider-man-vs-doc-ock-escena-del-tren-subterraneo/"
-  },
-  {
-   "id": "76335",
-   "set": "76335",
-   "nombre": "Super Heroes Marvel Spider-Man Vs. Moto del Motorista Fantasma",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251553.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-super-heroes-marvel-spider-man-vs-moto-del-motorista-fantasma-76335/251553",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76335"
-    }
-   ],
-   "u": "/set/76335-spider-man-vs-moto-del-motorista-fantasma/"
-  },
-  {
    "id": "76324",
    "set": "76324",
    "nombre": "Super Heroes Marvel Spider-Man Vs. Oscorp",
@@ -31004,24 +28998,6 @@
     }
    ],
    "u": "/set/76339-los-4-fantasticos-h-e-r-b-i-e/"
-  },
-  {
-   "id": "76290",
-   "set": "76290",
-   "nombre": "Super Heroes Marvel: Vengadores Vs. Leviatán",
-   "img": "https://media.game.es/COVERV2/3D_L/245/245532.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-super-heroes-marvel-vengadores-vs-leviatan-76290-reacondicionado/245532",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/76290-vengadores-vs-leviatan/"
   },
   {
    "id": "72055",
@@ -31175,7 +29151,7 @@
    "id": "72034",
    "set": "72034",
    "nombre": "Super Mario Kart: Bebé Mario vs. Bebé Luigi 72034 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235928.png",
+   "img": "https://media.game.es/COVERV2/3D_L/267/267616.png",
    "ofertas": [
     {
      "tienda": "game",
@@ -31188,24 +29164,6 @@
     }
    ],
    "u": "/set/72034-kart-bebe-mario-vs-bebe-luigi-reacondicionado/"
-  },
-  {
-   "id": "72035",
-   "set": "72035",
-   "nombre": "Super Mario Kart: Garaje de Toad",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235929.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 12.99,
-     "envio": 0.0,
-     "total": 12.99,
-     "url": "https://www.game.es/lego-super-mario-kart-garaje-de-toad-72035-reacondicionado/243414",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/72035-kart-garaje-de-toad/"
   },
   {
    "id": "72061",
@@ -31411,34 +29369,6 @@
    "u": "/set/72057-yoshi-en-la-casa-de-mario/"
   },
   {
-   "id": "71440",
-   "set": "71440",
-   "nombre": "Super Mario: Aventuras interactivas con LEGO Luigi",
-   "img": "https://media.game.es/COVERV2/3D_L/236/236124.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 24.99,
-     "envio": 0.0,
-     "total": 24.99,
-     "url": "https://www.game.es/lego-super-mario-aventuras-interactivas-con-lego-luigi-71440-reacondicionado/236124",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=71440"
-    }
-   ],
-   "u": "/set/71440-aventuras-interactivas-con-lego-luigi/"
-  },
-  {
    "id": "72050",
    "set": "72050",
    "nombre": "Super Mario: Mario Kart Luigi y Mach 8",
@@ -31465,24 +29395,6 @@
     }
    ],
    "u": "/set/72050-mario-kart-luigi-y-mach-8/"
-  },
-  {
-   "id": "71438",
-   "set": "71438",
-   "nombre": "Super Mario: Super Mario World Mario y Yoshi 71438 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/243/243435.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 89.99,
-     "envio": 0.0,
-     "total": 89.99,
-     "url": "https://www.game.es/lego-super-mario-super-mario-world-mario-y-yoshi-71438-reacondicionado/243435",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/71438-super-mario-world-mario-y-yoshi-reacondicionado/"
   },
   {
    "id": "42141",
@@ -31728,6 +29640,61 @@
     }
    ],
    "u": "/set/42202-moto-ducati-panigale-v4-s/"
+  },
+  {
+   "id": "42206",
+   "set": "42206",
+   "nombre": "Technic 42206 Coche Oracle Red Bull Racing RB20 F1",
+   "img": "https://img3.slatic.net/g/fb/kf/Edc2a456a12164b92b1ce42d80236fc2aK.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 229.9,
+     "envio": 0.0,
+     "total": 229.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1373118939789887-s2089796349102655.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 82.62,
+     "envio": 26.24,
+     "total": 108.86,
+     "url": "https://www.ebay.es/itm/257876277540?_skw=lego+42206&hash=item3c0a9fb924%3Ag%3As2kAAeSwtWRrCtR4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Bloques de construcción de automóviles Red Bull RB19 F1 42206 SIN USAR, EN CAJA 1639 piezas Technic - ¡EN CAJA!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 169.95,
+     "envio": 0.0,
+     "total": 169.95,
+     "url": "https://www.ebay.es/itm/840071895031?_skw=lego+42206&hash=itemc3982fd7f7%3Ag%3AKG0AAeSwdxZq42xz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO TECHNIC `` ORACLE RED BULL RACING RB20 F1 ´´ Ref 42206 NUEVO A ESTRENAR"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 150.0,
+     "envio": 25.0,
+     "total": 175.0,
+     "url": "https://www.ebay.es/itm/800981453715?_skw=lego+42206&hash=itemba7e370b93%3Ag%3Aln8AAeSwh3drDEo8&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42206 Oracle Red Bull Racing coche de carreras 1639 piezas caja 18+"
+    },
+    {
+     "tienda": "lego",
+     "precio": 229.99,
+     "envio": 0.0,
+     "total": 229.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42206"
+    }
+   ],
+   "u": "/set/42206-coche-oracle-red-bull-racing-rb20-f1/"
   },
   {
    "id": "42215",
@@ -31994,34 +29961,6 @@
     }
    ],
    "u": "/set/n-lego-technic-coche-ferrari-sf-24-f1-lego-technic-lego-coche-ferrari/"
-  },
-  {
-   "id": "42210",
-   "set": "42210",
-   "nombre": "Technic Coche Nissan Skyline GT-R (R34) de 2 Fast 2 Furious 42210 (REACONDICIONADO)",
-   "img": "https://media.game.es/COVERV2/3D_L/257/257233.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "url": "https://www.game.es/lego-technic-coche-nissan-skyline-gt-r-r34-de-2-fast-2-furious-42210-reacondicionado/257233",
-     "stock": false,
-     "titulo": null
-    },
-    {
-     "tienda": "lego",
-     "precio": 139.99,
-     "envio": 0.0,
-     "total": 139.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42210"
-    }
-   ],
-   "u": "/set/42210-coche-nissan-skyline-gt-r-r34-de-2-fast-2-furious-reacondicionad/"
   },
   {
    "id": "42218",
@@ -32967,24 +30906,6 @@
    "u": "/set/121767-vengadores/"
   },
   {
-   "id": "121785",
-   "set": "121785",
-   "nombre": "Vengadores",
-   "img": "https://media.game.es/COVERV2/3D_L/121/121785.png",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://www.game.es/lego-vengadores-seminuevo-xbox-360/121785",
-     "stock": false,
-     "titulo": null
-    }
-   ],
-   "u": "/set/121785-vengadores/"
-  },
-  {
    "id": "n:lego vincent van gogh los girasoles",
    "set": null,
    "nombre": "Vincent van Gogh: Los Girasoles",
@@ -33413,6 +31334,61 @@
    "u": "/set/10469-duplo-bluey-pizzeras-con-muffin-y-bluey-juego-educativo/"
   },
   {
+   "id": "11373",
+   "set": "11373",
+   "nombre": "® 11373 Icons El Señor de los Anillos: Casco de Sauron Kit de Construcción y Decoración Coleccionable con Base de Exposición para Adultos a partir de 18 Años",
+   "img": "https://img3.slatic.net/g/fb/kf/E7388bcfa39834076b6083e1c1598803aj.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 59.99,
+     "envio": 0.0,
+     "total": 59.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374528587531032-s6187238091633432.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.0,
+     "envio": 14.27,
+     "total": 60.27,
+     "url": "https://www.ebay.es/itm/860079611134?_skw=lego+11373&hash=itemc840bd5cfe%3Ag%3AGzIAAeSwmOtq3N%7E9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Icons 11373 El Señor de los Anillos: Casco de Sauron ¡NUEVO EMBALAJE ORIGINAL!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.0,
+     "envio": 12.99,
+     "total": 71.99,
+     "url": "https://www.ebay.es/itm/377601959340?_skw=lego+11373&hash=item57ead4a5ac%3Ag%3AWEMAAeSwYXRq4Qtm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7krHtpAb1QvqD8iC45RMKTvi8h2c7yUzCPADPWcrVyV7vxArR%2FfqBD3zYmNV0UCsBYzqj97f%2BawzY9sSM%2BTu1Q1EQ2tMQh2ONUArJTwRAgmUVczB7MfOIRlohY2LqXdxQOvAOdpsg0%2B%2FlqC7aw9OX4j7CI7NBwjEpzmytwj2YEu5%2BWp41zK1PNDUC7D--jSFxhTtv7rJR%2Bz23TJdrV7Xr6VrEkWWPUqFzE8O2nFbQKd0iFTsX6Wdj9iDo420%2FiGaex82O4wVUKBm6YK3aqWdoTuomMUYDgsPE08SlOjNnBOrg%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Icons 11373 El Señor de los Anillos: Casco de Sauron ¡NUEVO EMBALAJE ORIGINAL!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 69.75,
+     "envio": 15.0,
+     "total": 84.75,
+     "url": "https://www.ebay.es/itm/206093145270?_skw=lego+11373&hash=item2ffc1bd4b6%3Ag%3AAFQAAeSwJfhqjxPm&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 11373 Iconos El Señor de los Anillos: Casco de Sauron"
+    },
+    {
+     "tienda": "lego",
+     "precio": 74.99,
+     "envio": 0.0,
+     "total": 74.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=11373"
+    }
+   ],
+   "u": "/set/11373-icons-el-senor-de-los-anillos-casco-de-sauron-kit-de-construccio/"
+  },
+  {
    "id": "11504",
    "set": "11504",
    "nombre": "® 11504 Botanicals Lirio de la Paz - Planta de Interior con Maceta Artificial, Decoración del Salón y Dormitorio, Maqueta para Adultos con Flor y Capullos Blancos",
@@ -33466,6 +31442,61 @@
     }
    ],
    "u": "/set/11504-botanicals-lirio-de-la-paz-planta-de-interior-con-maceta-artific/"
+  },
+  {
+   "id": "11505",
+   "set": "11505",
+   "nombre": "® 11505 Botanicals Setas del Bosque – Kit de Construcción para Decoración",
+   "img": "https://img3.slatic.net/g/fb/kf/E5926d38749ec4472b05b31dd393d305e2.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 67.9,
+     "envio": 0.0,
+     "total": 67.9,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374649268106511-s6187577404917007.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 68.0,
+     "envio": 10.9,
+     "total": 78.9,
+     "url": "https://www.ebay.es/itm/800880709496?_skw=lego+11505&hash=itemba7835cf78%3Ag%3AazsAAeSw3P5q7Hp5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals 11505 Setas del Bosque NUEVO SELLADO 🙂 🙂"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 70.88,
+     "envio": 15.5,
+     "total": 86.38,
+     "url": "https://www.ebay.es/itm/366825132103?_skw=lego+11505&hash=item55687b5047%3Ag%3AP1AAAeSw08RrBjx6&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals 11505 setas del bosque 11505"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 72.97,
+     "envio": 15.0,
+     "total": 87.97,
+     "url": "https://www.ebay.es/itm/206302839197?_skw=lego+11505&hash=item30089b819d%3Ag%3AW5AAAeSwJHRq6J6o&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 11505 Flores Botánica Setas del Bosque"
+    },
+    {
+     "tienda": "lego",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=11505"
+    }
+   ],
+   "u": "/set/11505-botanicals-setas-del-bosque-kit-de-construccion-para-decoracion/"
   },
   {
    "id": "11510",
@@ -33576,6 +31607,61 @@
     }
    ],
    "u": "/set/21064-architecture-paris-ciudad-del-amor-maqueta-3d-de-miniatura-para/"
+  },
+  {
+   "id": "21372",
+   "set": "21372",
+   "nombre": "® 21372 Ideas La Catrina – Set de Construcción – Decoración para el Día de Muertos",
+   "img": "https://img3.slatic.net/g/fb/kf/E16bc6b35d1dc4d1ebba88bd59a92d289x.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 113.99,
+     "envio": 0.0,
+     "total": 113.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374741377587073-s6187867521501057.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 89.99,
+     "envio": 20.0,
+     "total": 109.99,
+     "url": "https://www.ebay.es/itm/800892115836?_skw=lego+21372&hash=itemba78e3db7c%3Ag%3AueAAAeSwBvtq8FAT&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "22916938 LEGO® La Catrina (21372), LEGO Ideas nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.99,
+     "envio": 10.0,
+     "total": 119.99,
+     "url": "https://www.ebay.es/itm/287768395388?_skw=lego+21372&hash=item4300553e7c%3Ag%3AWlEAAeSwaBRrDLvB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas 21372 La Catrina NUEVO SELLADO IDEA REGALO NUEVO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 99.98,
+     "envio": 20.92,
+     "total": 120.9,
+     "url": "https://www.ebay.es/itm/840054781392?_skw=lego+21372&hash=itemc3972ab5d0%3Ag%3AsdIAAeSw-bJq3Itt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas - La Catrina Nuevo Sellado Embalaje Seguro (21372)"
+    },
+    {
+     "tienda": "lego",
+     "precio": 119.99,
+     "envio": 0.0,
+     "total": 119.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21372"
+    }
+   ],
+   "u": "/set/21372-ideas-la-catrina-set-de-construccion-decoracion-para-el-dia-de-m/"
   },
   {
    "id": "31220",
@@ -33798,6 +31884,61 @@
    "u": "/set/31389-creator-3en1-noria-clasica-de-juguete-maqueta-de-atraccion/"
   },
   {
+   "id": "42231",
+   "set": "42231",
+   "nombre": "® 42231 Technic Coche Dodge Charger R/T de Fast and Furious - Kit de Maquetas",
+   "img": "https://img3.slatic.net/g/fb/kf/Ed65e9445e3cb4347a2453319bc794563i.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 142.49,
+     "envio": 0.0,
+     "total": 142.49,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374649302152583-s6187571780101511.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 115.0,
+     "envio": 12.0,
+     "total": 127.0,
+     "url": "https://www.ebay.es/itm/860166100933?_skw=lego+42231&hash=itemc845e517c5%3Ag%3AsL4AAeSw1OVrAi8d&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic Fast & Furious Dodge Charger R/T 42231 Juego completo 1516 piezas"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 115.92,
+     "envio": 26.62,
+     "total": 142.54,
+     "url": "https://www.ebay.es/itm/800981682999?_skw=lego+42231&hash=itemba7e3a8b37%3Ag%3AussAAeSwBMBrCv-K&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Technic 42231 Coche Dodge Charger Rápido y Furioso R/T"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 140.0,
+     "envio": 15.5,
+     "total": 155.5,
+     "url": "https://www.ebay.es/itm/366825132183?_skw=lego+42231&hash=item55687b5097%3Ag%3A5skAAeSwN85rAkOC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42231 Rápido y Furioso Dodge Charger R/T Auto 42231"
+    },
+    {
+     "tienda": "lego",
+     "precio": 149.99,
+     "envio": 0.0,
+     "total": 149.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42231"
+    }
+   ],
+   "u": "/set/42231-technic-coche-dodge-charger-r-t-de-fast-and-furious-kit-de-maque/"
+  },
+  {
    "id": "42239",
    "set": "42239",
    "nombre": "® 42239 Technic Batmobile Tumbler – Coche Teledirigido de Juguete",
@@ -34016,6 +32157,61 @@
     }
    ],
    "u": "/set/42700-friends-noria-cupcakes-y-golosinas-de-juguete-y-2-mini-munecos/"
+  },
+  {
+   "id": "43015",
+   "set": "43015",
+   "nombre": "® 43015 | Editions Lionel Messi: Leyenda del Fútbol de Juguete - Maqueta 3D",
+   "img": "https://img3.slatic.net/g/fb/kf/E402bd44affb94d21afdce9edd84c7275I.jpg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 75.99,
+     "envio": 0.0,
+     "total": 75.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374620107830183-s6187474217055143.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 55.9,
+     "envio": 20.0,
+     "total": 75.9,
+     "url": "https://www.ebay.es/itm/377667450008?_skw=lego+43015&hash=item57eebbf498%3Ag%3AXlIAAeSwpfRqXL-3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "15954545 LEGO® Lionel Messi - Leyenda del fútbol (43015), LEGO Editions Football"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 55.9,
+     "envio": 20.0,
+     "total": 75.9,
+     "url": "https://www.ebay.es/itm/800984768581?_skw=lego+43015&hash=itemba7e69a045%3Ag%3AXlIAAeSwpfRqXL-3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "15954545 LEGO® Lionel Messi - Leyenda del fútbol (43015), LEGO Editions Football nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 62.89,
+     "envio": 17.98,
+     "total": 80.87,
+     "url": "https://www.ebay.es/itm/406890784907?_skw=lego+43015&hash=item5ebc94a88b%3Ag%3AufUAAeSwNBlp8NEE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43015 EDITIONSS Lionel Messi - Kit leyenda del fútbol NUEVO"
+    },
+    {
+     "tienda": "lego",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43015"
+    }
+   ],
+   "u": "/set/43015-editions-lionel-messi-leyenda-del-futbol-de-juguete-maqueta-3d/"
   },
   {
    "id": "43023",
@@ -34921,6 +33117,27 @@
    "u": "/set/10345-flower-arrangement/"
   },
   {
+   "id": "10348",
+   "set": "10348",
+   "nombre": "Japanese Maple Tree",
+   "img": "https://images.brickset.com/sets/images/10348-1.jpg",
+   "tema": "Botanicals",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 59.99,
+     "envio": 0.0,
+     "total": 59.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10348"
+    }
+   ],
+   "u": "/set/10348-japanese-maple-tree/"
+  },
+  {
    "id": "10349",
    "set": "10349",
    "nombre": "Happy Plants",
@@ -35612,6 +33829,48 @@
     }
    ],
    "u": "/set/21062-trevi-fountain/"
+  },
+  {
+   "id": "21266",
+   "set": "21266",
+   "nombre": "The Nether Lava Battle",
+   "img": "https://images.brickset.com/sets/images/21266-1.jpg",
+   "tema": "Minecraft",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21266"
+    }
+   ],
+   "u": "/set/21266-the-nether-lava-battle/"
+  },
+  {
+   "id": "21278",
+   "set": "21278",
+   "nombre": "The Pillager Outpost and Ravager",
+   "img": "https://images.brickset.com/sets/images/21278-1.jpg",
+   "tema": "Minecraft",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21278"
+    }
+   ],
+   "u": "/set/21278-the-pillager-outpost-and-ravager/"
   },
   {
    "id": "21282",
@@ -36622,6 +34881,27 @@
    "u": "/set/42204-fast-furious-toyota-supra-mk4/"
   },
   {
+   "id": "42210",
+   "set": "42210",
+   "nombre": "2 Fast 2 Furious Nissan Skyline GT-R (R34) Car",
+   "img": "https://images.brickset.com/sets/images/42210-1.jpg",
+   "tema": "Technic",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 139.99,
+     "envio": 0.0,
+     "total": 139.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42210"
+    }
+   ],
+   "u": "/set/42210-2-fast-2-furious-nissan-skyline-gt-r-r34-car/"
+  },
+  {
    "id": "42217",
    "set": "42217",
    "nombre": "Chevrolet Corvette Stingray",
@@ -37145,6 +35425,27 @@
     }
    ],
    "u": "/set/43270-moana-s-adventure-canoe/"
+  },
+  {
+   "id": "43272",
+   "set": "43272",
+   "nombre": "Heihei",
+   "img": "https://images.brickset.com/sets/images/43272-1.jpg",
+   "tema": "Disney",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 39.99,
+     "envio": 0.0,
+     "total": 39.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43272"
+    }
+   ],
+   "u": "/set/43272-heihei/"
   },
   {
    "id": "43277",
@@ -37798,6 +36099,27 @@
    "u": "/set/75409-jango-fett-s-starship/"
   },
   {
+   "id": "75412",
+   "set": "75412",
+   "nombre": "Death Trooper & Night Trooper Battle Pack",
+   "img": "https://images.brickset.com/sets/images/75412-1.jpg",
+   "tema": "Star Wars",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75412"
+    }
+   ],
+   "u": "/set/75412-death-trooper-night-trooper-battle-pack/"
+  },
+  {
    "id": "75413",
    "set": "75413",
    "nombre": "Republic Juggernaut",
@@ -37943,6 +36265,27 @@
     }
    ],
    "u": "/set/75431-327th-star-corps-clone-troopers-battle-pack/"
+  },
+  {
+   "id": "75636",
+   "set": "75636",
+   "nombre": "Windmill Village Hut",
+   "img": "https://images.brickset.com/sets/images/75636-1.jpg",
+   "tema": "One Piece",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75636"
+    }
+   ],
+   "u": "/set/75636-windmill-village-hut/"
   },
   {
    "id": "75637",
@@ -38134,6 +36477,27 @@
    "u": "/set/76303-batman-tumbler-vs-two-face-the-joker/"
   },
   {
+   "id": "76307",
+   "set": "76307",
+   "nombre": "Iron Man Mech vs. Ultron",
+   "img": "https://images.brickset.com/sets/images/76307-1.jpg",
+   "tema": "Marvel Super Heroes",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 14.99,
+     "envio": 0.0,
+     "total": 14.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76307"
+    }
+   ],
+   "u": "/set/76307-iron-man-mech-vs-ultron/"
+  },
+  {
    "id": "76313",
    "set": "76313",
    "nombre": "MARVEL Logo",
@@ -38197,6 +36561,27 @@
    "u": "/set/76317-peter-parker-s-apartment/"
   },
   {
+   "id": "76321",
+   "set": "76321",
+   "nombre": "Spider-Man vs. Doc Ock Subway Train Scene",
+   "img": "https://images.brickset.com/sets/images/76321-1.jpg",
+   "tema": "Marvel Super Heroes",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76321"
+    }
+   ],
+   "u": "/set/76321-spider-man-vs-doc-ock-subway-train-scene/"
+  },
+  {
    "id": "76323",
    "set": "76323",
    "nombre": "Avengers: Endgame Final Battle",
@@ -38218,6 +36603,27 @@
    "u": "/set/76323-avengers-endgame-final-battle/"
   },
   {
+   "id": "76326",
+   "set": "76326",
+   "nombre": "Iron Spider-Man Bust",
+   "img": "https://images.brickset.com/sets/images/76326-1.jpg",
+   "tema": "Marvel Super Heroes",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 59.99,
+     "envio": 0.0,
+     "total": 59.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76326"
+    }
+   ],
+   "u": "/set/76326-iron-spider-man-bust/"
+  },
+  {
    "id": "76329",
    "set": "76329",
    "nombre": "Miles Morales' Mask",
@@ -38237,6 +36643,27 @@
     }
    ],
    "u": "/set/76329-miles-morales-mask/"
+  },
+  {
+   "id": "76444",
+   "set": "76444",
+   "nombre": "Diagon Alley Wizarding Shops",
+   "img": "https://images.brickset.com/sets/images/76444-1.jpg",
+   "tema": "Harry Potter",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 199.99,
+     "envio": 0.0,
+     "total": 199.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76444"
+    }
+   ],
+   "u": "/set/76444-diagon-alley-wizarding-shops/"
   },
   {
    "id": "76447",
@@ -38510,6 +36937,27 @@
     }
    ],
    "u": "/set/77002-cyclone-vs-metal-sonic/"
+  },
+  {
+   "id": "77037",
+   "set": "77037",
+   "nombre": "Aloy & Varl vs. Shell-Walker & Sawtooth",
+   "img": "https://images.brickset.com/sets/images/77037-1.jpg",
+   "tema": "Horizon",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 44.99,
+     "envio": 0.0,
+     "total": 44.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=77037"
+    }
+   ],
+   "u": "/set/77037-aloy-varl-vs-shell-walker-sawtooth/"
   },
   {
    "id": "77240",
@@ -39287,6 +37735,27 @@
     }
    ],
    "u": "/set/11374-arcade-pinball-machine/"
+  },
+  {
+   "id": "11376",
+   "set": "11376",
+   "nombre": "Ford Model T",
+   "img": "https://images.brickset.com/sets/images/11376-1.jpg",
+   "tema": "Icons",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 129.99,
+     "envio": 0.0,
+     "total": 129.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=11376"
+    }
+   ],
+   "u": "/set/11376-ford-model-t/"
   },
   {
    "id": "11377",
@@ -41263,6 +39732,27 @@
    "u": "/set/42705-cosy-autumn-forest-cabin/"
   },
   {
+   "id": "43012",
+   "set": "43012",
+   "nombre": "Cristiano Ronaldo – Football Highlights",
+   "img": "https://images.brickset.com/sets/images/43012-1.jpg",
+   "tema": "Editions",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43012"
+    }
+   ],
+   "u": "/set/43012-cristiano-ronaldo-football-highlights/"
+  },
+  {
    "id": "43020",
    "set": "43020",
    "nombre": "FIFA World Cup Official Trophy",
@@ -41324,6 +39814,27 @@
     }
    ],
    "u": "/set/43026-nike-air-force-1/"
+  },
+  {
+   "id": "43029",
+   "set": "43029",
+   "nombre": "Olivia Rodrigo's Concert Moon",
+   "img": "https://images.brickset.com/sets/images/43029-1.jpg",
+   "tema": "Editions",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43029"
+    }
+   ],
+   "u": "/set/43029-olivia-rodrigo-s-concert-moon/"
   },
   {
    "id": "43031",
@@ -41513,6 +40024,27 @@
     }
    ],
    "u": "/set/43291-mini-belle-tiana-with-castle/"
+  },
+  {
+   "id": "43293",
+   "set": "43293",
+   "nombre": "Kakamora",
+   "img": "https://images.brickset.com/sets/images/43293-1.jpg",
+   "tema": "Disney",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 39.99,
+     "envio": 0.0,
+     "total": 39.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43293"
+    }
+   ],
+   "u": "/set/43293-kakamora/"
   },
   {
    "id": "43294",
@@ -43321,6 +41853,48 @@
    "u": "/set/75461-up-scaled-darth-vader-minifigure/"
   },
   {
+   "id": "75643",
+   "set": "75643",
+   "nombre": "Tony Tony Chopper",
+   "img": "https://images.brickset.com/sets/images/75643-1.jpg",
+   "tema": "One Piece",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 69.99,
+     "envio": 0.0,
+     "total": 69.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75643"
+    }
+   ],
+   "u": "/set/75643-tony-tony-chopper/"
+  },
+  {
+   "id": "75644",
+   "set": "75644",
+   "nombre": "Dorry vs. Brogy - Giants of Little Garden",
+   "img": "https://images.brickset.com/sets/images/75644-1.jpg",
+   "tema": "One Piece",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75644"
+    }
+   ],
+   "u": "/set/75644-dorry-vs-brogy-giants-of-little-garden/"
+  },
+  {
    "id": "75647",
    "set": "75647",
    "nombre": "Gum-Gum Fruit",
@@ -43361,6 +41935,27 @@
     }
    ],
    "u": "/set/76333-batman-robin-batmobile/"
+  },
+  {
+   "id": "76335",
+   "set": "76335",
+   "nombre": "Spider-Man vs. Ghost Rider Motorcycle",
+   "img": "https://images.brickset.com/sets/images/76335-1.jpg",
+   "tema": "Marvel Super Heroes",
+   "catalogo": true,
+   "ofertas": [
+    {
+     "tienda": "lego",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76335"
+    }
+   ],
+   "u": "/set/76335-spider-man-vs-ghost-rider-motorcycle/"
   },
   {
    "id": "76337",
