@@ -63,12 +63,21 @@ def tema_b(p):
     return "Otros"
 def limpio_b(p):
     n = re.sub(r"^(%s|Super Heroes Marvel|Super Heroes|Pokemon|Formula 1)[:\s]+" % re.escape(tema_b(p)), "", p["nombre"], flags=re.I)
+    n = re.sub(r"^[\s\-–]+|[\s\-–]+$", "", n)
     n = n[:1].upper() + n[1:]
     return n.strip() or p["nombre"]
 def limpio_c(p):
     n = re.sub(r"\bTcg\b", "", re.sub(r"^Coleccion\s+", "", str(p.get("coleccion") or p["nombre"]), flags=re.I), flags=re.I).strip()
     return f'{p["tipo"]} {n}'
 
+ACC = []
+def acc_li(x):
+    return (f'<li><a href="{esc(x["url"])}" rel="nofollow noopener sponsored" target="_blank"><img src="{esc(x["img"] or "")}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+            f'<span><b>{esc(x["nombre"])}</b><small>{eur(x["precio"])} en Toypro (envío aparte)</small></span></a></li>')
+def acc_set(p):
+    xs = sorted([x for x in ACC if x["set"] == p.get("set")], key=lambda x: (x["tipo"], x["precio"]))
+    if not xs: return ""
+    return f'<section class="panel"><h2>Luces y pegatinas para este set</h2><ul class="rel">{"".join(acc_li(x) for x in xs)}</ul></section>'
 def historial_ejemplo(prods):
     """Historial inventado (90 días) que acaba exactamente en los precios de hoy. Solo para el prototipo."""
     out = {}
@@ -205,6 +214,10 @@ def main():
         for pr in prods:
             for t in {o["tienda"] for o in pr["ofertas"]}: EXTRA["conteo"][t] = EXTRA["conteo"].get(t, 0) + 1
         cartas = c["sitio"] == "cartas"
+        ACC[:] = []
+        if not cartas:
+            try: ACC.extend(json.load(open(d + "datos/accesorios.json", encoding="utf-8"))["items"])
+            except (OSError, ValueError, KeyError): pass
         for i, p in enumerate(prods):
             p["_i"] = i
             p["_limpio"] = limpio_c(p) if cartas else limpio_b(p)
@@ -300,6 +313,7 @@ def main():
 <section class="panel"><h2>Historial de precios</h2><div id="grafico"></div></section>
 <section class="panel"><h2>Dónde comprarlo</h2>{ofertas_html(p, tiendas, cartas)}</section>
 {tabla}
+{acc_set(p) if not cartas else ''}
 {f'<section class="panel"><h2>Otros {c["plural"]} de {esc(p["_tema"])}</h2><ul class="rel">{rel}</ul></section>' if rel else ''}
 </main>
 {pie(c, tiendas)}<script>
@@ -341,6 +355,19 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
             open(d + f"tienda/{tid}/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, f"/tienda/{tid}/", ldtag) + cuerpo)
             urls.append(f"/tienda/{tid}/")
         urls += [p["_url"] for p in prods]
+        if not cartas and ACC:
+            urls.append("/luces-y-pegatinas/")
+            nl, npg = sum(x["tipo"] == "luces" for x in ACC), sum(x["tipo"] == "pegatinas" for x in ACC)
+            def bloque(t, tit):
+                xs = sorted([x for x in ACC if x["tipo"] == t], key=lambda x: (-int(x["set"]), x["precio"]))
+                return f'<section class="panel"><h2>{tit}</h2><ul class="rel">{"".join(acc_li(x) for x in xs)}</ul></section>' if xs else ""
+            titulo = "Kits de luces y pegatinas para LEGO: precios · Pillao Bloques"
+            desc = f"{nl} kits de luces y {npg} hojas de pegatinas de repuesto para sets de LEGO, con su precio actualizado."
+            cuerpo = (f'<main class="ficha"><section class="tienda-cab"><h1>Kits de luces y pegatinas para LEGO</h1><p>Tenemos <b>{nl} kits de luces</b> y <b>{npg} hojas de pegatinas</b> '
+                      f'para sets de LEGO. En la ficha de cada set verás los suyos.</p><p class="fuente">Precio de la tienda, el envío va aparte. Comprobado el {HOY.day}/{HOY.month}/{HOY.year}.</p></section>'
+                      + bloque("luces", "Kits de luces") + bloque("pegatinas", "Pegatinas de repuesto") + "</main>\n" + pie(c, tiendas) + "</body></html>\n")
+            os.makedirs(d + "luces-y-pegatinas", exist_ok=True)
+            open(d + "luces-y-pegatinas/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, "/luces-y-pegatinas/") + cuerpo)
         import seo
         urls += seo.generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, slug, HOY)
         open(d + "sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

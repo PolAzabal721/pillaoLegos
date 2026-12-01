@@ -11,7 +11,7 @@ concurrency: { group: actualizar, cancel-in-progress: false }
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - name: Bajar y procesar
@@ -30,6 +30,9 @@ jobs:
           BRICKSET_API_KEY: ${{ secrets.BRICKSET_API_KEY }}
           REBRICKABLE_API_KEY: ${{ secrets.REBRICKABLE_API_KEY }}
         run: python3 scripts/sets_lego.py
+      - name: Kits de luces y pegatinas (Toypro)
+        continue-on-error: true
+        run: python3 scripts/accesorios.py
       - name: Logos de tiendas que falten
         continue-on-error: true
         run: |
