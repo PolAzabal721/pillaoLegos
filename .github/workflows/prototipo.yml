@@ -1,0 +1,27 @@
+name: Capturas del prototipo
+on:
+  push:
+    branches: [prototipo]
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 >/dev/null 2>&1 &
+          sleep 2
+          python - <<'P'
+          import glob
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              for pag in glob.glob("prototipo/*/index.html"):
+                  n = pag.split("/")[1]
+                  for nom, w, h in (("escritorio", 1280, 900), ("movil", 390, 844)):
+                      pg = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=2)
+                      pg.goto(f"http://localhost:8000/{pag}"); pg.wait_for_timeout(3000)
+                      pg.screenshot(path=f"{n}-{nom}.png", full_page=True)
+          P
+      - uses: actions/upload-artifact@v4
+        with: {name: capturas, path: "*.png"}
