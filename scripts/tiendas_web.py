@@ -68,6 +68,20 @@ def _fila(tienda, url, p):
             "envio": None, "cat": "web", "mpn": str(p.get("mpn") or p.get("sku") or "")}
 
 
+SHOPIFY = {"todohits", "cardzone"}
+
+
+def _shopify(p):
+    """Producto de Shopify desde /products/<handle>.js (precio en céntimos y si está disponible)."""
+    vs = p.get("variants") or []
+    v = next((x for x in vs if x.get("available")), vs[0] if vs else None)
+    if not v or v.get("price") is None: return None
+    img = p.get("featured_image") or ""
+    if img.startswith("//"): img = "https:" + img
+    return {"name": p.get("title"), "image": img or None, "gtin13": v.get("barcode"),
+            "offers": {"price": round(v["price"] / 100, 2), "priceCurrency": "EUR", "availability": "InStock" if v.get("available") else "OutOfStock"}}
+
+
 def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
     """Fichas de una tienda: URLs de sus sitemaps que pasan `filtro(url)`, una a una."""
     urls = []
@@ -84,9 +98,15 @@ def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
         urls += [u for u in _locs(x) if filtro(u)]
     urls = list(dict.fromkeys(urls))[:maximo]
     filas, fallos = [], 0
+    primero = True
     for u in urls:
         try:
-            p = _producto(_get(u))
+            if "/products/" in u and tienda in SHOPIFY:  # Shopify: su JSON público de cada producto
+                p = _shopify(json.loads(_get(u.split("?")[0] + ".js")))
+            else:
+                h = _get(u); p = _producto(h)
+                if primero and not p: print(f"{tienda}: la primera ficha no trae producto; título de la página:", (re.search(r"<title>([^<]*)", h) or [None, "?"])[1][:120])
+            primero = False
             f = p and _fila(tienda, u, p)
             if f and f["nombre"]: filas.append(f)
         except Exception:
