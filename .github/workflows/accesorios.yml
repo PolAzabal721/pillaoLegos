@@ -1,0 +1,28 @@
+name: Kits de luces y pegatinas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+permissions:
+  contents: write
+concurrency: accesorios
+jobs:
+  toypro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer Toypro
+        run: python3 scripts/accesorios.py
+      - name: Guardar
+        run: |
+          git config user.name "pillao-bot"; git config user.email "pillao-bot@users.noreply.github.com"
+          git add datos/accesorios.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Kits de luces y pegatinas actualizados"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1
