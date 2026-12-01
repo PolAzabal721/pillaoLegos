@@ -5,6 +5,10 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var D = null, FS = {}, PAGINA = 24, mostrar = PAGINA;
+  function sinAgotados(d) { // Las ofertas agotadas no se enseñan; un producto sin ninguna con stock no sale
+    if (d && d.productos) d.productos = d.productos.map(function (p) { var o = (p.ofertas || []).filter(function (x) { return x.stock !== false; }); return o.length ? Object.assign({}, p, { ofertas: o }) : null; }).filter(Boolean);
+    return d;
+  }
   var f = { q: "", sec: "todos", fuera: {}, stock: false, orden: "ahorro" };
   var HOY = new Date(); HOY.setHours(0, 0, 0, 0);
 
@@ -293,7 +297,7 @@
     fetch("datos/productos.json").then(function (r) { return r.json(); }),
     fetch("datos/sets.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
-    D = res[0]; FS = res[1] || {};
+    D = sinAgotados(res[0]); FS = res[1] || {};
     var ts = {}; D.productos.forEach(function (p) { ts[tema(p)] = 1; }); asignarColores(Object.keys(ts));
     portada(); montarTemas(); pintar();
   }).catch(function () { $("lista").innerHTML = '<li class="vacio"><p>No se han podido cargar los precios. Recarga la página en un momento.</p></li>'; });
