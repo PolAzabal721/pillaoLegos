@@ -23,10 +23,10 @@ jobs:
                   n = pag.split("/")[1]
                   for nom, w, h in (("escritorio", 1280, 900), ("movil", 390, 844)):
                       pg = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=2)
-                      pg.goto(f"http://localhost:8000/{pag}"); pg.wait_for_timeout(3000)
+                      pg.goto(f"http://localhost:8000/{pag}"); pg.wait_for_timeout(3000); pg.add_style_tag(content="[class*=cookies]{display:none!important}")
                       pg.screenshot(path=f"{n}-{nom}.png", full_page=True)
           P
       - run: |
-          mkdir -p prototipo/capturas && mv *.png prototipo/capturas/
+          mkdir -p prototipo/capturas && mv ./*-escritorio.png ./*-movil.png prototipo/capturas/
           git config user.name "github-actions" && git config user.email "actions@github.com"
           git add prototipo/capturas && git commit -m "Capturas del prototipo [skip ci]" && git push
