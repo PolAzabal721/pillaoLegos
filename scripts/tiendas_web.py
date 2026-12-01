@@ -17,6 +17,8 @@ def _get(url, tiempo=90):
                 b = r.read()
             return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
+            if e.code == 468:  # Dungeon Marvels responde 468 pero con la ficha entera
+                b = e.read(); return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf-8", "replace")
             if e.code not in (429, 500, 502, 503, 504) or i == 2: raise
             time.sleep(20 * (i + 1))
         except Exception:
@@ -48,9 +50,9 @@ def _producto(h):
     nom = re.search(r'property="og:title"[^>]*content="([^"]+)"', h) or re.search(r"<h1[^>]*>([^<]+)</h1>", h)
     if pr and nom:
         img = re.search(r'property="og:image"[^>]*content="([^"]+)"', h)
-        disp = re.search(r'itemprop="availability"[^>]*(?:content|href)="([^"]+)"', h) or re.search(r'property="product:availability"[^>]*content="([^"]+)"', h)
+        disp = re.search(r'itemprop="availability"[^>]*(?:content|href)="([^"]+)"', h) or re.search(r'(?:content|href)="([^"]*schema\.org/(?:InStock|OutOfStock|PreOrder)[^"]*)"[^>]*itemprop="availability"', h) or re.search(r'property="product:availability"[^>]*content="([^"]+)"', h)
         return {"name": nom.group(1), "image": img.group(1) if img else None, "offers": {"price": pr.group(1).replace(",", "."), "priceCurrency": "EUR",
-                "availability": (disp.group(1) if disp else "InStock").replace("instock", "InStock").replace("in stock", "InStock")}}
+                "availability": (disp.group(1) if disp else ("OutOfStock" if re.search(r"schema\.org/OutOfStock|>\s*agotado\s*<", h, re.I) else "InStock")).replace("instock", "InStock").replace("in stock", "InStock")}}
     return None
 
 
@@ -68,7 +70,7 @@ def _fila(tienda, url, p):
             "envio": None, "cat": "web", "mpn": str(p.get("mpn") or p.get("sku") or "")}
 
 
-SHOPIFY = {"todohits", "cardzone"}
+SHOPIFY = {"todohits", "cardzone", "pokemillon"}
 
 
 def _shopify(p):
