@@ -143,6 +143,8 @@ def procesar(filas):
             q = (x.get("cat") or "").split()[-1]
             if not m or m.group(1) != q: continue  # en eBay solo anuncios que dicen el número del set buscado
         clave = m.group(1) if m else "n:" + re.sub(r"[^a-z0-9]+", " ", nombre.lower()).strip()
+        # Agotado: no sale (vuelve solo cuando la tienda tenga stock otra vez)
+        if str(x.get("stock")).lower() in ("0", "false", "out of stock", "outofstock"): continue
         envio = float(x.get("envio") or 0)
         f = fichas.setdefault(clave, {"set": m.group(1) if m else None, "nombre": None, "img": None, "ofertas": []})
         if x["tienda"] != "ebay" and not f["nombre"]: f["nombre"] = re.sub(r"\s*\b\d{4,6}\b\s*$", "", re.sub(r"^LEGO\s*", "", nombre, flags=re.I)).strip()
