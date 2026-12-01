@@ -33,7 +33,7 @@ jobs:
       - name: Logos de tiendas que falten
         continue-on-error: true
         run: |
-          for d in game.es tcgacademy.es dracotienda.com; do
+          for d in game.es juguetilandia.com tcgacademy.es dracotienda.com; do
             [ -s "logos/$d.png" ] || curl -sSL --max-time 30 -o "logos/$d.png" "https://www.google.com/s2/favicons?domain=$d&sz=128" || rm -f "logos/$d.png"
           done
       - name: Fichas, páginas de tienda y sitemap

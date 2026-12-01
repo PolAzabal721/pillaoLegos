@@ -28,6 +28,7 @@ DESC_TIENDA = {
   "game": ("GAME", "Cadena española de tiendas de videojuegos con venta online. Sus precios llegan a Pillao desde sus fichas de producto."),
   "tcgacademy": ("TCG Academy", "Tienda española especializada en juegos de cartas coleccionables. Sus precios llegan a Pillao desde sus fichas de producto."),
   "dracotienda": ("Draco Tienda", "Tienda española de juegos de mesa, rol y cartas. Sus precios llegan a Pillao desde sus fichas de producto."),
+  "juguetilandia": ("Juguetilandia", "Juguetería online española con mucho catálogo de LEGO. Sus precios llegan a Pillao desde sus fichas de producto."),
   "ebay": ("eBay", "Mercado online donde venden tanto tiendas como particulares. En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa."),
 }
 
@@ -41,6 +42,7 @@ INFO_TIENDA = {
   "game": (["Cadena con tiendas físicas por toda España", "Recogida en tienda"], ["El envío se paga aparte"]),
   "tcgacademy": (["Especialistas en cartas coleccionables", "Mucho producto en español"], ["El envío se paga aparte"]),
   "dracotienda": (["Tienda especializada con mucho catálogo", "Buena para Magic y Lorcana"], ["El envío se paga aparte"]),
+  "juguetilandia": (["Mucho catálogo de LEGO y juguetes"], ["El envío se paga aparte"]),
   "lego": (["Tienda oficial: todos los sets y exclusivos", "Puntos LEGO Insiders en cada compra"], ["Casi siempre al precio oficial, sin descuento"]),
 }
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -135,7 +137,7 @@ TELEGRAM = '<a class="pie-tg" href="https://t.me/pillaobloques" target="_blank" 
 # TikTok: con el enlace vacío el botón queda oculto (hidden) hasta que exista la cuenta
 TIKTOK = '<a class="pie-tg" href="https://www.tiktok.com/@pillao_bloques" target="_blank" rel="noopener" aria-label="TikTok: @pillao_bloques" title="TikTok: @pillao_bloques"><svg class="pie-tg-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span><b>TikTok: @pillao_bloques</b>Vídeos de los mejores chollos y novedades de LEGO, cada día.</span><span class="pie-tg-btn">Seguir →</span></a>'
 def pie(c, tiendas, script=True):
-    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es", "game": "game.es", "tcgacademy": "tcgacademy.es", "dracotienda": "dracotienda.com"}
+    LOGOS_T = {"lego": "lego.com", "miravia": "miravia.es", "toysrus": "toysrus.es", "todoconsolas": "todoconsolas.com", "ebay": "ebay.com", "mediamarkt": "mediamarkt.es", "game": "game.es", "juguetilandia": "juguetilandia.com", "tcgacademy": "tcgacademy.es", "dracotienda": "dracotienda.com"}
     def logo_tienda(t, nom):
         d = LOGOS_T.get(t)
         if d and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logos", d + ".png")):
