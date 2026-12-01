@@ -22,6 +22,7 @@ jobs:
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
           ADMITAD_MIRAVIA_FEED: ${{ secrets.ADMITAD_MIRAVIA_FEED }}
+          TD_TOYSRUS_FEED: ${{ secrets.TD_TOYSRUS_FEED }}
         run: python3 scripts/actualizar.py
       - name: Ficha de cada set (Brickset y Rebrickable)
         continue-on-error: true

@@ -4,6 +4,7 @@ Fuentes (sin pedir permiso a nadie):
   - Todo Consolas: feed de Awin (afiliados aprobados).           Secreto: AWIN_TODOCONSOLAS_FEED
   - MediaMarkt: feed de Tradedoubler (afiliados aprobados).       Secreto: TRADEDOUBLER_TOKEN
   - Miravia: feed de Admitad (afiliados aprobados).              Secreto: ADMITAD_MIRAVIA_FEED
+  - Toys"R"Us: feed de Tradedoubler (CSV en zip).                 Secreto: TD_TOYSRUS_FEED
   - eBay España: API Browse (solo artículos nuevos, precio fijo).  Secretos: EBAY_CLIENT_ID, EBAY_CLIENT_SECRET
 
 Uso:  python3 scripts/actualizar.py                 (descarga y procesa)
@@ -21,6 +22,7 @@ TIENDAS = {
     "todoconsolas": {"nombre": "Todo Consolas", "afiliado": True},
     "mediamarkt": {"nombre": "MediaMarkt", "afiliado": True},
     "miravia": {"nombre": "Miravia", "afiliado": True},
+    "toysrus": {"nombre": "Toys\"R\"Us", "afiliado": True},
     "ebay": {"nombre": "eBay", "afiliado": False},
     "game": {"nombre": "GAME", "afiliado": False},
 }
@@ -90,6 +92,22 @@ def descargar():
             print(f"Miravia: {len(filas) - n0} sets de LEGO")
         except Exception as e:
             print("Miravia (Admitad) falla, sigo sin ella:", e)
+    t = (os.environ.get("TD_TOYSRUS_FEED") or "").strip()
+    if t:
+        # Toys"R"Us España (Tradedoubler): CSV en zip; solo sets de LEGO. Envío según su feed («3.99 EUR»)
+        try:
+            txt = descomprimir(pedir(t)).decode("utf-8", "replace")
+            n0 = len(filas)
+            for x in csv.DictReader(io.StringIO(txt), delimiter=csv.Sniffer().sniff(txt[:5000]).delimiter):
+                n, cat = x.get("name") or "", x.get("MerchantCategoryName") or x.get("categories") or ""
+                if (x.get("brand") or "").upper() != "LEGO" or not es_lego(n, cat): continue
+                try: env = float(re.sub(r"[^\d.]", "", (x.get("shippingCost") or "").replace(",", ".")) or 0)
+                except ValueError: env = 0
+                filas.append({"tienda": "toysrus", "nombre": n, "precio": x.get("price"), "url": x.get("productUrl"), "img": x.get("productImage"), "ean": x.get("ean") or None,
+                              "envio": env, "stock": "InStock" if "in stock" in (x.get("availability") or "").lower() else "0", "cat": cat})
+            print(f"Toys\"R\"Us: {len(filas) - n0} sets de LEGO")
+        except Exception as e:
+            print("Toys\"R\"Us (Tradedoubler) falla, sigo sin ella:", e)
     # GAME: sin feed, se leen sus fichas públicas de LEGO (su robots.txt lo permite)
     try:
         from tiendas_web import leer_todas
