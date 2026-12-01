@@ -70,6 +70,8 @@ def _fila(tienda, url, p):
             "envio": None, "cat": "web", "mpn": str(p.get("mpn") or p.get("sku") or "")}
 
 
+# Enlaces de afiliado propios de cada tienda (se añaden a la ficha)
+REFERIDOS = {"pokemillon": "invite_code=DpwJLmBk4UHU&referrer_name=70696c6c616f617669736f737242"}
 SHOPIFY = {"todohits", "cardzone", "pokemillon"}
 
 
@@ -110,6 +112,7 @@ def leer_tienda(tienda, sitemaps, filtro, pausa=1.0, maximo=3000):
                 if primero and not p: print(f"{tienda}: la primera ficha no trae producto; título de la página:", (re.search(r"<title>([^<]*)", h) or [None, "?"])[1][:120])
             primero = False
             f = p and _fila(tienda, u, p)
+            if f and tienda in REFERIDOS: f["url"] = u.split("?")[0] + "?" + REFERIDOS[tienda]
             if f and f["nombre"]: filas.append(f)
         except Exception:
             fallos += 1
