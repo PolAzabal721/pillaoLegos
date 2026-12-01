@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T00:50:42+00:00",
+ "actualizado": "2026-12-01T02:23:44+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -5925,20 +5925,20 @@
    "img": "https://media.game.es/COVERV2/3D_L/262/262816.png",
    "ofertas": [
     {
+     "tienda": "game",
+     "precio": 199.99,
+     "envio": 0.0,
+     "total": 199.99,
+     "url": "https://www.game.es/lego-pokemon-poke-ball-grandes-momentos-del-entrenador-72154/262816",
+     "stock": true,
+     "titulo": null
+    },
+    {
      "tienda": "miravia",
      "precio": 246.99,
      "envio": 0.0,
      "total": 246.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374821108157568-s6188118299327616.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 259.99,
-     "envio": 0.0,
-     "total": 259.99,
-     "url": "https://www.game.es/lego-pokemon-poke-ball-grandes-momentos-del-entrenador-72154/262816",
      "stock": true,
      "titulo": null
     },
@@ -19555,9 +19555,9 @@
    "ofertas": [
     {
      "tienda": "game",
-     "precio": 59.99,
+     "precio": 39.95,
      "envio": 0.0,
-     "total": 59.99,
+     "total": 39.95,
      "url": "https://www.game.es/lego-fortnite-restaurante-hamburrrguesa-77076/242964",
      "stock": true,
      "titulo": null
