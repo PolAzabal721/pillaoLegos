@@ -609,32 +609,6 @@
 "fuente": "brickset",
 "_t": 1796107935.638336
 },
-"10418": {
-"nombre": "Elsa & Bruni in the Enchanted Forest",
-"anio": 2024,
-"tema": "Duplo",
-"subtema": "Frozen II",
-"piezas": 31,
-"minifigs": 1,
-"edad": 2,
-"pvp": {
-"DE": 32.99,
-"US": 29.99,
-"UK": 27.99
-},
-"ean": "5702017583587",
-"salida": "2023-12-02",
-"retirada": "2025-12-31",
-"medidas": [
-26.2,
-28.2,
-7.6
-],
-"nota": null,
-"img": "https://images.brickset.com/sets/images/10418-1.jpg",
-"fuente": "brickset",
-"_t": 1796148983.6130323
-},
 "10421": {
 "nombre": "Alphabet Truck",
 "anio": 2024,
@@ -1700,20 +1674,6 @@
 "img": "https://images.brickset.com/sets/images/11200-1.jpg",
 "fuente": "brickset",
 "_t": 1796091824.7079322
-},
-"11201": {
-"nombre": "Playground Fun with Bluey and Chloe",
-"anio": 2025,
-"tema": "Bluey",
-"piezas": 104,
-"edad": 4,
-"pvp": {
-"DE": 19.99
-},
-"retirada": "2026-12-31",
-"img": "https://images.brickset.com/sets/images/11201-1.jpg",
-"fuente": "brickset",
-"_t": 1796148983.6130323
 },
 "11206": {
 "nombre": "Spidey on his Motorcycle vs. Rhino",
@@ -6716,20 +6676,6 @@ null
 "fuente": "brickset",
 "_t": 1796091824.7079322
 },
-"42705": {
-"nombre": "Cosy Autumn Forest Cabin",
-"anio": 2026,
-"tema": "Friends",
-"piezas": 1229,
-"edad": 9,
-"pvp": {
-"DE": 99.99
-},
-"retirada": "2027-07-31",
-"img": "https://images.brickset.com/sets/images/42705-1.jpg",
-"fuente": "brickset",
-"_t": 1796091824.7079322
-},
 "43011": {
 "nombre": "Lionel Messi – Football Highlights",
 "anio": 2026,
@@ -7135,28 +7081,6 @@ null
 "medidas": null,
 "nota": 4.1,
 "img": "https://images.brickset.com/sets/images/43224-1.jpg",
-"fuente": "brickset",
-"_t": 1796107935.638336
-},
-"43231": {
-"nombre": "Asha's Cottage",
-"anio": 2023,
-"tema": "Disney",
-"subtema": "Wish",
-"piezas": 509,
-"minifigs": 4,
-"edad": 7,
-"pvp": {
-"DE": 52.99,
-"US": 49.99,
-"UK": 46.99
-},
-"ean": "5702017462554",
-"salida": "2023-09-06",
-"retirada": "2024-12-31",
-"medidas": null,
-"nota": 3.4,
-"img": "https://images.brickset.com/sets/images/43231-1.jpg",
 "fuente": "brickset",
 "_t": 1796107935.638336
 },
@@ -9219,32 +9143,6 @@ null
 "img": "https://images.brickset.com/sets/images/71453-1.jpg",
 "fuente": "brickset",
 "_t": 1796045472.637429
-},
-"71457": {
-"nombre": "Pegasus Flying Horse",
-"anio": 2023,
-"tema": "Dreamzzz",
-"subtema": "Season 1: Trials of the Dream Chasers",
-"piezas": 482,
-"minifigs": 4,
-"edad": 8,
-"pvp": {
-"DE": 52.99,
-"US": 49.99,
-"UK": 46.99
-},
-"ean": "5702017419374",
-"salida": "2023-05-04",
-"retirada": "2024-12-31",
-"medidas": [
-26.2,
-28.2,
-7.6
-],
-"nota": 3.7,
-"img": "https://images.brickset.com/sets/images/71457-1.jpg",
-"fuente": "brickset",
-"_t": 1796148983.6130323
 },
 "71459": {
 "nombre": "Stable of Dream Creatures",
@@ -12610,6 +12508,20 @@ null
 "fuente": "brickset",
 "_t": 1795880682.001817
 },
+"76337": {
+"nombre": "Miles Morales Mech vs. Spider-Man 2099",
+"anio": 2026,
+"tema": "Marvel Super Heroes",
+"piezas": 135,
+"edad": 6,
+"pvp": {
+"DE": 14.99
+},
+"retirada": "2027-07-31",
+"img": "https://images.brickset.com/sets/images/76337-1.jpg",
+"fuente": "brickset",
+"_t": 1796182853.612905
+},
 "76338": {
 "nombre": "Mech Battle: Spider-Man vs. Doc Ock",
 "anio": 2026,
@@ -13333,32 +13245,6 @@ null
 "img": "https://images.brickset.com/sets/images/76920-1.jpg",
 "fuente": "brickset",
 "_t": 1796045472.637429
-},
-"76924": {
-"nombre": "Mercedes-AMG G 63 & Mercedes-AMG SL 63",
-"anio": 2024,
-"tema": "Speed Champions",
-"subtema": "Mercedes",
-"piezas": 808,
-"minifigs": 2,
-"edad": 10,
-"pvp": {
-"DE": 49.99,
-"US": 44.99,
-"UK": 44.99
-},
-"ean": "5702017583976",
-"salida": "2024-05-02",
-"retirada": "2026-12-31",
-"medidas": [
-19.1,
-35.4,
-11.8
-],
-"nota": 4.2,
-"img": "https://images.brickset.com/sets/images/76924-1.jpg",
-"fuente": "brickset",
-"_t": 1796148983.6130323
 },
 "76934": {
 "nombre": "Ferrari F40",
@@ -14498,6 +14384,368 @@ null
 "fuente": "brickset",
 "_t": 1796045472.637429
 },
+"11392": {
+"nombre": "Shai-Hulud - Sandworm of Arrakis",
+"anio": 2027,
+"tema": "Icons",
+"subtema": "Dune",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {
+"DE": 149.99,
+"US": 149.99,
+"UK": 129.99
+},
+"ean": "5702018353158",
+"salida": "2026-12-02",
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/11392-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"11518": {
+"nombre": "Lovely Plants",
+"anio": 2027,
+"tema": "Botanicals",
+"subtema": "Happy Plants",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": null,
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21599": {
+"nombre": "The Forest Attack",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": null,
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21599-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21600": {
+"nombre": " The Jungle Fort Skeleton Attack",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": null,
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21600-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21601": {
+"nombre": "The Baby Wolf House",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": null,
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21601-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21602": {
+"nombre": "The Blaze Battle Arena",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": null,
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21602-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21603": {
+"nombre": "The Mineshaft Cave Expedition",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": null,
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21603-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21604": {
+"nombre": "The Pig",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": "Buildable Figures",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21604-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"21606": {
+"nombre": "The Castle Joust",
+"anio": 2027,
+"tema": "Minecraft",
+"subtema": null,
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/21606-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"42246": {
+"nombre": "Monster Jam Classroom Crusher",
+"anio": 2027,
+"tema": "Technic",
+"subtema": "Monster Jam",
+"piezas": 320,
+"minifigs": null,
+"edad": 7,
+"pvp": {},
+"ean": null,
+"salida": "2027-01-01",
+"retirada": null,
+"medidas": [
+19.1,
+26.2,
+9.1
+],
+"nota": null,
+"img": "https://images.brickset.com/sets/images/42246-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"43324": {
+"nombre": "Lady and the Tramp",
+"anio": 2027,
+"tema": "Disney",
+"subtema": "Lady and the Tramp",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": null,
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"43340": {
+"nombre": "Disney and Pixar Sulley, Mike & Boo Set",
+"anio": 2027,
+"tema": "Disney",
+"subtema": "Monsters, Inc.",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": null,
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"75463": {
+"nombre": "Luke Skywalker's X-wing Microfighter",
+"anio": 2027,
+"tema": "Star Wars",
+"subtema": "Microfighters",
+"piezas": 120,
+"minifigs": null,
+"edad": 6,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/75463-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"75464": {
+"nombre": "Anakin Skywalker's Jedi Starfighter",
+"anio": 2027,
+"tema": "Star Wars",
+"subtema": "Episode III",
+"piezas": 160,
+"minifigs": null,
+"edad": 5,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/75464-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"75476": {
+"nombre": "Endor Battle Pack",
+"anio": 2027,
+"tema": "Star Wars",
+"subtema": "Episode VI",
+"piezas": 168,
+"minifigs": null,
+"edad": 6,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": "https://images.brickset.com/sets/images/75476-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"76479": {
+"nombre": "Harry Meets Dobby",
+"anio": 2027,
+"tema": "Harry Potter",
+"subtema": "Chamber of Secrets",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": null,
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"76483": {
+"nombre": "First Year at Hogwarts Castle",
+"anio": 2027,
+"tema": "Harry Potter",
+"subtema": "Philosopher's Stone",
+"piezas": null,
+"minifigs": null,
+"edad": null,
+"pvp": {},
+"ean": null,
+"salida": null,
+"retirada": null,
+"medidas": null,
+"nota": null,
+"img": null,
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"77280": {
+"nombre": "Lamborghini Fenomeno",
+"anio": 2027,
+"tema": "Speed Champions",
+"subtema": "Lamborghini",
+"piezas": 280,
+"minifigs": null,
+"edad": 9,
+"pvp": {},
+"ean": null,
+"salida": "2027-01-01",
+"retirada": null,
+"medidas": [
+14.1,
+26.2,
+6.1
+],
+"nota": null,
+"img": "https://images.brickset.com/sets/images/77280-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
+"80030": {
+"nombre": "Monkie Kid's Staff Creations",
+"anio": 2022,
+"tema": "Monkie Kid",
+"subtema": "Miscellaneous",
+"piezas": 309,
+"minifigs": 2,
+"edad": 5,
+"pvp": {
+"DE": 34.99,
+"US": 39.99,
+"UK": 29.99
+},
+"ean": "5702017153131",
+"salida": "2022-01-04",
+"retirada": "2023-12-31",
+"medidas": [
+19.1,
+35.4,
+5.9
+],
+"nota": 3.4,
+"img": "https://images.brickset.com/sets/images/80030-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
+},
 "10345": {
 "nombre": "Flower Arrangement",
 "anio": 2025,
@@ -14510,7 +14758,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10345-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10348": {
 "nombre": "Japanese Maple Tree",
@@ -14524,7 +14772,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/10348-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10351": {
 "nombre": "Sherlock Holmes: Book Nook",
@@ -14538,7 +14786,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10351-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10352": {
 "nombre": "The Simpsons: Krusty Burger",
@@ -14552,7 +14800,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10352-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10356": {
 "nombre": "Star Trek: U.S.S. Enterprise NCC-1701-D",
@@ -14566,7 +14814,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10356-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10357": {
 "nombre": "Shelby Cobra 427 S/C",
@@ -14580,7 +14828,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10357-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10360": {
 "nombre": "Shuttle Carrier Aircraft",
@@ -14594,7 +14842,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10360-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10361": {
 "nombre": "Holiday Express Train",
@@ -14608,7 +14856,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10361-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10365": {
 "nombre": "Captain Jack Sparrow's Pirate Ship",
@@ -14622,7 +14870,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10365-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10366": {
 "nombre": "Tropical Aquarium",
@@ -14636,7 +14884,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10366-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10367": {
 "nombre": "The Lord of the Rings: Balrog Book Nook",
@@ -14650,7 +14898,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10367-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10372": {
 "nombre": "Hibiscus",
@@ -14664,7 +14912,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/10372-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10373": {
 "nombre": "Mini Bonsai Trees",
@@ -14678,7 +14926,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10373-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10375": {
 "nombre": "How to Train Your Dragon: Toothless",
@@ -14692,7 +14940,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10375-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10425": {
 "nombre": "Train Tunnel and Tracks",
@@ -14706,7 +14954,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10425-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10426": {
 "nombre": "Train Bridge and Tracks",
@@ -14720,7 +14968,7 @@ null
 "retirada": "2029-12-31",
 "img": "https://images.brickset.com/sets/images/10426-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10443": {
 "nombre": "First Time at the Airport",
@@ -14734,7 +14982,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10443-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10446": {
 "nombre": "3in1 Wild Animal Families",
@@ -14748,7 +14996,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10446-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10453": {
 "nombre": "Funfair",
@@ -14762,7 +15010,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10453-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10455": {
 "nombre": "Anna and Elsa's Frozen Castle Party",
@@ -14776,7 +15024,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10455-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10456": {
 "nombre": "McQueen's Visit to Doc's Garage",
@@ -14790,7 +15038,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10456-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10458": {
 "nombre": "Ice Cream Trip with Bluey",
@@ -14804,7 +15052,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10458-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10459": {
 "nombre": "Bluey's Family House with Memory Game",
@@ -14818,7 +15066,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10459-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10461": {
 "nombre": "Grandpa Pig's Garden and Greenhouse",
@@ -14832,7 +15080,21 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/10461-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
+},
+"11201": {
+"nombre": "Playground Fun with Bluey and Chloe",
+"anio": 2025,
+"tema": "Bluey",
+"piezas": 104,
+"edad": 4,
+"pvp": {
+"DE": 19.99
+},
+"retirada": "2026-12-31",
+"img": "https://images.brickset.com/sets/images/11201-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
 },
 "11202": {
 "nombre": "Bluey's Beach & Family Car Trip",
@@ -14846,7 +15108,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/11202-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11203": {
 "nombre": "Bluey's Family House",
@@ -14860,7 +15122,7 @@ null
 "retirada": "2030-12-31",
 "img": "https://images.brickset.com/sets/images/11203-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21266": {
 "nombre": "The Nether Lava Battle",
@@ -14874,7 +15136,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/21266-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21278": {
 "nombre": "The Pillager Outpost and Ravager",
@@ -14888,7 +15150,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/21278-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21282": {
 "nombre": "The Parrot Houses",
@@ -14902,7 +15164,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/21282-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21354": {
 "nombre": "Twilight The Cullen House",
@@ -14916,7 +15178,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/21354-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21355": {
 "nombre": "The Evolution of STEM",
@@ -14930,7 +15192,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/21355-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21356": {
 "nombre": "River Steamboat",
@@ -14944,7 +15206,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/21356-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21358": {
 "nombre": "Minifigure Vending Machine",
@@ -14958,7 +15220,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/21358-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21359": {
 "nombre": "Italian Riviera",
@@ -14972,7 +15234,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/21359-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21360": {
 "nombre": "Willy Wonka & the Chocolate Factory",
@@ -14986,7 +15248,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/21360-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21362": {
 "nombre": "Mineral Collection",
@@ -15000,7 +15262,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/21362-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21363": {
 "nombre": "The Goonies",
@@ -15014,7 +15276,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/21363-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31159": {
 "nombre": "Surprising Spider",
@@ -15028,7 +15290,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/31159-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31166": {
 "nombre": "Beautiful Horse",
@@ -15042,7 +15304,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/31166-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31171": {
 "nombre": "Majestic Rhino",
@@ -15056,7 +15318,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/31171-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31172": {
 "nombre": "Record Player with Flowers",
@@ -15070,7 +15332,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/31172-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31173": {
 "nombre": "Tropical Toucan",
@@ -15084,7 +15346,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/31173-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31174": {
 "nombre": "Retro Telephone",
@@ -15098,7 +15360,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/31174-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31175": {
 "nombre": "Unicorn Castle",
@@ -15112,7 +15374,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/31175-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31216": {
 "nombre": "Keith Haring - Dancing Figures",
@@ -15126,7 +15388,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/31216-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40791": {
 "nombre": "The Goblet of Fire Figures",
@@ -15140,7 +15402,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40791-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40793": {
 "nombre": "Tom & Jerry Figures",
@@ -15154,7 +15416,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/40793-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40795": {
 "nombre": "Luke Skywalker (Rebel Pilot)",
@@ -15168,7 +15430,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40795-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40797": {
 "nombre": "Eeyore",
@@ -15182,7 +15444,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40797-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40801": {
 "nombre": "Mike, Dustin, Lucas and Will Figures",
@@ -15196,7 +15458,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40801-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40802": {
 "nombre": "Luna Lovegood & Thestral Figures",
@@ -15210,7 +15472,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40802-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40804": {
 "nombre": "Bumblebee Robot & Vehicle",
@@ -15224,7 +15486,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40804-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40805": {
 "nombre": "Arcade Machine",
@@ -15238,7 +15500,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40805-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40808": {
 "nombre": "Easter Bunny and Chick Egg Hunt",
@@ -15252,7 +15514,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40808-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40811": {
 "nombre": "Altar of the Dead",
@@ -15266,7 +15528,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40811-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40813": {
 "nombre": "Lucky Cat",
@@ -15280,7 +15542,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/40813-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40814": {
 "nombre": "Baby Elephant in the Sky",
@@ -15294,7 +15556,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40814-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40815": {
 "nombre": "Birthday Party Cake",
@@ -15308,7 +15570,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40815-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40817": {
 "nombre": "Yellow Travel Suitcase",
@@ -15322,7 +15584,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40817-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40818": {
 "nombre": "Italy Postcard",
@@ -15336,7 +15598,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40818-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40819": {
 "nombre": "Up-Scaled Racing Driver Minifigure",
@@ -15350,7 +15612,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40819-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40820": {
 "nombre": "Up-Scaled Santa Minifigure",
@@ -15364,7 +15626,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/40820-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40822": {
 "nombre": "Jack-O'-Lantern Pickup Truck",
@@ -15378,7 +15640,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40822-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40824": {
 "nombre": "Sweetheart Tweety Bird",
@@ -15392,7 +15654,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40824-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40825": {
 "nombre": "Halloween Wreath",
@@ -15406,7 +15668,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40825-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40884": {
 "nombre": "Drift & Raven",
@@ -15420,7 +15682,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40884-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "41843": {
 "nombre": "Family Christmas Tree Decoration",
@@ -15434,7 +15696,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/41843-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42197": {
 "nombre": "Backhoe Loader",
@@ -15448,7 +15710,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42197-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42198": {
 "nombre": "Bush Plane",
@@ -15462,7 +15724,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42198-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42201": {
 "nombre": "Deep-Sea Research Submarine",
@@ -15476,10 +15738,10 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42201-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42210": {
-"nombre": "2 Fast 2 Furious Nissan Skyline GT-R (R34) Car",
+"nombre": "2 Fast 2 Furious Nissan Skyline GT-R (R34)",
 "anio": 2025,
 "tema": "Technic",
 "piezas": 1410,
@@ -15490,7 +15752,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42210-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42217": {
 "nombre": "Chevrolet Corvette Stingray",
@@ -15504,7 +15766,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42217-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42644": {
 "nombre": "Heartlake City Ice Cream Truck",
@@ -15518,7 +15780,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42644-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42648": {
 "nombre": "Panda Sanctuary",
@@ -15532,7 +15794,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42648-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42649": {
 "nombre": "Heartlake City Candy Store",
@@ -15546,7 +15808,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42649-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42659": {
 "nombre": "Friendship Road-Trip Travel Car",
@@ -15560,7 +15822,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42659-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42661": {
 "nombre": "Costume Party",
@@ -15574,7 +15836,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42661-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42663": {
 "nombre": "Friendship Camper Van Adventure",
@@ -15588,7 +15850,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42663-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42665": {
 "nombre": "Puppy Playground",
@@ -15602,7 +15864,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42665-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42666": {
 "nombre": "Cat Birthday Party",
@@ -15616,7 +15878,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42666-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42671": {
 "nombre": "Plant Café & Flower Shop",
@@ -15630,7 +15892,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42671-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42674": {
 "nombre": "Comic Book and Game Store",
@@ -15644,7 +15906,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42674-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43008": {
 "nombre": "Nike Dunk",
@@ -15658,7 +15920,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43008-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43010": {
 "nombre": "Nike Slam Dunk",
@@ -15672,7 +15934,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43010-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43021": {
 "nombre": "Nike Dunk Trickshot",
@@ -15686,7 +15948,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43021-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43260": {
 "nombre": "Moana's Island Fun",
@@ -15700,7 +15962,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43260-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43263": {
 "nombre": "Beauty and the Beast Castle",
@@ -15714,7 +15976,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43263-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43264": {
 "nombre": "Toy Story Celebration Train & RC Car",
@@ -15728,7 +15990,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43264-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43267": {
 "nombre": "Princess Castle & Royal Pets",
@@ -15742,7 +16004,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43267-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43270": {
 "nombre": "Moana's Adventure Canoe",
@@ -15756,7 +16018,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43270-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43272": {
 "nombre": "Heihei",
@@ -15770,7 +16032,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43272-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43277": {
 "nombre": "Cruella De Vil's Car",
@@ -15784,7 +16046,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43277-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43278": {
 "nombre": "Mini Arendelle Castle & Elsa's Ice Palace",
@@ -15798,7 +16060,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43278-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60455": {
 "nombre": "Police Motorcycle",
@@ -15812,7 +16074,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/60455-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60457": {
 "nombre": "Custom Police Garage",
@@ -15826,7 +16088,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60457-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60463": {
 "nombre": "Fire Truck",
@@ -15840,7 +16102,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60463-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60464": {
 "nombre": "F1 Williams Racing & Haas F1 Race Cars",
@@ -15854,7 +16116,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60464-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60470": {
 "nombre": "Explorer Train",
@@ -15868,7 +16130,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60470-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60471": {
 "nombre": "Arctic Truck",
@@ -15882,7 +16144,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60471-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71492": {
 "nombre": "Mateo's Fire Chameleon",
@@ -15896,7 +16158,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71492-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71499": {
 "nombre": "Mateo's Spray Paint Truck",
@@ -15910,7 +16172,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/71499-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71500": {
 "nombre": "Nightmare Shark Submarine",
@@ -15924,7 +16186,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71500-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71826": {
 "nombre": "Dragon Spinjitzu Battle Pack",
@@ -15938,7 +16200,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71826-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71827": {
 "nombre": "Zane's Battle Suit Mech",
@@ -15952,7 +16214,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71827-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71828": {
 "nombre": "Lloyd's Pull-Back Race Car",
@@ -15966,7 +16228,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71828-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71829": {
 "nombre": "Lloyd's Green Forest Dragon",
@@ -15980,7 +16242,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71829-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71830": {
 "nombre": "Kai's Mech Storm Rider",
@@ -15994,7 +16256,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71830-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71831": {
 "nombre": "Ninja Spinjitzu Temple",
@@ -16008,7 +16270,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71831-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71836": {
 "nombre": "Arc Dragon of Focus",
@@ -16022,7 +16284,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71836-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71837": {
 "nombre": "NINJAGO City Workshops",
@@ -16036,7 +16298,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71837-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71838": {
 "nombre": "Kai's Motorcycle Speed Race",
@@ -16050,7 +16312,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71838-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71840": {
 "nombre": "Rogue vs. Drix Race Car Duel",
@@ -16064,7 +16326,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71840-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72045": {
 "nombre": "Shy Guy & P-Wing",
@@ -16078,7 +16340,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/72045-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75409": {
 "nombre": "Jango Fett's Starship",
@@ -16092,7 +16354,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75409-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75412": {
 "nombre": "Death Trooper & Night Trooper Battle Pack",
@@ -16106,7 +16368,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75412-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75415": {
 "nombre": "Kylo Ren Helmet",
@@ -16120,7 +16382,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75415-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75419": {
 "nombre": "Death Star",
@@ -16134,7 +16396,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/75419-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75428": {
 "nombre": "Battle Droid with STAP",
@@ -16148,7 +16410,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75428-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75429": {
 "nombre": "AT-AT Driver Helmet",
@@ -16162,7 +16424,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75429-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75430": {
 "nombre": "Wicket the Ewok",
@@ -16176,7 +16438,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75430-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75431": {
 "nombre": "327th Star Corps Clone Troopers Battle Pack",
@@ -16190,7 +16452,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75431-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75636": {
 "nombre": "Windmill Village Hut",
@@ -16204,7 +16466,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75636-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75637": {
 "nombre": "Buggy the Clown's Circus Tent",
@@ -16218,7 +16480,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75637-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75685": {
 "nombre": "Emerald City Wall Art",
@@ -16232,7 +16494,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75685-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75689": {
 "nombre": "Emerald City & Kiamo Ko Castle",
@@ -16246,7 +16508,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75689-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75690": {
 "nombre": "Glinda & Elphaba Visit Munchkinland",
@@ -16260,7 +16522,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75690-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75691": {
 "nombre": "Glinda & Elphaba Bookends",
@@ -16274,7 +16536,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75691-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76300": {
 "nombre": "Arkham Asylum",
@@ -16288,7 +16550,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76300-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76303": {
 "nombre": "Batman Tumbler vs. Two-Face & The Joker",
@@ -16302,7 +16564,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76303-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76307": {
 "nombre": "Iron Man Mech vs. Ultron",
@@ -16316,7 +16578,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76307-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76313": {
 "nombre": "MARVEL Logo",
@@ -16330,7 +16592,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76313-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76316": {
 "nombre": "Fantastic Four vs. Galactus Construction Figure",
@@ -16344,7 +16606,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76316-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76317": {
 "nombre": "Peter Parker's Apartment",
@@ -16358,7 +16620,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76317-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76321": {
 "nombre": "Spider-Man vs. Doc Ock Subway Train Scene",
@@ -16372,7 +16634,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76321-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76323": {
 "nombre": "Avengers: Endgame Final Battle",
@@ -16386,7 +16648,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76323-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76326": {
 "nombre": "Iron Spider-Man Bust",
@@ -16400,7 +16662,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76326-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76329": {
 "nombre": "Miles Morales' Mask",
@@ -16414,7 +16676,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76329-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76447": {
 "nombre": "Hogwarts Castle: Flying Lessons",
@@ -16428,7 +16690,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76447-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76449": {
 "nombre": "Chomping Monster Book of Monsters",
@@ -16442,7 +16704,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76449-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76450": {
 "nombre": "Book Nook: Hogwarts Express",
@@ -16456,7 +16718,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76450-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76457": {
 "nombre": "Hogsmeade Village - Collectors' Edition",
@@ -16470,7 +16732,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76457-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76458": {
 "nombre": "Thestral Family",
@@ -16484,7 +16746,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76458-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76786": {
 "nombre": "Morticia's Cottage",
@@ -16498,7 +16760,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76786-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76968": {
 "nombre": "Dinosaur Fossils: Tyrannosaurus rex",
@@ -16512,7 +16774,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/76968-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76972": {
 "nombre": "Raptor Off-Road Escape",
@@ -16526,7 +16788,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76972-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76974": {
 "nombre": "Brick-Built Mosasaurus Boat Mission",
@@ -16540,7 +16802,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76974-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76975": {
 "nombre": "T. rex River Escape",
@@ -16554,7 +16816,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/76975-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76976": {
 "nombre": "Spinosaurus & Quetzalcoatlus Air Mission",
@@ -16568,7 +16830,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76976-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77241": {
 "nombre": "2 Fast 2 Furious Honda S2000",
@@ -16582,7 +16844,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/77241-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80065": {
 "nombre": "Erlang's Celestial Mech",
@@ -16596,7 +16858,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/80065-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80066": {
 "nombre": "Mythical Creature Qilin",
@@ -16610,7 +16872,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/80066-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80116": {
 "nombre": "Trotting Lantern",
@@ -16624,7 +16886,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/80116-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80117": {
 "nombre": "Good Fortune",
@@ -16638,7 +16900,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/80117-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "88020": {
 "nombre": "USB Power Adapter",
@@ -16652,7 +16914,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/88020-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "88021": {
 "nombre": "Rechargeable Battery",
@@ -16666,7 +16928,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/88021-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10371": {
 "nombre": "Cosy Plants",
@@ -16680,7 +16942,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/10371-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10464": {
 "nombre": "Team Spidey Webquarters",
@@ -16694,7 +16956,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10464-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10467": {
 "nombre": "Family House",
@@ -16708,7 +16970,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/10467-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10470": {
 "nombre": "3 in 1 Modern Family House with Figures",
@@ -16722,7 +16984,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/10470-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10472": {
 "nombre": "Animal Building Game",
@@ -16736,7 +16998,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/10472-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10476": {
 "nombre": "3 in 1 Construction Site and Vehicles",
@@ -16750,7 +17012,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10476-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10478": {
 "nombre": "3 in 1 Creative Ramps with Vehicles",
@@ -16764,7 +17026,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/10478-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10479": {
 "nombre": "Colourful Creative Box",
@@ -16778,7 +17040,7 @@ null
 "retirada": "2030-12-31",
 "img": "https://images.brickset.com/sets/images/10479-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "10480": {
 "nombre": "Discovery Forest with Wild Animals",
@@ -16792,7 +17054,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/10480-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11207": {
 "nombre": "Spidey: Underwater Vehicles",
@@ -16806,7 +17068,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/11207-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11208": {
 "nombre": "Team Spidey Pirate Ship",
@@ -16820,7 +17082,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/11208-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11209": {
 "nombre": "Ultron vs. Iron Man",
@@ -16834,7 +17096,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/11209-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11211": {
 "nombre": "Loki vs. Team Iron Man",
@@ -16848,7 +17110,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/11211-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11215": {
 "nombre": "Gabby's Brick-Built Cat Friends",
@@ -16862,7 +17124,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/11215-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11370": {
 "nombre": "Stranger Things: The Creel House",
@@ -16876,7 +17138,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11370-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11371": {
 "nombre": "Shopping Street",
@@ -16890,7 +17152,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11371-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11374": {
 "nombre": "Arcade Pinball Machine",
@@ -16904,7 +17166,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11374-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11377": {
 "nombre": "The Lord of the Rings: Minas Tirith",
@@ -16918,7 +17180,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11377-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11378": {
 "nombre": "Douglas DC-3 PAN AM Airliner",
@@ -16932,7 +17194,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11378-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11379": {
 "nombre": "Bookshop: Book Nook",
@@ -16946,7 +17208,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/11379-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11382": {
 "nombre": "Hubble Space Telescope",
@@ -16960,7 +17222,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11382-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11385": {
 "nombre": "Star Trek: U.S.S. Enterprise NCC-1701 Bridge",
@@ -16974,7 +17236,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11385-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11386": {
 "nombre": "SpongeBob SquarePants: Bikini Bottom",
@@ -16988,7 +17250,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11386-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11387": {
 "nombre": "Holiday House",
@@ -17002,7 +17264,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11387-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11388": {
 "nombre": "Venetian Neighbourhood",
@@ -17016,7 +17278,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/11388-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11389": {
 "nombre": "Project Hail Mary",
@@ -17030,7 +17292,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11389-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11390": {
 "nombre": "Dragon Ball: Shenron & Goku",
@@ -17044,7 +17306,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11390-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11503": {
 "nombre": "Flower Wall",
@@ -17058,7 +17320,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/11503-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11512": {
 "nombre": "Hanging Golden Pothos",
@@ -17072,7 +17334,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/11512-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "11513": {
 "nombre": "Dark Flower Arrangement",
@@ -17086,7 +17348,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/11513-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21065": {
 "nombre": "Sagrada Família",
@@ -17100,7 +17362,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/21065-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21365": {
 "nombre": "Love Birds",
@@ -17114,7 +17376,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/21365-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21369": {
 "nombre": "The X-Files",
@@ -17128,7 +17390,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/21369-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21371": {
 "nombre": "Wallace & Gromit",
@@ -17142,7 +17404,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/21371-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21373": {
 "nombre": "Downton Abbey",
@@ -17156,7 +17418,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/21373-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21375": {
 "nombre": "Godzilla",
@@ -17170,7 +17432,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/21375-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21376": {
 "nombre": "Orange Cat",
@@ -17184,7 +17446,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/21376-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21591": {
 "nombre": "The Twisted Warden Battle",
@@ -17198,7 +17460,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/21591-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "21598": {
 "nombre": "Underwater Adventure",
@@ -17212,7 +17474,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/21598-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31221": {
 "nombre": "Gustav Klimt - The Kiss",
@@ -17226,7 +17488,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/31221-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31378": {
 "nombre": "Space Exploration Telescope",
@@ -17240,7 +17502,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/31378-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31388": {
 "nombre": "Wild Animals: Family of Koalas",
@@ -17254,7 +17516,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/31388-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31393": {
 "nombre": "Forest Animals: Grey Wolf",
@@ -17268,7 +17530,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/31393-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "31394": {
 "nombre": "Red Panda",
@@ -17282,7 +17544,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/31394-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40856": {
 "nombre": "The Mandalorian and Grogu: Allies & Villains",
@@ -17296,7 +17558,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40856-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40858": {
 "nombre": "SpongeBob SquarePants Figure",
@@ -17310,7 +17572,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40858-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40859": {
 "nombre": "Golden Age Superman and Batman",
@@ -17324,7 +17586,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40859-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40860": {
 "nombre": "Toy Story",
@@ -17338,7 +17600,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40860-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40861": {
 "nombre": "Sulley, Mike and Boo Figures",
@@ -17352,7 +17614,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40861-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40862": {
 "nombre": "Holiday Ornament Selection 2",
@@ -17366,7 +17628,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40862-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40863": {
 "nombre": "Easter Egg Basket",
@@ -17380,7 +17642,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40863-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40864": {
 "nombre": "Fortune Master",
@@ -17394,7 +17656,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/40864-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40865": {
 "nombre": "Buddy the Elf",
@@ -17408,7 +17670,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40865-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40866": {
 "nombre": "Santa's Holiday Sleigh Adventure",
@@ -17422,7 +17684,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40866-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40867": {
 "nombre": "Love Letters",
@@ -17436,7 +17698,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40867-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40868": {
 "nombre": "Up-Scaled Red Minifigure",
@@ -17450,7 +17712,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40868-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40871": {
 "nombre": "Gift Box Celebration",
@@ -17464,7 +17726,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40871-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40872": {
 "nombre": "Halloween Pumpkin Lantern",
@@ -17478,7 +17740,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40872-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40873": {
 "nombre": "Colourful Lantern",
@@ -17492,7 +17754,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40873-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40874": {
 "nombre": "Santa's Holiday Countdown",
@@ -17506,7 +17768,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40874-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40875": {
 "nombre": "Up-Scaled Mrs. Claus Minifigure",
@@ -17520,7 +17782,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/40875-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40878": {
 "nombre": "Teenage Mutant Ninja Turtles Figures",
@@ -17534,7 +17796,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40878-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40879": {
 "nombre": "Eleven, Max, Demogorgon and Holly Figures",
@@ -17548,7 +17810,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40879-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40880": {
 "nombre": "Avengers: Doomsday Heroes & Villain",
@@ -17562,7 +17824,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40880-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40881": {
 "nombre": "Supply Llama & Fishstick",
@@ -17576,7 +17838,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/40881-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40883": {
 "nombre": "Halloween Skull Candle",
@@ -17590,7 +17852,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40883-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40919": {
 "nombre": "Gremlins: Gizmo and Stripe Figures",
@@ -17604,7 +17866,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40919-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40920": {
 "nombre": "Bugs Bunny",
@@ -17618,7 +17880,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40920-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40921": {
 "nombre": "Up-Scaled Blue Astronaut Minifigure",
@@ -17632,7 +17894,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40921-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40922": {
 "nombre": "Angel",
@@ -17646,7 +17908,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40922-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40923": {
 "nombre": "Shrek, Donkey & Gingy Figures",
@@ -17660,7 +17922,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40923-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40925": {
 "nombre": "Alice in Wonderland",
@@ -17674,7 +17936,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40925-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40926": {
 "nombre": "SEGA Genesis Console",
@@ -17688,7 +17950,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40926-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40953": {
 "nombre": "London Bus",
@@ -17702,7 +17964,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40953-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40954": {
 "nombre": "Germany Postcard",
@@ -17716,7 +17978,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40954-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40955": {
 "nombre": "Maersk Dual-Fuel Container Vessel",
@@ -17730,7 +17992,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/40955-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40957": {
 "nombre": "Spring Wreath",
@@ -17744,7 +18006,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40957-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40958": {
 "nombre": "Christmas Stocking",
@@ -17758,7 +18020,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/40958-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "40975": {
 "nombre": "Mini Hogwarts Castle",
@@ -17772,7 +18034,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/40975-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42223": {
 "nombre": "1966 Ford GT40 MKII",
@@ -17786,10 +18048,10 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/42223-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42232": {
-"nombre": "Koenigsegg Sadair's Spear Megacar",
+"nombre": "Koenigsegg Sadair's Spear",
 "anio": 2026,
 "tema": "Technic",
 "piezas": 4104,
@@ -17800,7 +18062,7 @@ null
 "retirada": "2029-12-31",
 "img": "https://images.brickset.com/sets/images/42232-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42241": {
 "nombre": "Bugatti Chiron Pur Sport",
@@ -17814,7 +18076,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42241-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42242": {
 "nombre": "Mercedes-Benz Unimog U 5023 with Crane",
@@ -17828,7 +18090,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42242-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42675": {
 "nombre": "Unicorn Cake Delivery Car",
@@ -17842,7 +18104,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42675-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42676": {
 "nombre": "Fun Water Park Day",
@@ -17856,7 +18118,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42676-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42677": {
 "nombre": "Dog Treats Bakery",
@@ -17870,7 +18132,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42677-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42680": {
 "nombre": "Heartlake City Mini Supermarket",
@@ -17884,7 +18146,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42680-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42684": {
 "nombre": "Unicorn Dream Café",
@@ -17898,7 +18160,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42684-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42685": {
 "nombre": "Heartlake City Fashion Show",
@@ -17912,7 +18174,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42685-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42688": {
 "nombre": "Horse Stable and Riding Academy",
@@ -17926,7 +18188,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42688-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42689": {
 "nombre": "Heartlake City Friends Club House",
@@ -17940,7 +18202,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42689-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42690": {
 "nombre": "Forest Tea Party",
@@ -17954,7 +18216,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/42690-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42691": {
 "nombre": "Garden Restaurant",
@@ -17968,7 +18230,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42691-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42692": {
 "nombre": "Ice Cream & Balloon Stand",
@@ -17982,7 +18244,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42692-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42694": {
 "nombre": "Pizza Truck",
@@ -17996,7 +18258,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/42694-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42699": {
 "nombre": "Beach House with Seals",
@@ -18010,7 +18272,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/42699-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42701": {
 "nombre": "Koala Habitat & Care Centre",
@@ -18024,7 +18286,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/42701-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42703": {
 "nombre": "Mermaid Roller Coaster Ride",
@@ -18038,7 +18300,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42703-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "42704": {
 "nombre": "Heartlake City Grand Hotel",
@@ -18052,7 +18314,21 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/42704-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
+},
+"42705": {
+"nombre": "Cosy Autumn Forest Cabin",
+"anio": 2026,
+"tema": "Friends",
+"piezas": 1229,
+"edad": 9,
+"pvp": {
+"DE": 99.99
+},
+"retirada": "2027-07-31",
+"img": "https://images.brickset.com/sets/images/42705-1.jpg",
+"fuente": "brickset",
+"_t": 1796255632.6097007
 },
 "43012": {
 "nombre": "Cristiano Ronaldo – Football Highlights",
@@ -18066,7 +18342,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43012-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43020": {
 "nombre": "FIFA World Cup Official Trophy",
@@ -18080,7 +18356,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43020-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43025": {
 "nombre": "Nike Air Max 95",
@@ -18094,7 +18370,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43025-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43026": {
 "nombre": "Nike Air Force 1",
@@ -18108,7 +18384,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43026-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43029": {
 "nombre": "Olivia Rodrigo's Concert Moon",
@@ -18122,7 +18398,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/43029-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43031": {
 "nombre": "Olivia Rodrigo's Dual Guitar",
@@ -18136,7 +18412,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/43031-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43032": {
 "nombre": "FIFA World Cup 2026 Official Emblem",
@@ -18150,7 +18426,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43032-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43033": {
 "nombre": "2026 U.S. Soccer National Team Jersey",
@@ -18164,7 +18440,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43033-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43281": {
 "nombre": "Elsa's Ice Castle & Snow Ride Adventure",
@@ -18178,7 +18454,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/43281-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43282": {
 "nombre": "Village House & Boat",
@@ -18192,7 +18468,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/43282-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43283": {
 "nombre": "Cinderella Animal Friends Castle",
@@ -18206,7 +18482,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43283-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43289": {
 "nombre": "Belle & the Beast's Enchanted Castle",
@@ -18220,7 +18496,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43289-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43291": {
 "nombre": "Mini Belle & Tiana with Castle",
@@ -18234,7 +18510,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43291-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43293": {
 "nombre": "Kakamora",
@@ -18248,7 +18524,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/43293-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43294": {
 "nombre": "Rapunzel's Mini Tower",
@@ -18262,7 +18538,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/43294-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43297": {
 "nombre": "Rapunzel's Castle",
@@ -18276,7 +18552,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43297-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43299": {
 "nombre": "Ariel's Royal Wedding Boat",
@@ -18290,7 +18566,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43299-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43301": {
 "nombre": "Toy Story Slinky Dog Bookends",
@@ -18304,7 +18580,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43301-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43302": {
 "nombre": "Main Street, U.S.A.",
@@ -18318,7 +18594,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43302-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43303": {
 "nombre": "Mini Jasmine & Rapunzel",
@@ -18332,7 +18608,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/43303-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43305": {
 "nombre": "Piglet's Birthday Fun",
@@ -18346,7 +18622,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43305-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43306": {
 "nombre": "Lotso",
@@ -18360,7 +18636,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43306-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "43307": {
 "nombre": "Alien with Pizza Planet Rocket Ride",
@@ -18374,7 +18650,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/43307-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "45200": {
 "nombre": "Moon Mission Science Kit",
@@ -18388,7 +18664,7 @@ null
 "retirada": "2029-12-31",
 "img": "https://images.brickset.com/sets/images/45200-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "45201": {
 "nombre": "Antarctic Animals Science Kit",
@@ -18402,7 +18678,7 @@ null
 "retirada": "2029-12-31",
 "img": "https://images.brickset.com/sets/images/45201-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "45202": {
 "nombre": "Mars Mission Science Kit",
@@ -18416,7 +18692,7 @@ null
 "retirada": "2029-12-31",
 "img": "https://images.brickset.com/sets/images/45202-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "45203": {
 "nombre": "Arctic Animals Science Kit",
@@ -18430,7 +18706,7 @@ null
 "retirada": "2029-12-31",
 "img": "https://images.brickset.com/sets/images/45203-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60484": {
 "nombre": "Gaming Car",
@@ -18444,7 +18720,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60484-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60490": {
 "nombre": "Snowplough",
@@ -18458,7 +18734,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60490-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60495": {
 "nombre": "Recycling Truck",
@@ -18472,7 +18748,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60495-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60498": {
 "nombre": "Tractor",
@@ -18486,7 +18762,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/60498-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60501": {
 "nombre": "Lava Land",
@@ -18500,7 +18776,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/60501-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60502": {
 "nombre": "Airport with Airplane",
@@ -18514,7 +18790,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/60502-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60509": {
 "nombre": "Harbour Freight Train",
@@ -18528,7 +18804,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/60509-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60510": {
 "nombre": "LEGO City Advent Calendar 2026",
@@ -18542,7 +18818,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/60510-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "60512": {
 "nombre": "Mountain Bike Adventure Van",
@@ -18556,7 +18832,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/60512-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71508": {
 "nombre": "Fox Guardian Mech",
@@ -18570,7 +18846,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71508-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71512": {
 "nombre": "Crocodile Submarine",
@@ -18584,7 +18860,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71512-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71513": {
 "nombre": "Nightmare Scorpion Digger",
@@ -18598,7 +18874,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71513-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71514": {
 "nombre": "Dino Jet",
@@ -18612,7 +18888,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71514-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71515": {
 "nombre": "Tiger Shark Tank",
@@ -18626,7 +18902,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/71515-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71855": {
 "nombre": "Ninja Dragon Riyu's Battle",
@@ -18640,7 +18916,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71855-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71858": {
 "nombre": "Four Weapons Blacksmith",
@@ -18654,7 +18930,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71858-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71861": {
 "nombre": "The Old Town",
@@ -18668,7 +18944,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71861-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71862": {
 "nombre": "Lloyd's Dragon Mech Battle Pack",
@@ -18682,7 +18958,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71862-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71863": {
 "nombre": "Zilvar and Grimtak the Dragon Beast",
@@ -18696,7 +18972,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71863-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71865": {
 "nombre": "Zane's Ice Dragon Battle",
@@ -18710,7 +18986,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/71865-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71866": {
 "nombre": "Ninja Character Display",
@@ -18724,7 +19000,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71866-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71870": {
 "nombre": "The Twin Titan Mechs",
@@ -18738,7 +19014,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71870-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "71871": {
 "nombre": "Battle at the Dragon's Blade",
@@ -18752,7 +19028,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/71871-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72153": {
 "nombre": "Venusaur, Charizard and Blastoise",
@@ -18766,7 +19042,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72153-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72155": {
 "nombre": "Berry Bash with Bulbasaur and Bidoof",
@@ -18780,7 +19056,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72155-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72156": {
 "nombre": " Trainer's Buggy Adventure with Squirtle",
@@ -18794,7 +19070,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72156-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72157": {
 "nombre": "Charmander and Geodude's Cavern Clash",
@@ -18808,7 +19084,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72157-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72158": {
 "nombre": "Sprigatito, Fuecoco and Quaxly Battle",
@@ -18822,7 +19098,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72158-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72159": {
 "nombre": "Jigglypuff Concert",
@@ -18836,7 +19112,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72159-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72161": {
 "nombre": "Drone Search for Mythical Mew",
@@ -18850,7 +19126,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72161-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72162": {
 "nombre": "Eevee and Lapras's Treasure Hunt",
@@ -18864,7 +19140,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72162-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72163": {
 "nombre": "Mewtwo's Lab Break",
@@ -18878,7 +19154,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72163-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72164": {
 "nombre": "Training House with Pikachu",
@@ -18892,7 +19168,7 @@ null
 "retirada": "2028-07-31",
 "img": "https://images.brickset.com/sets/images/72164-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72165": {
 "nombre": "Umbreon vs. Garchomp Championship Battle",
@@ -18906,7 +19182,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72165-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72166": {
 "nombre": "Cubone and Gengar's Spooky Showdown",
@@ -18920,7 +19196,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72166-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72167": {
 "nombre": "Charizard vs. Jolteon Ultimate Battle",
@@ -18934,7 +19210,7 @@ null
 "retirada": "2028-07-31",
 "img": "https://images.brickset.com/sets/images/72167-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "72306": {
 "nombre": "PlayStation",
@@ -18948,7 +19224,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/72306-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75420": {
 "nombre": "Luke's Landspeeder",
@@ -18962,7 +19238,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75420-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75421": {
 "nombre": "Darth Vader's TIE Fighter",
@@ -18976,7 +19252,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75421-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75422": {
 "nombre": "Yoda's Hut and Jedi Training",
@@ -18990,7 +19266,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75422-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75423": {
 "nombre": "Luke's Red Five X-wing",
@@ -19004,7 +19280,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75423-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75424": {
 "nombre": "AT-ST Attack on Endor",
@@ -19018,7 +19294,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75424-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75425": {
 "nombre": "Mos Eisley Cantina",
@@ -19032,7 +19308,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/75425-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75426": {
 "nombre": "Millennium Falcon",
@@ -19046,7 +19322,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/75426-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75427": {
 "nombre": "Throne Room Duel & A-wing",
@@ -19060,7 +19336,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75427-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75442": {
 "nombre": "The Mandalorian's N-1 Starfighter",
@@ -19074,7 +19350,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/75442-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75456": {
 "nombre": "LEGO Star Wars Advent Calendar 2026",
@@ -19088,7 +19364,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/75456-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75457": {
 "nombre": "Executor Super Star Destroyer",
@@ -19102,7 +19378,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/75457-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75458": {
 "nombre": "Imperial Remnant AT-RT Driver Helmet",
@@ -19116,7 +19392,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75458-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75459": {
 "nombre": "Imperial Lambda-class Shuttle",
@@ -19130,7 +19406,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75459-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75460": {
 "nombre": "New Republic X-wing Starfighter",
@@ -19144,7 +19420,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75460-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75461": {
 "nombre": "Up-Scaled Darth Vader Minifigure",
@@ -19158,7 +19434,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75461-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75644": {
 "nombre": "Dorry vs. Brogy - Giants of Little Garden",
@@ -19172,7 +19448,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75644-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "75647": {
 "nombre": "Gum-Gum Fruit",
@@ -19186,7 +19462,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/75647-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76333": {
 "nombre": "Batman & Robin Batmobile",
@@ -19200,21 +19476,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/76333-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
-},
-"76337": {
-"nombre": "Miles Morales Mech vs. Spider-Man 2099",
-"anio": 2026,
-"tema": "Marvel Super Heroes",
-"piezas": 135,
-"edad": 6,
-"pvp": {
-"DE": 14.99
-},
-"retirada": "2027-07-31",
-"img": "https://images.brickset.com/sets/images/76337-1.jpg",
-"fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76340": {
 "nombre": "LEGO Marvel Advent Calendar 2026",
@@ -19228,7 +19490,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/76340-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76342": {
 "nombre": "Spider-Man vs. Mysterio: The Daily Bugle",
@@ -19242,7 +19504,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76342-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76344": {
 "nombre": "Iron Man Mark 3 Collectors' Edition",
@@ -19256,7 +19518,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76344-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76346": {
 "nombre": "Spider-Man Hero Figure",
@@ -19270,7 +19532,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76346-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76355": {
 "nombre": "Batman Returns Batmobile",
@@ -19284,7 +19546,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/76355-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76356": {
 "nombre": "Venom Bust",
@@ -19298,7 +19560,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76356-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76476": {
 "nombre": "The Ministry of Magic - Collectors' Edition",
@@ -19312,7 +19574,7 @@ null
 "retirada": "2028-12-31",
 "img": "https://images.brickset.com/sets/images/76476-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76477": {
 "nombre": "Norbert: Hagrid's Baby Dragon",
@@ -19326,7 +19588,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76477-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "76478": {
 "nombre": "Book Nook: Dumbledore's Office",
@@ -19340,7 +19602,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/76478-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77093": {
 "nombre": "Ocarina of Time - The Final Battle",
@@ -19354,7 +19616,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/77093-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77117": {
 "nombre": "Sonic: Speedster Lightning",
@@ -19368,7 +19630,7 @@ null
 "retirada": "2026-12-31",
 "img": "https://images.brickset.com/sets/images/77117-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77120": {
 "nombre": "Shadow's Mech vs. G.U.N. Trooper",
@@ -19382,7 +19644,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/77120-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77252": {
 "nombre": "APXGP Team Race Car",
@@ -19396,7 +19658,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/77252-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77977": {
 "nombre": "Baby Dinosaur: Pteranodon",
@@ -19410,7 +19672,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/77977-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77981": {
 "nombre": "Velociraptor, Stegosaurus & Pteranodon Rescue",
@@ -19424,7 +19686,7 @@ null
 "retirada": "2027-07-31",
 "img": "https://images.brickset.com/sets/images/77981-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "77984": {
 "nombre": "Jurassic Park Jeep Wrangler",
@@ -19438,7 +19700,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/77984-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80118": {
 "nombre": "Fortune Firecracker",
@@ -19452,7 +19714,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/80118-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80119": {
 "nombre": "Galloping Horse Canvas",
@@ -19466,7 +19728,7 @@ null
 "retirada": null,
 "img": "https://images.brickset.com/sets/images/80119-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80120": {
 "nombre": "Prosperity Carp Leaping",
@@ -19480,7 +19742,7 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/80120-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 },
 "80121": {
 "nombre": "Ancient Moon-Gazing Inn",
@@ -19494,6 +19756,6 @@ null
 "retirada": "2027-12-31",
 "img": "https://images.brickset.com/sets/images/80121-1.jpg",
 "fuente": "brickset",
-"_t": 1796182853.612905
+"_t": 1796255632.6097007
 }
 }
