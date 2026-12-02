@@ -9,7 +9,8 @@
     if (d && d.productos) d.productos = d.productos.map(function (p) { var o = (p.ofertas || []).filter(function (x) { return x.stock !== false; }); return o.length ? Object.assign({}, p, { ofertas: o }) : null; }).filter(Boolean);
     return d;
   }
-  var f = { q: "", sec: "todos", fuera: {}, stock: false, orden: "ahorro" };
+  var f = { q: "", sec: "todos", fuera: {}, orden: "ahorro", vista: "sets", acc: "" };
+  var ACC = [];
   var HOY = new Date(); HOY.setHours(0, 0, 0, 0);
 
   var eur = function (n) { return n.toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €"; };
@@ -94,7 +95,6 @@
     if (f.fuera[tema(p)]) return false;
     if (f.sec === "rebajados" && pct(p) < 20) return false;
     if (f.sec === "retiran" && !seRetira(p)) return false;
-    if (f.stock && !p.ofertas.some(function (o) { return o.stock; })) return false;
     return true;
   }
   var ORDEN = {
@@ -185,6 +185,17 @@
 
   var TIT = { todos: "Todos los sets", rebajados: "Rebajados", retiran: "Se retiran pronto" };
   function pintar() {
+    if (f.vista === "acc") {
+      var la = ACC.filter(accPasa).sort(function (a, b) { return (!setDe(a)) - (!setDe(b)) || (a.tipo !== "luces") - (b.tipo !== "luces") || a.precio - b.precio; });
+      document.body.classList.toggle("buscando", !!f.q);
+      $("titulo-lista").textContent = f.q ? "Luces y pegatinas para «" + f.q + "»" : "Luces y pegatinas";
+      $("cuenta").textContent = la.length === 1 ? "1 producto" : la.length.toLocaleString("es-ES") + " productos";
+      $("lista").innerHTML = la.length ? la.slice(0, mostrar).map(accTarjeta).join("") : '<li class="vacio"><p>No hay ' + (f.acc === "luces" ? "kits de luces" : f.acc === "pegatinas" ? "pegatinas" : "luces ni pegatinas") + (f.q ? " para «" + esc(f.q) + "»" : "") + ".</p>" + (f.acc ? '<button type="button" class="boton" id="acc-todo">Ver luces y pegatinas</button>' : "") + "</li>";
+      var at = $("acc-todo"); if (at) at.onclick = function () { radio($("acc-tipo"), $("acc-tipo").querySelector("button")); f.acc = ""; pintar(); };
+      $("mas").textContent = "Ver más"; $("mas").hidden = la.length <= mostrar;
+      return;
+    }
+    $("mas").textContent = "Ver más sets";
     var lista = D.productos.filter(pasa).sort(ORDEN[f.orden]);
     document.body.classList.toggle("buscando", !!f.q);
     $("titulo-lista").textContent = f.q ? "Resultados para «" + f.q + "»" : TIT[f.sec];
@@ -193,7 +204,7 @@
       '<li class="vacio"><p>No hay ningún set con estos filtros.</p><button type="button" class="boton" id="limpiar">Ver todos los sets</button></li>';
     $("mas").hidden = lista.length <= mostrar;
     var l = $("limpiar");
-    if (l) l.onclick = function () { f.q = ""; $("q").value = ""; f.sec = "todos"; f.stock = false; $("f-stock").checked = false; todasDentro(); marcarSec(); mostrar = PAGINA; pintar(); };
+    if (l) l.onclick = function () { f.q = ""; $("q").value = ""; f.sec = "todos"; todasDentro(); marcarSec(); mostrar = PAGINA; pintar(); };
   }
 
   // ---------- Portada ----------
@@ -279,7 +290,33 @@
     this.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-checked", x === b); });
     f.orden = b.dataset.v; mostrar = PAGINA; cerrarDesp(); pintar();
   });
-  $("f-stock").addEventListener("change", function (e) { f.stock = e.target.checked; mostrar = PAGINA; cerrarDesp(); pintar(); });
+  // ---------- Qué ver: sets o luces y pegatinas (de Toypro) ----------
+  function radio(cont, b) { cont.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-checked", x === b); }); }
+  $("vista").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b || b.getAttribute("aria-checked") === "true") return;
+    radio(this, b); f.vista = b.dataset.v; mostrar = PAGINA; cerrarDesp();
+    var acc = f.vista === "acc";
+    $("tbtn").hidden = acc; $("tpanel").hidden = true; $("tbtn").setAttribute("aria-expanded", "false"); $("orden").hidden = acc; $("acc-tipo").hidden = !acc;
+    pintar();
+  });
+  $("acc-tipo").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; radio(this, b); f.acc = b.dataset.v; mostrar = PAGINA; pintar(); });
+  var PORSET = null;
+  function setDe(x) { if (!PORSET) { PORSET = {}; D.productos.forEach(function (p) { if (p.set && !PORSET[p.set]) PORSET[p.set] = p; }); } return PORSET[x.set] || null; }
+  function accPasa(x) {
+    if (f.acc && x.tipo !== f.acc) return false;
+    if (f.q) { var p = setDe(x); if (norm(x.set + " " + (p ? nombreLimpio(p) + " " + tema(p) : "")).indexOf(norm(f.q)) < 0) return false; }
+    return true;
+  }
+  function accTarjeta(x, i) {
+    var p = setDe(x), t = p ? tema(p) : null, luz = x.tipo === "luces";
+    return '<li class="set acc"><div class="t" style="--c:' + (t ? color(t) : "var(--ama)") + '">' +
+      '<a class="t__ir" href="' + esc(x.url) + '" target="_blank" rel="nofollow noopener sponsored" aria-label="' + esc((luz ? "Kit de luces" : "Pegatinas") + " para el set " + x.set + " en Toypro") + '"></a>' +
+      '<div class="t__img"><img src="' + esc(x.img) + '" alt="" loading="' + (i < 8 ? "eager" : "lazy") + '" decoding="async" referrerpolicy="no-referrer"' + (p ? ' data-otra="' + esc(foto(p)) + '"' : "") + ' onerror="if(this.dataset.otra){this.src=this.dataset.otra;this.removeAttribute(\'data-otra\')}else{this.style.visibility=\'hidden\'}"></div>' +
+      '<div class="t__c"><p class="t__m"><span class="tipo-n">' + (luz ? "Kit de luces" : "Pegatinas") + '</span><span class="num" translate="no">' + esc(x.set) + "</span></p>" +
+      "<h3>" + esc(p ? nombreLimpio(p) : "Set " + x.set) + "</h3>" +
+      '<p class="t__d">' + (p ? '<a href="' + fichaUrl(p) + '">Comparar el set</a>' : "Set " + esc(x.set)) + "</p>" +
+      '<div class="t__p">' + precio(x.precio) + '</div><span class="envio">En Toypro · envío aparte</span></div></div></li>';
+  }
   $("mas").addEventListener("click", function () { mostrar += PAGINA; pintar(); });
   var tq; $("q").addEventListener("input", function (e) {
     clearTimeout(tq); tq = setTimeout(function () { var antes = !!f.q; f.q = e.target.value.trim(); mostrar = PAGINA; pintar(); if (f.q && !antes) window.scrollTo(0, 0); }, 120);
@@ -296,9 +333,11 @@
   window.PILLAO = { producto: function (i) { return D && D.productos[i]; }, mejor: mejor, titulo: function (p) { return (p.set ? p.set + " · " : "") + nombreLimpio(p); } };
   Promise.all([
     fetch("datos/productos.json").then(function (r) { return r.json(); }),
-    fetch("datos/sets.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    fetch("datos/sets.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    fetch("datos/accesorios.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
-    D = sinAgotados(res[0]); FS = res[1] || {};
+    D = sinAgotados(res[0]); FS = res[1] || {}; ACC = ((res[2] && res[2].items) || []).filter(function (x) { return x.precio > 0; });
+    if (!ACC.length) $("vista").hidden = true;
     var ts = {}; D.productos.forEach(function (p) { ts[tema(p)] = 1; }); asignarColores(Object.keys(ts));
     portada(); montarTemas(); pintar();
   }).catch(function () { $("lista").innerHTML = '<li class="vacio"><p>No se han podido cargar los precios. Recarga la página en un momento.</p></li>'; });

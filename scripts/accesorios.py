@@ -28,6 +28,7 @@ for f in filas:
     if not s or f["stock"] != "1": continue
     try: precio = round(float(str(f["precio"]).replace(",", ".")), 2)
     except ValueError: continue
+    if not precio or precio <= 0: continue  # Toypro a veces da 0,00 € en fichas sin precio
     items.append({"tipo": tipo(f["url"]), "set": s, "nombre": re.sub(r"\s*LEGO®\s*\d{6,8},\s*", " ", f["nombre"]).strip(), "precio": precio,
                   "url": f["url"], "img": f["img"], "tienda": "toypro"})
 print("Toypro:", {t: sum(1 for x in items if x["tipo"] == t) for t in ("luces", "pegatinas")}, "con stock y número de set")

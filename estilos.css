@@ -272,8 +272,7 @@ body.buscando .sec { padding-top: 22px; }
   .sec { padding: 34px 16px 60px; }
   .sec__cab h2 { font-size: 1.45rem; }
   .ajustes { display: contents; } .seg { order: -1; width: 100%; }
-  .interruptor { position: absolute; top: 34px; right: 16px; height: 1.45rem; }
-  .sec__cab { padding-right: 150px; } .seg button { flex: 1; padding: 0 6px; font-size: .8125rem; }
+  .sec__cab { } .seg button { flex: 1; padding: 0 6px; font-size: .8125rem; }
   .tdesp { flex-direction: column; align-items: stretch; gap: 18px; }
   .tsel { min-width: 0; width: 100%; }
   .tpanel { padding: 14px 12px 12px; }
@@ -295,3 +294,21 @@ body.buscando .sec { padding-top: 22px; }
 .desp__nom{color:inherit;text-decoration:none}.desp__nom:hover{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:600px){.desp__foto{width:64px;height:64px}}
 @media (max-width:640px){.desp__cab>div{flex-basis:calc(100% - 130px)}}
+
+/* Qué ver: sets o luces y pegatinas */
+.vista { display: flex; gap: 4px; padding: 4px; background: var(--carta); border: 1px solid var(--linea); border-radius: 14px; }
+.vista button { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 10px; background: transparent; cursor: pointer; font-weight: 800; font-size: .9375rem; color: var(--tinta-2); white-space: nowrap; transition: background-color .15s var(--ease), color .15s var(--ease); }
+.vista button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vista button:hover { color: var(--tinta); }
+.vista button[aria-checked="true"] { background: var(--ama); color: #12151f; }
+.vista button:focus-visible, .seg button:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+.acc .t__img { border-bottom-color: var(--c); }
+.acc .t__m .tipo-n { color: var(--cl); font-weight: 800; }
+.acc .t__d a { color: inherit; text-decoration: underline; text-underline-offset: 2px; position: relative; z-index: 2; }
+.acc .t__ir { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.acc .t__ir:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+.acc .envio { display: block; margin-top: 2px; font-size: .75rem; color: var(--tinta-3); }
+@media (max-width: 700px) {
+  .sec__cab { flex-direction: column; align-items: stretch; gap: 14px; }
+  .vista { width: 100%; } .vista button { flex: 1; justify-content: center; padding: 0 8px; font-size: .875rem; }
+}
