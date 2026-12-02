@@ -15,18 +15,25 @@ jobs:
           python -m http.server 8000 >/dev/null 2>&1 &
           sleep 2
           python - <<'P'
-          import glob
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
               b = p.chromium.launch()
-              for pag in glob.glob("prototipo/*/index.html"):
-                  n = pag.split("/")[1]
-                  for nom, w, h in (("escritorio", 1280, 900), ("movil", 390, 844)):
-                      pg = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=2)
-                      pg.goto(f"http://localhost:8000/{pag}"); pg.wait_for_timeout(3000); pg.add_style_tag(content="[class*=cookies]{display:none!important}")
-                      pg.add_init_script("sessionStorage.setItem('pillao-gta','1')"); pg.reload(); pg.wait_for_timeout(3000); pg.add_style_tag(content="[class*=cookies]{display:none!important}")
-                      pg.screenshot(path=f"cap-{n}-{nom}.png", full_page=(n != "explorar"))
-                      if pg.query_selector("footer.pie"): pg.query_selector("footer.pie").screenshot(path=f"cap-{n}-pie-{nom}.png")
+              for nom, w, h in (("escritorio", 1280, 900), ("movil", 390, 844)):
+                  pg = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=2)
+                  pg.add_init_script("sessionStorage.setItem('pillao-gta','1')")
+                  pg.goto("http://localhost:8000/prototipo/inicio/"); pg.wait_for_timeout(4000)
+                  pg.add_style_tag(content="[class*=cookies]{display:none!important}")
+                  pg.evaluate("document.getElementById('productos').scrollIntoView()"); pg.wait_for_timeout(1500)
+                  pg.screenshot(path=f"cap-1-sets-{nom}.png")
+                  pg.click("#vista button[data-v=acc]"); pg.wait_for_timeout(2500)
+                  pg.evaluate("document.getElementById('productos').scrollIntoView()"); pg.wait_for_timeout(1500)
+                  pg.screenshot(path=f"cap-2-luces-{nom}.png")
+                  pg.click("#acc-tipo button[data-v=luces]"); pg.wait_for_timeout(2500)
+                  pg.evaluate("document.getElementById('productos').scrollIntoView()"); pg.wait_for_timeout(1500)
+                  pg.screenshot(path=f"cap-3-solo-luces-{nom}.png")
+                  pg.fill("#q", "42178"); pg.wait_for_timeout(2000)
+                  pg.evaluate("document.getElementById('productos').scrollIntoView()"); pg.wait_for_timeout(1000)
+                  pg.screenshot(path=f"cap-4-buscar-{nom}.png")
           P
       - run: |
           mkdir -p prototipo/capturas && mv ./cap-*.png prototipo/capturas/
