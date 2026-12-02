@@ -11,6 +11,7 @@ Uso:  python3 scripts/actualizar.py                 (descarga y procesa)
       python3 scripts/actualizar.py --desde f.jsonl (procesa un volcado ya descargado)
 """
 EBAY_FRENADO = []
+EBAY_TOK = []   # token de eBay de esta ejecución (lo usan también Alemania y Francia)
 import urllib.error
 import base64, csv, io, json, os, re, statistics, sys, urllib.parse, urllib.request, zipfile, gzip
 from datetime import datetime, timezone
@@ -30,6 +31,8 @@ TIENDAS = {
 JUEGO = re.compile(r"\b(ps5|ps4|playstation|switch|xbox|nintendo|wii|3ds|vita|videojuego|monedas|coins)\b", re.I)
 NO_SET = re.compile(r"minifig|figura|figur\b|\bled\b|iluminaci|light ?kit|luces|\bluz\b|\blights?\b|lighting|brickbling|briksmax|lightailing|vonado|game of bricks|instrucciones|instructions|piezas sueltas|compatible|adecuado|bolsa|polybag|sticker|pegatina|hojas? adhesivas?|sticker ?sheet|adhesive sheet|aufkleberbogen|calcoman|\d{4,6}stk\d|\d+stk\d+|vitrina|display|dvd|blu-?ray|pel[ií]cula|libro|book|funda|acr[ií]lic|expositor|soporte|plexigl|showcase|teca\b|kit de actualizaci|upgrade|cuerpo|torso|unbespielt|minifigura|personaje|\b(sw|op|sh|col|njo|hp|sp|lor)\d{3,4}\b|\d+pb\d+", re.I)
 NUM = re.compile(r"\b(\d{4,6})\b")
+# Lo mismo en alemán y francés (anuncios de eBay.de / eBay.fr)
+NO_SET_EU = re.compile(r"beleuchtung|licht|leucht|éclairage|eclairage|lumi[eè]re|autocollant|aufkleber|minifigur|vitrine|bauanleitung|anleitung|notice|ohne ovp|ohne karton|sans bo[iî]te|gebraucht|occasion|teile|pi[eè]ces d[eé]tach|kompatibel|compatible|halterung|support|staubschutz", re.I)
 
 
 def pedir(url, datos=None, cab=None, tiempo=600):
@@ -128,6 +131,7 @@ def descargar():
         tok = json.loads(pedir("https://api.ebay.com/identity/v1/oauth2/token",
                                ("grant_type=client_credentials&scope=" + urllib.parse.quote("https://api.ebay.com/oauth/api_scope")).encode(),
                                {"Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode(), "Content-Type": "application/x-www-form-urlencoded"}))["access_token"]
+        EBAY_TOK.append(tok)
         # Los sets que ya tenemos en tiendas, más los más buscados
         nums = sorted({m.group(1) for x in filas if x["tienda"] not in ("game", "juguetilandia") for m in [NUM.search(x["nombre"] or "")] if m}) + ["10316", "42143", "75313", "10311", "21348", "10318"]
         for q in dict.fromkeys(nums):
@@ -255,4 +259,21 @@ if __name__ == "__main__":
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(datos, open(SALIDA, "w"), ensure_ascii=False, indent=1)
     guardar_historial(datos)
+    # Alemania y Francia: solo tiendas que envían allí (con su envío) y eBay de cada país
+    try:
+        import paises
+        # eBay del país: los sets que más tiendas tienen (no se pueden buscar todos: eBay limita las consultas diarias)
+        top = [p["set"] for p in sorted(datos["productos"], key=lambda p: -len({o["tienda"] for o in p["ofertas"]})) if p.get("set")][:250]
+        for pais in paises.PAISES:
+            eb = {}
+            if EBAY_TOK:
+                for a in paises.ebay_buscar(pedir, EBAY_TOK[0], EPN_CAMPID, "bloques", pais, top, lambda q: f"lego {q}"):
+                    m = NUM.search(a["titulo"])
+                    if not m or m.group(1) != a["q"] or NO_SET.search(a["titulo"]) or NO_SET_EU.search(a["titulo"]): continue
+                    try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
+                    except (TypeError, ValueError): continue
+                    eb.setdefault(a["q"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": a["titulo"]})
+            paises.guardar(RAIZ, pais, paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos)))
+    except Exception as e:
+        print("Alemania/Francia fallan, sigo sin ellos:", e)
     print(f"{len(datos['productos'])} productos ·", {t: sum(1 for p in datos['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in TIENDAS})

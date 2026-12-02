@@ -11,25 +11,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Alemania y Francia (nombres de Juguetilandia en su idioma) y generar la web
+        run: |
+          python - <<'P'
+          import json, sys; sys.path.insert(0, "scripts"); import paises
+          d = json.load(open("datos/productos.json", encoding="utf-8"))
+          for p in ("de", "fr"):
+              n = paises.nombres_jl(".", p, d, max_n=900)
+              x = paises.datos_pais(d, p, {}, n); json.dump(x, open(f"datos/productos-{p}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+              print(p, len(x["productos"]), "productos")
+          P
+          python scripts/generar.py --aqui bloques
       - run: |
           python -m http.server 8000 >/dev/null 2>&1 &
           sleep 2
-          python - <<'P'
-          from playwright.sync_api import sync_playwright
-          with sync_playwright() as p:
-              b = p.chromium.launch()
-              for nom, w, h in (("escritorio", 1280, 800), ("movil", 390, 844)):
-                  pg = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=2)
-                  pg.add_init_script("sessionStorage.setItem('pillao-gta','1')")
-                  pg.goto("http://localhost:8000/prototipo/pais/"); pg.wait_for_timeout(3500)
-                  pg.add_style_tag(content="[class*=cookies]{display:none!important}")
-                  pg.screenshot(path=f"cap-1-cabecera-{nom}.png")
-                  pg.click("#reg-btn"); pg.wait_for_timeout(600)
-                  pg.screenshot(path=f"cap-2-menu-{nom}.png")
-                  pg.click("#sel-pais .ri-cab"); pg.wait_for_timeout(500)
-                  pg.screenshot(path=f"cap-3-paises-{nom}.png")
-          P
+          python prototipo/capturas.py
       - run: |
           mkdir -p prototipo/capturas && mv ./cap-*.png prototipo/capturas/
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git add prototipo/capturas && git commit -m "Capturas del prototipo [skip ci]" && git push
+          git add prototipo/capturas datos/nombres-*.json && git commit -m "Capturas del prototipo [skip ci]" && git push

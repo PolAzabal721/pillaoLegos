@@ -276,3 +276,6 @@ button.pie-tg { font: inherit; text-align: left; cursor: pointer; color: var(--t
 .banner{flex-direction:column;align-items:flex-start;gap:10px;min-height:0;padding:14px;border-radius:16px}.b-covs,.b-ir,.b-cnt{display:none}
 .b-logo{width:44px;height:44px;border-radius:12px}.b-logo img{width:30px;height:30px}.b-emo{font-size:24px}
 .b-txt b{font-size:17px;line-height:1.15}.b-txt small{font-size:12.5px}.b-num{display:block;font-weight:800;font-size:15px;margin-top:4px}.b-num small{display:block;font-weight:600;font-size:12.5px;opacity:.85}}
+
+/* Alemania y Francia: sin avisos de precio por email (por ahora solo funcionan con los precios de España) */
+body[data-pais] .campana { display: none !important; }

@@ -332,9 +332,9 @@
 
   window.PILLAO = { producto: function (i) { return D && D.productos[i]; }, mejor: mejor, titulo: function (p) { return (p.set ? p.set + " · " : "") + nombreLimpio(p); } };
   Promise.all([
-    fetch("datos/productos.json").then(function (r) { return r.json(); }),
-    fetch("datos/sets.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-    fetch("datos/accesorios.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    fetch("/datos/productos" + (document.body.dataset.pais ? "-" + document.body.dataset.pais : "") + ".json").then(function (r) { return r.json(); }),
+    fetch("/datos/sets.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    fetch("/datos/accesorios.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
     D = sinAgotados(res[0]); FS = res[1] || {}; ACC = ((res[2] && res[2].items) || []).filter(function (x) { return x.precio > 0; });
     if (!ACC.length) $("vista").hidden = true;
