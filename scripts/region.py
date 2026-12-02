@@ -7,6 +7,7 @@ CSS = """.reg { position: relative; flex-shrink: 0; }
 .reg-btn:hover { border-color: ACENTO; } .reg-btn:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
 .reg-flag { font-size: 18px; line-height: 1; display: inline-flex; align-items: center; }
 .flag-eu { display: block; border-radius: 2px; }
+.reg-flag svg { stroke: none; stroke-width: 0; }   /* las webs ponen trazo a todos los svg: a las banderas no (igual que en Pillao Juegos) */
 .reg-menu button .flag-eu { width: 28px; height: 19px; }
 .reg-menu { position: absolute; z-index: 60; top: calc(100% + 8px); right: 0; width: 360px; padding: 8px; border-radius: 16px; background: var(--carta); border: 1px solid var(--linea); box-shadow: 0 18px 50px rgba(0,0,0,.35); max-height: calc(100dvh - 90px); overflow: auto; overscroll-behavior: contain; }
 .reg-cab { margin: 6px 8px 4px; font-size: 17px; font-weight: 800; color: var(--tinta); }
