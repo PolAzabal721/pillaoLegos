@@ -190,7 +190,8 @@
       document.body.classList.toggle("buscando", !!f.q);
       $("titulo-lista").textContent = f.q ? "Luces y pegatinas para «" + f.q + "»" : "Luces y pegatinas";
       $("cuenta").textContent = la.length === 1 ? "1 producto" : la.length.toLocaleString("es-ES") + " productos";
-      $("lista").innerHTML = la.length ? la.slice(0, mostrar).map(accTarjeta).join("") : '<li class="vacio"><p>No hay luces ni pegatinas para ese set.</p></li>';
+      $("lista").innerHTML = la.length ? la.slice(0, mostrar).map(accTarjeta).join("") : '<li class="vacio"><p>No hay ' + (f.acc === "luces" ? "kits de luces" : f.acc === "pegatinas" ? "pegatinas" : "luces ni pegatinas") + (f.q ? " para «" + esc(f.q) + "»" : "") + ".</p>" + (f.acc ? '<button type="button" class="boton" id="acc-todo">Ver luces y pegatinas</button>' : "") + "</li>";
+      var at = $("acc-todo"); if (at) at.onclick = function () { radio($("acc-tipo"), $("acc-tipo").querySelector("button")); f.acc = ""; pintar(); };
       $("mas").textContent = "Ver más"; $("mas").hidden = la.length <= mostrar;
       return;
     }
