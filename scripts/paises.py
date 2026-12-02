@@ -64,19 +64,23 @@ def nombres_jl(raiz, pais, datos, max_n=200):
         for o in p["ofertas"]:
             m = re.search(r"-(\d+)\.htm", o.get("url") or "") if o["tienda"] == "juguetilandia" else None
             if m and m.group(1) not in cache: faltan.append(m.group(1))
-    nuevos = 0
-    for jid in list(dict.fromkeys(faltan))[:max_n]:
+    def uno(jid):
         try:
             req = urllib.request.Request(PAISES[pais]["jl"] + "x-" + jid + ".htm", headers={"User-Agent": "Mozilla/5.0 (compatible; PillaoBot/1.0)"})
             with urllib.request.urlopen(req, timeout=20) as rr: h = rr.read(200000).decode("utf-8", "replace")
             t = re.search(r"<title>([^<]+)</title>", h)
             if t:
                 n = re.sub(r"\s*\|\s*Juguetilandia\s*$", "", H.unescape(t.group(1))).strip()
-                n = re.sub(r"^lego\s+", "", n, flags=re.I).strip()
-                if n: cache[jid] = n; nuevos += 1
+                return jid, re.sub(r"^lego\s+", "", n, flags=re.I).strip() or None
         except urllib.error.HTTPError as e:
-            if e.code == 404: cache[jid] = ""; nuevos += 1   # su página da error en ese país: no se enseña allí
+            if e.code == 404: return jid, ""   # su página da error en ese país: no se enseña allí
         except Exception: pass
+        return jid, None
+    from concurrent.futures import ThreadPoolExecutor
+    nuevos = 0
+    with ThreadPoolExecutor(8) as ex:
+        for jid, n in ex.map(uno, list(dict.fromkeys(faltan))[:max_n]):
+            if n is not None: cache[jid] = n; nuevos += 1
     if nuevos: json.dump(cache, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"Nombres de Juguetilandia ({pais}): {nuevos} nuevos, {len(cache)} en total")
     return cache
@@ -123,3 +127,4 @@ def guardar(raiz, pais, d):
         print(f"{pais}: solo {len(d['productos'])} productos (antes {antes}); no lo piso"); return
     json.dump(d, open(ruta, "w"), ensure_ascii=False, indent=1)
     print(f"{PAISES[pais]['nombre']}: {len(d['productos'])} productos ·", {t: sum(1 for p in d['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in d["tiendas"]})
+    return True
