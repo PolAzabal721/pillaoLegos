@@ -211,7 +211,12 @@
   "Français": "Français",
   "Mercado online donde venden tanto tiendas como particulares.": "Online-Marktplatz, auf dem sowohl Shops als auch Privatpersonen verkaufen.",
   "En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa.": "Bei Pillao kennzeichnen wir diese Angebote mit „Privat oder Shop“ und rechnen den Versand zum Preis dazu, damit der Vergleich fair ist.",
-  "Tienda online española de cartas coleccionables.": "Spanischer Online-Shop für Sammelkarten."
+  "Tienda online española de cartas coleccionables.": "Spanischer Online-Shop für Sammelkarten.",
+  "Región, idioma y apariencia": "Region, Sprache & Design",
+  "Apariencia": "Design",
+  "Claro": "Hell",
+  "Oscuro": "Dunkel",
+  "Auto": "Auto"
  },
  "fr": {
   "Pillao Bloques, inicio": "Pillao Bloques, accueil",
@@ -425,7 +430,12 @@
   "Français": "Français",
   "Mercado online donde venden tanto tiendas como particulares.": "Place de marché en ligne où vendent aussi bien des boutiques que des particuliers.",
   "En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa.": "Sur Pillao, nous marquons ces offres « Particulier ou boutique » et ajoutons la livraison au prix pour une comparaison juste.",
-  "Tienda online española de cartas coleccionables.": "Boutique en ligne espagnole de cartes à collectionner."
+  "Tienda online española de cartas coleccionables.": "Boutique en ligne espagnole de cartes à collectionner.",
+  "Región, idioma y apariencia": "Région, langue et apparence",
+  "Apariencia": "Apparence",
+  "Claro": "Clair",
+  "Oscuro": "Sombre",
+  "Auto": "Auto"
  },
  "reglas": [
   {
@@ -864,6 +874,11 @@
    "es": "noopener\">Ir a la tienda",
    "de": "noopener\">Zum Shop",
    "fr": "noopener\">Aller à la boutique"
+  },
+  {
+   "es": "\"<s>Oficial \"",
+   "de": "\"<s>Offiziell \"",
+   "fr": "\"<s>Officiel \""
   },
   {
    "es": "mil(n) + \" piezas\"",

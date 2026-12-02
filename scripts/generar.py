@@ -134,7 +134,7 @@ def cabecera(c, titulo, desc, canon, extra=""):
 {extra}<link rel="stylesheet" href="/fonts/fuentes.css">
 <link rel="stylesheet" href="/estilos.css">
 <link rel="stylesheet" href="/comun.css">
-<script>try{{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+<script>try{{var t=localStorage.getItem("tema");if(t==="auto")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
 <body data-sitio="{c['sitio']}" data-nombre="{c['nombre']}">
 <header class="cab"><div class="cab__in">

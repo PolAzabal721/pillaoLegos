@@ -28,6 +28,13 @@ CSS = """.reg { position: relative; flex-shrink: 0; }
 .reg-menu i { font-style: normal; color: ACENTO; font-weight: 800; visibility: hidden; }
 .reg-auto { margin: 8px 8px 2px; padding: 9px 10px; border-radius: 10px; background: var(--papel-2, var(--papel)); color: var(--tinta-3); font-size: 12.5px; }
 .reg-menu button:focus-visible { outline: 2px solid var(--foco); outline-offset: -2px; }
+.apar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; padding: 3px; border-radius: 10px; background: var(--papel-2, var(--papel)); border: 1px solid var(--linea); margin: 0 4px 4px; }
+.reg-menu .apar button { display: flex; width: auto; min-height: 0; text-align: center; align-items: center; justify-content: center; gap: 6px; padding: 6px 4px; border: 0; border-radius: 8px; background: transparent; color: var(--tinta-3); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.apar svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.reg-menu .apar button[aria-checked="true"] { background: ACENTO; color: #1b1b1b; }
+.reg-menu .apar button:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+@media (min-width: 701px) { .reg-menu .solo-movil, .reg-menu #apar { display: none; } }
+@media (max-width: 700px) { .reg-menu .solo-web { display: none; } .cab .tema { display: none; } }
 @media (max-width: 700px) {
   .reg-btn { width: 40px; padding: 0; justify-content: center; } .reg-btn .reg-txt, .reg-btn > svg { display: none; }
   .reg-menu { position: fixed; top: auto; bottom: 0; left: 0; right: 0; width: auto; border-radius: 20px 20px 0 0; padding: 12px 12px calc(16px + env(safe-area-inset-bottom, 0px)); }
@@ -46,6 +53,19 @@ JS = """<script>
   function ir(p) { if (p !== PA) location.href = p === 'es' ? '/' : '/' + p + '/'; }
   [].forEach.call(menu.querySelectorAll('.ri-lista [data-pais]'), function (b) { b.addEventListener('click', function () { ir(b.getAttribute('data-pais')); }); });
   [].forEach.call(menu.querySelectorAll('.ri-lista [data-lang]'), function (b) { b.addEventListener('click', function () { ir({ 'es-ES': 'es', de: 'de', fr: 'fr' }[b.getAttribute('data-lang')]); }); });
+  (function () {
+    var raiz = document.documentElement, mq = window.matchMedia ? matchMedia('(prefers-color-scheme: light)') : null;
+    function guardado() { try { return localStorage.getItem('tema'); } catch (e) { return null; } }
+    function pintar() { var g = guardado(), t = g === 'auto' ? 'auto' : (raiz.dataset.theme || 'dark');
+      [].forEach.call(document.querySelectorAll('#apar [data-tema]'), function (b) { b.setAttribute('aria-checked', String(b.getAttribute('data-tema') === t)); }); }
+    function poner(t) {
+      raiz.dataset.theme = t === 'auto' ? (mq && mq.matches ? 'light' : 'dark') : t;
+      try { if (window.pillaoPrefs && window.pillaoPrefs()) localStorage.setItem('tema', t); else localStorage.removeItem('tema'); } catch (e) {}
+      pintar(); }
+    document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('#apar [data-tema]'); if (b) { e.stopPropagation(); poner(b.getAttribute('data-tema')); } else if (e.target.closest && e.target.closest('.cab .tema')) setTimeout(pintar, 0); }, true);
+    if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (guardado() === 'auto') poner('auto'); });
+    pintar();
+  })();
   [].forEach.call(menu.querySelectorAll('.ri-sel'), function (g) {
     var cab = g.querySelector('.ri-cab'), lista = g.querySelector('.ri-lista');
     var el = lista.querySelector('[aria-checked="true"]');
@@ -77,13 +97,17 @@ def menu():
     eu = FLAGS["eu"]
     return ('<div class="reg" id="reg"><button type="button" class="reg-btn" id="reg-btn" aria-haspopup="true" aria-expanded="false" aria-label="Región e idioma">'
             f'<span class="reg-flag">{eu}</span><span class="reg-txt">Europa</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>'
-            '<div class="reg-menu" id="reg-menu" role="menu" hidden><p class="reg-cab">Región e idioma</p>'
+            '<div class="reg-menu" id="reg-menu" role="menu" hidden><p class="reg-cab"><span class="solo-movil">Región, idioma y apariencia</span><span class="solo-web">Región e idioma</span></p>'
             '<p class="reg-tit">Región</p>' + _grupo("sel-reg", "Elegir región", _op("data-reg", "eu", eu, "Europa", "Precios en euros · con el envío incluido", False).replace('aria-checked="false"', 'aria-checked="true"'))
             + '<p class="reg-tit">País</p>' + _grupo("sel-pais", "Elegir país",
                 _op("data-pais", "es", FLAGS["es"], "España", "Tiendas que envían a España")
                 + _op("data-pais", "de", FLAGS["de"], "Alemania", "Tiendas que envían a Alemania")
                 + _op("data-pais", "fr", FLAGS["fr"], "Francia", "Tiendas que envían a Francia"))
             + '<p class="reg-tit">Idioma</p>' + _grupo("sel-lang", "Elegir idioma", _lang("es-ES", "ES", "Español") + _lang("de", "DE", "Deutsch") + _lang("fr", "FR", "Français"))
+            + '<p class="reg-tit solo-movil">Apariencia</p><div class="apar" id="apar" role="radiogroup" aria-label="Apariencia">'
+            '<button type="button" role="radio" data-tema="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Claro</button>'
+            '<button type="button" role="radio" data-tema="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>Oscuro</button>'
+            '<button type="button" role="radio" data-tema="auto" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/></svg>Auto</button></div>'
             + '</div></div>\n    ')
 
 
@@ -95,4 +119,5 @@ def poner(ruta, acento):
     h = h.replace(anc, "<!--reg-->" + menu() + "<!--/reg-->" + anc, 1)
     h = h.replace("</head>", "<!--reg--><style>" + CSS.replace("ACENTO", acento) + "</style><!--/reg-->\n</head>", 1)
     h = h.replace("</body>", "<!--reg-->" + JS + "<!--/reg-->\n</body>", 1)
+    h = h.replace('var t=localStorage.getItem("tema");if(t)', 'var t=localStorage.getItem("tema");if(t==="auto")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t)', 1)
     open(ruta, "w", encoding="utf-8").write(h)
