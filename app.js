@@ -69,6 +69,7 @@
 
   // Quita el prefijo del tema del nombre: «Star Wars Interceptor…» → «Interceptor…»
   function nombreLimpio(p) {
+    if (p.n) return p.n;
     var n = p.nombre.replace(/^(Editions\s+)?/i, "").replace(/\b\d{5}\b\s*/g, "").replace(/\bTM\b\s*/g, "");
     var t = tema(p);
     n = n.replace(new RegExp("^(" + t + "|Super Heroes Marvel|Super Heroes|Pokemon|Formula 1)[:\\s]+", "i"), "");

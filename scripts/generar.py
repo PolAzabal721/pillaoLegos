@@ -63,9 +63,23 @@ def tema_b(p):
     return "Otros"
 def limpio_b(p):
     n = re.sub(r"^(%s|Super Heroes Marvel|Super Heroes|Pokemon|Formula 1)[:\s]+" % re.escape(tema_b(p)), "", p["nombre"], flags=re.I)
-    n = re.sub(r"^[\s\-–]+|[\s\-–]+$", "", n)
+    n = re.sub(r"^[\s®™]*(LEGO[®™]?\s*)?", "", n, flags=re.I)
+    if p.get("set"):
+        sn = re.escape(str(p["set"]))
+        m = re.search(r"\b%s\b" % sn, n)
+        if m:
+            antes, despues = n[:m.start()].strip(" :·-–,"), n[m.end():].strip(" :·-–,")
+            basura = r"^[a-záéíóúñ\s,]{0,40}$"
+            if despues and (not antes or len(antes.split()) <= 3 and not re.search(r"[a-záéíóú]{4}", antes)): n = despues
+            elif antes and (not despues or re.match(basura, despues) or re.search(r"\blego\b", despues, flags=re.I) and len(despues) < 40): n = antes
+            elif antes and despues: n = antes + " " + despues
+    n = re.sub(r"(\s+(juguetes\s+)?lego(\s+[\w/+]+){0,3}?)?(\s+(lego|años)[®™]?)*$", "", n, flags=re.I) if re.search(r"\s(juguetes\s+)?lego\b(\s+[\w/+]+){0,3}$", n, flags=re.I) and len(n) > 20 else n
+    n = re.sub(r"\s+LEGO[®™]?$", "", n)
+    n = re.sub(r"^\d{4,7}:\s*", "", n)
+    n = re.sub(r"^(%s|Super Heroes Marvel|Super Heroes|Pokemon|Formula 1|Ninjago|Technic|Star Wars)\s*[:\-–]?\s+" % re.escape(tema_b(p)), "", n, flags=re.I)
+    n = re.sub(r"^[\s\-–:]+|[\s\-–:]+$", "", n)
     n = n[:1].upper() + n[1:]
-    return n.strip() or p["nombre"]
+    return n.strip() if len(n.strip()) > 3 else p["nombre"]
 def limpio_c(p):
     n = re.sub(r"\bTcg\b", "", re.sub(r"^Coleccion\s+", "", str(p.get("coleccion") or p["nombre"]), flags=re.I), flags=re.I).strip()
     return f'{p["tipo"]} {n}'
@@ -226,9 +240,10 @@ def main():
             p["_titulo"] = p["_limpio"] + (f' ({p["idioma"]})' if cartas and p.get("idioma") else "") if cartas else ((p["set"] + " · " if p.get("set") else "") + p["_limpio"])
         # La web (app.js) enlaza a cada ficha con la misma dirección que se genera aquí: así nunca da 404
         try:
-            rp = d + "datos/productos.json"; bruto = json.load(open(rp, encoding="utf-8")); us = {q["id"]: q["_url"] for q in prods}
+            rp = d + "datos/productos.json"; bruto = json.load(open(rp, encoding="utf-8")); us = {q["id"]: q["_url"] for q in prods}; ns_ = {q["id"]: q["_limpio"] for q in prods}
             for q in bruto["productos"]:
                 if q["id"] in us: q["u"] = us[q["id"]]
+                if not cartas and q["id"] in ns_: q["n"] = ns_[q["id"]]
             json.dump(bruto, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         except Exception as e: print("No pude guardar las direcciones de las fichas:", e)
         # historial
@@ -368,6 +383,17 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
                       + bloque("luces", "Kits de luces") + bloque("pegatinas", "Pegatinas de repuesto") + "</main>\n" + pie(c, tiendas) + "</body></html>\n")
             os.makedirs(d + "luces-y-pegatinas", exist_ok=True)
             open(d + "luces-y-pegatinas/index.html", "w", encoding="utf-8").write(cabecera(c, titulo, desc, "/luces-y-pegatinas/") + cuerpo)
+        # Fichas viejas (direcciones de antes): redirigen a la ficha actual del mismo set, sin precios caducados
+        if not cartas and os.path.isdir(d + c["ruta"]):
+            vivas = {p["_url"].strip("/").split("/")[-1]: p for p in prods}
+            por_id = {p["id"]: p["_url"] for p in prods}
+            for dn in os.listdir(d + c["ruta"]):
+                if dn in vivas or not os.path.isfile(d + f'{c["ruta"]}/{dn}/index.html'): continue
+                dest = por_id.get(dn.split("-")[0], "/")
+                open(d + f'{c["ruta"]}/{dn}/index.html', "w", encoding="utf-8").write(
+                    f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Pillao Bloques</title>'
+                    f'<meta name="robots" content="noindex"><link rel="canonical" href="https://{c["dominio"]}{dest}">'
+                    f'<meta http-equiv="refresh" content="0; url={dest}"></head><body><a href="{dest}">Ver el set</a></body></html>\n')
         import seo
         urls += seo.generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, slug, HOY)
         open(d + "sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -381,6 +407,9 @@ window.pillaoHistorial(P).then(function(h){{window.pillaoGrafico(document.getEle
             js = js.replace("""</svg></button>' +\n      '<div class="set__ofertas\"""", """</svg></button>' + (window.pillaoCampana ? window.pillaoCampana(D.productos.indexOf(p), p, true) : "") + '</div>' +\n      '<div class="set__ofertas\"""", 1)
             js = js.replace("b.parentNode.classList.toggle", "b.closest(\".set\").classList.toggle", 1)
             assert "set__fila" in js and "closest(\".set\")" in js, repo
+        if "if (p.n) return p.n;" not in js:
+            js = js.replace("  function nombreLimpio(p) {\n", "  function nombreLimpio(p) {\n    if (p.n) return p.n;\n", 1)
+            assert "if (p.n) return p.n;" in js, repo
         # enlace a la ficha al abrir
         if "set__ficha" not in js:
             fn = ('  function slug(t, n) { t = String(t).normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); return n ? t.slice(0, n).replace(/-+$/, "") : t; }\n'
