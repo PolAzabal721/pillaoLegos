@@ -52,7 +52,7 @@ def ebay_buscar(pedir, tok, campid, ref, pais, consultas, filtro_q, limite=30):
     return out
 
 
-def nombres_jl(raiz, pais, datos, max_n=200):
+def nombres_jl(raiz, pais, datos, max_n=800):
     """Nombre de cada producto de Juguetilandia en el idioma del país (título de su página en juguetilandia.de / .fr).
     Se guarda en datos/nombres-<país>.json y solo se piden los nuevos (como mucho max_n por pasada)."""
     import urllib.request, html as H
