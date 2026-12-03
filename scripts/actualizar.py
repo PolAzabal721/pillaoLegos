@@ -265,14 +265,17 @@ if __name__ == "__main__":
         # eBay del país: los sets que más tiendas tienen (no se pueden buscar todos: eBay limita las consultas diarias)
         top = [p["set"] for p in sorted(datos["productos"], key=lambda p: -len({o["tienda"] for o in p["ofertas"]})) if p.get("set")][:250]
         for pais in paises.PAISES:
-            eb = {}
-            if EBAY_TOK:
-                for a in paises.ebay_buscar(pedir, EBAY_TOK[0], EPN_CAMPID, "bloques", pais, top, lambda q: f"lego {q}"):
-                    m = NUM.search(a["titulo"])
-                    if not m or m.group(1) != a["q"] or NO_SET.search(a["titulo"]) or NO_SET_EU.search(a["titulo"]): continue
-                    try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
-                    except (TypeError, ValueError): continue
-                    eb.setdefault(a["q"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": a["titulo"]})
+            def _buscar(pais=pais):
+                eb = {}
+                if EBAY_TOK:
+                    for a in paises.ebay_buscar(pedir, EBAY_TOK[0], EPN_CAMPID, "bloques", pais, top, lambda q: f"lego {q}"):
+                        m = NUM.search(a["titulo"])
+                        if not m or m.group(1) != a["q"] or NO_SET.search(a["titulo"]) or NO_SET_EU.search(a["titulo"]): continue
+                        try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
+                        except (TypeError, ValueError): continue
+                        eb.setdefault(a["q"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": a["titulo"]})
+                return eb
+            eb = paises.ebay_guardado(RAIZ, pais, _buscar)
             dp = paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos))
             if paises.guardar(RAIZ, pais, dp): guardar_historial(dp, f"historial-{pais}.json")   # gráfico de precios de ese país
     except Exception as e:

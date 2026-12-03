@@ -90,6 +90,25 @@ def nombres_jl(raiz, pais, datos, max_n=300):
     return cache
 
 
+def ebay_guardado(raiz, pais, buscar, horas=12):
+    """Los anuncios de eBay de cada país se guardan 12 horas (datos/ebay-<país>.json) para no pasar del límite diario
+    de búsquedas de eBay; si eBay frena (429) o falla, se usan los últimos guardados (hasta 3 días)."""
+    from datetime import datetime, timezone
+    ruta = os.path.join(raiz, "datos", f"ebay-{pais}.json")
+    try: g = json.load(open(ruta, encoding="utf-8"))
+    except Exception: g = {}
+    edad = (datetime.now(timezone.utc) - datetime.fromisoformat(g["t"])).total_seconds() / 3600 if g.get("t") else 1e9
+    if edad < horas:
+        print(f"eBay {pais}: uso los anuncios guardados hace {edad:.1f} h"); return g.get("eb", {})
+    eb = buscar()
+    if eb:
+        json.dump({"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "eb": eb}, open(ruta, "w", encoding="utf-8"), ensure_ascii=False)
+        return eb
+    if edad < 72:
+        print(f"eBay {pais}: sin anuncios nuevos, uso los guardados hace {edad:.1f} h"); return g.get("eb", {})
+    return {}
+
+
 def datos_pais(datos, pais, ebay_por_producto, nombres=None):
     """Copia de datos de España con solo las tiendas que envían a ese país y su envío; eBay del país en vez del de España.
     ebay_por_producto: {id de producto: [ofertas de eBay del país]}."""
