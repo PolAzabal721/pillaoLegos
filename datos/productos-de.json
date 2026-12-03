@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T01:25:01+00:00",
+ "actualizado": "2026-12-03T08:48:48+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -314,7 +314,7 @@
      "precio": 13.0,
      "envio": 6.19,
      "total": 19.19,
-     "url": "https://www.ebay.de/itm/820389066739?_skw=lego+75451&hash=itembf02ffb7f3%3Ag%3AR6UAAeSwaG9q0lED&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mYHefhudUIUldlDsMUmFQjernxj3dyqHuL%2BxMv6K3oNpKl6Sz4%2FkUcSLglHBEbTSJ1aM%2B7vmucTisYZg5PmGsdIDExdzlUGVPlIUbUMSZlo2crEpLzG4evxDzhKFOMpLIAMkT1iGI%2FyHNb%2BtEpefM51JeGC0G%2BF%2FDmBlhX%2FQaUH6HFzASAtlCsTDCCRebH8o7exD%2B0COXj5oVv%2BTljoav0lvSuDrHiN0VhgcQ74xHvYzyRVAhG4qSsmAoUyE%2FPzywE8iQfuhfKIBwXnfDSBd8jwuY6ozaRbeSrtLNkKkIjjg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/820389066739?_skw=lego+75451&hash=itembf02ffb7f3%3Ag%3AR6UAAeSwaG9q0lED&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75451 Hutt Palace Sentry Droid Showdown - OHNE Figuren&Wolf"
     },
@@ -470,15 +470,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 9.75,
-     "envio": 8.0,
-     "total": 17.75,
-     "url": "https://www.ebay.de/itm/336780374129?_skw=lego+11375&hash=item4e69acb071%3Ag%3A6qsAAeSw7dJqnGJJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Ferrari F2004 (11375) - Uchwyt ścienny na LEGO F1 Formułę Schumacher"
-    },
-    {
-     "tienda": "ebay",
      "precio": 52.0,
      "envio": 10.0,
      "total": 62.0,
@@ -494,6 +485,15 @@
      "url": "https://www.ebay.de/itm/117532697150?_skw=lego+11375&hash=item1b5d7ea23e%3Ag%3A4F8AAeSw1V5rAIbj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Icons 11375 Ferrari F2004 und Michael Schumacher Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 64.59,
+     "envio": 0.0,
+     "total": 64.59,
+     "url": "https://www.ebay.de/itm/257850697462?_skw=lego+11375&hash=item3c091966f6%3Ag%3AU6kAAeSwsMNq9xmQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Icons 11375 Ferrari F2004 und Michael Schumacher Klemmbausteine Bausatz"
     }
    ],
    "u": "/de/set/11375-ferrari-f2004-michael-schumacher/",
@@ -505,15 +505,6 @@
    "nombre": "11501 Ramo de Tulipanes Lego Botanicals",
    "img": "https://media.game.es/COVERV2/3D_L/253/253277.png",
    "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 54.99,
-     "envio": 0.0,
-     "total": 54.99,
-     "url": "https://www.ebay.de/itm/206091847053?_skw=lego+11501&hash=item2ffc08058d%3Ag%3As1sAAeSwEPVrD1eC&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lhLHjG0eFPZf1HGCqduAcDk2VqYM2x%2B6yOqDD4DyGVypCkT6AET%2BNVPACNhHi5k2y2O3FXin7nSSi8XwubSi22fCNBcL1fUMi1yy%2Fb--MGLoSEU7doh61W06dvsPME5XDx32C20wtKwcUaUcdp0Be5vazrKfeLIarW6mZkNnVnvlTYw6DwDFSuj%2F9icgikipkLl5HEfcp%2BZm%2BfvUb%2F5mwqQjXfSXzs2vYFi4lF7EH24K6gdoR8IUMXFverUFDcZP6WaYPTdkqnQIddHZpg1oWXd6F0Wu7g1YsI68n%2BkSYsBw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Botanicals 11501 Tulpenstrauß, Kunstblumen für Erwachsene"
-    },
     {
      "tienda": "ebay",
      "precio": 49.67,
@@ -528,9 +519,18 @@
      "precio": 54.99,
      "envio": 6.99,
      "total": 61.98,
-     "url": "https://www.ebay.de/itm/336707844670?_skw=lego+11501&hash=item4e6559fa3e%3Ag%3AZIkAAeSw5oRqZNJE&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2FRjwLFb%2B4Uy%2FhUstJmtw5f%2FtnDrLlD1wKuPe9uQdlW1KjjwvHBQ8RxFNvNxQ1Ac5VHnxL6TmyaTaSq4rd0pUin2x4crjW3zWJDrLZpHlstx1%2FZ8CVnmGi5QgejOW7IaEg22ovn6WohVhB2HRu2mZEftUorVru68UCHlt0pF5Z4Fea43sEd%2FqDcbAG3tS4Hf9BGQ7%2FIPVDypsJymHJMoUvsDjICFk13fSTWMPfNNekeMbPYWm%2FsP2Molw0QBOc%2B0lTB4fRvk4Z5oJ9rLEXEW52kzV6BxiHo7PF1RAz%2Fsn0g%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/336707844670?_skw=lego+11501&hash=item4e6559fa3e%3Ag%3AZIkAAeSw5oRqZNJE&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2FRjwLFb%2B4Uy%2FhUstJmtw5f%2FtnDrLlD1wKuPe9uQdlW1KjjwvHBQ8RxFNvNxQ1Ac5VHnxL6TmyaTaSq4rd0pUin2x4crjW3zWJDrLZpHlstx1%2FZ8CVnmGi5QgejOW7IZCT8%2Fyh%2BYexBhReuUwjCXO5Nqff49V%2BX%2B5Q%2BhHDqiA2iqncTZpMliunogYhS9ebOK061cidpMj2i4QdvWQkhm8SdEeGk2ie%2BRXoWqBam77Ml5Rhv69Wqv2%2F22NkUJpVmvNn4uxPDPJlOs78BWZbZ6vNG%2BcHhRkYlqOA955N9K6Rg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Lego Botanicals 11501 *NEU*"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.99,
+     "envio": 4.99,
+     "total": 64.98,
+     "url": "https://www.ebay.de/itm/366152041707?_skw=lego+11501&hash=item55405cc4eb%3Ag%3AEiAAAeSwUaRpd3xr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Botanicals 11501 / 11504 / 11508 / 11509 / 30701 z. Auswahl + NEU & OVP +"
     }
    ],
    "u": "/de/set/11501-ramo-de-tulipanes/",
@@ -599,12 +599,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 24.99,
-     "envio": 6.19,
-     "total": 31.18,
-     "url": "https://www.ebay.de/itm/128011933862?_skw=lego+21275&hash=item1dce1b18a6%3Ag%3AUhsAAeSw8BVpWFNK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 31.99,
+     "envio": 0.0,
+     "total": 31.99,
+     "url": "https://www.ebay.de/itm/256932915895?_skw=lego+21275&hash=item3bd2652ab7%3Ag%3AXWsAAOSwvoRoPGQK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Minecraft 21275 TNT-Dschungelhaus Neu & OVP EOL"
+     "titulo": "LEGO® Minecraft 21275 - Das TNT-Dschungelhaus - NEU & OVP -"
     }
    ],
    "u": "/de/set/21275-la-casa-dinamita-de-la-selva/",
@@ -776,6 +776,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 7.99,
+     "envio": 2.95,
+     "total": 10.94,
+     "url": "https://www.ebay.de/itm/880000125747?_skw=lego+40747&hash=itemcce4184b33%3Ag%3AldUAAeSwpY1qyIgk&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego ®️ Botanicals 40747 Narzissen 🌼 Bausatz Neu OVP 😍😍😍"
+    },
+    {
+     "tienda": "ebay",
      "precio": 7.49,
      "envio": 4.19,
      "total": 11.68,
@@ -793,19 +802,10 @@
      "titulo": "LEGO Botanicals 40747 Daffodils - NEU OVP - Narzissen Blume Bausatz Höhe 30 cm"
     },
     {
-     "tienda": "ebay",
-     "precio": 9.95,
-     "envio": 2.7,
-     "total": 12.65,
-     "url": "https://www.ebay.de/itm/116922113587?_skw=lego+40747&hash=item1b3919de33%3Ag%3AOA4AAOSw2lBmpcsB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Botanicals: Narzissen (40747) - ab 8 Jahren - Neu & OVP"
-    },
-    {
      "tienda": "juguetilandia",
-     "precio": 14.85,
+     "precio": 13.85,
      "envio": 9.99,
-     "total": 24.84,
+     "total": 23.84,
      "url": "https://www.juguetilandia.de/produkt/x-124538.htm",
      "stock": true,
      "titulo": null
@@ -844,7 +844,7 @@
      "precio": 135.0,
      "envio": 30.0,
      "total": 165.0,
-     "url": "https://www.ebay.de/itm/800984639545?_skw=lego+42228&hash=itemba7e67a839%3Ag%3ApFoAAeSwM35rDSzD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/800984186462?_skw=lego+42228&hash=itemba7e60be5e%3Ag%3ApFoAAeSwM35rDSzD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Technic McLaren MCL39 (42228)"
     }
@@ -1026,12 +1026,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 29.04,
+     "precio": 29.94,
      "envio": 0.0,
-     "total": 29.04,
-     "url": "https://www.ebay.de/itm/287173817061?_skw=lego+76332&hash=item42dce4b2e5%3Ag%3AGmgAAeSw2XhppMax&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "total": 29.94,
+     "url": "https://www.ebay.de/itm/406977389877?_skw=lego+76332&hash=item5ec1be2535%3Ag%3AYC0AAeSwRmFrD1qy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO 76332 DC Super Heroes The Batman: Batmobil, Konstruktionsspielzeug"
+     "titulo": "76332 LEGO® DC COMICS SUPER HEROES"
     }
    ],
    "u": "/de/set/76332-batmovil-de-the-batman/",
@@ -1103,50 +1103,13 @@
      "precio": 25.0,
      "envio": 0.0,
      "total": 25.0,
-     "url": "https://www.ebay.de/itm/377423017752?_skw=lego+77253&hash=item57e02a3718%3Ag%3AltIAAeSw8vxqgcnF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kHXW7vMXSAl6M%2BVVqL%2FQTmtiT5EZ2jrk2WpuGhHTE6zYfytbYeZtvwIdPuLMjgRQRCKEaLlyAdkwHqhthleXZBH1uBuTJGfj%2BysExAgaQvzabKVRoNChL38fX0gYkLsT2oMkcxgJfRxK3q7t0T%2BldgYn2AL8fyuMhmIf%2Bk4Iba0VLNlmI6SZRofadnSZntq0SjciXEgbS1TuBOdWcsHm%2BxFB7zFAn%2FsFJkATSzvv65cHvJEYXGds9GAksrhWjXVVfk1UelirlaEfvoBHl0HwlTvVPhE4Pnn0b6nJ1UaUdnCw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/377423017752?_skw=lego+77253&hash=item57e02a3718%3Ag%3AltIAAeSw8vxqgcnF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kHXW7vMXSAl6M%2BVVqL%2FQTmtiT5EZ2jrk2WpuGhHTE6zYfytbYeZtvwIdPuLMjgRQRCKEaLlyAdkwHqhthleXZBH1uBuTJGfj%2BysExAgaQvzabKVRoNChL38fX0gYkLsT1kV77Ulju1WKRHxP16y%2BJF3DJNMIEzoFtaPQ31STJSSm1FyFV7Ky8kdPPYwj7nbhK1t2vozlmeXoLURCJCq6JI6ZODVyWb0ACSJ%2BLU%2B2K2HKnigxw2fG%2BYAob57UGCKPBMpk0qRTYXsoPIvhjLz64OsvBsoo5%2FYohb0hFKXuP7BA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "77253 LEGO® SPEED CHAMPIONS Bugatti Vision Gran Turismo Hypersportwagen (77253)"
     }
    ],
    "u": "/de/set/77253-coche-hiperdeportivo-bugatti/",
    "n": "Bugatti Vision Gran Turismo"
-  },
-  {
-   "id": "77049",
-   "set": "77049",
-   "nombre": "ANIMAL CROSSING 77049: La visita de Canela",
-   "img": "https://media.game.es/COVERV2/3D_L/226/226267.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 29.9,
-     "envio": 3.99,
-     "total": 33.89,
-     "url": "https://www.ebay.de/itm/126442893267?_skw=lego+77049&hash=item1d70956fd3%3Ag%3AcWUAAOSwu3JmJQow&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.0,
-     "envio": 6.19,
-     "total": 34.19,
-     "url": "https://www.ebay.de/itm/880027751824?_skw=lego+77049&hash=itemcce5bdd590%3Ag%3ApJEAAOSwXtJmpcq4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 30.0,
-     "envio": 6.19,
-     "total": 36.19,
-     "url": "https://www.ebay.de/itm/920153147781?_skw=lego+77049&hash=itemd63d66c985%3Ag%3AK0QAAeSwJUFq%7EHvI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049) Original Verpackt!"
-    }
-   ],
-   "u": "/de/set/77049-la-visita-de-canela/",
-   "n": "Isabelle's House Visit"
   },
   {
    "id": "31214",
@@ -1334,6 +1297,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 17.99,
+     "envio": 0.0,
+     "total": 17.99,
+     "url": "https://www.ebay.de/itm/920149838243?_skw=lego+60415&hash=itemd63d3449a3%3Ag%3A4noAAeSwyuJq-1zZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO City Polizeiauto Muscle Car Spielzeug Kinder Rollenspiel Bauset 60415"
+    },
+    {
+     "tienda": "ebay",
      "precio": 18.99,
      "envio": 0.0,
      "total": 18.99,
@@ -1349,15 +1321,6 @@
      "url": "https://www.ebay.de/itm/117228142407?_skw=lego+60415&hash=item1b4b577f47%3Ag%3Af2sAAOSwVRpmpcrG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO® City 60415 - Verfolgungsjagd mit Polizeiauto und Muscle Car,NEU!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 19.9,
-     "envio": 0.0,
-     "total": 19.9,
-     "url": "https://www.ebay.de/itm/920093818150?_skw=lego+60415&hash=itemd639dd7d26%3Ag%3Af2sAAOSwVRpmpcrG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO City 60415 Verfolgungsjagd mit Polizeiauto und Muscle Car, Auto-Spielzeug"
     },
     {
      "tienda": "juguetilandia",
@@ -1381,18 +1344,18 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 12.05,
+     "precio": 11.2,
      "envio": 4.95,
-     "total": 17.0,
+     "total": 16.15,
      "url": "https://www.ebay.de/itm/257879206706?_skw=lego+10713&hash=item3c0acc6b32%3Ag%3Az60AAeSw60RrDaOQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Classic Kreativtasche 10713"
     },
     {
      "tienda": "ebay",
-     "precio": 13.05,
-     "envio": 4.95,
-     "total": 18.0,
+     "precio": 12.15,
+     "envio": 5.95,
+     "total": 18.1,
      "url": "https://www.ebay.de/itm/920202018074?_skw=lego+10713&hash=itemd640507d1a%3Ag%3AvyAAAeSwrGxrDaLb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Classic Kreativtasche 10713"
@@ -1522,15 +1485,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 13.99,
-     "envio": 6.9,
-     "total": 20.89,
-     "url": "https://www.ebay.de/itm/145731209730?_skw=lego+10696&hash=item21ee41ca02%3Ag%3A7coAAeSwamJp4zoy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO STEINEBOX 10696 BAUPLATTEN BLAU GRÜN WEISS GRAU 11024 11023 11026 10714 NEU"
-    },
-    {
-     "tienda": "ebay",
      "precio": 20.0,
      "envio": 6.8,
      "total": 26.8,
@@ -1546,6 +1500,15 @@
      "url": "https://www.ebay.de/itm/256548117326?_skw=lego+10696&hash=item3bbb759b4e%3Ag%3A5mcAAOSwfk5iCNIn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO 10696 Classic Mittelgroße Bausteine-Box Bausteine mit Aufbewahrungsbox"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 20.0,
+     "envio": 7.69,
+     "total": 27.69,
+     "url": "https://www.ebay.de/itm/880142906208?_skw=lego+10696&hash=itemccec9af360%3Ag%3Ah4UAAeSwFZBrArxo&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10696 Ideas Classic Mittel Große Bausteine Box NEU OVP"
     },
     {
      "tienda": "juguetilandia",
@@ -1928,43 +1891,6 @@
    "n": "McLaren Mastercard F1 Team Oscar Piastri Helmet"
   },
   {
-   "id": "77073",
-   "set": "77073",
-   "nombre": "FORTNITE 77073: Autobús de batalla",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235937.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 25.84,
-     "envio": 0.0,
-     "total": 25.84,
-     "url": "https://www.ebay.de/itm/178521690365?_skw=lego+77073&hash=item2990b8d0fd%3Ag%3AJxQAAeSwsilqs8qs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Schwarze Steinbasis für LEGO Fortnite 77073 - Battle Bus"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 69.9,
-     "envio": 7.69,
-     "total": 77.59,
-     "url": "https://www.ebay.de/itm/237057437611?_skw=lego+77073&hash=item3731b96fab%3Ag%3ACYMAAeSw5VpqoA5A&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 77073 Fortnite: Schlachtenbus (NEU/OVP)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 78.99,
-     "envio": 0.0,
-     "total": 78.99,
-     "url": "https://www.ebay.de/itm/237172932312?_skw=lego+77073&hash=item37389bbed8%3Ag%3Ad8MAAeSwZOZq8xUJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® 77073 Schlachtenbus Fortnite Battle Bus"
-    }
-   ],
-   "u": "/de/set/77073-autobus-de-batalla/",
-   "n": "Battle Bus"
-  },
-  {
    "id": "76470",
    "set": "76470",
    "nombre": "Harry Potter 76470 Ford Anglia™ Volador Encantado",
@@ -2180,7 +2106,7 @@
      "precio": 7.89,
      "envio": 2.3,
      "total": 10.19,
-     "url": "https://www.ebay.de/itm/127387877712?_skw=lego+2099&hash=item1da8e8c150%3Ag%3AhGoAAeSwIdVoveZu&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7niYyc%2FgYOPaqerraqHTJnl0FVVuDlS1XjIQsGx36lF864umAaRZCkZQVMSrI3yBqYWHI2F9AG5MLMj3ystt9VWU2RTL%2FVs1ycntkAA5XPGEHEFz7jFAiYD0hJYnf1rZe4gdo71ffFeEDp%2FLYe%2FI3zt3XH9nO3flnYtumCvxJc3dPFNh9VT6ia54GkZAfTwHFbk3WRlDddutlvVq%2F9ep%2BfBtZtaySFC67Xmgg6Ao23lLpIPCir03EDlxpnLy7IWC%2B9yYauInO1sAIrfG0ejX2FOhwpYJz4LeOCU3GayUMb0hA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/127387877712?_skw=lego+2099&hash=item1da8e8c150%3Ag%3AhGoAAeSwIdVoveZu&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7niYyc%2FgYOPaqerraqHTJnl0FVVuDlS1XjIQsGx36lF864umAaRZCkZQVMSrI3yBqYWHI2F9AG5MLMj3ystt9VWU2RTL%2FVs1ycntkAA5XPGEHEFz7jFAiYD0hJYnf1rZe5VIZb2O6R3Rnl2hQt9UyigyxokXPpVqRV29ZrnD47A9m24%2FUzFA2SJcuCQjyiZUhRwAEViSUnoBnwxjo3Ssn02SO9kNbPRVoEgf%2FGalahge%2Bk5TRmfKk5GkagTWll3KPC7l9nrZ1gLmzsH4AeaevijVc5yUyrrOlCMV5yzI2yF9Q%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO(R) Spider-Man - Spiderman 2099 - Miguel O`Hara -  colspi - 5 -Serie 71050"
     },
@@ -2223,18 +2149,18 @@
     },
     {
      "tienda": "ebay",
-     "precio": 20.99,
+     "precio": 21.99,
      "envio": 0.0,
-     "total": 20.99,
+     "total": 21.99,
      "url": "https://www.ebay.de/itm/267861152806?_skw=lego+21582&hash=item3e5dc4d426%3Ag%3AAzgAAeSwHshrECUf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21582 Hühnerreiter Klemmbausteine Bausatz"
     },
     {
      "tienda": "ebay",
-     "precio": 20.99,
+     "precio": 21.99,
      "envio": 0.0,
-     "total": 20.99,
+     "total": 21.99,
      "url": "https://www.ebay.de/itm/900121466724?_skw=lego+21582&hash=itemd1936b9764%3Ag%3AHIUAAeSw8-hrBx2T&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21582 Hühnerreiter Klemmbausteine Bausatz"
@@ -2291,7 +2217,7 @@
      "precio": 121.49,
      "envio": 0.0,
      "total": 121.49,
-     "url": "https://www.ebay.de/itm/287773928892?_skw=lego+72152&hash=item4300a9adbc%3Ag%3A5xQAAeSwsO1rD%7EVG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/267786122945?_skw=lego+72152&hash=item3e594bf6c1%3Ag%3A8v4AAeSwM-NqqVy6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokémon 72152 Pikachu und Pokéball Klemmbausteine Bausatz"
     },
@@ -2300,7 +2226,7 @@
      "precio": 121.49,
      "envio": 0.0,
      "total": 121.49,
-     "url": "https://www.ebay.de/itm/267786122945?_skw=lego+72152&hash=item3e594bf6c1%3Ag%3A8v4AAeSwM-NqqVy6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/287773928892?_skw=lego+72152&hash=item4300a9adbc%3Ag%3A5xQAAeSwsO1rD%7EVG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokémon 72152 Pikachu und Pokéball Klemmbausteine Bausatz"
     },
@@ -2346,9 +2272,9 @@
      "precio": 19.99,
      "envio": 0.0,
      "total": 19.99,
-     "url": "https://www.ebay.de/itm/840164100601?_skw=lego+77242&hash=itemc39daec9f9%3Ag%3AOLkAAeSwm7trBpA2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/168900285631?_skw=lego+77242&hash=item27533dd4bf%3Ag%3ARFgAAeSwQ9ZrEB0a&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Speed Champions 77242 Ferrari SF-24 F1® Rennauto Klemmbausteine Bausatz"
+     "titulo": "LEGO Speed Champions Ferrari SF-24 F1 Racing Car 77242"
     }
    ],
    "u": "/de/set/77242-coche-de-carreras-ferrari-sf-24-f1/",
@@ -2437,18 +2363,18 @@
     {
      "tienda": "ebay",
      "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.ebay.de/itm/900139871368?_skw=lego+77256&hash=itemd194846c88%3Ag%3ArZkAAeSwyoVrECv1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "envio": 2.99,
+     "total": 22.98,
+     "url": "https://www.ebay.de/itm/287660688856?_skw=lego+77256&hash=item42f9e9c5d8%3Ag%3ARJIAAeSwszpq%7ED%7EK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions 77256 Zeitmaschine aus Zurück in die Zukunft Klemmbausteine"
     },
     {
      "tienda": "ebay",
-     "precio": 19.99,
-     "envio": 2.99,
-     "total": 22.98,
-     "url": "https://www.ebay.de/itm/287660688856?_skw=lego+77256&hash=item42f9e9c5d8%3Ag%3ARJIAAeSwszpq%7ED%7EK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 18.0,
+     "envio": 6.19,
+     "total": 24.19,
+     "url": "https://www.ebay.de/itm/147711676948?_skw=lego+77256&hash=item22644d5214%3Ag%3ASYcAAeSwnANrESvB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions 77256 Zeitmaschine aus Zurück in die Zukunft Klemmbausteine"
     },
@@ -2482,21 +2408,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 90.0,
-     "envio": 20.0,
-     "total": 110.0,
-     "url": "https://www.ebay.de/itm/900057575597?_skw=lego+75398&hash=itemd18f9cb0ad%3Ag%3AbnQAAeSwfgxq57wL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego C-3PO Star Wars 75398 Disney Neu"
-    },
-    {
-     "tienda": "ebay",
      "precio": 105.0,
      "envio": 6.19,
      "total": 111.19,
      "url": "https://www.ebay.de/itm/960133866356?_skw=lego+75398&hash=itemdf8c702374%3Ag%3AOX8AAeSwIgFq5ONr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars: C-3PO (75398)  NEU & OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 105.0,
+     "envio": 8.5,
+     "total": 113.5,
+     "url": "https://www.ebay.de/itm/407367819688?_skw=lego+75398&hash=item5ed903a1a8%3Ag%3ARFMAAeSwkgpq-2JS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Star Wars 75398 - C-3PO™ * NEU & OVP *"
     },
     {
      "tienda": "juguetilandia",
@@ -2615,7 +2541,7 @@
      "precio": 33.0,
      "envio": 0.0,
      "total": 33.0,
-     "url": "https://www.ebay.de/itm/366378905609?_skw=lego+75444&hash=item554de27009%3Ag%3AMKQAAeSwZe5q3-Ih&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lGOhafY5NB8JaWgvjd4SHNDXE7QfCD3kxU6AGLl%2B2coKwx7CSs6dyRsbqsq5TF%2Bo%2FpqMKN01zd4P7fga%2F9XmU29ySqoGQPfOq1ne94TWnX9dGqNdH2FkyywoJkf%2BOjGSkRli6NqORzT9zLPPoeZBjQr8kBtLqwypUQCmjeqcgB1gNZ%2BVG6WmfL08X58ChFBne3j3MWohnsp23MdlRIh%2Fw9t6tGhXnRVPGtfcxTatwEcQru6hryxpphoRHojsChdxTQA4CSy2I9zTqdGrC7DubPry64JbtEooESjM3ojfMwPA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/366378905609?_skw=lego+75444&hash=item554de27009%3Ag%3AMKQAAeSwZe5q3-Ih&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lGOhafY5NB8JaWgvjd4SHNDXE7QfCD3kxU6AGLl%2B2coKwx7CSs6dyRsbqsq5TF%2Bo%2FpqMKN01zd4P7fga%2F9XmU29ySqoGQPfOq1ne94TWnX9dGqNdH2FkyywoJkf%2BOjGSmET6rFyGC3XwJHVyGNsgmIOr17enjXJ9SXcD7U9X0yQ2rLRBvQOnywyOvTR4ZTpFkg44RrV0OcwNg05hCOzs%2FACxFNOy%2FP50mzmlkYMevP4JOXKul3OkUp7wfDXJ08c5OV3ihRJJ4yDrfWwG8ObURmPyeG%2F4Ii1cm7w1hfzYY4KQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "6588614 LEGO® STAR WARS™ Angriff des AT-RT™ (75444), Bauset"
     }
@@ -2764,7 +2690,7 @@
      "precio": 14.99,
      "envio": 5.49,
      "total": 20.48,
-     "url": "https://www.ebay.de/itm/236628453770?_skw=lego+75437&hash=item371827a98a%3Ag%3AF8oAAeSw0SJpi2X3&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk4SvJz2j0Bx8Fig5NvswJ1PrcZr6YFBvurX6pA%2FZo5cR3JI6Unk4O62FFPC91QBh7c%2FfwPTBW%2BhVjqvRT1XvcDtaI%2FnwmICwO7j3s1u3QCOUxX8u5vxomayMQROep5mclyRzH205ssKDyhs7H3JWzm8p2QuoVUKmfYru99%2Bbacql0EuEgR2VkGo2zSJWXs8iSL%2B%2B3bNXEiLQbtf4sEJhHBq8RNx8NNqSFTE%2Fi1I9R%2BSW86fo3Y2EsLS%2FGjuEQGHl2Sig90YzQP7DdX2l5aqz7X5UCbtgyjWtm1sTvzeFtDg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/236628453770?_skw=lego+75437&hash=item371827a98a%3Ag%3AF8oAAeSw0SJpi2X3&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk4SvJz2j0Bx8Fig5NvswJ1PrcZr6YFBvurX6pA%2FZo5cR3JI6Unk4O62FFPC91QBh7c%2FfwPTBW%2BhVjqvRT1XvcDtaI%2FnwmICwO7j3s1u3QCOUxX8u5vxomayMQROep5meRu4V1J0cit9zaSDPniIqgeTsJgl75pHyZWB7YyUBbKLc7VqMhh2u9T%2BH4xsuJr%2B9nzlMo2hG9CfH3CZ1Vc%2B0jDQOf%2FsaT9cE8W%2F1DvE5Op3NU%2Bbd647vEq3YEgV8Sc9aB%2B28qe4StEXLxJW%2FYcLu7B556BOPo9%2BsvGFEGL9DUhw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO 75437 COBB VANTHS SPEEDER, OHNE CAD BANE - Siehe Beschreibung"
     },
@@ -2942,18 +2868,18 @@
      "precio": 277.0,
      "envio": 20.0,
      "total": 297.0,
-     "url": "https://www.ebay.de/itm/940137363788?_skw=lego+42172&hash=itemdae48db94c%3Ag%3Aff0AAeSwS8prDwfP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/940137363789?_skw=lego+42172&hash=itemdae48db94d%3Ag%3Aff0AAeSwS8prDwfP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "Lego 42172 McLaren P1 Technic NEU und VERSIEGELT/NEVER OPENED -2-"
+     "titulo": "Lego 42172 McLaren P1 Technic NEU und VERSIEGELT/NEVER OPENED -1-"
     },
     {
      "tienda": "ebay",
      "precio": 277.0,
      "envio": 20.0,
      "total": 297.0,
-     "url": "https://www.ebay.de/itm/940137363789?_skw=lego+42172&hash=itemdae48db94d%3Ag%3Aff0AAeSwS8prDwfP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/940137363788?_skw=lego+42172&hash=itemdae48db94c%3Ag%3Aff0AAeSwS8prDwfP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "Lego 42172 McLaren P1 Technic NEU und VERSIEGELT/NEVER OPENED -1-"
+     "titulo": "Lego 42172 McLaren P1 Technic NEU und VERSIEGELT/NEVER OPENED -2-"
     },
     {
      "tienda": "juguetilandia",
@@ -2986,10 +2912,10 @@
     },
     {
      "tienda": "ebay",
-     "precio": 5.85,
-     "envio": 4.95,
-     "total": 10.8,
-     "url": "https://www.ebay.de/itm/920202015332?_skw=lego+42225&hash=itemd640507264%3Ag%3AUjQAAeSw5dtrDaK8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 4.25,
+     "envio": 5.95,
+     "total": 10.2,
+     "url": "https://www.ebay.de/itm/257879206452?_skw=lego+42225&hash=item3c0acc6a34%3Ag%3AzWoAAeSw1L1rDaNx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Technic Motorrad 42225 Gelb mit Lenkung und 3-Zylinder-Motor ab 7 Jahren"
     },
@@ -3069,12 +2995,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 121.99,
-     "envio": 9.99,
-     "total": 131.98,
-     "url": "https://www.ebay.de/itm/900136125349?_skw=lego+42214&hash=itemd1944b43a5%3Ag%3A3dsAAeSw%7E5lrDmIR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 137.0,
+     "envio": 0.0,
+     "total": 137.0,
+     "url": "https://www.ebay.de/itm/920213062540?_skw=lego+42214&hash=itemd640f9038c%3Ag%3AU4wAAeSw66xrESov&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO® TECHNIC 42214  Lamborghini Revuelto Supersportwagen"
+     "titulo": "LEGO Technic 42214 Lamborghini Revuelto Supersportwagen Neu"
     }
    ],
    "u": "/de/set/42214-superdeportivo-lamborghini-revuelto/",
@@ -3190,12 +3116,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 37.95,
+     "precio": 39.94,
      "envio": 0.0,
-     "total": 37.95,
-     "url": "https://www.ebay.de/itm/336860572332?_skw=lego+11507&hash=item4e6e746aac%3Ag%3AkP4AAeSwAD5q3G16&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "total": 39.94,
+     "url": "https://www.ebay.de/itm/407120131150?_skw=lego+11507&hash=item5eca40344e%3Ag%3Atl4AAeSwYQ1rCS9t&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Botanicals Olivia Rodrigos Blumenstrauß Blumen Bausatz Kunstblumen 11507"
+     "titulo": "LEGO® ICONS™ 11507 Botanicals & Editions Olivia Rodrigos Blumenstrauß, Bauset,"
     }
    ],
    "u": "/de/set/11507-botanicals-y-editions-ramo-de-flores-de-olivia-rodrigo-con-rosas/",
@@ -3514,9 +3440,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 89.16,
-     "envio": 12.41,
-     "total": 101.57,
+     "precio": 89.29,
+     "envio": 12.43,
+     "total": 101.72,
      "url": "https://www.ebay.de/itm/327449491978?_skw=lego+43018&hash=item4c3d82ba0a%3Ag%3AwvsAAeSwBERq8xg3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Lego 43018 Edition Lionel Messi Celebration"
@@ -3554,7 +3480,7 @@
      "precio": 53.99,
      "envio": 0.0,
      "total": 53.99,
-     "url": "https://www.ebay.de/itm/366697564859?_skw=lego+43022&hash=item5560e0cabb%3Ag%3AGzIAAeSwiWpquoR2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/960095548231?_skw=lego+43022&hash=itemdf8a277347%3Ag%3AG9gAAeSwXoRq2HPr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Editions Formula 1 43022 Scuderia Ferrari HP Lewis Hamilton Helm Bausatz"
     },
@@ -3563,7 +3489,7 @@
      "precio": 53.99,
      "envio": 0.0,
      "total": 53.99,
-     "url": "https://www.ebay.de/itm/960095548231?_skw=lego+43022&hash=itemdf8a277347%3Ag%3AG9gAAeSwXoRq2HPr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/366697564859?_skw=lego+43022&hash=item5560e0cabb%3Ag%3AGzIAAeSwiWpquoR2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Editions Formula 1 43022 Scuderia Ferrari HP Lewis Hamilton Helm Bausatz"
     }
@@ -3607,43 +3533,6 @@
    ],
    "u": "/de/set/43024-editions-casco-de-ayrton-senna-set-de-construccion-objeto-de-col/",
    "n": "Ayrton Senna Helmet"
-  },
-  {
-   "id": "72154",
-   "set": "72154",
-   "nombre": "® 72154 Pokémon Poké Ball: Grandes Momentos del Entrenador – Kit de Maquetas",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262816.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 73.99,
-     "envio": 4.99,
-     "total": 78.98,
-     "url": "https://www.ebay.de/itm/860005090057?_skw=lego+72154&hash=itemc83c4c4309%3Ag%3AZu0AAeSwm%7EZrBVXR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Acryl Case passend für Lego Pokemon 72154 Trainer Moments Poke Ball"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 99.0,
-     "envio": 7.69,
-     "total": 106.69,
-     "url": "https://www.ebay.de/itm/178544974266?_skw=lego+72154&hash=item29921c19ba%3Ag%3AJ-IAAeSwQ%7EFqvlBI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Pokémon 72154 Pokéball mit Beeindruckenden Trainermomenten - OHNE Figuren"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 128.99,
-     "envio": 0.0,
-     "total": 128.99,
-     "url": "https://www.ebay.de/itm/920027429850?_skw=lego+72154&hash=itemd635e87bda%3Ag%3Awx8AAeSwUepqyPET&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Pokémon 72154 Pokéball mit Beeindruckenden Trainermomenten ohne Figure Neu"
-    }
-   ],
-   "u": "/de/set/72154-poke-ball-grandes-momentos-del-entrenador-kit-de-maquetas/",
-   "n": "Iconic Trainer Moments Poké Ball"
   },
   {
    "id": "72537",
@@ -3739,7 +3628,7 @@
      "precio": 59.99,
      "envio": 0.0,
      "total": 59.99,
-     "url": "https://www.ebay.de/itm/227584457369?_skw=lego+75441&hash=item34fd173a99%3Ag%3AhtsAAeSw495q34GM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/900110049492?_skw=lego+75441&hash=itemd192bd60d4%3Ag%3AKXsAAeSwfCxrAb1q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars™ 75441 Angriffskreuzer der Venator-Klasse Klemmbausteine Bausatz"
     },
@@ -3748,50 +3637,13 @@
      "precio": 59.99,
      "envio": 0.0,
      "total": 59.99,
-     "url": "https://www.ebay.de/itm/900110049492?_skw=lego+75441&hash=itemd192bd60d4%3Ag%3AKXsAAeSwfCxrAb1q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/227584457369?_skw=lego+75441&hash=item34fd173a99%3Ag%3AhtsAAeSw495q34GM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars™ 75441 Angriffskreuzer der Venator-Klasse Klemmbausteine Bausatz"
     }
    ],
    "u": "/de/set/75441-crucero-de-ataque-clase-venator-maqueta-para-construir-para-adul/",
    "n": "Venator-class Attack Cruiser"
-  },
-  {
-   "id": "75645",
-   "set": "75645",
-   "nombre": "® 75645 ONE PIECE Batalla en el Castillo de Drum – Set de Construcción Basado en ONE PIECE",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259716.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 69.74,
-     "envio": 0.0,
-     "total": 69.74,
-     "url": "https://www.ebay.de/itm/117484804802?_skw=lego+75645&hash=item1b5aa3dac2%3Ag%3Ap1AAAeSwA-xrD9t7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ONE PIECE 75645 Duell im Schloss Drumm Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 74.99,
-     "envio": 0.0,
-     "total": 74.99,
-     "url": "https://www.ebay.de/itm/227621897515?_skw=lego+75645&hash=item34ff52852b%3Ag%3AHq8AAeSww1Vq%7Exv4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ONE PIECE 75645 Duell im Schloss Drumm Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 74.99,
-     "envio": 0.0,
-     "total": 74.99,
-     "url": "https://www.ebay.de/itm/336889959681?_skw=lego+75645&hash=item4e7034d501%3Ag%3AtZoAAeSwgztq8vCE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ONE PIECE 75645 Duell im Schloss Drumm Klemmbausteine Bausatz"
-    }
-   ],
-   "u": "/de/set/75645-batalla-en-el-castillo-de-drum-set-de-construccion-basado-en-one/",
-   "n": "Battle at Drum Castle"
   },
   {
    "id": "76349",
@@ -3801,9 +3653,9 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 43.94,
+     "precio": 44.94,
      "envio": 0.0,
-     "total": 43.94,
+     "total": 44.94,
      "url": "https://www.ebay.de/itm/407098545669?_skw=lego+76349&hash=item5ec8f6d605%3Ag%3AKdYAAeSw0uRq1gXt&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "76349 LEGO® MARVEL SUPER HEROES Spider-Man Jagt den Gefängnistransporter,"
@@ -4023,9 +3875,9 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 22.99,
+     "precio": 21.99,
      "envio": 0.0,
-     "total": 22.99,
+     "total": 21.99,
      "url": "https://www.ebay.de/itm/900107403655?_skw=lego+77119&hash=itemd192950187%3Ag%3A%7EgkAAeSwCaprAGvh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Sonic 77119 Tails' Tornado-1 Klemmbausteine Bausatz"
@@ -4440,30 +4292,30 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 1.5,
-     "envio": 2.5,
-     "total": 4.0,
-     "url": "https://www.ebay.de/itm/146413475907?_skw=lego+21268&hash=item2216ec5843%3Ag%3AwGUAAeSwQ2tnvZZM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "1x LEGO 21268 • Figurteil Haare Hair • weiß • white"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 1.5,
-     "envio": 2.5,
-     "total": 4.0,
-     "url": "https://www.ebay.de/itm/146326976522?_skw=lego+21268&hash=item2211c4780a%3Ag%3AOuwAAeSw%7EJtq5PpY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "1x LEGO 21268 • Figurteil Haare Hair • beige • tan"
-    },
-    {
-     "tienda": "ebay",
      "precio": 12.0,
      "envio": 6.0,
      "total": 18.0,
      "url": "https://www.ebay.de/itm/128124550750?_skw=lego+21268&hash=item1dd4d17e5e%3Ag%3ANAoAAeSwwilp817a&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft: Das Babyschwein-Haus (21268)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 18.99,
+     "envio": 0.0,
+     "total": 18.99,
+     "url": "https://www.ebay.de/itm/357763707978?_skw=lego+21268&hash=item534c60f44a%3Ag%3ASwsAAeSwBPVrD1V9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21268 Das Babyschwein-Haus, Gamer Spielzeug für Kinder"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 14.25,
+     "envio": 6.19,
+     "total": 20.44,
+     "url": "https://www.ebay.de/itm/336837051793?_skw=lego+21268&hash=item4e6d0d8591%3Ag%3Ax1EAAeSwaEdqyTAn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft: Babyschwein-Haus (21268)"
     }
    ],
    "u": "/de/set/21268-la-casa-cerdo-bebe/",
@@ -4523,19 +4375,19 @@
     },
     {
      "tienda": "ebay",
-     "precio": 53.99,
-     "envio": 0.0,
-     "total": 53.99,
-     "url": "https://www.ebay.de/itm/158066259553?_skw=lego+21345&hash=item24cd7bb661%3Ag%3A0nwAAeSw3chqTjIt&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 49.99,
+     "envio": 6.19,
+     "total": 56.18,
+     "url": "https://www.ebay.de/itm/377115340053?_skw=lego+21345&hash=item57cdd36d15%3Ag%3A9PwAAeSw7LFp31N8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Ideas 21345 Polaroid OneStep SX-70 Sofortbildkamera Klemmbausteine Bausatz"
+     "titulo": "LEGO Ideas: Polaroid Onestep Sx-70 Sofortbildkamera (21345) neu/seald"
     },
     {
      "tienda": "ebay",
-     "precio": 53.99,
+     "precio": 56.69,
      "envio": 0.0,
-     "total": 53.99,
-     "url": "https://www.ebay.de/itm/227383832182?_skw=lego+21345&hash=item34f121ee76%3Ag%3APYEAAeSwnudqKsVE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "total": 56.69,
+     "url": "https://www.ebay.de/itm/158066259553?_skw=lego+21345&hash=item24cd7bb661%3Ag%3A0nwAAeSw3chqTjIt&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Ideas 21345 Polaroid OneStep SX-70 Sofortbildkamera Klemmbausteine Bausatz"
     },
@@ -4986,9 +4838,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 15.99,
+     "precio": 14.99,
      "envio": 0.0,
-     "total": 15.99,
+     "total": 14.99,
      "url": "https://www.ebay.de/itm/267855090474?_skw=lego+60487&hash=item3e5d68532a%3Ag%3AuGsAAeSwLfxrCAfh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Gelbes Taxi City Kinder Bauset Spielzeugauto Rollenspiel 60487 ab 5 Jahren"
@@ -5079,10 +4931,10 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 18.53,
-     "envio": 10.41,
-     "total": 28.94,
-     "url": "https://www.ebay.de/itm/316138039217?_skw=lego+75402&hash=item499b4ba7b1%3Ag%3Ae6kAAOSwMJlniR%7EX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRyBfRCZjQWXTdpij235YrdeAWJte7nbIopGJ3SU0QgzwcxxN0L33xo6GA9F7ydiy%2Bj5cpdbxFfbNVGvdXSfoYg2tHfO6iVz%2F%2BO0XMjQ%2BonmD%2BRGLQSiIsw3vGpyTP9pxUMKAVJ1eLUONXRYK%2BcHAyxm%2FqWhTDYjF1xzaDnYUSyT05Lxwe1HmhxQoOaLoRUKLwzOqlNF6MMe29fIWIKk81E89q7XL72E22m4MEICsemf9CUC47pyz8WbsTsAlPC5qQUORh495je1cs25D22STwilB6GuC7i2XrLqgkPppN0Q%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 18.56,
+     "envio": 10.42,
+     "total": 28.98,
+     "url": "https://www.ebay.de/itm/316138039217?_skw=lego+75402&hash=item499b4ba7b1%3Ag%3Ae6kAAOSwMJlniR%7EX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRyBfRCZjQWXTdpij235YrdeAWJte7nbIopGJ3SU0QgzwcxxN0L33xo6GA9F7ydiy%2Bj5cpdbxFfbNVGvdXSfoYg2tHfO6iVz%2F%2BO0XMjQ%2BonmD%2BRGLQSiIsw3vGpyTP9pzs%2BpjjFIvpOiisY6tvSTfIJdM6A9U9yffdnnpU8lZq6x%2BXp8%2Fec4wq2WgcsLSlI3d0T%2B9vXBmiGLqujn6Y43g4YdMrhpNWYSmnP5ELg8%2BZgT3IpkrDAYovyVbuhgN9pM42Y5dqXW79bSYkXsUQ%2FGs9ISUkv8Rh8rPS0SxVylYwmg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Verstellbarer Aufsteller für LEGO Star Wars 75402 ARC-170"
     },
@@ -5267,6 +5119,43 @@
    "n": "Julian's Birthday Party"
   },
   {
+   "id": "77049",
+   "set": "77049",
+   "nombre": "ANIMAL CROSSING 77049: La visita de Canela",
+   "img": "https://media.game.es/COVERV2/3D_L/226/226267.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 29.9,
+     "envio": 3.99,
+     "total": 33.89,
+     "url": "https://www.ebay.de/itm/126442893267?_skw=lego+77049&hash=item1d70956fd3%3Ag%3AcWUAAOSwu3JmJQow&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.0,
+     "envio": 6.19,
+     "total": 34.19,
+     "url": "https://www.ebay.de/itm/880027751824?_skw=lego+77049&hash=itemcce5bdd590%3Ag%3ApJEAAOSwXtJmpcq4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 30.0,
+     "envio": 6.19,
+     "total": 36.19,
+     "url": "https://www.ebay.de/itm/920153147781?_skw=lego+77049&hash=itemd63d66c985%3Ag%3AK0QAAeSwJUFq%7EHvI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049) Original Verpackt!"
+    }
+   ],
+   "u": "/de/set/77049-la-visita-de-canela/",
+   "n": "Isabelle's House Visit"
+  },
+  {
    "id": "77050",
    "set": "77050",
    "nombre": "ANIMAL CROSSING 77050: MiniNook y casa de Minina",
@@ -5321,15 +5210,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 12.59,
-     "envio": 0.0,
-     "total": 12.59,
-     "url": "https://www.ebay.de/itm/960173873155?_skw=lego+77058&hash=itemdf8ed29803%3Ag%3AjowAAeSwQRBq8Zur&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing™ 77058 Bienchens gemütliches Haus Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
      "precio": 18.99,
      "envio": 0.0,
      "total": 18.99,
@@ -5345,6 +5225,15 @@
      "url": "https://www.ebay.de/itm/326696526239?_skw=lego+77058&hash=item4c10a1619f%3Ag%3ASEIAAeSwmmFofgJ6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO® Animal Crossing: 77058 Bienchens gemütliches Haus ! NEU OVP !"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "url": "https://www.ebay.de/itm/267310356203?_skw=lego+77058&hash=item3e3cf056eb%3Ag%3AmlQAAeSwneFoflAC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Animal Crossing 77058 - Bienchens gemütliches Haus - NEU & OVP -"
     }
    ],
    "u": "/de/set/77058-el-acogedor-hogar-de-tere/",
@@ -5553,10 +5442,19 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "url": "https://www.ebay.de/itm/366851465000?_skw=lego+10311&hash=item556a0d1f28%3Ag%3AFusAAeSw60RrDp7S&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Für LEGO Icons Orchid Artificial Plant künstliche Blumen Orchid 10311 Icons//_"
+    },
+    {
+     "tienda": "ebay",
      "precio": 22.09,
      "envio": 6.19,
      "total": 28.28,
-     "url": "https://www.ebay.de/itm/226678197666?_skw=lego+10311&hash=item34c712cda2%3Ag%3A16wAAeSwt5Jn7R%7EU&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAvcaXw8nRXQH4fEYzAPdwRb9e2f5kufSBueX3gLc%2FKO69WaI9wi8RBaZf3FLFGq43RtZS7zQPKXAgG8ou1mZGSD9NlDS1uXkKx3%2Fc8Zv%2FB0%2FGCuT2MAUMdtduH0AkZKl02Nlp96XZeWWvgbm2S%2BEzlXV%2BVaVBFAl4I3dsgBOIVecgk%2BUniGnwUIyXre0OdktdvczpgTnZL9O%2BVDAh9XSv%2FgCh2UsnDvyw7VrOUGbRoDJah6ZrUXYzs%2BgPL3jgghfSDe5qrw1BeL98XPw1XRd9x8%2BnuJ98miUfPPDewQfVLg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/226678197666?_skw=lego+10311&hash=item34c712cda2%3Ag%3A16wAAeSwt5Jn7R%7EU&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAvcaXw8nRXQH4fEYzAPdwRb9e2f5kufSBueX3gLc%2FKO69WaI9wi8RBaZf3FLFGq43RtZS7zQPKXAgG8ou1mZGSD9NlDS1uXkKx3%2Fc8Zv%2FB0%2FGCuT2MAUMdtduH0AkZKlJYEkyJgUFWopx8AdzYTaJ3yzfFTrwRK4XAtmkzCWOhIRUbgWHOo83%2FSHGit7pLyoNMJbU6S4LCUNlCFX1g2ycRwGFxTVszLBDJZzXSbKaR9rueRb1%2BzEL4hzGjsvJ27zZLLL3ulG88hy7TIT%2BNFl7sanDwxQ6bRHKudTr6mAsfQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Botanical Collection 10311 Orchidee Bausatz Mehrfarbig"
     },
@@ -5566,15 +5464,6 @@
      "envio": 0.0,
      "total": 36.09,
      "url": "https://www.ebay.de/itm/117519185990?_skw=lego+10311&hash=item1b5cb07846%3Ag%3AnqEAAeSwYvBq9x2j&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Botanical Collection 10311 Orchidee Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 36.09,
-     "envio": 0.0,
-     "total": 36.09,
-     "url": "https://www.ebay.de/itm/236900024570?_skw=lego+10311&hash=item37285780fa%3Ag%3AxVUAAeSwJg5qPpIB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Botanical Collection 10311 Orchidee Klemmbausteine Bausatz"
     },
@@ -5603,18 +5492,18 @@
      "precio": 13.99,
      "envio": 0.0,
      "total": 13.99,
-     "url": "https://www.ebay.de/itm/128210032839?_skw=lego+11506&hash=item1dd9e9d8c7%3Ag%3AvPwAAeSwatdrArVb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/257881987289?_skw=lego+11506&hash=item3c0af6d8d9%3Ag%3A7mEAAeSw9yprD%7E9g&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Botanicals Rocking Plants Artificial Flowers Set (11506)"
+     "titulo": "LEGO Botanicals 11506 Schaukelnde Pflanzen Klemmbausteine Bausatz"
     },
     {
      "tienda": "ebay",
      "precio": 13.99,
      "envio": 0.0,
      "total": 13.99,
-     "url": "https://www.ebay.de/itm/257881987289?_skw=lego+11506&hash=item3c0af6d8d9%3Ag%3A7mEAAeSw9yprD%7E9g&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/128210032839?_skw=lego+11506&hash=item1dd9e9d8c7%3Ag%3AvPwAAeSwatdrArVb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Botanicals 11506 Schaukelnde Pflanzen Klemmbausteine Bausatz"
+     "titulo": "LEGO Botanicals Rocking Plants Artificial Flowers Set (11506)"
     },
     {
      "tienda": "ebay",
@@ -5748,6 +5637,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 10.0,
+     "envio": 0.0,
+     "total": 10.0,
+     "url": "https://www.ebay.de/itm/407172885227?_skw=lego+31167&hash=item5ecd652aeb%3Ag%3ARY0AAeSwdy9qj7cE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Creator Vampir Lady  - twn530 - aus Set 31167 / NEU /"
+    },
+    {
+     "tienda": "ebay",
      "precio": 64.99,
      "envio": 0.0,
      "total": 64.99,
@@ -5763,15 +5661,6 @@
      "url": "https://www.ebay.de/itm/257873122353?_skw=lego+31167&hash=item3c0a6f9431%3Ag%3AP7QAAeSwxPdrCARh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Creator Geisterhaus Spielset Geisterschiff Geisterzug Kinder 3in1 31167"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 73.44,
-     "envio": 0.0,
-     "total": 73.44,
-     "url": "https://www.ebay.de/itm/407357927623?_skw=lego+31167&hash=item5ed86cb0c7%3Ag%3ALmkAAeSwI2Jq9aeY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "31167 LEGO® CREATOR Geisterhaus"
     }
    ],
    "u": "/de/set/31167-mansion-encantada/",
@@ -5803,9 +5692,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 29.59,
+     "precio": 27.94,
      "envio": 0.0,
-     "total": 29.59,
+     "total": 27.94,
      "url": "https://www.ebay.de/itm/406968175506?_skw=lego+60456&hash=item5ec1318b92%3Ag%3AfbQAAeSwq2Vq%7ETF6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "60456 LEGO® CITY Verfolgungsjagd im Polizeiboot"
@@ -5840,12 +5729,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 20.0,
-     "envio": 6.19,
-     "total": 26.19,
-     "url": "https://www.ebay.de/itm/206261367325?_skw=lego+60454&hash=item300622b21d%3Ag%3AEvAAAOSwAi5ndqT2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "url": "https://www.ebay.de/itm/206091875185?_skw=lego+60454&hash=item2ffc087371%3Ag%3A1ogAAeSwimJrD1V8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO CITY: Abenteuer-Wohnmobil (60454) NEU, OVP"
+     "titulo": "LEGO City Abenteuer-Wohnmobil - Camping Spielzeug für Kinder 60454"
     }
    ],
    "u": "/de/set/60454-autocaravana-aventurera-de-vacaciones/",
@@ -6102,12 +5991,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 9.95,
+     "precio": 9.7,
      "envio": 0.0,
-     "total": 9.95,
-     "url": "https://www.ebay.de/itm/307256757972?_skw=lego+11023&hash=item4789ee0ed4%3Ag%3A4EUAAOSwaMZmpcqa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "total": 9.7,
+     "url": "https://www.ebay.de/itm/900051162168?_skw=lego+11023&hash=itemd18f3ad438%3Ag%3ANUwAAeSwcnBq5Hlc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "🟩 LEGO® Classic 11023 – Grüne Bauplatte 32 × 32 Noppen | NEU & OVP"
+     "titulo": "LEGO Classic Grüne Bauplatte 11023"
     },
     {
      "tienda": "juguetilandia",
@@ -6619,7 +6508,7 @@
      "precio": 52.99,
      "envio": 0.0,
      "total": 52.99,
-     "url": "https://www.ebay.de/itm/940129778462?_skw=lego+43296&hash=itemdae419fb1e%3Ag%3A2hAAAeSwXVJrCx5Z&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/227584472206?_skw=lego+43296&hash=item34fd17748e%3Ag%3AhCUAAeSw-w1q34Vu&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Disney Classic 43296 Stitch und Scrump Klemmbausteine Bausatz"
     }
@@ -6712,7 +6601,7 @@
      "precio": 27.99,
      "envio": 0.0,
      "total": 27.99,
-     "url": "https://www.ebay.de/itm/117282799754?_skw=lego+43286&hash=item1b4e99808a%3Ag%3AryoAAeSwEFxqR-dY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/940038131096?_skw=lego+43286&hash=itemdadea38d98%3Ag%3ALIIAAeSwUNhq3LKB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Disney Classic 43286 Aristocats: Bezaubernde Marie Klemmbausteine Bausatz"
     },
@@ -6721,7 +6610,7 @@
      "precio": 27.99,
      "envio": 0.0,
      "total": 27.99,
-     "url": "https://www.ebay.de/itm/940038131096?_skw=lego+43286&hash=itemdadea38d98%3Ag%3ALIIAAeSwUNhq3LKB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/117282799754?_skw=lego+43286&hash=item1b4e99808a%3Ag%3AryoAAeSwEFxqR-dY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Disney Classic 43286 Aristocats: Bezaubernde Marie Klemmbausteine Bausatz"
     },
@@ -7306,12 +7195,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 22.0,
-     "envio": 5.79,
-     "total": 27.79,
-     "url": "https://www.ebay.de/itm/117553913288?_skw=lego+43013&hash=item1b5ec25dc8%3Ag%3AaC0AAeSwDxprEAyv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 20.09,
+     "envio": 6.19,
+     "total": 26.28,
+     "url": "https://www.ebay.de/itm/377258271159?_skw=lego+43013&hash=item57d65861b7%3Ag%3ArmwAAeSwTAVqLQvL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Editions Football 43013 Kylian Mbappe – Football Highlights Neu&OVP"
+     "titulo": "LEGO® Editions Football 43013 Kylian Mbappé – Fußball-Highlights | Neu | OVP"
     },
     {
      "tienda": "ebay",
@@ -7399,6 +7288,43 @@
    ],
    "u": "/de/set/77071-llama-de-suministros/",
    "n": "Supply Llama"
+  },
+  {
+   "id": "77073",
+   "set": "77073",
+   "nombre": "FORTNITE 77073: Autobús de batalla",
+   "img": "https://media.game.es/COVERV2/3D_L/235/235937.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 25.84,
+     "envio": 0.0,
+     "total": 25.84,
+     "url": "https://www.ebay.de/itm/178521690365?_skw=lego+77073&hash=item2990b8d0fd%3Ag%3AJxQAAeSwsilqs8qs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Schwarze Steinbasis für LEGO Fortnite 77073 - Battle Bus"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 69.9,
+     "envio": 7.69,
+     "total": 77.59,
+     "url": "https://www.ebay.de/itm/237057437611?_skw=lego+77073&hash=item3731b96fab%3Ag%3ACYMAAeSw5VpqoA5A&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 77073 Fortnite: Schlachtenbus (NEU/OVP)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 78.99,
+     "envio": 0.0,
+     "total": 78.99,
+     "url": "https://www.ebay.de/itm/237172932312?_skw=lego+77073&hash=item37389bbed8%3Ag%3Ad8MAAeSwZOZq8xUJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® 77073 Schlachtenbus Fortnite Battle Bus"
+    }
+   ],
+   "u": "/de/set/77073-autobus-de-batalla/",
+   "n": "Battle Bus"
   },
   {
    "id": "41448",
@@ -7549,30 +7475,30 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 16.95,
-     "envio": 0.0,
-     "total": 16.95,
-     "url": "https://www.ebay.de/itm/307295368111?_skw=lego+77075&hash=item478c3b33af%3Ag%3AcbMAAeSw%7Ej9rAuFS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77075 Das Lager von Schali und der Zündkerzenkünstlerin Bauset"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.95,
-     "envio": 0.0,
-     "total": 16.95,
-     "url": "https://www.ebay.de/itm/336912860509?_skw=lego+77075&hash=item4e7192455d%3Ag%3AcbMAAeSw%7Ej9rAuFS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77075 Das Lager von Schali und der Zündkerzenkünstlerin Bauset"
-    },
-    {
-     "tienda": "ebay",
      "precio": 18.99,
      "envio": 0.0,
      "total": 18.99,
      "url": "https://www.ebay.de/itm/358228920362?_skw=lego+77075&hash=item53681b882a%3Ag%3AZygAAeSw9ZFrBhly&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Fortnite 77075 Das Lager von Schali und der Zündkerzenkünstlerin"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.0,
+     "envio": 0.0,
+     "total": 19.0,
+     "url": "https://www.ebay.de/itm/880013127765?_skw=lego+77075&hash=itemcce4deb055%3Ag%3AjosAAeSwCHFqzeNq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Fortnite 77075 Das Lager von Schali -SEALED"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "url": "https://www.ebay.de/itm/256931531224?_skw=lego+77075&hash=item3bd25009d8%3Ag%3AI9MAAeSwLP5pHfin&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Fortnite 77075 - Das Lager von Schali und der Zündkerzenkünstlerin"
     }
    ],
    "u": "/de/set/77075-fortnite-campamento-de-banano-y-bujia/",
@@ -7586,10 +7512,10 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 67.0,
-     "envio": 7.69,
-     "total": 74.69,
-     "url": "https://www.ebay.de/itm/206738687186?_skw=lego+77082&hash=item30229604d2%3Ag%3A2QwAAeSwcAVq6Zvp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 66.5,
+     "envio": 6.99,
+     "total": 73.49,
+     "url": "https://www.ebay.de/itm/206743284574?_skw=lego+77082&hash=item3022dc2b5e%3Ag%3A2QwAAeSwcAVq6Zvp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Fortnite 77082 Brite Bomber’s Bear Camp, ohne Mini Figuren "
     },
@@ -7614,43 +7540,6 @@
    ],
    "u": "/de/set/77082-fortnite-caverna-descontrol/",
    "n": "Rave Cave"
-  },
-  {
-   "id": "77081",
-   "set": "77081",
-   "nombre": "Fortnite - Kit -",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259185.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 67.15,
-     "envio": 0.0,
-     "total": 67.15,
-     "url": "https://www.ebay.de/itm/117269603507?_skw=lego+77081&hash=item1b4dd024b3%3Ag%3AqaQAAeSwWcNq148-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77081 KIT Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 64.99,
-     "envio": 5.6,
-     "total": 70.59,
-     "url": "https://www.ebay.de/itm/940083964182?_skw=lego+77081&hash=itemdae15ee916%3Ag%3AgtcAAeSwmxNq9I4f&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® KIT (77081), LEGO Fortnite (1230 St)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 72.99,
-     "envio": 0.0,
-     "total": 72.99,
-     "url": "https://www.ebay.de/itm/327442944831?_skw=lego+77081&hash=item4c3d1ed33f%3Ag%3AL-0AAeSwbgpq7bd%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77081 KIT Klemmbausteine Bausatz"
-    }
-   ],
-   "u": "/de/set/77081-fortnite-kit/",
-   "n": "KIT"
   },
   {
    "id": "77078",
@@ -7942,7 +7831,7 @@
      "precio": 19.9,
      "envio": 3.95,
      "total": 23.85,
-     "url": "https://www.ebay.de/itm/374547121488?_skw=lego+41717&hash=item5734bf8550%3Ag%3A8RwAAOSwksxkBNqz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kqFrBe8ymLUAyTfueTidTXSN27dMOBcQsbJLprM7LxYtbQRVoM6%2FYOHEiTVEFwpzPX2sruYDC0y20YABUov9zZr%2BXiY9AKv80vJBBz0jan%2Fw5YXrHbSGiGteBk0mKOuE9S3G6HIqQX%2Bqu2%2BFWNd3Or9iGDRiSvizj4MnGNVeiOpBTas7bLJF%2F7jUw3zpM5HtZiZB01b3soUMkc%2F3iwg2ZrtclJf5I9k6MpASW6xmZbYDcrKb6Sq8tc8uRngA%2F2%2BVyhpCyZ1qvZgbg2UHB9h6cr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/374547121488?_skw=lego+41717&hash=item5734bf8550%3Ag%3A8RwAAOSwksxkBNqz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kqFrBe8ymLUAyTfueTidTXSN27dMOBcQsbJLprM7LxYtbQRVoM6%2FYOHEiTVEFwpzPX2sruYDC0y20YABUov9zZr%2BXiY9AKv80vJBBz0jan%2Fw5YXrHbSGiGteBk0mKOuE%2FGPUYorETZlec0F1XqX1B80nkBEOyeq%2BlwaoTgBhXabKmF%2FgkCggJERV%2FCJmbPFfmuMKA4nxInHV6LXi%2BGoQMU0xsdl3bVWCdh%2FXF1qjmZtpdJlyoOqa2MiDxeLO5zm7ocpMcuv%2FE6I0AizjRxPqhN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO® Giraffe und Zebra Friends 41717  Tiere Figuren Safari Zoo"
     },
@@ -8319,15 +8208,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 94.99,
-     "envio": 0.0,
-     "total": 94.99,
-     "url": "https://www.ebay.de/itm/800597343089?_skw=lego+10358&hash=itemba6751fb71%3Ag%3ACYcAAeSwRjVqlw4x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k4OadULVpFTLOyxdzwbhXnjr%2BnnEN2PeI9TPZeolAUEDG%2B%2B48Ss4WJcImoMXidkmDjjTSQfg6MwABH0sPKgn%2Bmu8rlEpFzeJBaameUc%2Fk6ON4CglLxz9xuOTWxXC7HvmFe%2BBtXfg09IqqipdyMA6l%2FU56XzgKOJlLII84p5OMGPQ7jAkZKhlwOR9Vbs6eNjcqbZKd9qs0H3Hy%2FAfcJJ%2FbWQFIVdZMY7r%2FpG4fiF7chh%2BTukCriL12rucI3SiUrPhDjH5Y3vRVZ6IQSbTe8Odg%2FbAH6w24ukzklU72ggtsIBQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Nifeliz (10358) 🛣️ Deutscher Sportwagen GTR 🚦 1.587 Klemmbausteine"
-    },
-    {
-     "tienda": "ebay",
      "precio": 124.19,
      "envio": 0.0,
      "total": 124.19,
@@ -8341,6 +8221,15 @@
      "envio": 0.0,
      "total": 124.19,
      "url": "https://www.ebay.de/itm/188386045646?_skw=lego+10358&hash=item2bdcaeeece%3Ag%3ARTsAAeSwCB9qBzOS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Icons 10358 Transformers: Soundwave Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 124.19,
+     "envio": 0.0,
+     "total": 124.19,
+     "url": "https://www.ebay.de/itm/178291325577?_skw=lego+10358&hash=item2982fdba89%3Ag%3AHyMAAeSw1w5qTSIN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Icons 10358 Transformers: Soundwave Klemmbausteine Bausatz"
     }
@@ -8430,9 +8319,9 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 14.25,
-     "envio": 10.24,
-     "total": 24.49,
+     "precio": 14.28,
+     "envio": 10.25,
+     "total": 24.53,
      "url": "https://www.ebay.de/itm/366172688012?_skw=lego+21273&hash=item554197ce8c%3Ag%3ASt4AAeSwAqhpglAs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO MINECRAFT EISENGOLEM AUS SET 21273 (min212)"
@@ -8460,43 +8349,6 @@
    "n": "The Ghast Balloon Village Attack"
   },
   {
-   "id": "76319",
-   "set": "76319",
-   "nombre": "Marvel Capitán América vs. Thanos 76319 Lego",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIzMTU4fGltYWdlL2pwZWd8YUdRNUwyZzJPQzh5TmpZME1EWTRPVEF6TnpNME1nfDJkMjc5Njc0MWE2ZjA5NWQ5ZjFjZDc5MWVmM2Y1NTdiMGE5NzkyNGZhMmExMzAzYWMzY2M4N2Q0M2Y2YTcwMzY",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 25.0,
-     "envio": 5.9,
-     "total": 30.9,
-     "url": "https://www.ebay.de/itm/168895899117?_skw=lego+76319&hash=item2752fae5ed%3Ag%3AqTIAAeSwQ9ZrEAkg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Marvel Super Heroes™ 76319 Captain America vs. Thanos"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 31.99,
-     "envio": 0.0,
-     "total": 31.99,
-     "url": "https://www.ebay.de/itm/357666502342?_skw=lego+76319&hash=item534695b6c6%3Ag%3Ac9QAAeSwDB5rD1aX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ǀ Marvel 76319 Captain America vs. Thanos, Superhelden Spielzeug"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.8,
-     "envio": 3.55,
-     "total": 32.35,
-     "url": "https://www.ebay.de/itm/365745695956?_skw=lego+76319&hash=item5528246cd4%3Ag%3AscwAAeSwG8tofQAT&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Super Heroes: 76319 Captain America vs. Thanos ! NEU & OVP !"
-    }
-   ],
-   "u": "/de/set/76319-capitan-america-vs-thanos/",
-   "n": "Captain America vs. Thanos"
-  },
-  {
    "id": "21596",
    "set": "21596",
    "nombre": "Minecraft - Ataque del Evocador a la Aldea -",
@@ -8504,9 +8356,9 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 21.39,
-     "envio": 10.5,
-     "total": 31.89,
+     "precio": 21.42,
+     "envio": 10.52,
+     "total": 31.94,
      "url": "https://www.ebay.de/itm/117336883284?_skw=lego+21596&hash=item1b51d2c054%3Ag%3Aq%7EEAAeSwlslqb5kC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO MINECRAFT VILLAGER MASON AUS SET 21596 (min264)"
@@ -8559,12 +8411,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 24.94,
+     "precio": 23.99,
      "envio": 0.0,
-     "total": 24.94,
-     "url": "https://www.ebay.de/itm/366804390103?_skw=lego+21592&hash=item55673ed0d7%3Ag%3A7yMAAeSwSBtq9aec&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "total": 23.99,
+     "url": "https://www.ebay.de/itm/860168962744?_skw=lego+21592&hash=itemc84610c2b8%3Ag%3AnwsAAeSwhlFrA6Hu&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "21592 LEGO® MINECRAFT Angriff des Hühnerreiters in der Wüste, Bauset mit"
+     "titulo": "LEGO Minecraft Angriff Hühnerreiter Wüste Figuren Set Rollenspiel Kinder 21592"
     }
    ],
    "u": "/de/set/21592-minecraft-ataque-del-jinete-avicola-en-el-desierto/",
@@ -8729,7 +8581,7 @@
      "precio": 13.99,
      "envio": 0.0,
      "total": 13.99,
-     "url": "https://www.ebay.de/itm/900139894013?_skw=lego+21585&hash=itemd19484c4fd%3Ag%3AY3kAAeSww6xrEC8Y&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/257882201232?_skw=lego+21585&hash=item3c0afa1c90%3Ag%3A%7EugAAeSwbN5rECUB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21585 Hühnerfarm Klemmbausteine Bausatz"
     },
@@ -8738,7 +8590,7 @@
      "precio": 13.99,
      "envio": 0.0,
      "total": 13.99,
-     "url": "https://www.ebay.de/itm/257882201232?_skw=lego+21585&hash=item3c0afa1c90%3Ag%3A%7EugAAeSwbN5rECUB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/900139894013?_skw=lego+21585&hash=itemd19484c4fd%3Ag%3AY3kAAeSww6xrEC8Y&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21585 Hühnerfarm Klemmbausteine Bausatz"
     },
@@ -8840,7 +8692,7 @@
      "precio": 39.99,
      "envio": 6.19,
      "total": 46.18,
-     "url": "https://www.ebay.de/itm/318154539775?_skw=lego+71811&hash=item4a137d02ff%3Ag%3AjUkAAeSwEJpp39U8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m19yTy%2BFYcmjefmQGZ6KbFbmr6n6Bhs3Y4MZBww7JXwkRXWGLiT5UvSVfn4%2FxtI1yZNE9E1FA11jr36KAIix58bt2P0kGqdF8Ue8A5CABJPQ7VEv1ZvPH9HLDJwCzBziObqjazIbyk9ys3s6w0NG5xOJYv%2BdtS1ryP3MX%2ByepooU2sJhk8Oj711GSMp%2BO09Up6KauVgpgKK6t%2FZtH3b4%2FuN7RVu0tvACvkenA5qvuyyK%2FRdIJJejAm0jyszyXe%2BaLrVYKEIYpt7XpvEB%2BpvcJnBMRTHXjS6%2BO9KDESjay5ug%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/318154539775?_skw=lego+71811&hash=item4a137d02ff%3Ag%3AjUkAAeSwEJpp39U8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO NINJAGO: Arins Ninja-Geländebuggy (71811)"
     }
@@ -9098,9 +8950,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 51.69,
+     "precio": 49.81,
      "envio": 0.0,
-     "total": 51.69,
+     "total": 49.81,
      "url": "https://www.ebay.de/itm/117462416778?_skw=lego+72150&hash=item1b594e3d8a%3Ag%3An8EAAeSwpH5rCqLO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokémon 72150 Mampfaxo Klemmbausteine Bausatz"
@@ -9156,43 +9008,6 @@
    "n": "Arcanine"
   },
   {
-   "id": "42695",
-   "set": "42695",
-   "nombre": "Remolque para Caballo y Potrillo -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5NzE0fGltYWdlL2pwZWd8YUdSa0wyaGlaQzh5T0RReE9UWXpPREl6TVRBM01BfDkxNjFlMDEyMjNkNjI2YmE2Nzk4NmZmOTI2MGFjZDk1NTk3ZDBkYTQwYzIwNzIxNmY4YzNmMjRiYzliZTMwNzU",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.ebay.de/itm/267513778583?_skw=lego+42695&hash=item3e49105197%3Ag%3AuFYAAeSwkv9pgnN2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Friends 42695 - Pferd und Fohlen mit Pferdeanhänger - NEU & OVP -"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 30.19,
-     "envio": 0.0,
-     "total": 30.19,
-     "url": "https://www.ebay.de/itm/198522903137?_skw=lego+42695&hash=item2e38e31a61%3Ag%3A29QAAeSwz8hpYRWb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Friends 42695 Pferd und Fohlen mit Pferdeanhänger"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.99,
-     "envio": 5.9,
-     "total": 30.89,
-     "url": "https://www.ebay.de/itm/227175120939?_skw=lego+42695&hash=item34e4b1402b%3Ag%3A-RYAAeSwNGdq%7ECdl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Friends 42695 Pferd und Fohlen mit Pferdeanhänger"
-    }
-   ],
-   "u": "/de/set/42695-remolque-para-caballo-y-potrillo/",
-   "n": "Horse & Baby Foal Trailer"
-  },
-  {
    "id": "77006",
    "set": "77006",
    "nombre": "SONIC 77006: Camión de Operaciones del Equipo Sonic",
@@ -9203,7 +9018,7 @@
      "precio": 82.29,
      "envio": 6.49,
      "total": 88.78,
-     "url": "https://www.ebay.de/itm/366825131675?_skw=lego+77006&hash=item55687b4e9b%3Ag%3Ae4EAAeSwHw1rD3sP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/366825131675?_skw=lego+77006&hash=item55687b4e9b%3Ag%3AuZMAAeSwId1rEM3j&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Sonic the Hedgehog 77006 Team Sonics Kommando-Truck 77006"
     },
@@ -9221,7 +9036,7 @@
      "precio": 77.99,
      "envio": 12.9,
      "total": 90.89,
-     "url": "https://www.ebay.de/itm/257652112017?_skw=lego+77006&hash=item3bfd433a91%3Ag%3ArgEAAeSwxQlrEBZ2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/257652112017?_skw=lego+77006&hash=item3bfd433a91%3Ag%3A%7EhgAAeSwqlJrEOln&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO 77006 Sonic - Team Sonic Command Truck"
     }
@@ -9255,12 +9070,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 25.94,
-     "envio": 0.0,
-     "total": 25.94,
-     "url": "https://www.ebay.de/itm/298726432059?_skw=lego+77243&hash=item458d7b9d3b%3Ag%3A1OQAAeSwv1dq%7EXEo&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 20.33,
+     "envio": 5.79,
+     "total": 26.12,
+     "url": "https://www.ebay.de/itm/206603875851?_skw=lego+77243&hash=item301a8cf60b%3Ag%3AIVwAAeSwWrZqw3Sr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "77243 LEGO® SPEED CHAMPIONS Oracle Red Bull Racing RB20 F1® Rennauto"
+     "titulo": "Formel 1 Speed Champions Red Bull F1 77243 Rennwagen LEGO"
     }
    ],
    "u": "/de/set/77243-coche-de-carreras-oracle-red-bull-racing-rb20-f1/",
@@ -9536,7 +9351,7 @@
      "precio": 19.99,
      "envio": 0.0,
      "total": 19.99,
-     "url": "https://www.ebay.de/itm/267795545342?_skw=lego+77258&hash=item3e59dbbcfe%3Ag%3ALZAAAeSwuyVqto7r&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/188726855228?_skw=lego+77258&hash=item2bf0ff463c%3Ag%3AGOYAAeSwimlqbemW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions 77258 F1 ACADEMY™ ® Rennwagen Klemmbausteine Bausatz"
     },
@@ -9545,7 +9360,7 @@
      "precio": 19.99,
      "envio": 0.0,
      "total": 19.99,
-     "url": "https://www.ebay.de/itm/188726855228?_skw=lego+77258&hash=item2bf0ff463c%3Ag%3AGOYAAeSwimlqbemW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/267795545342?_skw=lego+77258&hash=item3e59dbbcfe%3Ag%3ALZAAAeSwuyVqto7r&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions 77258 F1 ACADEMY™ ® Rennwagen Klemmbausteine Bausatz"
     },
@@ -9773,9 +9588,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 12.84,
-     "envio": 11.64,
-     "total": 24.48,
+     "precio": 12.86,
+     "envio": 11.66,
+     "total": 24.52,
      "url": "https://www.ebay.de/itm/257540037144?_skw=lego+77260&hash=item3bf6951a18%3Ag%3A8tcAAeSwWi9qHZuh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Fast and Furious Themenständer passend für LEGO F&F Toyota Supra - 77260"
@@ -9931,6 +9746,191 @@
    ],
    "u": "/de/set/75417-caminante-at-st/",
    "n": "AT-ST"
+  },
+  {
+   "id": "75408",
+   "set": "75408",
+   "nombre": "Star Wars - Casco de Jango Fett -",
+   "img": "https://media.game.es/COVERV2/3D_L/242/242680.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 52.49,
+     "envio": 0.0,
+     "total": 52.49,
+     "url": "https://www.ebay.de/itm/820370279944?_skw=lego+75408&hash=itembf01e10e08%3Ag%3A2wUAAeSwq6prACrU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75408 Jango Fett Helm Neu Tüten versiegelt Karton geöffnet"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.99,
+     "envio": 7.69,
+     "total": 53.68,
+     "url": "https://www.ebay.de/itm/820302656294?_skw=lego+75408&hash=itembefdd93326%3Ag%3AD6AAAeSwfJhq5wRK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars Jango Fett Helm Set 75408 "
+    },
+    {
+     "tienda": "ebay",
+     "precio": 50.0,
+     "envio": 6.19,
+     "total": 56.19,
+     "url": "https://www.ebay.de/itm/257750643329?_skw=lego+75408&hash=item3c0322b281%3Ag%3AOxcAAeSwfEhqrV9g&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75408 Jango Fett Helm Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/75408-casco-de-jango-fett/",
+   "n": "Jango Fett Helmet"
+  },
+  {
+   "id": "75432",
+   "set": "75432",
+   "nombre": "Star Wars - Caza Estelar V-19 Torrent -",
+   "img": "https://media.game.es/COVERV2/3D_L/245/245364.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 23.19,
+     "envio": 0.0,
+     "total": 23.19,
+     "url": "https://www.ebay.de/itm/178521682611?_skw=lego+75432&hash=item2990b8b2b3%3Ag%3AHngAAeSwy5Zqs8oA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Schwarze Steinbasis für LEGO 75432 Star Wars - V-19 Starfighter (Torrent)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 48.99,
+     "envio": 0.0,
+     "total": 48.99,
+     "url": "https://www.ebay.de/itm/168898416050?_skw=lego+75432&hash=item2753214db2%3Ag%3AFzUAAeSwujFrDvdf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75432 V-19 Torrent-Sternjäger Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "url": "https://www.ebay.de/itm/227633714541?_skw=lego+75432&hash=item350006d56d%3Ag%3ANT0AAeSwkKtrCGwF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75432 V-19 Torrent-Sternjäger Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/75432-caza-estelar-v-19-torrent/",
+   "n": "V-19 Torrent Starfighter"
+  },
+  {
+   "id": "75452",
+   "set": "75452",
+   "nombre": "Star Wars - Droide Astromecánico BB-8 -",
+   "img": "https://media.game.es/COVERV2/3D_L/251/251572.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 58.49,
+     "envio": 0.0,
+     "total": 58.49,
+     "url": "https://www.ebay.de/itm/198650519276?_skw=lego+75452&hash=item2e407e5eec%3Ag%3AWPQAAeSwf55qrU9N&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75452 Der Astromech-Droide BB-8 Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 58.49,
+     "envio": 0.0,
+     "total": 58.49,
+     "url": "https://www.ebay.de/itm/900013304648?_skw=lego+75452&hash=itemd18cf92b48%3Ag%3AEM4AAeSwzSdqz4hz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75452 Der Astromech-Droide BB-8 Klemmbausteine Bausatz - Neu/OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 58.49,
+     "envio": 0.0,
+     "total": 58.49,
+     "url": "https://www.ebay.de/itm/168819758874?_skw=lego+75452&hash=item274e71171a%3Ag%3AQ00AAeSw7qVq4JJA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75452 Der Astromech-Droide BB-8 Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/75452-droide-astromecanico-bb-8/",
+   "n": "BB-8"
+  },
+  {
+   "id": "75446",
+   "set": "75446",
+   "nombre": "Star Wars - Grogu (Aprendiz de Mandaloriano) -",
+   "img": "https://media.game.es/COVERV2/3D_L/254/254681.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 71.99,
+     "envio": 0.0,
+     "total": 71.99,
+     "url": "https://www.ebay.de/itm/236923042382?_skw=lego+75446&hash=item3729b6ba4e%3Ag%3AGswAAeSwezVqTRIc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75446 Grogu™ (Lehrling des Mandalorianers) Klemmbausteine"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 71.99,
+     "envio": 0.0,
+     "total": 71.99,
+     "url": "https://www.ebay.de/itm/257625978480?_skw=lego+75446&hash=item3bfbb47670%3Ag%3AdN0AAeSwDF1qWhOG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75446 Grogu™ (Lehrling des Mandalorianers) Klemmbausteine"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 72.79,
+     "envio": 0.0,
+     "total": 72.79,
+     "url": "https://www.ebay.de/itm/188580151213?_skw=lego+75446&hash=item2be840bfad%3Ag%3A0i0AAeSwxtpqQ6Co&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75446 Grogu™ (Lehrling des Mandalorianers) Klemmbausteine"
+    }
+   ],
+   "u": "/de/set/75446-grogu-aprendiz-de-mandaloriano/",
+   "n": "Grogu (Mandalorian Apprentice)"
+  },
+  {
+   "id": "75407",
+   "set": "75407",
+   "nombre": "Star Wars - Logotipo de Star Wars para construir -",
+   "img": "https://media.game.es/COVERV2/3D_L/242/242679.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 22.56,
+     "envio": 12.01,
+     "total": 34.57,
+     "url": "https://www.ebay.de/itm/178204543086?_skw=lego+75407&hash=item297dd1886e%3Ag%3A81wAAeSw26BqJvpp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Aufsteller/Diorama für Lego Star Wars 75407 Steine gebaut Star Wars Logo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.69,
+     "envio": 0.0,
+     "total": 47.69,
+     "url": "https://www.ebay.de/itm/940137049835?_skw=lego+75407&hash=itemdae488eeeb%3Ag%3AwhEAAeSwwcBrDuiz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75407 Star Wars Logo aus LEGO Steinen Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.69,
+     "envio": 0.0,
+     "total": 47.69,
+     "url": "https://www.ebay.de/itm/267841536063?_skw=lego+75407&hash=item3e5c99803f%3Ag%3AW3YAAeSwvytq9aun&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars™ 75407 Star Wars Logo aus LEGO Steinen Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/75407-logotipo-de-star-wars-para-construir/",
+   "n": "Brick-Built Star Wars Logo"
   },
   {
    "id": "75384",
@@ -10780,9 +10780,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 225.75,
+     "precio": 225.65,
      "envio": 0.0,
-     "total": 225.75,
+     "total": 225.65,
      "url": "https://www.juguetilandia.de/produkt/x-131447.htm",
      "stock": true,
      "titulo": null
@@ -11140,9 +11140,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 63.4,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 73.39,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-131438.htm",
      "stock": true,
      "titulo": null
@@ -11300,9 +11300,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.75,
+     "precio": 55.89,
      "envio": 9.99,
-     "total": 68.74,
+     "total": 65.88,
      "url": "https://www.juguetilandia.de/produkt/x-130152.htm",
      "stock": true,
      "titulo": null
@@ -11780,9 +11780,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.85,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 37.84,
+     "total": 39.84,
      "url": "https://www.juguetilandia.de/produkt/x-136269.htm",
      "stock": true,
      "titulo": null
@@ -12400,9 +12400,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 64.89,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 74.88,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-135111.htm",
      "stock": true,
      "titulo": null
@@ -12600,9 +12600,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-135143.htm",
      "stock": true,
      "titulo": null
@@ -12760,9 +12760,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 63.4,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 73.39,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-135113.htm",
      "stock": true,
      "titulo": null
@@ -13740,9 +13740,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 39.89,
+     "precio": 35.99,
      "envio": 9.99,
-     "total": 49.88,
+     "total": 45.98,
      "url": "https://www.juguetilandia.de/produkt/x-135068.htm",
      "stock": true,
      "titulo": null
@@ -13780,9 +13780,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.4,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 59.39,
+     "total": 54.98,
      "url": "https://www.juguetilandia.de/produkt/x-135303.htm",
      "stock": true,
      "titulo": null
@@ -14800,9 +14800,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-135341.htm",
      "stock": true,
      "titulo": null
@@ -15833,6 +15833,26 @@
    "n": "Friends Poolparty mit Flamingo und Einhorn"
   },
   {
+   "id": "n:lego friends florister a creativa",
+   "set": null,
+   "nombre": "Friends Floristería Creativa",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986088g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 29.99,
+     "envio": 9.99,
+     "total": 39.98,
+     "url": "https://www.juguetilandia.de/produkt/x-136421.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Friends Kreativer Blumenladen",
+   "u": "/de/set/n-lego-friends-florister-a-creativa-floristeria-creativa/",
+   "n": "Friends Kreativer Blumenladen"
+  },
+  {
    "id": "n:lego friends furgoneta de accesorios caninos",
    "set": null,
    "nombre": "Friends Furgoneta de Accesorios Caninos",
@@ -15900,9 +15920,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.85,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.84,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-135165.htm",
      "stock": true,
      "titulo": null
@@ -16180,9 +16200,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 28.39,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 38.38,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-135168.htm",
      "stock": true,
      "titulo": null
@@ -16373,6 +16393,26 @@
    "n": "Harry Potter Schloss von Hogwarts: Krankenflügel"
   },
   {
+   "id": "n:lego harry potter dobby el elfo libre 2 en 1",
+   "set": null,
+   "nombre": "Harry Potter Dobby el Elfo Libre 2 en 1",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986226g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 34.99,
+     "envio": 9.99,
+     "total": 44.98,
+     "url": "https://www.juguetilandia.de/produkt/x-136258.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Harry Potter Dobby™ der freie Hauself 2-in-1",
+   "u": "/de/set/n-lego-harry-potter-dobby-el-elfo-libre-2-en-1-dobby-el-elfo-libre-2-e/",
+   "n": "Harry Potter Dobby™ der freie Hauself 2-in-1"
+  },
+  {
    "id": "n:lego harry potter duendecillo de cornualles",
    "set": null,
    "nombre": "Harry Potter Duendecillo de Cornualles",
@@ -16468,8 +16508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Der Stein der Weisen: Sammleredition",
    "u": "/de/set/n-lego-harry-potter-piedra-filosofal-edici-n-para-coleccionistas-piedr/",
-   "n": "Piedra Filosofal: Edición para Coleccionistas"
+   "n": "Harry Potter Der Stein der Weisen: Sammleredition"
   },
   {
    "id": "n:lego harry potter tiendas m gicas del callej n diagon",
@@ -16487,8 +16528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Magische Läden der Winkelgasse",
    "u": "/de/set/n-lego-harry-potter-tiendas-m-gicas-del-callej-n-diagon-tiendas-magica/",
-   "n": "Tiendas Mágicas del Callejón Diagon"
+   "n": "Harry Potter Magische Läden der Winkelgasse"
   },
   {
    "id": "n:lego harry potter tiendas m gicas del callej n knockturn",
@@ -16506,27 +16548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Magische Geschäfte der Nokturngasse",
    "u": "/de/set/n-lego-harry-potter-tiendas-m-gicas-del-callej-n-knockturn-tiendas-mag/",
-   "n": "Tiendas Mágicas del Callejón Knockturn"
-  },
-  {
-   "id": "n:lego harry potter viaje en moto de hagrid y harry",
-   "set": null,
-   "nombre": "Harry Potter Viaje en Moto de Hagrid y Harry",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980179g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.de/produkt/x-129760.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-harry-potter-viaje-en-moto-de-hagrid-y-harry-viaje-en-moto-de-h/",
-   "n": "Viaje en Moto de Hagrid y Harry"
+   "n": "Harry Potter Magische Geschäfte der Nokturngasse"
   },
   {
    "id": "n:lego huevo de pascua decorativo",
@@ -16544,8 +16568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dekoratives Osterei",
    "u": "/de/set/n-lego-huevo-de-pascua-decorativo-huevo-de-pascua-decorativo/",
-   "n": "Huevo de Pascua Decorativo"
+   "n": "Dekoratives Osterei"
   },
   {
    "id": "n:lego icons bici de carretera",
@@ -16563,8 +16588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Rennrad",
    "u": "/de/set/n-lego-icons-bici-de-carretera-bici-de-carretera/",
-   "n": "Bici de Carretera"
+   "n": "Icons Rennrad"
   },
   {
    "id": "n:lego icons cachorro de golden retriever",
@@ -16582,8 +16608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Golden Retriever Welpe",
    "u": "/de/set/n-lego-icons-cachorro-de-golden-retriever-cachorro-de-golden-retriever/",
-   "n": "Cachorro de Golden Retriever"
+   "n": "Icons Golden Retriever Welpe"
   },
   {
    "id": "n:lego icons cafeter a francesa",
@@ -16601,8 +16628,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Französisches Café",
    "u": "/de/set/n-lego-icons-cafeter-a-francesa-cafeteria-francesa/",
-   "n": "Cafetería Francesa"
+   "n": "Icons Französisches Café"
   },
   {
    "id": "n:lego icons el se or de los anillos balrog",
@@ -16620,8 +16648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Der Herr der Ringe: Balrog",
    "u": "/de/set/n-lego-icons-el-se-or-de-los-anillos-balrog-el-senor-de-los-anillos-ba/",
-   "n": "El Señor de los Anillos: Balrog"
+   "n": "Icons Der Herr der Ringe: Balrog"
   },
   {
    "id": "n:lego icons el se or de los anillos casco de sauron",
@@ -16639,8 +16668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Der Herr der Ringe: Saurons Helm",
    "u": "/de/set/n-lego-icons-el-se-or-de-los-anillos-casco-de-sauron-el-senor-de-los-a/",
-   "n": "El Señor de los Anillos: Casco de Sauron"
+   "n": "Icons Der Herr der Ringe: Saurons Helm"
   },
   {
    "id": "n:lego icons ferrari f2004 y michael schumacher",
@@ -16658,8 +16688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Ferrari F2004 und Michael Schumacher",
    "u": "/de/set/n-lego-icons-ferrari-f2004-y-michael-schumacher-ferrari-f2004-y-michae/",
-   "n": "Ferrari F2004 y Michael Schumacher"
+   "n": "Icons Ferrari F2004 und Michael Schumacher"
   },
   {
    "id": "n:lego icons ford model t",
@@ -16677,8 +16708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Ford Model T",
    "u": "/de/set/n-lego-icons-ford-model-t-ford-model-t/",
-   "n": "Ford Model T"
+   "n": "Icons Ford Model T"
   },
   {
    "id": "n:lego icons jaguar e type",
@@ -16696,8 +16728,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Jaguar E-Type",
    "u": "/de/set/n-lego-icons-jaguar-e-type-jaguar-e-type/",
-   "n": "Jaguar E-Type"
+   "n": "Icons Jaguar E-Type"
   },
   {
    "id": "n:lego icons jard n rural oto al",
@@ -16715,8 +16748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Herbstlicher Landgarten",
    "u": "/de/set/n-lego-icons-jard-n-rural-oto-al-jardin-rural-otonal/",
-   "n": "Jardín Rural Otoñal"
+   "n": "Icons Herbstlicher Landgarten"
   },
   {
    "id": "n:lego icons jard n con fuente",
@@ -16734,8 +16768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Garten mit Springbrunnen",
    "u": "/de/set/n-lego-icons-jard-n-con-fuente-jardin-con-fuente/",
-   "n": "Jardín con Fuente"
+   "n": "Icons Garten mit Springbrunnen"
   },
   {
    "id": "n:lego icons mansi n de la alcaldesa",
@@ -16753,8 +16788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Villa der Bürgermeisterin",
    "u": "/de/set/n-lego-icons-mansi-n-de-la-alcaldesa-mansion-de-la-alcaldesa/",
-   "n": "Mansión de la Alcaldesa"
+   "n": "Icons Villa der Bürgermeisterin"
   },
   {
    "id": "n:lego icons m quina voladora de leonardo da vinci",
@@ -16772,8 +16808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Leonardo da Vincis Flugmaschine",
    "u": "/de/set/n-lego-icons-m-quina-voladora-de-leonardo-da-vinci-maquina-voladora-de/",
-   "n": "Máquina Voladora de Leonardo Da Vinci"
+   "n": "Icons Leonardo da Vincis Flugmaschine"
   },
   {
    "id": "n:lego icons telescopio espacial hubble",
@@ -16791,8 +16828,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Hubble-Weltraumteleskop",
    "u": "/de/set/n-lego-icons-telescopio-espacial-hubble-telescopio-espacial-hubble/",
-   "n": "Telescopio Espacial Hubble"
+   "n": "Icons Hubble-Weltraumteleskop"
   },
   {
    "id": "n:lego icons transformers soundwave 2 en 1",
@@ -16810,8 +16848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Icons Transformers: Soundwave 2-in-1",
    "u": "/de/set/n-lego-icons-transformers-soundwave-2-en-1-transformers-soundwave-2-en/",
-   "n": "Transformers: Soundwave 2 en 1"
+   "n": "Icons Transformers: Soundwave 2-in-1"
   },
   {
    "id": "n:lego ideas cohete lunar de tintin",
@@ -16829,8 +16868,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas Tim und Struppi Mondrakete",
    "u": "/de/set/n-lego-ideas-cohete-lunar-de-tintin-ideas-cohete-lunar-de-tintin/",
-   "n": "Ideas Cohete Lunar de Tintin"
+   "n": "Ideas Tim und Struppi Mondrakete"
   },
   {
    "id": "n:lego ideas colecci n de minerales",
@@ -16848,8 +16888,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas Mineralien-Kollektion",
    "u": "/de/set/n-lego-ideas-colecci-n-de-minerales-ideas-coleccion-de-minerales/",
-   "n": "Ideas Colección de Minerales"
+   "n": "Ideas Mineralien-Kollektion"
   },
   {
    "id": "n:lego ideas disney pixar luxo jr",
@@ -16867,6 +16908,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas Disney Pixar Luxo Jr",
    "u": "/de/set/n-lego-ideas-disney-pixar-luxo-jr-ideas-disney-pixar-luxo-jr/",
    "n": "Ideas Disney Pixar Luxo Jr"
   },
@@ -16886,6 +16928,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas E.T. The Extra-Terrestrial",
    "u": "/de/set/n-lego-ideas-e-t-the-extra-terrestrial-ideas-e-t-the-extra-terrestrial/",
    "n": "Ideas E.T. The Extra-Terrestrial"
   },
@@ -16905,6 +16948,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas La Catrina",
    "u": "/de/set/n-lego-ideas-la-catrina-ideas-la-catrina/",
    "n": "Ideas La Catrina"
   },
@@ -16924,8 +16968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas Schwimmende Seeotter",
    "u": "/de/set/n-lego-ideas-nutrias-marinas-a-flote-ideas-nutrias-marinas-a-flote/",
-   "n": "Ideas Nutrias Marinas a Flote"
+   "n": "Ideas Schwimmende Seeotter"
   },
   {
    "id": "n:lego ideas peanuts la caseta de snoopy 3 en 1",
@@ -16943,8 +16988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ideas Peanuts: Snoopys Hundehütte 3-in-1",
    "u": "/de/set/n-lego-ideas-peanuts-la-caseta-de-snoopy-3-en-1-ideas-peanuts-la-caset/",
-   "n": "Ideas Peanuts: La Caseta de Snoopy 3 en 1"
+   "n": "Ideas Peanuts: Snoopys Hundehütte 3-in-1"
   },
   {
    "id": "n:lego jurassic world ataque del dinosaurio marino mosasaurus",
@@ -16962,8 +17008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Angriff des Meeresdinosauriers Mosasaurus",
    "u": "/de/set/n-lego-jurassic-world-ataque-del-dinosaurio-marino-mosasaurus-jurassic/",
-   "n": "Jurassic World Ataque del Dinosaurio Marino Mosasaurus"
+   "n": "Jurassic World Angriff des Meeresdinosauriers Mosasaurus"
   },
   {
    "id": "n:lego jurassic world cami n de transporte del t rex joven",
@@ -16981,8 +17028,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Transportfahrzeug für den jungen T. Rex",
    "u": "/de/set/n-lego-jurassic-world-cami-n-de-transporte-del-t-rex-joven-jurassic-wo/",
-   "n": "Jurassic World Camión de Transporte del T. Rex Joven"
+   "n": "Jurassic World Transportfahrzeug für den jungen T. Rex"
   },
   {
    "id": "n:lego jurassic world cr a de dinosaurio pteranodon",
@@ -17000,8 +17048,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Dinosaurierbaby: Pteranodon",
    "u": "/de/set/n-lego-jurassic-world-cr-a-de-dinosaurio-pteranodon-jurassic-world-cri/",
-   "n": "Jurassic World Cría de Dinosaurio: Pteranodon"
+   "n": "Jurassic World Dinosaurierbaby: Pteranodon"
   },
   {
    "id": "n:lego jurassic world f siles de dinosaurio triceratops",
@@ -17019,8 +17068,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Dinosaurier-Fossilien: Triceratops",
    "u": "/de/set/n-lego-jurassic-world-f-siles-de-dinosaurio-triceratops-jurassic-world/",
-   "n": "Jurassic World Fósiles de Dinosaurio: Triceratops"
+   "n": "Jurassic World Dinosaurier-Fossilien: Triceratops"
   },
   {
    "id": "n:lego jurassic world huida del dinosaurio spinosaurus",
@@ -17038,8 +17088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Flucht vor dem Spinosaurus",
    "u": "/de/set/n-lego-jurassic-world-huida-del-dinosaurio-spinosaurus-jurassic-world/",
-   "n": "Jurassic World Huida del Dinosaurio Spinosaurus"
+   "n": "Jurassic World Flucht vor dem Spinosaurus"
   },
   {
    "id": "n:lego jurassic world rebirth huida en todoterreno y raptor al acecho",
@@ -17049,16 +17100,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 33.85,
+     "precio": 31.49,
      "envio": 9.99,
-     "total": 43.84,
+     "total": 41.48,
      "url": "https://www.juguetilandia.de/produkt/x-132353.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Rebirth Flucht im Geländewagen & lauernder Raptor",
    "u": "/de/set/n-lego-jurassic-world-rebirth-huida-en-todoterreno-y-raptor-al-acecho/",
-   "n": "Jurassic World Rebirth Huida en Todoterreno y Raptor al Acecho"
+   "n": "Jurassic World Rebirth Flucht im Geländewagen & lauernder Raptor"
   },
   {
    "id": "n:lego jurassic world rebirth huida por el r o y t rex a la caza",
@@ -17076,8 +17128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Rebirth Flucht über den Fluss & jagender T. Rex",
    "u": "/de/set/n-lego-jurassic-world-rebirth-huida-por-el-r-o-y-t-rex-a-la-caza-juras/",
-   "n": "Jurassic World Rebirth Huida por el Río y T. Rex a la Caza"
+   "n": "Jurassic World Rebirth Flucht über den Fluss & jagender T. Rex"
   },
   {
    "id": "n:lego jurassic world rebirth misi n a rea spinosaurus y quetzalcoatlus",
@@ -17095,8 +17148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Jurassic World Rebirth Luftmission: Spinosaurus & Quetzalcoatlus",
    "u": "/de/set/n-lego-jurassic-world-rebirth-misi-n-a-rea-spinosaurus-y-quetzalcoatlu/",
-   "n": "Jurassic World Rebirth Misión Aérea: Spinosaurus y Quetzalcoatlus"
+   "n": "Jurassic World Rebirth Luftmission: Spinosaurus & Quetzalcoatlus"
   },
   {
    "id": "n:lego k pop demon hunters derpy tiger y sussie bird",
@@ -17114,27 +17168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "K-Pop Demon Hunters Derpy Tiger und Sussie Bird",
    "u": "/de/set/n-lego-k-pop-demon-hunters-derpy-tiger-y-sussie-bird-k-pop-demon-hunte/",
-   "n": "K-Pop Demon Hunters Derpy Tiger y Sussie Bird"
-  },
-  {
-   "id": "n:lego la casa de mu ecas de gabby amigos felinos para construir de gabby",
-   "set": null,
-   "nombre": "La Casa de Muñecas de Gabby Amigos Felinos para Construir de Gabby",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999985897g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.de/produkt/x-135063.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-la-casa-de-mu-ecas-de-gabby-amigos-felinos-para-construir-de-ga/",
-   "n": "La Casa de Muñecas de Gabby Amigos Felinos para Construir de Gabby"
+   "n": "K-Pop Demon Hunters Derpy Tiger und Sussie Bird"
   },
   {
    "id": "n:lego la casa de mu ecas de gabby casa en el jard n de hadigata",
@@ -17152,8 +17188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Gabby’s Dollhouse Feenlandia Hadigatas Gartenhaus",
    "u": "/de/set/n-lego-la-casa-de-mu-ecas-de-gabby-casa-en-el-jard-n-de-hadigata-la-ca/",
-   "n": "La Casa de Muñecas de Gabby Casa en el Jardín de Hadigata"
+   "n": "Gabby’s Dollhouse Feenlandia Hadigatas Gartenhaus"
   },
   {
    "id": "n:lego la casa de mu ecas de gabby monta a de dulces y jard n de gatitos",
@@ -17171,8 +17208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Gabby’s Puppenhaus Süßigkeitenberg und Katzen-Garten",
    "u": "/de/set/n-lego-la-casa-de-mu-ecas-de-gabby-monta-a-de-dulces-y-jard-n-de-gatit/",
-   "n": "La Casa de Muñecas de Gabby Montaña de Dulces y Jardín de Gatitos"
+   "n": "Gabby’s Puppenhaus Süßigkeitenberg und Katzen-Garten"
   },
   {
    "id": "n:lego looney tunes piol n cari oso",
@@ -17190,27 +17228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Looney Tunes Tweety Liebenswert",
    "u": "/de/set/n-lego-looney-tunes-piol-n-cari-oso-looney-tunes-piolin-carinoso/",
-   "n": "Looney Tunes Piolín Cariñoso"
-  },
-  {
-   "id": "n:lego marvel avengers doomsday quinjet de avengers doomsday",
-   "set": null,
-   "nombre": "Marvel Avengers Doomsday Quinjet de Avengers: Doomsday",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986315g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 53.99,
-     "envio": 9.99,
-     "total": 63.98,
-     "url": "https://www.juguetilandia.de/produkt/x-138070.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-marvel-avengers-doomsday-quinjet-de-avengers-doomsday-avengers/",
-   "n": "Avengers Doomsday Quinjet de Avengers: Doomsday"
+   "n": "Looney Tunes Tweety Liebenswert"
   },
   {
    "id": "n:lego marvel busto de iron man mk4",
@@ -17228,8 +17248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Iron Man MK4 Büste",
    "u": "/de/set/n-lego-marvel-busto-de-iron-man-mk4-busto-de-iron-man-mk4/",
-   "n": "Busto de Iron Man MK4"
+   "n": "Marvel Iron Man MK4 Büste"
   },
   {
    "id": "n:lego marvel groot con traje de saqueador",
@@ -17247,8 +17268,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Groot im Räuberanzug",
    "u": "/de/set/n-lego-marvel-groot-con-traje-de-saqueador-groot-con-traje-de-saqueado/",
-   "n": "Groot con Traje de Saqueador"
+   "n": "Marvel Groot im Räuberanzug"
   },
   {
    "id": "n:lego marvel iron man and his awesome friends ultr n vs iron man",
@@ -17266,8 +17288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Iron Man and His Awesome Friends Ultron vs. Iron Man",
    "u": "/de/set/n-lego-marvel-iron-man-and-his-awesome-friends-ultr-n-vs-iron-man-iron/",
-   "n": "Iron Man and His Awesome Friends Ultrón vs Iron Man"
+   "n": "Marvel Iron Man and His Awesome Friends Ultron vs. Iron Man"
   },
   {
    "id": "n:lego marvel iron man y m quina de guerra vs drones de hammer",
@@ -17285,8 +17308,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Iron Man und War Machine vs. Hammer-Drohnen",
    "u": "/de/set/n-lego-marvel-iron-man-y-m-quina-de-guerra-vs-drones-de-hammer-iron-ma/",
-   "n": "Iron Man y Máquina de Guerra vs Drones de Hammer"
+   "n": "Marvel Iron Man und War Machine vs. Hammer-Drohnen"
   },
   {
    "id": "n:lego marvel laboratorio de iron man sala de armaduras",
@@ -17304,8 +17328,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Iron Mans Rüstungskammer",
    "u": "/de/set/n-lego-marvel-laboratorio-de-iron-man-sala-de-armaduras-laboratorio-de/",
-   "n": "Laboratorio de Iron Man Sala de Armaduras"
+   "n": "Marvel Iron Mans Rüstungskammer"
   },
   {
    "id": "n:lego marvel multiverso ar cnido miles morales vs mancha",
@@ -17323,8 +17348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spiderman Spider-Multiversum: Miles Morales vs. Der Fleck",
    "u": "/de/set/n-lego-marvel-multiverso-ar-cnido-miles-morales-vs-mancha-multiverso-a/",
-   "n": "Multiverso Arácnido: Miles Morales vs. Mancha"
+   "n": "Marvel Spiderman Spider-Multiversum: Miles Morales vs. Der Fleck"
   },
   {
    "id": "n:lego marvel spiderman armadura rob tica de spiderman vs el anti venom",
@@ -17334,16 +17360,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 14.85,
+     "precio": 13.69,
      "envio": 9.99,
-     "total": 24.84,
+     "total": 23.68,
      "url": "https://www.juguetilandia.de/produkt/x-129792.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spiderman Spidermans Roboter-Rüstung vs. Anti-Venom",
    "u": "/de/set/n-lego-marvel-spiderman-armadura-rob-tica-de-spiderman-vs-el-anti-veno/",
-   "n": "Spiderman Armadura Robótica de Spiderman vs. El Anti-Venom"
+   "n": "Marvel Spiderman Spidermans Roboter-Rüstung vs. Anti-Venom"
   },
   {
    "id": "n:lego marvel spiderman brand new day spiderman spider man vs hulk choque pico",
@@ -17361,8 +17388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spider-Man: Brand New Day Spider-Man vs. Hulk: Epischer Zusammenstoß",
    "u": "/de/set/n-lego-marvel-spiderman-brand-new-day-spiderman-spider-man-vs-hulk-cho/",
-   "n": "Spiderman Brand New Day Spiderman Spider-Man vs Hulk: Choque Épico"
+   "n": "Marvel Spider-Man: Brand New Day Spider-Man vs. Hulk: Epischer Zusammenstoß"
   },
   {
    "id": "n:lego marvel spiderman brand new day spiderman persecuci n del furg n penitenciario",
@@ -17380,8 +17408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spider-Man Brand New Day Spider-Man: Verfolgung des Gefangenentransporters",
    "u": "/de/set/n-lego-marvel-spiderman-brand-new-day-spiderman-persecuci-n-del-furg-n/",
-   "n": "Spiderman Brand New Day Spiderman: Persecución del Furgón Penitenciario"
+   "n": "Marvel Spider-Man Brand New Day Spider-Man: Verfolgung des Gefangenentransporters"
   },
   {
    "id": "n:lego marvel spiderman vs coche brutal de venom",
@@ -17391,16 +17420,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 28.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 38.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-129804.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spiderman vs. Venoms Brutales Auto",
    "u": "/de/set/n-lego-marvel-spiderman-vs-coche-brutal-de-venom-spiderman-vs-coche-br/",
-   "n": "Spiderman vs Coche Brutal de Venom"
+   "n": "Marvel Spiderman vs. Venoms Brutales Auto"
   },
   {
    "id": "n:lego marvel spidey en su moto vs rino",
@@ -17418,8 +17448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spidey auf seinem Motorrad vs. Rhino",
    "u": "/de/set/n-lego-marvel-spidey-en-su-moto-vs-rino-spidey-en-su-moto-vs-rino/",
-   "n": "Spidey en Su Moto vs Rino"
+   "n": "Marvel Spidey auf seinem Motorrad vs. Rhino"
   },
   {
    "id": "n:lego marvel spidey y gobby batalla de raptores en la base de la casa del rbol",
@@ -17437,8 +17468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Spidey und Gobby: Raptoren-Schlacht in der Baumhaus-Basis",
    "u": "/de/set/n-lego-marvel-spidey-y-gobby-batalla-de-raptores-en-la-base-de-la-casa/",
-   "n": "Spidey y Gobby: Batalla de Raptores en la Base de la Casa del Árbol"
+   "n": "Marvel Spidey und Gobby: Raptoren-Schlacht in der Baumhaus-Basis"
   },
   {
    "id": "n:lego marvel the infinity saga helitransporte de s h i e l d",
@@ -17456,8 +17488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel The Infinity Saga S.H.I.E.L.D. Helicarrier",
    "u": "/de/set/n-lego-marvel-the-infinity-saga-helitransporte-de-s-h-i-e-l-d-the-infi/",
-   "n": "The Infinity Saga Helitransporte de S.H.I.E.L.D."
+   "n": "Marvel The Infinity Saga S.H.I.E.L.D. Helicarrier"
   },
   {
    "id": "n:lego marvel thor de vengadores endgame vs chitauri",
@@ -17475,8 +17508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Thor aus Avengers: Endgame vs. Chitauri",
    "u": "/de/set/n-lego-marvel-thor-de-vengadores-endgame-vs-chitauri-thor-de-vengadore/",
-   "n": "Thor de Vengadores: Endgame vs Chitauri"
+   "n": "Marvel Thor aus Avengers: Endgame vs. Chitauri"
   },
   {
    "id": "n:lego minecraft ataque del evocador a la aldea",
@@ -17494,8 +17528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Angriff des Magiers auf das Dorf",
    "u": "/de/set/n-lego-minecraft-ataque-del-evocador-a-la-aldea-minecraft-ataque-del-e/",
-   "n": "Minecraft Ataque del Evocador a la Aldea"
+   "n": "Minecraft Angriff des Magiers auf das Dorf"
   },
   {
    "id": "n:lego minecraft ataque del jinete av cola en el desierto",
@@ -17513,8 +17548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Angriff des Hühnerreiters in der Wüste",
    "u": "/de/set/n-lego-minecraft-ataque-del-jinete-av-cola-en-el-desierto-minecraft-at/",
-   "n": "Minecraft Ataque del Jinete Avícola en el Desierto"
+   "n": "Minecraft Angriff des Hühnerreiters in der Wüste"
   },
   {
    "id": "n:lego minecraft aventura de la primera noche",
@@ -17532,8 +17568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Das Abenteuer der ersten Nacht",
    "u": "/de/set/n-lego-minecraft-aventura-de-la-primera-noche-minecraft-aventura-de-la/",
-   "n": "Minecraft Aventura de la Primera Noche"
+   "n": "Minecraft Das Abenteuer der ersten Nacht"
   },
   {
    "id": "n:lego minecraft el ataque a la aldea del globo de ghast",
@@ -17551,8 +17588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Der Angriff auf das Dorf mit dem Ghast-Ballon",
    "u": "/de/set/n-lego-minecraft-el-ataque-a-la-aldea-del-globo-de-ghast-minecraft-el/",
-   "n": "Minecraft El Ataque a la Aldea del Globo de Ghast"
+   "n": "Minecraft Der Angriff auf das Dorf mit dem Ghast-Ballon"
   },
   {
    "id": "n:lego minecraft el drag n ender",
@@ -17570,8 +17608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Der Enderdrache",
    "u": "/de/set/n-lego-minecraft-el-drag-n-ender-minecraft-el-dragon-ender/",
-   "n": "Minecraft El Dragón Ender"
+   "n": "Minecraft Der Enderdrache"
   },
   {
    "id": "n:lego minecraft el encuentro con el custodio",
@@ -17589,8 +17628,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Begegnung mit dem Wächter",
    "u": "/de/set/n-lego-minecraft-el-encuentro-con-el-custodio-minecraft-el-encuentro-c/",
-   "n": "Minecraft El Encuentro con el Custodio"
+   "n": "Minecraft Begegnung mit dem Wächter"
   },
   {
    "id": "n:lego minecraft el jard n p lido",
@@ -17608,8 +17648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Der Blasse Garten",
    "u": "/de/set/n-lego-minecraft-el-jard-n-p-lido-minecraft-el-jardin-palido/",
-   "n": "Minecraft El Jardín Pálido"
+   "n": "Minecraft Der Blasse Garten"
   },
   {
    "id": "n:lego minecraft el puesto de avanzada de los saqueadores y el devastador",
@@ -17627,8 +17668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Außenposten der Plünderer und der Zerstörer",
    "u": "/de/set/n-lego-minecraft-el-puesto-de-avanzada-de-los-saqueadores-y-el-devasta/",
-   "n": "Minecraft El Puesto de Avanzada de los Saqueadores y el Devastador"
+   "n": "Minecraft Außenposten der Plünderer und der Zerstörer"
   },
   {
    "id": "n:lego minecraft el ring de combate de la mansi n del bosque",
@@ -17646,8 +17688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Der Kampf-Ring der Waldvilla",
    "u": "/de/set/n-lego-minecraft-el-ring-de-combate-de-la-mansi-n-del-bosque-minecraft/",
-   "n": "Minecraft El Ring de Combate de la Mansión del Bosque"
+   "n": "Minecraft Der Kampf-Ring der Waldvilla"
   },
   {
    "id": "n:lego minecraft el viaje por el nether y el portal al end",
@@ -17665,8 +17708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Die Reise durch den Nether und das End-Portal",
    "u": "/de/set/n-lego-minecraft-el-viaje-por-el-nether-y-el-portal-al-end-minecraft-e/",
-   "n": "Minecraft El Viaje por el Nether y el Portal al End"
+   "n": "Minecraft Die Reise durch den Nether und das End-Portal"
   },
   {
    "id": "n:lego minecraft el zorro",
@@ -17684,8 +17728,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Der Fuchs",
    "u": "/de/set/n-lego-minecraft-el-zorro-minecraft-el-zorro/",
-   "n": "Minecraft El Zorro"
+   "n": "Minecraft Der Fuchs"
   },
   {
    "id": "n:lego minecraft estaci n de ghasts",
@@ -17703,8 +17748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Ghast-Station",
    "u": "/de/set/n-lego-minecraft-estaci-n-de-ghasts-minecraft-estacion-de-ghasts/",
-   "n": "Minecraft Estación de Ghasts"
+   "n": "Minecraft Ghast-Station"
   },
   {
    "id": "n:lego minecraft jinete de gallina",
@@ -17722,8 +17768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Hühnerreiter",
    "u": "/de/set/n-lego-minecraft-jinete-de-gallina-minecraft-jinete-de-gallina/",
-   "n": "Minecraft Jinete de Gallina"
+   "n": "Minecraft Hühnerreiter"
   },
   {
    "id": "n:lego minecraft la aventura de steve en la taiga",
@@ -17741,8 +17788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Steves Abenteuer in der Taiga",
    "u": "/de/set/n-lego-minecraft-la-aventura-de-steve-en-la-taiga-minecraft-la-aventur/",
-   "n": "Minecraft La Aventura de Steve en la Taiga"
+   "n": "Minecraft Steves Abenteuer in der Taiga"
   },
   {
    "id": "n:lego minecraft la batalla contra el wither",
@@ -17760,8 +17808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Die Schlacht gegen den Wither",
    "u": "/de/set/n-lego-minecraft-la-batalla-contra-el-wither-minecraft-la-batalla-cont/",
-   "n": "Minecraft La Batalla Contra el Wither"
+   "n": "Minecraft Die Schlacht gegen den Wither"
   },
   {
    "id": "n:lego minecraft la casa champi aca",
@@ -17779,8 +17828,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Das Pilzhaus",
    "u": "/de/set/n-lego-minecraft-la-casa-champi-aca-minecraft-la-casa-champinaca/",
-   "n": "Minecraft La Casa Champiñaca"
+   "n": "Minecraft Das Pilzhaus"
   },
   {
    "id": "n:lego minecraft la expedici n a la mina del armadillo",
@@ -17798,8 +17848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Die Expedition zur Gürteltiermine",
    "u": "/de/set/n-lego-minecraft-la-expedici-n-a-la-mina-del-armadillo-minecraft-la-ex/",
-   "n": "Minecraft La Expedición a la Mina del Armadillo"
+   "n": "Minecraft Die Expedition zur Gürteltiermine"
   },
   {
    "id": "n:lego minecraft la mina del pico",
@@ -17817,8 +17868,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Die Spitzhacke-Mine",
    "u": "/de/set/n-lego-minecraft-la-mina-del-pico-minecraft-la-mina-del-pico/",
-   "n": "Minecraft La Mina del Pico"
+   "n": "Minecraft Die Spitzhacke-Mine"
   },
   {
    "id": "n:lego minecraft la patrulla del desierto de los maldeanos",
@@ -17836,8 +17888,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Die Wüstenpatrouille der Illager",
    "u": "/de/set/n-lego-minecraft-la-patrulla-del-desierto-de-los-maldeanos-minecraft-l/",
-   "n": "Minecraft La Patrulla del Desierto de los Maldeanos"
+   "n": "Minecraft Die Wüstenpatrouille der Illager"
   },
   {
    "id": "n:lego minecraft minibiomas",
@@ -17855,8 +17908,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Minecraft Minibiome",
    "u": "/de/set/n-lego-minecraft-minibiomas-minecraft-minibiomas/",
-   "n": "Minecraft Minibiomas"
+   "n": "Minecraft Minibiome"
   },
   {
    "id": "71780",
@@ -17874,6 +17928,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Kais Ninja Evo Rennwagen 71780",
    "u": "/de/set/71780-coche-de-carreras-ninja-evo-de-kai/",
    "n": "Kai's Ninja Race Car EVO"
   },
@@ -17893,8 +17948,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Jay’s Mecha-Drache Kampf",
    "u": "/de/set/n-lego-ninjago-combate-del-meca-drag-n-de-jay-combate-del-meca-dragon/",
-   "n": "Combate del Meca-Dragón de Jay"
+   "n": "Ninjago Jay’s Mecha-Drache Kampf"
   },
   {
    "id": "n:lego ninjago dragons rising bounty terrestre 3 en 1",
@@ -17912,8 +17968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Dragons Rising 3-in-1 Land-Bounty",
    "u": "/de/set/n-lego-ninjago-dragons-rising-bounty-terrestre-3-en-1-dragons-rising-b/",
-   "n": "Dragons Rising Bounty Terrestre 3 en 1"
+   "n": "NINJAGO Dragons Rising 3-in-1 Land-Bounty"
   },
   {
    "id": "n:lego ninjago dragons rising drag n de la concentraci n arc",
@@ -17931,8 +17988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Dragons Rising Konzentrationsdrache: Arc",
    "u": "/de/set/n-lego-ninjago-dragons-rising-drag-n-de-la-concentraci-n-arc-dragons-r/",
-   "n": "Dragons Rising Dragón de la Concentración: Arc"
+   "n": "Ninjago Dragons Rising Konzentrationsdrache: Arc"
   },
   {
    "id": "n:lego ninjago dragons rising meca drag n transformable de wyldfyre 2 en 1",
@@ -17950,8 +18008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Dragons Rising Wyldfyres verwandelbarer 2-in-1-Drachen-Mech",
    "u": "/de/set/n-lego-ninjago-dragons-rising-meca-drag-n-transformable-de-wyldfyre-2/",
-   "n": "Dragons Rising Meca Dragón Transformable de Wyldfyre 2 en 1"
+   "n": "NINJAGO Dragons Rising Wyldfyres verwandelbarer 2-in-1-Drachen-Mech"
   },
   {
    "id": "n:lego ninjago dragons rising pack de combate spinjitzu del drag n",
@@ -17969,8 +18028,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Dragons Rising Spinjitzu-Drachen-Kampfset",
    "u": "/de/set/n-lego-ninjago-dragons-rising-pack-de-combate-spinjitzu-del-drag-n-dra/",
-   "n": "Dragons Rising Pack de Combate Spinjitzu del Dragón"
+   "n": "Ninjago Dragons Rising Spinjitzu-Drachen-Kampfset"
   },
   {
    "id": "n:lego ninjago dragons rising pack de combate meca drag n de lloyd",
@@ -17988,8 +18048,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Dragons Rising Kampfset: Lloyds Drachen-Mech",
    "u": "/de/set/n-lego-ninjago-dragons-rising-pack-de-combate-meca-drag-n-de-lloyd-dra/",
-   "n": "Dragons Rising Pack de Combate: Meca Dragón de Lloyd"
+   "n": "NINJAGO Dragons Rising Kampfset: Lloyds Drachen-Mech"
   },
   {
    "id": "n:lego ninjago dragons rising templo ninja del spinjitzu",
@@ -18007,8 +18068,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Dragons Rising Ninja-Tempel des Spinjitzu",
    "u": "/de/set/n-lego-ninjago-dragons-rising-templo-ninja-del-spinjitzu-dragons-risin/",
-   "n": "Dragons Rising Templo Ninja del Spinjitzu"
+   "n": "Ninjago Dragons Rising Ninja-Tempel des Spinjitzu"
   },
   {
    "id": "n:lego ninjago dragons rising veh culos combinables de kai y cole",
@@ -18026,8 +18088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Dragons Rising Kombinierbare Fahrzeuge von Kai und Cole",
    "u": "/de/set/n-lego-ninjago-dragons-rising-veh-culos-combinables-de-kai-y-cole-drag/",
-   "n": "Dragons Rising Vehículos Combinables de Kai y Cole"
+   "n": "NINJAGO Dragons Rising Kombinierbare Fahrzeuge von Kai und Cole"
   },
   {
    "id": "n:lego ninjago drag n guardian",
@@ -18045,8 +18108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Wächterdrache",
    "u": "/de/set/n-lego-ninjago-drag-n-guardian-dragon-guardian/",
-   "n": "Dragón Guardian"
+   "n": "Ninjago Wächterdrache"
   },
   {
    "id": "n:lego ninjago drag n de la vida",
@@ -18064,8 +18128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Lebensdrache",
    "u": "/de/set/n-lego-ninjago-drag-n-de-la-vida-dragon-de-la-vida/",
-   "n": "Dragón de la Vida"
+   "n": "Ninjago Lebensdrache"
   },
   {
    "id": "n:lego ninjago herrer a cuatro armas 15 aniversario",
@@ -18083,8 +18148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Schmiede der Vier Waffen 15. Jubiläum",
    "u": "/de/set/n-lego-ninjago-herrer-a-cuatro-armas-15-aniversario-herreria-cuatro-ar/",
-   "n": "Herrería Cuatro Armas 15 Aniversario"
+   "n": "Ninjago Schmiede der Vier Waffen 15. Jubiläum"
   },
   {
    "id": "n:lego ninjago legacy deportivo ninja x 1 15 aniversario",
@@ -18102,8 +18168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Legacy Ninja X-1 Supersportwagen: 15. Jubiläum",
    "u": "/de/set/n-lego-ninjago-legacy-deportivo-ninja-x-1-15-aniversario-legacy-deport/",
-   "n": "Legacy Deportivo Ninja X-1: 15 Aniversario"
+   "n": "NINJAGO Legacy Ninja X-1 Supersportwagen: 15. Jubiläum"
   },
   {
    "id": "n:lego ninjago legends batalla del ultradrag n",
@@ -18121,8 +18188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Legends Ultradrachen-Schlacht",
    "u": "/de/set/n-lego-ninjago-legends-batalla-del-ultradrag-n-legends-batalla-del-ult/",
-   "n": "Legends Batalla del Ultradragón"
+   "n": "NINJAGO Legends Ultradrachen-Schlacht"
   },
   {
    "id": "n:lego ninjago legends batalla en la espada del drag n",
@@ -18140,8 +18208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "NINJAGO Legends Kampf am Drachenschwert",
    "u": "/de/set/n-lego-ninjago-legends-batalla-en-la-espada-del-drag-n-legends-batalla/",
-   "n": "Legends Batalla en la Espada del Dragón"
+   "n": "NINJAGO Legends Kampf am Drachenschwert"
   },
   {
    "id": "n:lego ninjago lloyd vs spinner del monstruo de tierra",
@@ -18159,8 +18228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Lloyd vs Erdmonster-Spinner",
    "u": "/de/set/n-lego-ninjago-lloyd-vs-spinner-del-monstruo-de-tierra-lloyd-vs-spinne/",
-   "n": "Lloyd VS Spinner del Monstruo de Tierra"
+   "n": "Ninjago Lloyd vs Erdmonster-Spinner"
   },
   {
    "id": "n:lego ninjago meca de batalla spinjitzu de arin",
@@ -18178,8 +18248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Spinjitzu Kampf-Meca von Arin",
    "u": "/de/set/n-lego-ninjago-meca-de-batalla-spinjitzu-de-arin-meca-de-batalla-spinj/",
-   "n": "Meca de Batalla Spinjitzu de Arin"
+   "n": "Ninjago Spinjitzu Kampf-Meca von Arin"
   },
   {
    "id": "n:lego ninjago meca de misi n de cole y zane drag n",
@@ -18197,8 +18268,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Missions-Mecha: Cole & Zane Drache",
    "u": "/de/set/n-lego-ninjago-meca-de-misi-n-de-cole-y-zane-drag-n-meca-de-mision-de/",
-   "n": "Meca de Misión de Cole y Zane Dragón"
+   "n": "Ninjago Missions-Mecha: Cole & Zane Drache"
   },
   {
    "id": "n:lego ninjago nya vs spinner del monstruo mutante",
@@ -18216,8 +18288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Nya vs Mutantenmonster-Spinner",
    "u": "/de/set/n-lego-ninjago-nya-vs-spinner-del-monstruo-mutante-nya-vs-spinner-del/",
-   "n": "Nya vs Spinner del Monstruo Mutante"
+   "n": "Ninjago Nya vs Mutantenmonster-Spinner"
   },
   {
    "id": "n:lego ninjago tit n robot de lloyd 15 aniversario",
@@ -18235,8 +18308,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Ninjago Lloyd Titan-Roboter: 15. Jubiläum",
    "u": "/de/set/n-lego-ninjago-tit-n-robot-de-lloyd-15-aniversario-titan-robot-de-lloy/",
-   "n": "Titán Robot de Lloyd: 15 Aniversario"
+   "n": "Ninjago Lloyd Titan-Roboter: 15. Jubiläum"
   },
   {
    "id": "n:lego n meros de cumplea os",
@@ -18254,8 +18328,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Geburtstagszahlen",
    "u": "/de/set/n-lego-n-meros-de-cumplea-os-numeros-de-cumpleanos/",
-   "n": "Números de Cumpleaños"
+   "n": "Geburtstagszahlen"
   },
   {
    "id": "n:lego one piece barco de la marina de garp",
@@ -18273,8 +18348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "One Piece Garp’s Marineschiff",
    "u": "/de/set/n-lego-one-piece-barco-de-la-marina-de-garp-barco-de-la-marina-de-garp/",
-   "n": "Barco de la Marina de Garp"
+   "n": "One Piece Garp’s Marineschiff"
   },
   {
    "id": "n:lego one piece batalla en el castillo de drum",
@@ -18292,8 +18368,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "One Piece Schlacht um Drum Castle",
    "u": "/de/set/n-lego-one-piece-batalla-en-el-castillo-de-drum-batalla-en-el-castillo/",
-   "n": "Batalla en el Castillo de Drum"
+   "n": "One Piece Schlacht um Drum Castle"
   },
   {
    "id": "n:lego one piece dorry vs brogy gigantes de little garden",
@@ -18311,8 +18388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "One Piece Dorry vs. Brogy: Giganten von Little Garden",
    "u": "/de/set/n-lego-one-piece-dorry-vs-brogy-gigantes-de-little-garden-dorry-vs-bro/",
-   "n": "Dorry vs. Brogy: Gigantes de Little Garden"
+   "n": "One Piece Dorry vs. Brogy: Giganten von Little Garden"
   },
   {
    "id": "n:lego one piece duelo contra el capit n smoker",
@@ -18330,8 +18408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "One Piece Duell gegen Captain Smoker",
    "u": "/de/set/n-lego-one-piece-duelo-contra-el-capit-n-smoker-duelo-contra-el-capita/",
-   "n": "Duelo Contra el Capitán Smoker"
+   "n": "One Piece Duell gegen Captain Smoker"
   },
   {
    "id": "n:lego pastel de fiesta de cumplea os",
@@ -18349,8 +18428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Geburtstagstorte",
    "u": "/de/set/n-lego-pastel-de-fiesta-de-cumplea-os-pastel-de-fiesta-de-cumpleanos/",
-   "n": "Pastel de Fiesta de Cumpleaños"
+   "n": "Geburtstagstorte"
   },
   {
    "id": "n:lego pok mon arcanine",
@@ -18368,8 +18448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Pokémon Arcanine",
    "u": "/de/set/n-lego-pok-mon-arcanine-arcanine/",
-   "n": "Arcanine"
+   "n": "Pokémon Arcanine"
   },
   {
    "id": "n:lego pok mon eevee",
@@ -18387,8 +18468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Pokémon Evoli",
    "u": "/de/set/n-lego-pok-mon-eevee-eevee/",
-   "n": "Eevee"
+   "n": "Pokémon Evoli"
   },
   {
    "id": "n:lego pok mon munchlax",
@@ -18406,8 +18488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Pokémon Mampfaxo",
    "u": "/de/set/n-lego-pok-mon-munchlax-munchlax/",
-   "n": "Munchlax"
+   "n": "Pokémon Mampfaxo"
   },
   {
    "id": "n:lego pok mon pikachu y pok ball",
@@ -18425,8 +18508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Pokémon Pikachu und Pokéball",
    "u": "/de/set/n-lego-pok-mon-pikachu-y-pok-ball-pikachu-y-poke-ball/",
-   "n": "Pikachu y Poké Ball"
+   "n": "Pokémon Pikachu und Pokéball"
   },
   {
    "id": "n:lego pok mon pok ball grandes momentos del entrenador",
@@ -18444,8 +18528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Pokémon Poké Ball: Große Trainer-Momente",
    "u": "/de/set/n-lego-pok-mon-pok-ball-grandes-momentos-del-entrenador-poke-ball-gran/",
-   "n": "Poké Ball: Grandes Momentos del Entrenador"
+   "n": "Pokémon Poké Ball: Große Trainer-Momente"
   },
   {
    "id": "n:lego seasons and occasion gato de la buena suerte",
@@ -18463,8 +18548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Seasons and Occasion Glückskatze",
    "u": "/de/set/n-lego-seasons-and-occasion-gato-de-la-buena-suerte-seasons-and-occasi/",
-   "n": "Seasons and Occasion Gato de la Buena Suerte"
+   "n": "Seasons and Occasion Glückskatze"
   },
   {
    "id": "n:lego shrek asno y gato con botas",
@@ -18482,8 +18568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Shrek Esel und der gestiefelte Kater",
    "u": "/de/set/n-lego-shrek-asno-y-gato-con-botas-shrek-asno-y-gato-con-botas/",
-   "n": "Shrek Asno y Gato con Botas"
+   "n": "Shrek Esel und der gestiefelte Kater"
   },
   {
    "id": "n:lego sonic cami n de operaciones del equipo sonic",
@@ -18501,8 +18588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Sonic Team Sonic Einsatztruck",
    "u": "/de/set/n-lego-sonic-cami-n-de-operaciones-del-equipo-sonic-sonic-camion-de-op/",
-   "n": "Sonic Camión de Operaciones del Equipo Sonic"
+   "n": "Sonic Team Sonic Einsatztruck"
   },
   {
    "id": "n:lego sonic coche de silver vs monster truck de knuckles",
@@ -18520,8 +18608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Sonic The Hedgehog Silver's Auto vs. Knuckles' Monster Truck",
    "u": "/de/set/n-lego-sonic-coche-de-silver-vs-monster-truck-de-knuckles-sonic-coche/",
-   "n": "Sonic Coche de Silver vs Monster Truck de Knuckles"
+   "n": "Sonic The Hedgehog Silver's Auto vs. Knuckles' Monster Truck"
   },
   {
    "id": "n:lego sonic knuckles vs meca egg crusher del dr eggman",
@@ -18539,8 +18628,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Sonic Knuckles vs Meca Egg Crusher von Dr. Eggman",
    "u": "/de/set/n-lego-sonic-knuckles-vs-meca-egg-crusher-del-dr-eggman-sonic-knuckles/",
-   "n": "Sonic Knuckles vs Meca Egg Crusher del Dr. Eggman"
+   "n": "Sonic Knuckles vs Meca Egg Crusher von Dr. Eggman"
   },
   {
    "id": "n:lego sonic the hedgehog batalla de sonic en la hoguera",
@@ -18558,8 +18648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Sonic The Hedgehog Sonic’s Lagerfeuer-Schlacht",
    "u": "/de/set/n-lego-sonic-the-hedgehog-batalla-de-sonic-en-la-hoguera-sonic-the-hed/",
-   "n": "Sonic The Hedgehog Batalla de Sonic en la Hoguera"
+   "n": "Sonic The Hedgehog Sonic’s Lagerfeuer-Schlacht"
   },
   {
    "id": "n:lego sonic the hedgehog cicl n vs metal sonic",
@@ -18577,8 +18668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Sonic The Hedgehog Tornado vs. Metal Sonic",
    "u": "/de/set/n-lego-sonic-the-hedgehog-cicl-n-vs-metal-sonic-sonic-the-hedgehog-cic/",
-   "n": "Sonic The Hedgehog Ciclón vs. Metal Sonic"
+   "n": "Sonic The Hedgehog Tornado vs. Metal Sonic"
   },
   {
    "id": "n:lego sonic the hedgehog tornado de tails",
@@ -18596,8 +18688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Sonic The Hedgehog Tails’ Tornado",
    "u": "/de/set/n-lego-sonic-the-hedgehog-tornado-de-tails-sonic-the-hedgehog-tornado/",
-   "n": "Sonic The Hedgehog Tornado de Tails"
+   "n": "Sonic The Hedgehog Tails’ Tornado"
   },
   {
    "id": "n:lego speed champions 65 ford mustang hoonicorn v1 de ken block",
@@ -18615,8 +18708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions 1965 Ford Mustang Hoonicorn V1 von Ken Block",
    "u": "/de/set/n-lego-speed-champions-65-ford-mustang-hoonicorn-v1-de-ken-block-speed/",
-   "n": "Speed Champions 65 Ford Mustang Hoonicorn V1 de Ken Block"
+   "n": "Speed Champions 1965 Ford Mustang Hoonicorn V1 von Ken Block"
   },
   {
    "id": "n:lego speed champions bmw m3 e30",
@@ -18634,6 +18728,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions BMW M3 (E30)",
    "u": "/de/set/n-lego-speed-champions-bmw-m3-e30-speed-champions-bmw-m3-e30/",
    "n": "Speed Champions BMW M3 (E30)"
   },
@@ -18653,46 +18748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Zurück in die Zukunft Zeitmaschine",
    "u": "/de/set/n-lego-speed-champions-back-to-the-future-m-quina-del-tiempo-de-regres/",
-   "n": "Speed Champions Back To The Future Máquina del Tiempo de Regreso al Futuro"
-  },
-  {
-   "id": "n:lego speed champions coche deportivo ferrari sf90 xx stradale",
-   "set": null,
-   "nombre": "Speed Champions Coche Deportivo Ferrari SF90 XX Stradale",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986171g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 25.19,
-     "envio": 9.99,
-     "total": 35.18,
-     "url": "https://www.juguetilandia.de/produkt/x-135087.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-speed-champions-coche-deportivo-ferrari-sf90-xx-stradale-speed/",
-   "n": "Speed Champions Coche Deportivo Ferrari SF90 XX Stradale"
-  },
-  {
-   "id": "n:lego speed champions coche hiperdeportivo bugatti vision gt",
-   "set": null,
-   "nombre": "Speed Champions Coche Hiperdeportivo Bugatti Vision GT",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986170g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 25.19,
-     "envio": 9.99,
-     "total": 35.18,
-     "url": "https://www.juguetilandia.de/produkt/x-135086.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-speed-champions-coche-hiperdeportivo-bugatti-vision-gt-speed-ch/",
-   "n": "Speed Champions Coche Hiperdeportivo Bugatti Vision GT"
+   "n": "Speed Champions Zurück in die Zukunft Zeitmaschine"
   },
   {
    "id": "n:lego speed champions coche de carreras f1 academy lego",
@@ -18710,8 +18768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions F1 Academy Rennwagen Lego",
    "u": "/de/set/n-lego-speed-champions-coche-de-carreras-f1-academy-lego-speed-champio/",
-   "n": "Speed Champions Coche de Carreras F1 Academy"
+   "n": "Speed Champions F1 Academy Rennwagen Lego"
   },
   {
    "id": "n:lego speed champions deportivo dodge challenger srt hellcat",
@@ -18729,8 +18788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Sportwagen Dodge Challenger SRT Hellcat",
    "u": "/de/set/n-lego-speed-champions-deportivo-dodge-challenger-srt-hellcat-speed-ch/",
-   "n": "Speed Champions Deportivo Dodge Challenger SRT Hellcat"
+   "n": "Speed Champions Sportwagen Dodge Challenger SRT Hellcat"
   },
   {
    "id": "n:lego speed champions disney cars rayo mcqueen",
@@ -18748,8 +18808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Disney Cars Lightning McQueen",
    "u": "/de/set/n-lego-speed-champions-disney-cars-rayo-mcqueen-speed-champions-disney/",
-   "n": "Speed Champions Disney Cars Rayo McQueen"
+   "n": "Speed Champions Disney Cars Lightning McQueen"
   },
   {
    "id": "n:lego speed champions fast furious toyota supra mk4 de a todo gas",
@@ -18767,8 +18828,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Fast & Furious Toyota Supra MK4",
    "u": "/de/set/n-lego-speed-champions-fast-furious-toyota-supra-mk4-de-a-todo-gas-spe/",
-   "n": "Speed Champions Fast & Furious Toyota Supra MK4 de A Todo Gas"
+   "n": "Speed Champions Fast & Furious Toyota Supra MK4"
   },
   {
    "id": "n:lego speed champions ferrari 499p",
@@ -18786,6 +18848,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Ferrari 499P",
    "u": "/de/set/n-lego-speed-champions-ferrari-499p-speed-champions-ferrari-499p/",
    "n": "Speed Champions Ferrari 499P"
   },
@@ -18805,8 +18868,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Formula 1 Rennwagen Audi Revolut F1 Team R26",
    "u": "/de/set/n-lego-speed-champions-formula-1-coche-de-carreras-audi-revolut-f1-tea/",
-   "n": "Speed Champions Formula 1 Coche de Carreras Audi Revolut F1 Team R26"
+   "n": "Speed Champions Formula 1 Rennwagen Audi Revolut F1 Team R26"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras mercedes amg f1 w15",
@@ -18824,8 +18888,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Formel 1 Rennwagen Mercedes AMG F1 W15",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-mercedes-amg-f1-w15/",
-   "n": "Speed Champions Fórmula 1 Coche de Carreras Mercedes AMG F1 W15"
+   "n": "Speed Champions Formel 1 Rennwagen Mercedes AMG F1 W15"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras moneygram haas f1 team vf 24",
@@ -18843,8 +18908,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Formel 1 Rennwagen MoneyGram Haas F1 Team VF-24",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-moneygram-haas-f1-t/",
-   "n": "Speed Champions Fórmula 1 Coche de Carreras MoneyGram Haas F1 Team VF-24"
+   "n": "Speed Champions Formel 1 Rennwagen MoneyGram Haas F1 Team VF-24"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras oracle red bull racing rb20 f1",
@@ -18862,8 +18928,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Formel 1 Rennwagen Oracle Red Bull Racing RB20 F1",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-oracle-red-bull-rac/",
-   "n": "Speed Champions Fórmula 1 Coche de Carreras Oracle Red Bull Racing RB20 F1"
+   "n": "Speed Champions Formel 1 Rennwagen Oracle Red Bull Racing RB20 F1"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras visa cash app rb vcarb 01 f1",
@@ -18881,8 +18948,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Formel 1 Rennwagen Visa Cash App RB VCARB 01 F1",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-visa-cash-app-rb-vc/",
-   "n": "Speed Champions Fórmula 1 Coche de Carreras Visa Cash App RB VCARB 01 F1"
+   "n": "Speed Champions Formel 1 Rennwagen Visa Cash App RB VCARB 01 F1"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras williams racing fw46 f1",
@@ -18900,8 +18968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Formel 1 Rennwagen Williams Racing FW46 F1",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-williams-racing-fw4/",
-   "n": "Speed Champions Fórmula 1 Coche de Carreras Williams Racing FW46 F1"
+   "n": "Speed Champions Formel 1 Rennwagen Williams Racing FW46 F1"
   },
   {
    "id": "n:lego speed champions hiperdeportivo bugatti centodieci",
@@ -18919,8 +18988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Bugatti Centodieci Supersportwagen",
    "u": "/de/set/n-lego-speed-champions-hiperdeportivo-bugatti-centodieci-speed-champio/",
-   "n": "Speed Champions Hiperdeportivo Bugatti Centodieci"
+   "n": "Speed Champions Bugatti Centodieci Supersportwagen"
   },
   {
    "id": "n:lego speed champions jaguar proyect 7 y land rover defender",
@@ -18938,8 +19008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Jaguar Project 7 und Land Rover Defender",
    "u": "/de/set/n-lego-speed-champions-jaguar-proyect-7-y-land-rover-defender-speed-ch/",
-   "n": "Speed Champions Jaguar Proyect 7 y Land Rover Defender"
+   "n": "Speed Champions Jaguar Project 7 und Land Rover Defender"
   },
   {
    "id": "n:lego speed champions lamborghini revuelto y hurac n sto",
@@ -18957,27 +19028,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Lamborghini Revuelto und Huracán STO",
    "u": "/de/set/n-lego-speed-champions-lamborghini-revuelto-y-hurac-n-sto-speed-champi/",
-   "n": "Speed Champions Lamborghini Revuelto y Huracán STO"
-  },
-  {
-   "id": "n:lego speed champions mclaren w1",
-   "set": null,
-   "nombre": "Speed Champions McLaren W1",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986174g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 25.19,
-     "envio": 9.99,
-     "total": 35.18,
-     "url": "https://www.juguetilandia.de/produkt/x-135088.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-speed-champions-mclaren-w1-speed-champions-mclaren-w1/",
-   "n": "Speed Champions McLaren W1"
+   "n": "Speed Champions Lamborghini Revuelto und Huracán STO"
   },
   {
    "id": "n:lego speed champions superdeportivo porsche 911 gt3 rs",
@@ -18995,8 +19048,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Speed Champions Porsche 911 GT3 RS Supersportwagen",
    "u": "/de/set/n-lego-speed-champions-superdeportivo-porsche-911-gt3-rs-speed-champio/",
-   "n": "Speed Champions Superdeportivo Porsche 911 GT3 RS"
+   "n": "Speed Champions Porsche 911 GT3 RS Supersportwagen"
   },
   {
    "id": "n:lego star wars at at",
@@ -19014,8 +19068,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars AT-AT",
    "u": "/de/set/n-lego-star-wars-at-at-at-at/",
-   "n": "AT-AT"
+   "n": "Star Wars AT-AT"
   },
   {
    "id": "n:lego star wars at at del remanente imperial con int 4",
@@ -19033,8 +19088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars AT-AT des Imperialen Restbestands mit INT-4",
    "u": "/de/set/n-lego-star-wars-at-at-del-remanente-imperial-con-int-4-at-at-del-rema/",
-   "n": "AT-AT del Remanente Imperial con INT-4"
+   "n": "Star Wars AT-AT des Imperialen Restbestands mit INT-4"
   },
   {
    "id": "n:lego star wars ataque del at rt",
@@ -19052,8 +19108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Angriff des AT-RT",
    "u": "/de/set/n-lego-star-wars-ataque-del-at-rt-ataque-del-at-rt/",
-   "n": "Ataque del AT-RT"
+   "n": "Star Wars Angriff des AT-RT"
   },
   {
    "id": "n:lego star wars boba fett",
@@ -19071,8 +19128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Boba Fett",
    "u": "/de/set/n-lego-star-wars-boba-fett-boba-fett/",
-   "n": "Boba Fett"
+   "n": "Star Wars Boba Fett"
   },
   {
    "id": "n:lego star wars busto de yoda",
@@ -19090,8 +19148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Yoda Büste",
    "u": "/de/set/n-lego-star-wars-busto-de-yoda-busto-de-yoda/",
-   "n": "Busto de Yoda"
+   "n": "Star Wars Yoda Büste"
   },
   {
    "id": "n:lego star wars caminante at at de pan de jengibre",
@@ -19109,8 +19168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Lebkuchen-AT-AT",
    "u": "/de/set/n-lego-star-wars-caminante-at-at-de-pan-de-jengibre-caminante-at-at-de/",
-   "n": "Caminante AT-AT de Pan de Jengibre"
+   "n": "Star Wars Lebkuchen-AT-AT"
   },
   {
    "id": "n:lego star wars casco de jango fett",
@@ -19128,8 +19188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Jango Fett Helm",
    "u": "/de/set/n-lego-star-wars-casco-de-jango-fett-casco-de-jango-fett/",
-   "n": "Casco de Jango Fett"
+   "n": "Star Wars Jango Fett Helm"
   },
   {
    "id": "n:lego star wars caza estelar arc 170",
@@ -19147,8 +19208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars ARC-170 Sternenjäger",
    "u": "/de/set/n-lego-star-wars-caza-estelar-arc-170-caza-estelar-arc-170/",
-   "n": "Caza Estelar ARC-170"
+   "n": "Star Wars ARC-170 Sternenjäger"
   },
   {
    "id": "n:lego star wars caza estelar n 1 de mando y grogu",
@@ -19166,8 +19228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars N-1 Sternenjäger von Mando und Grogu",
    "u": "/de/set/n-lego-star-wars-caza-estelar-n-1-de-mando-y-grogu-caza-estelar-n-1-de/",
-   "n": "Caza Estelar N-1 de Mando y Grogu"
+   "n": "Star Wars N-1 Sternenjäger von Mando und Grogu"
   },
   {
    "id": "n:lego star wars caza estelar v 19 torrent",
@@ -19185,8 +19248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Sternenjäger V-19 Torrent",
    "u": "/de/set/n-lego-star-wars-caza-estelar-v-19-torrent-caza-estelar-v-19-torrent/",
-   "n": "Caza Estelar V-19 Torrent"
+   "n": "Star Wars Sternenjäger V-19 Torrent"
   },
   {
    "id": "n:lego star wars crucero de ataque clase venator",
@@ -19204,8 +19268,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Venator-Klasse Angriffskreuzer",
    "u": "/de/set/n-lego-star-wars-crucero-de-ataque-clase-venator-crucero-de-ataque-cla/",
-   "n": "Crucero de Ataque Clase Venator"
+   "n": "Star Wars Venator-Klasse Angriffskreuzer"
   },
   {
    "id": "n:lego star wars droide astromec nico bb 8",
@@ -19223,8 +19288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Astromech-Droide BB-8",
    "u": "/de/set/n-lego-star-wars-droide-astromec-nico-bb-8-droide-astromecanico-bb-8/",
-   "n": "Droide Astromecánico BB-8"
+   "n": "Star Wars Astromech-Droide BB-8"
   },
   {
    "id": "n:lego star wars grogu aprendiz de mandaloriano",
@@ -19242,8 +19308,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Grogu Mandalorianischer Lehrling",
    "u": "/de/set/n-lego-star-wars-grogu-aprendiz-de-mandaloriano-grogu-aprendiz-de-mand/",
-   "n": "Grogu Aprendiz de Mandaloriano"
+   "n": "Star Wars Grogu Mandalorianischer Lehrling"
   },
   {
    "id": "n:lego star wars grogu con aerocuna",
@@ -19261,8 +19328,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Grogu mit Schwebe-Wiege",
    "u": "/de/set/n-lego-star-wars-grogu-con-aerocuna-grogu-con-aerocuna/",
-   "n": "Grogu con Aerocuna"
+   "n": "Star Wars Grogu mit Schwebe-Wiege"
   },
   {
    "id": "n:lego star wars hogar de grogu",
@@ -19280,8 +19348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Zuhause von Grogu",
    "u": "/de/set/n-lego-star-wars-hogar-de-grogu-hogar-de-grogu/",
-   "n": "Hogar de Grogu"
+   "n": "Star Wars Zuhause von Grogu"
   },
   {
    "id": "n:lego star wars logotipo de star wars para construir",
@@ -19299,8 +19368,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Star Wars Logo zum Bauen",
    "u": "/de/set/n-lego-star-wars-logotipo-de-star-wars-para-construir-logotipo-de-star/",
-   "n": "Logotipo de Star Wars para Construir"
+   "n": "Star Wars Star Wars Logo zum Bauen"
   },
   {
    "id": "n:lego star wars mtt separatista de la batalla de felucia",
@@ -19318,8 +19388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Separatistisches MTT der Schlacht von Felucia",
    "u": "/de/set/n-lego-star-wars-mtt-separatista-de-la-batalla-de-felucia-mtt-separati/",
-   "n": "MTT Separatista de la Batalla de Felucia"
+   "n": "Star Wars Separatistisches MTT der Schlacht von Felucia"
   },
   {
    "id": "n:lego star wars meca de darth maul",
@@ -19337,8 +19408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Darth Maul Mecha",
    "u": "/de/set/n-lego-star-wars-meca-de-darth-maul-meca-de-darth-maul/",
-   "n": "Meca de Darth Maul"
+   "n": "Star Wars Darth Maul Mecha"
   },
   {
    "id": "n:lego star wars meca de soldado clon de choque",
@@ -19356,8 +19428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Meka des Schock-Klontruppen-Soldaten",
    "u": "/de/set/n-lego-star-wars-meca-de-soldado-clon-de-choque-meca-de-soldado-clon-d/",
-   "n": "Meca de Soldado Clon de Choque"
+   "n": "Star Wars Meka des Schock-Klontruppen-Soldaten"
   },
   {
    "id": "n:lego star wars microfighter caza estelar jedi de plo koon",
@@ -19375,8 +19448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Microfighter: Jedi-Starfighter von Plo Koon",
    "u": "/de/set/n-lego-star-wars-microfighter-caza-estelar-jedi-de-plo-koon-microfight/",
-   "n": "Microfighter: Caza Estelar Jedi de Plo Koon"
+   "n": "Star Wars Microfighter: Jedi-Starfighter von Plo Koon"
   },
   {
    "id": "n:lego star wars moto speeder del mandaloriano y grogu",
@@ -19394,8 +19468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Speeder-Motorrad von The Mandalorian und Grogu",
    "u": "/de/set/n-lego-star-wars-moto-speeder-del-mandaloriano-y-grogu-moto-speeder-de/",
-   "n": "Moto Speeder del Mandaloriano y Grogu"
+   "n": "Star Wars Speeder-Motorrad von The Mandalorian und Grogu"
   },
   {
    "id": "n:lego star wars nave estelar anzellana",
@@ -19413,8 +19488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Anzellanisches Sternenschiff",
    "u": "/de/set/n-lego-star-wars-nave-estelar-anzellana-nave-estelar-anzellana/",
-   "n": "Nave Estelar Anzellana"
+   "n": "Star Wars Anzellanisches Sternenschiff"
   },
   {
    "id": "n:lego star wars nave estelar de jango fett",
@@ -19432,8 +19508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Jango Fetts Sternenschiff",
    "u": "/de/set/n-lego-star-wars-nave-estelar-de-jango-fett-nave-estelar-de-jango-fett/",
-   "n": "Nave Estelar de Jango Fett"
+   "n": "Star Wars Jango Fetts Sternenschiff"
   },
   {
    "id": "n:lego star wars nave de asalto clase acclamator",
@@ -19443,16 +19520,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 48.39,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 58.38,
      "url": "https://www.juguetilandia.de/produkt/x-129772.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Angriffsschiff der Acclamator-Klasse",
    "u": "/de/set/n-lego-star-wars-nave-de-asalto-clase-acclamator-nave-de-asalto-clase/",
-   "n": "Nave de Asalto Clase Acclamator"
+   "n": "Star Wars Angriffsschiff der Acclamator-Klasse"
   },
   {
    "id": "n:lego star wars pack de combate asedio de mandalore",
@@ -19470,8 +19548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Kampf-Set: Belagerung von Mandalore",
    "u": "/de/set/n-lego-star-wars-pack-de-combate-asedio-de-mandalore-pack-de-combate-a/",
-   "n": "Pack de Combate: Asedio de Mandalore"
+   "n": "Star Wars Kampf-Set: Belagerung von Mandalore"
   },
   {
    "id": "n:lego star wars reptador de las arenas del exterior y mudhorn",
@@ -19489,8 +19568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Wüstenkrabbler des Outer Rim und Mudhorn",
    "u": "/de/set/n-lego-star-wars-reptador-de-las-arenas-del-exterior-y-mudhorn-reptado/",
-   "n": "Reptador de las Arenas del Exterior y Mudhorn"
+   "n": "Star Wars Wüstenkrabbler des Outer Rim und Mudhorn"
   },
   {
    "id": "n:lego star wars speeder de cobb vanth",
@@ -19508,8 +19588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars Speeder von Cobb Vanth",
    "u": "/de/set/n-lego-star-wars-speeder-de-cobb-vanth-speeder-de-cobb-vanth/",
-   "n": "Speeder de Cobb Vanth"
+   "n": "Star Wars Speeder von Cobb Vanth"
   },
   {
    "id": "n:lego star wars the razor crest",
@@ -19527,8 +19608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Star Wars The Razor Crest",
    "u": "/de/set/n-lego-star-wars-the-razor-crest-the-razor-crest/",
-   "n": "The Razor Crest"
+   "n": "Star Wars The Razor Crest"
   },
   {
    "id": "76157",
@@ -19546,6 +19628,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Heroes Wonder Woman vs Cheetah 76157",
    "u": "/de/set/76157-wonder-woman-vs-cheetah/",
    "n": "Wonder Woman vs. Cheetah"
   },
@@ -19565,8 +19648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Game Boy",
    "u": "/de/set/n-lego-super-mario-game-boy-game-boy/",
-   "n": "Game Boy"
+   "n": "Super Mario Game Boy"
   },
   {
    "id": "n:lego super mario mario kart garaje de toad",
@@ -19584,8 +19668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Mario Kart: Toads Garage",
    "u": "/de/set/n-lego-super-mario-mario-kart-garaje-de-toad-mario-kart-garaje-de-toad/",
-   "n": "Mario Kart: Garaje de Toad"
+   "n": "Super Mario Mario Kart: Toads Garage"
   },
   {
    "id": "n:lego super mario mario kart kart est ndar",
@@ -19603,8 +19688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Mario Kart: Standard-Kart",
    "u": "/de/set/n-lego-super-mario-mario-kart-kart-est-ndar-mario-kart-kart-estandar/",
-   "n": "Mario Kart: Kart Estándar"
+   "n": "Super Mario Mario Kart: Standard-Kart"
   },
   {
    "id": "n:lego super mario mario kart set beb peach y grand prix",
@@ -19622,8 +19708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Mario Kart: Set Baby Peach und Grand Prix",
    "u": "/de/set/n-lego-super-mario-mario-kart-set-beb-peach-y-grand-prix-mario-kart-se/",
-   "n": "Mario Kart: Set Bebé Peach y Grand Prix"
+   "n": "Super Mario Mario Kart: Set Baby Peach und Grand Prix"
   },
   {
    "id": "n:lego super mario mario kart wario y rey boo",
@@ -19641,8 +19728,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Mario Kart: Wario und König Boo",
    "u": "/de/set/n-lego-super-mario-mario-kart-wario-y-rey-boo-mario-kart-wario-y-rey-b/",
-   "n": "Mario Kart: Wario y Rey Boo"
+   "n": "Super Mario Mario Kart: Wario und König Boo"
   },
   {
    "id": "n:lego super mario mariokart luigi y mach 8",
@@ -19660,8 +19748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Mario Kart: Luigi und Mach 8",
    "u": "/de/set/n-lego-super-mario-mariokart-luigi-y-mach-8-mariokart-luigi-y-mach-8/",
-   "n": "MarioKart: Luigi y Mach 8"
+   "n": "Super Mario Mario Kart: Luigi und Mach 8"
   },
   {
    "id": "n:lego super mario mariokart mario y kart est ndar",
@@ -19679,8 +19768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario MarioKart: Mario und Standard-Kart",
    "u": "/de/set/n-lego-super-mario-mariokart-mario-y-kart-est-ndar-mariokart-mario-y-k/",
-   "n": "MarioKart: Mario y Kart Estándar"
+   "n": "Super Mario MarioKart: Mario und Standard-Kart"
   },
   {
    "id": "71471",
@@ -19698,6 +19788,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Morsiks Schneeabenteuer-Erweiterungsset",
    "u": "/de/set/71471-set-de-expansion-aventura-en-la-nieve-de-morsik/",
    "n": "Mateo's Off-Road Car"
   },
@@ -19717,6 +19808,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Erweiterungsset: Picknick in Marios Haus 71422",
    "u": "/de/set/71422-set-de-expansion-picnic-en-casa-de-mario/",
    "n": "Picnic at Mario's House"
   },
@@ -19736,6 +19828,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Super Mario Set Erweiterung: Der schwankende Turm von Bruder Sumo Chef 71388",
    "u": "/de/set/71388-set-de-expansion-torre-bamboleante-del-hermano-sumo-jefe/",
    "n": "Boss Sumo Bro Topple"
   },
@@ -19755,8 +19848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic 2 Fast 2 Furious Nissan Skyline GT-R R34",
    "u": "/de/set/n-lego-technic-2-fast-2-furious-nissan-skyline-gt-r-r34-2-fast-2-furio/",
-   "n": "2 Fast 2 Furious Nissan Skyline GT-R R34"
+   "n": "Technic 2 Fast 2 Furious Nissan Skyline GT-R R34"
   },
   {
    "id": "n:lego technic aston martin valkyrie",
@@ -19766,16 +19860,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.85,
+     "precio": 53.99,
      "envio": 9.99,
-     "total": 68.84,
+     "total": 63.98,
      "url": "https://www.juguetilandia.de/produkt/x-131521.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Aston Martin Valkyrie",
    "u": "/de/set/n-lego-technic-aston-martin-valkyrie-aston-martin-valkyrie/",
-   "n": "Aston Martin Valkyrie"
+   "n": "Technic Aston Martin Valkyrie"
   },
   {
    "id": "n:lego technic avioneta",
@@ -19785,16 +19880,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 25.89,
+     "precio": 25.19,
      "envio": 9.99,
-     "total": 35.88,
+     "total": 35.18,
      "url": "https://www.juguetilandia.de/produkt/x-129860.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Propellerflugzeug",
    "u": "/de/set/n-lego-technic-avioneta-avioneta/",
-   "n": "Avioneta"
+   "n": "Technic Propellerflugzeug"
   },
   {
    "id": "n:lego technic batmobile tumbler",
@@ -19812,8 +19908,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Batmobile Tumbler",
    "u": "/de/set/n-lego-technic-batmobile-tumbler-batmobile-tumbler/",
-   "n": "Batmobile Tumbler"
+   "n": "Technic Batmobile Tumbler"
   },
   {
    "id": "42163",
@@ -19831,6 +19928,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Schwerer Bulldozer 42163",
    "u": "/de/set/42163-buldocer-pesado/",
    "n": "Heavy-Duty Bulldozer"
   },
@@ -19850,6 +19948,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Volvo FMX Lkw und Volvo EC230 Elektrischer Bagger 42175",
    "u": "/de/set/42175-camion-fmx-y-excavadora-electrica-ec230-volvo/",
    "n": "Volvo FMX Truck & EC230 Electric Excavator"
   },
@@ -19869,6 +19968,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic 4x4 Mercedes-Benz Zetros Trial Truck 42129",
    "u": "/de/set/42129-camion-de-trial-4x4-mercedes-benz-zetros/",
    "n": "4x4 Mercedes-Benz Zetros Trial Truck"
   },
@@ -19888,8 +19988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Radlader Volvo L120 Electric",
    "u": "/de/set/n-lego-technic-cargadora-con-ruedas-volvo-l120-electric-cargadora-con/",
-   "n": "Cargadora con Ruedas Volvo L120 Electric"
+   "n": "Technic Radlader Volvo L120 Electric"
   },
   {
    "id": "n:lego technic coche ferrari 488 pista",
@@ -19907,8 +20008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Ferrari 488 Pista",
    "u": "/de/set/n-lego-technic-coche-ferrari-488-pista-coche-ferrari-488-pista/",
-   "n": "Coche Ferrari 488 Pista"
+   "n": "Technic Ferrari 488 Pista"
   },
   {
    "id": "n:lego technic coche ferrari sf 24 f1",
@@ -19926,8 +20028,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Ferrari SF-24 F1 Auto",
    "u": "/de/set/n-lego-technic-coche-ferrari-sf-24-f1-coche-ferrari-sf-24-f1/",
-   "n": "Coche Ferrari SF-24 F1"
+   "n": "Technic Ferrari SF-24 F1 Auto"
   },
   {
    "id": "n:lego technic coche mclaren mcl39 f1",
@@ -19945,8 +20048,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic McLaren MCL39 F1 Rennwagen",
    "u": "/de/set/n-lego-technic-coche-mclaren-mcl39-f1-coche-mclaren-mcl39-f1/",
-   "n": "Coche McLaren MCL39 F1"
+   "n": "Technic McLaren MCL39 F1 Rennwagen"
   },
   {
    "id": "n:lego technic coche oracle red bull racing rb20 f1",
@@ -19964,8 +20068,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Oracle Red Bull Racing RB20 F1 Auto",
    "u": "/de/set/n-lego-technic-coche-oracle-red-bull-racing-rb20-f1-coche-oracle-red-b/",
-   "n": "Coche Oracle Red Bull Racing RB20 F1"
+   "n": "Technic Oracle Red Bull Racing RB20 F1 Auto"
   },
   {
    "id": "n:lego technic coche porsche 911 gt3 r rexy ao racing",
@@ -19983,8 +20088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Porsche 911 GT3 R Rexy AO Racing",
    "u": "/de/set/n-lego-technic-coche-porsche-911-gt3-r-rexy-ao-racing-coche-porsche-91/",
-   "n": "Coche Porsche 911 GT3 R Rexy AO Racing"
+   "n": "Technic Porsche 911 GT3 R Rexy AO Racing"
   },
   {
    "id": "n:lego technic coche de carreras bmw m4 gt3 evo",
@@ -20002,8 +20108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic BMW M4 GT3 EVO Rennwagen",
    "u": "/de/set/n-lego-technic-coche-de-carreras-bmw-m4-gt3-evo-coche-de-carreras-bmw/",
-   "n": "Coche de Carreras BMW M4 GT3 EVO"
+   "n": "Technic BMW M4 GT3 EVO Rennwagen"
   },
   {
    "id": "n:lego technic coche de f1 aston martin aramco amr25",
@@ -20021,8 +20128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Aston Martin Aramco AMR25 F1-Rennwagen",
    "u": "/de/set/n-lego-technic-coche-de-f1-aston-martin-aramco-amr25-coche-de-f1-aston/",
-   "n": "Coche de F1 Aston Martin Aramco AMR25"
+   "n": "Technic Aston Martin Aramco AMR25 F1-Rennwagen"
   },
   {
    "id": "n:lego technic cosechadora con ruedas john deere 1470h",
@@ -20040,8 +20148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Mähdrescher mit Rädern John Deere 1470H",
    "u": "/de/set/n-lego-technic-cosechadora-con-ruedas-john-deere-1470h-cosechadora-con/",
-   "n": "Cosechadora con Ruedas John Deere 1470H"
+   "n": "Technic Mähdrescher mit Rädern John Deere 1470H"
   },
   {
    "id": "n:lego technic excavadora volvo ec500 hybrid",
@@ -20059,8 +20168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Volvo EC500 Hybrid Bagger",
    "u": "/de/set/n-lego-technic-excavadora-volvo-ec500-hybrid-excavadora-volvo-ec500-hy/",
-   "n": "Excavadora Volvo EC500 Hybrid"
+   "n": "Technic Volvo EC500 Hybrid Bagger"
   },
   {
    "id": "n:lego technic fast furious coche mitsubishi eclipse",
@@ -20070,16 +20180,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.89,
+     "precio": 58.49,
      "envio": 9.99,
-     "total": 69.88,
+     "total": 68.48,
      "url": "https://www.juguetilandia.de/produkt/x-136389.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Fast & Furious Mitsubishi Eclipse",
    "u": "/de/set/n-lego-technic-fast-furious-coche-mitsubishi-eclipse-fast-furious-coch/",
-   "n": "Fast & Furious Coche Mitsubishi Eclipse"
+   "n": "Technic Fast & Furious Mitsubishi Eclipse"
   },
   {
    "id": "n:lego technic fast furious dodge charger r t",
@@ -20097,8 +20208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Fast & Furious Dodge Charger R/T",
    "u": "/de/set/n-lego-technic-fast-furious-dodge-charger-r-t-fast-furious-dodge-charg/",
-   "n": "Fast & Furious Dodge Charger R/T"
+   "n": "Technic Fast & Furious Dodge Charger R/T"
   },
   {
    "id": "n:lego technic fast and furious toyota supra mk4",
@@ -20108,16 +20220,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 54.89,
+     "precio": 58.85,
      "envio": 9.99,
-     "total": 64.88,
+     "total": 68.84,
      "url": "https://www.juguetilandia.de/produkt/x-130150.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Fast And Furious Toyota Supra MK4",
    "u": "/de/set/n-lego-technic-fast-and-furious-toyota-supra-mk4-fast-and-furious-toyo/",
-   "n": "Fast And Furious Toyota Supra MK4"
+   "n": "Technic Fast And Furious Toyota Supra MK4"
   },
   {
    "id": "n:lego technic ferrari fxx k",
@@ -20135,8 +20248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Ferrari FXX K",
    "u": "/de/set/n-lego-technic-ferrari-fxx-k-ferrari-fxx-k/",
-   "n": "Ferrari FXX K"
+   "n": "Technic Ferrari FXX K"
   },
   {
    "id": "n:lego technic furgoneta ford bronco",
@@ -20154,8 +20268,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Ford Bronco Van",
    "u": "/de/set/n-lego-technic-furgoneta-ford-bronco-furgoneta-ford-bronco/",
-   "n": "Furgoneta Ford Bronco"
+   "n": "Technic Ford Bronco Van"
   },
   {
    "id": "n:lego technic hipercoche bugatti chiron pur sport",
@@ -20173,8 +20288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Hypercar Bugatti Chiron Pur Sport",
    "u": "/de/set/n-lego-technic-hipercoche-bugatti-chiron-pur-sport-hipercoche-bugatti/",
-   "n": "Hipercoche Bugatti Chiron Pur Sport"
+   "n": "Technic Hypercar Bugatti Chiron Pur Sport"
   },
   {
    "id": "n:lego technic megacar koenigsegg sadair s spear",
@@ -20192,8 +20308,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Megacar Koenigsegg Sadair's Spear",
    "u": "/de/set/n-lego-technic-megacar-koenigsegg-sadair-s-spear-megacar-koenigsegg-sa/",
-   "n": "Megacar Koenigsegg Sadair’s Spear"
+   "n": "Technic Megacar Koenigsegg Sadair's Spear"
   },
   {
    "id": "n:lego technic monster jam digatron con motor de carga manual",
@@ -20203,16 +20320,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 25.19,
+     "precio": 26.49,
      "envio": 9.99,
-     "total": 35.18,
+     "total": 36.48,
      "url": "https://www.juguetilandia.de/produkt/x-129855.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Monster Jam DIGatron mit Rückziehmotor",
    "u": "/de/set/n-lego-technic-monster-jam-digatron-con-motor-de-carga-manual-monster/",
-   "n": "Monster Jam DIGatron con Motor de Carga Manual"
+   "n": "Technic Monster Jam DIGatron mit Rückziehmotor"
   },
   {
    "id": "n:lego technic monster jam grave digger fuego y hielo",
@@ -20230,8 +20348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Monster Jam Grave Digger Feuer und Eis",
    "u": "/de/set/n-lego-technic-monster-jam-grave-digger-fuego-y-hielo-monster-jam-grav/",
-   "n": "Monster Jam Grave Digger Fuego y Hielo"
+   "n": "Technic Monster Jam Grave Digger Feuer und Eis"
   },
   {
    "id": "n:lego technic monster jam sparkle smash con motor de carga manual",
@@ -20249,8 +20368,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Monster Jam Sparkle Smash mit manuellem Aufziehmotor",
    "u": "/de/set/n-lego-technic-monster-jam-sparkle-smash-con-motor-de-carga-manual-mon/",
-   "n": "Monster Jam Sparkle Smash con Motor de Carga Manual"
+   "n": "Technic Monster Jam Sparkle Smash mit manuellem Aufziehmotor"
   },
   {
    "id": "n:lego technic monster jam thunderroarus con motor de carga manual",
@@ -20268,8 +20388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Monster Jam ThunderROARus mit Rückziehmotor",
    "u": "/de/set/n-lego-technic-monster-jam-thunderroarus-con-motor-de-carga-manual-mon/",
-   "n": "Monster Jam ThunderROARus con Motor de Carga Manual"
+   "n": "Technic Monster Jam ThunderROARus mit Rückziehmotor"
   },
   {
    "id": "n:lego technic moto amarilla",
@@ -20287,8 +20408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Gelbes Motorrad",
    "u": "/de/set/n-lego-technic-moto-amarilla-moto-amarilla/",
-   "n": "Moto Amarilla"
+   "n": "Technic Gelbes Motorrad"
   },
   {
    "id": "n:lego technic moto ducati desmo450 mx factory",
@@ -20306,8 +20428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Motorrad Ducati Desmo450 MX Factory",
    "u": "/de/set/n-lego-technic-moto-ducati-desmo450-mx-factory-moto-ducati-desmo450-mx/",
-   "n": "Moto Ducati Desmo450 MX Factory"
+   "n": "Technic Motorrad Ducati Desmo450 MX Factory"
   },
   {
    "id": "n:lego technic m quinas poderosas serie 1 veh culo sorpresa",
@@ -20325,8 +20448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Mighty Machines Serie 1 Überraschungsfahrzeug",
    "u": "/de/set/n-lego-technic-m-quinas-poderosas-serie-1-veh-culo-sorpresa-maquinas-p/",
-   "n": "Máquinas Poderosas Serie 1 Vehículo Sorpresa"
+   "n": "Technic Mighty Machines Serie 1 Überraschungsfahrzeug"
   },
   {
    "id": "n:lego technic pala mixta",
@@ -20344,8 +20468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Baggerlader",
    "u": "/de/set/n-lego-technic-pala-mixta-pala-mixta/",
-   "n": "Pala Mixta"
+   "n": "Technic Baggerlader"
   },
   {
    "id": "n:lego technic suv jeep wrangler rubicon",
@@ -20363,8 +20488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic SUV Jeep Wrangler Rubicon",
    "u": "/de/set/n-lego-technic-suv-jeep-wrangler-rubicon-suv-jeep-wrangler-rubicon/",
-   "n": "SUV Jeep Wrangler Rubicon"
+   "n": "Technic SUV Jeep Wrangler Rubicon"
   },
   {
    "id": "n:lego technic space cohete del sistema de lanzamiento espacial nasa artemis",
@@ -20382,8 +20508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Space Rakete des NASA Artemis Startsystems",
    "u": "/de/set/n-lego-technic-space-cohete-del-sistema-de-lanzamiento-espacial-nasa-a/",
-   "n": "Space Cohete del Sistema de Lanzamiento Espacial NASA Artemis"
+   "n": "Technic Space Rakete des NASA Artemis Startsystems"
   },
   {
    "id": "n:lego technic superdeportivo lamborghini revuelto",
@@ -20401,8 +20528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Supersportwagen Lamborghini Revuelto",
    "u": "/de/set/n-lego-technic-superdeportivo-lamborghini-revuelto-superdeportivo-lamb/",
-   "n": "Superdeportivo Lamborghini Revuelto"
+   "n": "Technic Supersportwagen Lamborghini Revuelto"
   },
   {
    "id": "n:lego technic taller de tuning coche ford mustang gt",
@@ -20420,8 +20548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Tuning-Werkstatt: Ford Mustang GT",
    "u": "/de/set/n-lego-technic-taller-de-tuning-coche-ford-mustang-gt-taller-de-tuning/",
-   "n": "Taller de Tuning: Coche Ford Mustang GT"
+   "n": "Technic Tuning-Werkstatt: Ford Mustang GT"
   },
   {
    "id": "n:lego technic volquete basculante",
@@ -20439,8 +20568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Technic Kipplaster",
    "u": "/de/set/n-lego-technic-volquete-basculante-volquete-basculante/",
-   "n": "Volquete Basculante"
+   "n": "Technic Kipplaster"
   },
   {
    "id": "43103",
@@ -20458,6 +20588,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Vidiyo Punk Pirate BeatBox 43103",
    "u": "/de/set/43103-vidiyo-punk-pirate-beatbox/",
    "n": "Punk Pirate BeatBox"
   },
@@ -20477,46 +20608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Vidiyo Einhorn DJ BeatBox 43106",
    "u": "/de/set/43106-vidiyo-unicorn-dj-beatbox/",
    "n": "Unicorn DJ BeatBox"
-  },
-  {
-   "id": "n:lego wednesday academia nunca m s",
-   "set": null,
-   "nombre": "Wednesday Academia Nunca Más",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986215g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 62.99,
-     "envio": 9.99,
-     "total": 72.98,
-     "url": "https://www.juguetilandia.de/produkt/x-138085.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-wednesday-academia-nunca-m-s-wednesday-academia-nunca-mas/",
-   "n": "Wednesday Academia Nunca Más"
-  },
-  {
-   "id": "n:lego wednesday mochila de mi rcoles",
-   "set": null,
-   "nombre": "Wednesday Mochila de Miércoles",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986214g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 39.85,
-     "envio": 9.99,
-     "total": 49.84,
-     "url": "https://www.juguetilandia.de/produkt/x-138084.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-wednesday-mochila-de-mi-rcoles-wednesday-mochila-de-miercoles/",
-   "n": "Wednesday Mochila de Miércoles"
   },
   {
    "id": "n:lego wicked boda de glinda",
@@ -20534,8 +20628,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Wicked: Glindas Hochzeit",
    "u": "/de/set/n-lego-wicked-boda-de-glinda-wicked-boda-de-glinda/",
-   "n": "Wicked Boda de Glinda"
+   "n": "Wicked: Glindas Hochzeit"
   },
   {
    "id": "n:lego wicked emerald city y castillo de kiamo ko",
@@ -20553,8 +20648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Wicked: Emerald City und Schloss von Kiamo Ko",
    "u": "/de/set/n-lego-wicked-emerald-city-y-castillo-de-kiamo-ko-wicked-emerald-city/",
-   "n": "Wicked Emerald City y Castillo de Kiamo Ko"
+   "n": "Wicked: Emerald City und Schloss von Kiamo Ko"
   },
   {
    "id": "n:lego wicked glinda y elphaba visitan munchkinland",
@@ -20572,8 +20668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Wicked: Glinda und Elphaba besuchen Munchkinland",
    "u": "/de/set/n-lego-wicked-glinda-y-elphaba-visitan-munchkinland-wicked-glinda-y-el/",
-   "n": "Wicked Glinda y Elphaba Visitan Munchkinland"
+   "n": "Wicked: Glinda und Elphaba besuchen Munchkinland"
   },
   {
    "id": "n:lego wicked guarida de elphaba",
@@ -20591,8 +20688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Wicked: Elphabas Versteck",
    "u": "/de/set/n-lego-wicked-guarida-de-elphaba-wicked-guarida-de-elphaba/",
-   "n": "Wicked Guarida de Elphaba"
+   "n": "Wicked: Elphabas Versteck"
   }
  ],
  "cupones": []
