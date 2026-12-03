@@ -1417,6 +1417,24 @@
    "de": "lista.length === 1 ? \"1 Produkt\" : lista.length.toLocaleString(\"de-DE\") + \" Produkte\"",
    "fr": "lista.length === 1 ? \"1 produit\" : lista.length.toLocaleString(\"fr-FR\") + \" produits\"",
    "nl": "lista.length === 1 ? \"1 product\" : lista.length.toLocaleString(\"nl-NL\") + \" producten\""
+  },
+  {
+   "es": "\"</b><small>sets comparados</small></div>\"",
+   "de": "\"</b><small>Sets im Vergleich</small></div>\"",
+   "fr": "\"</b><small>sets comparés</small></div>\"",
+   "nl": "\"</b><small>sets vergeleken</small></div>\""
+  },
+  {
+   "es": "\"</b><small>la mayor rebaja</small></div>\"",
+   "de": "\"</b><small>größter Rabatt</small></div>\"",
+   "fr": "\"</b><small>plus grosse remise</small></div>\"",
+   "nl": "\"</b><small>grootste korting</small></div>\""
+  },
+  {
+   "es": "\"</b><small>temas</small></div>\"",
+   "de": "\"</b><small>Themen</small></div>\"",
+   "fr": "\"</b><small>thèmes</small></div>\"",
+   "nl": "\"</b><small>thema's</small></div>\""
   }
  ]
 }
