@@ -213,9 +213,9 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     var temas = {}; D.productos.forEach(function (p) { temas[tema(p)] = 1; });
     var maxPct = Math.max.apply(0, D.productos.map(pct));
     var mini = function (c) { return '<svg class="mini" viewBox="0 0 34 26" aria-hidden="true"><polygon points="12,8 25.9,16 19,20 5.1,12" fill="' + c + '" style="filter:brightness(1.18)"/><polygon points="5.1,12 19,20 19,24 5.1,16" fill="' + c + '"/><polygon points="19,20 25.9,16 25.9,20 19,24" fill="' + c + '" style="filter:brightness(.78)"/></svg>'; };
-    $("cifras").innerHTML = '<div class="cifra">' + mini("#0b5cd5") + "<b>" + D.productos.length + "</b><small>sets comparados</small></div>" +
-      (maxPct ? '<div class="cifra">' + mini("#ffcf00") + "<b>−" + maxPct + " %</b><small>la mayor rebaja</small></div>" : "") +
-      '<div class="cifra">' + mini("#00a650") + "<b>" + Object.keys(temas).length + "</b><small>temas</small></div>";
+    $("cifras").innerHTML = '<div class="cifra">' + mini("#0b5cd5") + "<b>" + D.productos.length + "</b><small>Sets im Vergleich</small></div>" +
+      (maxPct ? '<div class="cifra">' + mini("#ffcf00") + "<b>−" + maxPct + " %</b><small>größter Rabatt</small></div>" : "") +
+      '<div class="cifra">' + mini("#00a650") + "<b>" + Object.keys(temas).length + "</b><small>Themen</small></div>";
     var est = D.productos.filter(function (p) { return pct(p) > 0 && mejor(p).stock; }).sort(function (a, b) { return pct(b) - pct(a); })[0];
     if (est) {
       $("globo").href = fichaUrl(est); $("globo").hidden = false;
