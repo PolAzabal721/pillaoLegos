@@ -11,17 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install playwright && python -m playwright install --with-deps chromium
-      - name: Alemania y Francia (nombres de Juguetilandia en su idioma) y generar la web
+      - name: Datos de cada país (con eBay) y generar la web
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EPN_CAMPID: ${{ secrets.EPN_CAMPID }}
         run: |
-          python - <<'P'
-          import json, sys; sys.path.insert(0, "scripts"); import paises
-          d = json.load(open("datos/productos.json", encoding="utf-8"))
-          for p in ("de", "fr"):
-              n = paises.nombres_jl(".", p, d, max_n=900)
-              x = paises.datos_pais(d, p, {}, n); json.dump(x, open(f"datos/productos-{p}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-              print(p, len(x["productos"]), "productos")
-          P
-          python scripts/generar.py --aqui bloques
+          python prototipo/ebay_proto.py
+          python scripts/generar.py --aqui bloques --sin-ejemplo
       - run: |
           python -m http.server 8000 >/dev/null 2>&1 &
           sleep 2

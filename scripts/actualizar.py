@@ -32,7 +32,7 @@ JUEGO = re.compile(r"\b(ps5|ps4|playstation|switch|xbox|nintendo|wii|3ds|vita|vi
 NO_SET = re.compile(r"minifig|figura|figur\b|\bled\b|iluminaci|light ?kit|luces|\bluz\b|\blights?\b|lighting|brickbling|briksmax|lightailing|vonado|game of bricks|instrucciones|instructions|piezas sueltas|compatible|adecuado|bolsa|polybag|sticker|pegatina|hojas? adhesivas?|sticker ?sheet|adhesive sheet|aufkleberbogen|calcoman|\d{4,6}stk\d|\d+stk\d+|vitrina|display|dvd|blu-?ray|pel[ií]cula|libro|book|funda|acr[ií]lic|expositor|soporte|plexigl|showcase|teca\b|kit de actualizaci|upgrade|cuerpo|torso|unbespielt|minifigura|personaje|\b(sw|op|sh|col|njo|hp|sp|lor)\d{3,4}\b|\d+pb\d+", re.I)
 NUM = re.compile(r"\b(\d{4,6})\b")
 # Lo mismo en alemán y francés (anuncios de eBay.de / eBay.fr)
-NO_SET_EU = re.compile(r"beleuchtung|licht|leucht|éclairage|eclairage|lumi[eè]re|autocollant|aufkleber|minifigur|vitrine|bauanleitung|anleitung|notice|ohne ovp|ohne karton|sans bo[iî]te|gebraucht|occasion|teile|pi[eè]ces d[eé]tach|kompatibel|compatible|halterung|support|staubschutz", re.I)
+NO_SET_EU = re.compile(r"beleuchtung|licht|leucht|éclairage|eclairage|lumi[eè]re|autocollant|aufkleber|minifigur|vitrine|bauanleitung|anleitung|notice|ohne ovp|ohne karton|sans bo[iî]te|gebraucht|occasion|teile|pi[eè]ces d[eé]tach|kompatibel|compatible|halterung|support|staubschutz|verlichting|handleiding|minifiguur|zonder doos|geen doos|onderdelen|gebruikt|houder|stofkap", re.I)
 
 
 def pedir(url, datos=None, cab=None, tiempo=600):
@@ -213,9 +213,9 @@ def cupones():
     return out
 
 
-def guardar_historial(datos):
+def guardar_historial(datos, nombre="historial.json"):
     """Un punto al día por producto: [fecha, más barato, medio, más caro] entre las ofertas con stock. Alimenta el gráfico de la web."""
-    ruta = os.path.join(RAIZ, "datos", "historial.json")
+    ruta = os.path.join(RAIZ, "datos", nombre)
     try:
         h = json.load(open(ruta))
         if h.get("ejemplo"): h = {}
@@ -273,7 +273,8 @@ if __name__ == "__main__":
                     try: pr, en = round(float(a["precio"]), 2), round(float(a["envio"] or 0), 2)
                     except (TypeError, ValueError): continue
                     eb.setdefault(a["q"], []).append({"tienda": "ebay", "precio": pr, "envio": en, "total": round(pr + en, 2), "url": a["url"], "stock": True, "titulo": a["titulo"]})
-            paises.guardar(RAIZ, pais, paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos)))
+            dp = paises.datos_pais(datos, pais, eb, paises.nombres_jl(RAIZ, pais, datos))
+            if paises.guardar(RAIZ, pais, dp): guardar_historial(dp, f"historial-{pais}.json")   # gráfico de precios de ese país
     except Exception as e:
         print("Alemania/Francia fallan, sigo sin ellos:", e)
     print(f"{len(datos['productos'])} productos ·", {t: sum(1 for p in datos['productos'] for o in p['ofertas'] if o['tienda'] == t) for t in TIENDAS})

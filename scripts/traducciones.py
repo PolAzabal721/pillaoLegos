@@ -5,7 +5,7 @@ import html, re, json, os
 
 _aqui = os.path.dirname(os.path.abspath(__file__))
 try: DIC = json.load(open(os.path.join(_aqui, "traducciones.json"), encoding="utf-8"))
-except (OSError, ValueError): DIC = {"de": {}, "fr": {}, "reglas": []}
+except (OSError, ValueError): DIC = {"de": {}, "fr": {}, "nl": {}, "reglas": []}
 SIN = {}
 
 

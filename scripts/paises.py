@@ -11,6 +11,8 @@ import json, os, re, statistics, urllib.parse, urllib.error
 PAISES = {
     "de": {"nombre": "Alemania", "ebay": "EBAY_DE", "jl": "https://www.juguetilandia.de/produkt/", "moneda": "EUR"},
     "fr": {"nombre": "Francia", "ebay": "EBAY_FR", "jl": "https://www.juguetilandia.fr/produit/", "moneda": "EUR"},
+    # Países Bajos: Juguetilandia no tiene web de allí (solo .de, .fr, .be, .it…), así que no sale
+    "nl": {"nombre": "Países Bajos", "ebay": "EBAY_NL", "jl": None, "moneda": "EUR"},
 }
 
 
@@ -24,6 +26,7 @@ def envio(tienda, precio, tipo=None):
 
 def url_pais(tienda, url, pais):
     if tienda == "juguetilandia":
+        if not PAISES[pais]["jl"]: return None
         m = re.search(r"-(\d+)\.htm", url or "")
         return PAISES[pais]["jl"] + "x-" + m.group(1) + ".htm" if m else None
     return url
@@ -52,10 +55,11 @@ def ebay_buscar(pedir, tok, campid, ref, pais, consultas, filtro_q, limite=30):
     return out
 
 
-def nombres_jl(raiz, pais, datos, max_n=200):
+def nombres_jl(raiz, pais, datos, max_n=800):
     """Nombre de cada producto de Juguetilandia en el idioma del país (título de su página en juguetilandia.de / .fr).
     Se guarda en datos/nombres-<país>.json y solo se piden los nuevos (como mucho max_n por pasada)."""
     import urllib.request, html as H
+    if not PAISES[pais]["jl"]: return {}
     ruta = os.path.join(raiz, "datos", f"nombres-{pais}.json")
     try: cache = json.load(open(ruta, encoding="utf-8"))
     except Exception: cache = {}
@@ -123,6 +127,8 @@ def guardar(raiz, pais, d):
     ruta = os.path.join(raiz, "datos", f"productos-{pais}.json")
     try: antes = len(json.load(open(ruta, encoding="utf-8"))["productos"])
     except Exception: antes = 0
+    if len(d["productos"]) < 20:
+        print(f"{pais}: solo {len(d['productos'])} productos; no se publica"); return
     if len(d["productos"]) < antes // 2:
         print(f"{pais}: solo {len(d['productos'])} productos (antes {antes}); no lo piso"); return
     json.dump(d, open(ruta, "w"), ensure_ascii=False, indent=1)

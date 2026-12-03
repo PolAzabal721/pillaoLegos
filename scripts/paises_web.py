@@ -2,8 +2,8 @@
 import os, re, json
 import traducciones
 
-LANG = {"es": "es-ES", "de": "de-DE", "fr": "fr-FR"}
-LOCALE = {"es": "es_ES", "de": "de_DE", "fr": "fr_FR"}
+LANG = {"es": "es-ES", "de": "de-DE", "fr": "fr-FR", "nl": "nl-NL"}
+LOCALE = {"es": "es_ES", "de": "de_DE", "fr": "fr_FR", "nl": "nl_NL"}
 # Lo que no lleva el prefijo del país (ficheros comunes a todas las versiones)
 COMUN = r"(?:estilos\.css|comun\.(?:css|js)|app\.js|idiomas\.js|fonts/|favicon|icono-|logos/|og\.png|datos/|legal\.html|robots\.txt|sitemap\.xml)"
 
