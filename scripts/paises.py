@@ -55,7 +55,7 @@ def ebay_buscar(pedir, tok, campid, ref, pais, consultas, filtro_q, limite=30):
     return out
 
 
-def nombres_jl(raiz, pais, datos, max_n=800):
+def nombres_jl(raiz, pais, datos, max_n=300):
     """Nombre de cada producto de Juguetilandia en el idioma del país (título de su página en juguetilandia.de / .fr).
     Se guarda en datos/nombres-<país>.json y solo se piden los nuevos (como mucho max_n por pasada)."""
     import urllib.request, html as H
@@ -71,7 +71,7 @@ def nombres_jl(raiz, pais, datos, max_n=800):
     def uno(jid):
         try:
             req = urllib.request.Request(PAISES[pais]["jl"] + "x-" + jid + ".htm", headers={"User-Agent": "Mozilla/5.0 (compatible; PillaoBot/1.0)"})
-            with urllib.request.urlopen(req, timeout=20) as rr: h = rr.read(200000).decode("utf-8", "replace")
+            with urllib.request.urlopen(req, timeout=8) as rr: h = rr.read(200000).decode("utf-8", "replace")
             t = re.search(r"<title>([^<]+)</title>", h)
             if t:
                 n = re.sub(r"\s*\|\s*Juguetilandia\s*$", "", H.unescape(t.group(1))).strip()
