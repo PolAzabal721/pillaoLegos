@@ -35,6 +35,8 @@ CSS = """.reg { position: relative; flex-shrink: 0; }
 .reg-menu .apar button:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
 @media (min-width: 701px) { .reg-menu .solo-movil, .reg-menu #apar { display: none; } }
 @media (max-width: 700px) { .reg-menu .solo-web { display: none; } .cab .tema { display: none; } }
+/* La cabecera lleva desenfoque (backdrop-filter) y eso hace que la hoja de abajo se mueva con la cabecera al bajar: se quita mientras el menú está abierto */
+@media (max-width: 700px) { .cab:has(.reg-menu:not([hidden])) { backdrop-filter: none; -webkit-backdrop-filter: none; } }
 @media (max-width: 700px) {
   .reg-btn { width: 40px; padding: 0; justify-content: center; } .reg-btn .reg-txt, .reg-btn > svg { display: none; }
   .reg-menu { position: fixed; top: auto; bottom: 0; left: 0; right: 0; width: auto; border-radius: 20px 20px 0 0; padding: 12px 12px calc(16px + env(safe-area-inset-bottom, 0px)); }
