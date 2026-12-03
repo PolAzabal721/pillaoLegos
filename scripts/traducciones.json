@@ -1425,10 +1425,10 @@
    "nl": "\"</b><small>sets vergeleken</small></div>\""
   },
   {
-   "es": "\"</b><small>la mayor rebaja</small></div>\"",
-   "de": "\"</b><small>größter Rabatt</small></div>\"",
-   "fr": "\"</b><small>plus grosse remise</small></div>\"",
-   "nl": "\"</b><small>grootste korting</small></div>\""
+   "es": "</b><small>la mayor rebaja</small></div>\"",
+   "de": "</b><small>größter Rabatt</small></div>\"",
+   "fr": "</b><small>plus grosse remise</small></div>\"",
+   "nl": "</b><small>grootste korting</small></div>\""
   },
   {
    "es": "\"</b><small>temas</small></div>\"",
