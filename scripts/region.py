@@ -53,6 +53,7 @@ JS = """<script>
   var PA = document.body.getAttribute('data-pais') || 'es', LG = { es: 'es-ES', de: 'de', fr: 'fr', nl: 'nl' }[PA];
   [].forEach.call(menu.querySelectorAll('[data-pais]'), function (b) { b.setAttribute('aria-checked', b.getAttribute('data-pais') === PA); });
   [].forEach.call(menu.querySelectorAll('[data-lang]'), function (b) { b.setAttribute('aria-checked', b.getAttribute('data-lang') === LG); });
+  if (PA !== 'es') { var yo = menu.querySelector('.ri-lista [data-pais="' + PA + '"]'); if (yo) { btn.querySelector('.reg-flag').innerHTML = yo.querySelector('.reg-flag').innerHTML; btn.querySelector('.reg-txt').textContent = yo.querySelector('b').textContent; } }   // como en Pillao Juegos: el botón enseña el país
   function ir(p) { if (p !== PA) location.href = p === 'es' ? '/' : '/' + p + '/'; }
   [].forEach.call(menu.querySelectorAll('.ri-lista [data-pais]'), function (b) { b.addEventListener('click', function () { ir(b.getAttribute('data-pais')); }); });
   [].forEach.call(menu.querySelectorAll('.ri-lista [data-lang]'), function (b) { b.addEventListener('click', function () { ir({ 'es-ES': 'es', de: 'de', fr: 'fr', nl: 'nl' }[b.getAttribute('data-lang')]); }); });

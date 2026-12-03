@@ -106,8 +106,10 @@ def datos_pais(datos, pais, ebay_por_producto, nombres=None):
             ofs.append({**o, "envio": e, "total": round(o["precio"] + e, 2), "url": u})
         tiendas = ofs[:]
         eb = sorted(ebay_por_producto.get(p["id"], []), key=lambda o: o["total"])
-        if eb and tiendas:
-            ref = statistics.median([o["total"] for o in tiendas])
+        # referencia de precio: las tiendas que envían allí; si no hay, las de España (sin esto se colaban anuncios falsos de eBay a 9 €)
+        base = tiendas or [o for o in p["ofertas"] if o["tienda"] != "ebay"] or p["ofertas"]
+        if eb and base:
+            ref = statistics.median([o.get("total") or o["precio"] for o in base])
             eb = [o for o in eb if 0.45 * ref <= o["total"] <= 2.5 * ref]
         ofs = sorted(tiendas + eb[:3], key=lambda o: (not o["stock"], o["total"]))
         if not ofs: continue
