@@ -220,7 +220,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     if (est) {
       $("globo").href = fichaUrl(est); $("globo").hidden = false;
       $("globo").innerHTML = '<img src="' + esc(foto(est)) + '" alt="" referrerpolicy="no-referrer"><div><span class="eti">Schnäppchen des Tages</span><span class="nom">' + esc(nombreLimpio(est)) + "</span>" +
-        precio(mejor(est).total) + "<s>Oficial " + eur(pvp(est)) + "</s></div>";
+        precio(mejor(est).total) + "<s>Offiziell " + eur(pvp(est)) + "</s></div>";
     }
     var reb = D.productos.filter(function (p) { return pct(p) >= 20 && mejor(p).stock; }).sort(function (a, b) { return pct(b) - pct(a); });
     $("n-todos").textContent = D.productos.length;

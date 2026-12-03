@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T23:45:18+00:00",
+ "actualizado": "2026-12-03T01:25:01+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -314,7 +314,7 @@
      "precio": 13.0,
      "envio": 6.19,
      "total": 19.19,
-     "url": "https://www.ebay.de/itm/820389066739?_skw=lego+75451&hash=itembf02ffb7f3%3Ag%3AR6UAAeSwaG9q0lED&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mYHefhudUIUldlDsMUmFQjernxj3dyqHuL%2BxMv6K3oNpKl6Sz4%2FkUcSLglHBEbTSJ1aM%2B7vmucTisYZg5PmGsdIDExdzlUGVPlIUbUMSZlo2crEpLzG4evxDzhKFOMpLJ%2BLuIP8lGTtSRqAous%2BkgqMvKS%2ByleM9hq2bHGc0LgL4BxT4KZNdThJJNcb3ZKyU0xIrI5xBEQygtlGevy9ihOBXyIrdyZuYhOEGeygfKfmhmkff2B%2Foj0K3FJ3TYaT1BWmd2cMqOrntjhJruCcvdOaKqeakavMbicrAmwKmutcw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/820389066739?_skw=lego+75451&hash=itembf02ffb7f3%3Ag%3AR6UAAeSwaG9q0lED&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mYHefhudUIUldlDsMUmFQjernxj3dyqHuL%2BxMv6K3oNpKl6Sz4%2FkUcSLglHBEbTSJ1aM%2B7vmucTisYZg5PmGsdIDExdzlUGVPlIUbUMSZlo2crEpLzG4evxDzhKFOMpLIAMkT1iGI%2FyHNb%2BtEpefM51JeGC0G%2BF%2FDmBlhX%2FQaUH6HFzASAtlCsTDCCRebH8o7exD%2B0COXj5oVv%2BTljoav0lvSuDrHiN0VhgcQ74xHvYzyRVAhG4qSsmAoUyE%2FPzywE8iQfuhfKIBwXnfDSBd8jwuY6ozaRbeSrtLNkKkIjjg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75451 Hutt Palace Sentry Droid Showdown - OHNE Figuren&Wolf"
     },
@@ -339,15 +339,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 29.0,
-     "envio": 15.0,
-     "total": 44.0,
-     "url": "https://www.ebay.de/itm/156316792393?_skw=lego+10330&hash=item246534f649%3Ag%3AXkkAAOSwdhJmnsuD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 10330 McLaren & Senna realistic wheels - LEGO Icons. You will get 1x4 set"
-    },
-    {
-     "tienda": "ebay",
      "precio": 52.0,
      "envio": 10.0,
      "total": 62.0,
@@ -363,6 +354,15 @@
      "url": "https://www.ebay.de/itm/168892778512?_skw=lego+10330&hash=item2752cb4810%3Ag%3AdNcAAeSw8k1rC2RF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Icons 10330 McLaren MP4/4 & Ayrton Senna Bausatz, Mehrfarbig"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 65.69,
+     "envio": 0.0,
+     "total": 65.69,
+     "url": "https://www.ebay.de/itm/178521702447?_skw=lego+10330&hash=item2990b9002f%3Ag%3ALCgAAeSwjhxqs8uf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Gablota Blacked Brick für LEGO 10330 ICONS - McLaren MP4/4 i Ayrton Senna"
     },
     {
      "tienda": "juguetilandia",
@@ -510,7 +510,7 @@
      "precio": 54.99,
      "envio": 0.0,
      "total": 54.99,
-     "url": "https://www.ebay.de/itm/206091847053?_skw=lego+11501&hash=item2ffc08058d%3Ag%3As1sAAeSwEPVrD1eC&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lhLHjG0eFPZf1HGCqduAcDk2VqYM2x%2B6yOqDD4DyGVypCkT6AET%2BNVPACNhHi5k2y2O3FXin7nSSi8XwubSi22fCNBcL1fUMi1yy%2Fb--MGLoSEU7doh61W06dvsPME5XD6E1EbS6aMjG%2BMcgBhkGtb790uXtrkquHNxRzAtMoZ1svc1gLrbnPpNj2RoaK6kRM3XdPIbovTqnq0CA0lE85ZqKMTgpDjKjgajfZ49lGN3IK9mv4mTkhawoOrquC2XfBFOZmStPqrH0jGylzxGAshRp%2BCjlsDamr0KfI06MSaCA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/206091847053?_skw=lego+11501&hash=item2ffc08058d%3Ag%3As1sAAeSwEPVrD1eC&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lhLHjG0eFPZf1HGCqduAcDk2VqYM2x%2B6yOqDD4DyGVypCkT6AET%2BNVPACNhHi5k2y2O3FXin7nSSi8XwubSi22fCNBcL1fUMi1yy%2Fb--MGLoSEU7doh61W06dvsPME5XDx32C20wtKwcUaUcdp0Be5vazrKfeLIarW6mZkNnVnvlTYw6DwDFSuj%2F9icgikipkLl5HEfcp%2BZm%2BfvUb%2F5mwqQjXfSXzs2vYFi4lF7EH24K6gdoR8IUMXFverUFDcZP6WaYPTdkqnQIddHZpg1oWXd6F0Wu7g1YsI68n%2BkSYsBw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Botanicals 11501 Tulpenstrauß, Kunstblumen für Erwachsene"
     },
@@ -528,7 +528,7 @@
      "precio": 54.99,
      "envio": 6.99,
      "total": 61.98,
-     "url": "https://www.ebay.de/itm/336707844670?_skw=lego+11501&hash=item4e6559fa3e%3Ag%3AZIkAAeSw5oRqZNJE&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2FRjwLFb%2B4Uy%2FhUstJmtw5f%2FtnDrLlD1wKuPe9uQdlW1KjjwvHBQ8RxFNvNxQ1Ac5VHnxL6TmyaTaSq4rd0pUin2x4crjW3zWJDrLZpHlstx1%2FZ8CVnmGi5QgejOW7IbsDIPxU4%2BG00CpuecH%2BhxMVSBNiGEMgAQK6rFd0Z7gFHqLcwwqaMNfBYyIwqy1M3v0O%2BtJ8S8b%2F1pYp7WOTi32T2puRBn1Ez8llmclBoFWLX8YHTJ1QSFGyfSkhJ2yXVGgVaFVj441fDkrHo6s6lx20NS%2F2RoMXHi4pj5s8u9%2FfA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/336707844670?_skw=lego+11501&hash=item4e6559fa3e%3Ag%3AZIkAAeSw5oRqZNJE&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m2FRjwLFb%2B4Uy%2FhUstJmtw5f%2FtnDrLlD1wKuPe9uQdlW1KjjwvHBQ8RxFNvNxQ1Ac5VHnxL6TmyaTaSq4rd0pUin2x4crjW3zWJDrLZpHlstx1%2FZ8CVnmGi5QgejOW7IaEg22ovn6WohVhB2HRu2mZEftUorVru68UCHlt0pF5Z4Fea43sEd%2FqDcbAG3tS4Hf9BGQ7%2FIPVDypsJymHJMoUvsDjICFk13fSTWMPfNNekeMbPYWm%2FsP2Molw0QBOc%2B0lTB4fRvk4Z5oJ9rLEXEW52kzV6BxiHo7PF1RAz%2Fsn0g%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Lego Botanicals 11501 *NEU*"
     }
@@ -943,21 +943,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 2.84,
-     "envio": 7.12,
-     "total": 9.96,
-     "url": "https://www.ebay.de/itm/920168587880?_skw=lego+75436&hash=itemd63e526268%3Ag%3Aj3YAAeSw235rAcV1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Star Wars 1 Teil - MANDALORIAN Cape grau aus 75436 Teil 6601335"
-    },
-    {
-     "tienda": "ebay",
      "precio": 10.5,
      "envio": 0.0,
      "total": 10.5,
      "url": "https://www.ebay.de/itm/128212512435?_skw=lego+75436&hash=item1dda0faeb3%3Ag%3AvXkAAeSwMa9rBFRB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75436 Der Mandalorianer + Grogu Speeder Bike NEU & OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.82,
+     "envio": 0.0,
+     "total": 10.82,
+     "url": "https://www.ebay.de/itm/318921992118?_skw=lego+75436&hash=item4a413b67b6%3Ag%3AiNIAAeSwGRBquDbQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75436 Der Mandalorianer + Grogu Speeder Bike NEU VERSIEGELT OVP"
     }
    ],
    "u": "/de/set/75436-moto-speeder-del-mandaloriano/",
@@ -1103,7 +1103,7 @@
      "precio": 25.0,
      "envio": 0.0,
      "total": 25.0,
-     "url": "https://www.ebay.de/itm/377423017752?_skw=lego+77253&hash=item57e02a3718%3Ag%3AltIAAeSw8vxqgcnF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kHXW7vMXSAl6M%2BVVqL%2FQTmtiT5EZ2jrk2WpuGhHTE6zYfytbYeZtvwIdPuLMjgRQRCKEaLlyAdkwHqhthleXZBH1uBuTJGfj%2BysExAgaQvzabKVRoNChL38fX0gYkLsT0G%2FwdbJL49AxP5T6x4oHLeS85ZCDD66zyiTT4f6WDA9DXAfDNABmwGaAG7BKFRubVG83HTqZThYd5gD7wcgezAL5D7oDkD1h69BDzMpRldF%2BMNvMN5%2Fp9mnXlYpSDz0twZps%2BQYZEiW566if6mr8NRqGq4NQ9cdNq0fghM2UO8bw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/377423017752?_skw=lego+77253&hash=item57e02a3718%3Ag%3AltIAAeSw8vxqgcnF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kHXW7vMXSAl6M%2BVVqL%2FQTmtiT5EZ2jrk2WpuGhHTE6zYfytbYeZtvwIdPuLMjgRQRCKEaLlyAdkwHqhthleXZBH1uBuTJGfj%2BysExAgaQvzabKVRoNChL38fX0gYkLsT2oMkcxgJfRxK3q7t0T%2BldgYn2AL8fyuMhmIf%2Bk4Iba0VLNlmI6SZRofadnSZntq0SjciXEgbS1TuBOdWcsHm%2BxFB7zFAn%2FsFJkATSzvv65cHvJEYXGds9GAksrhWjXVVfk1UelirlaEfvoBHl0HwlTvVPhE4Pnn0b6nJ1UaUdnCw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "77253 LEGO® SPEED CHAMPIONS Bugatti Vision Gran Turismo Hypersportwagen (77253)"
     }
@@ -1540,12 +1540,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 20.0,
-     "envio": 7.69,
-     "total": 27.69,
-     "url": "https://www.ebay.de/itm/880142906208?_skw=lego+10696&hash=itemccec9af360%3Ag%3Ah4UAAeSwFZBrArxo&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "url": "https://www.ebay.de/itm/256548117326?_skw=lego+10696&hash=item3bbb759b4e%3Ag%3A5mcAAOSwfk5iCNIn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO 10696 Ideas Classic Mittel Große Bausteine Box NEU OVP"
+     "titulo": "LEGO 10696 Classic Mittelgroße Bausteine-Box Bausteine mit Aufbewahrungsbox"
     },
     {
      "tienda": "juguetilandia",
@@ -2180,7 +2180,7 @@
      "precio": 7.89,
      "envio": 2.3,
      "total": 10.19,
-     "url": "https://www.ebay.de/itm/127387877712?_skw=lego+2099&hash=item1da8e8c150%3Ag%3AhGoAAeSwIdVoveZu&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7niYyc%2FgYOPaqerraqHTJnl0FVVuDlS1XjIQsGx36lF864umAaRZCkZQVMSrI3yBqYWHI2F9AG5MLMj3ystt9VWU2RTL%2FVs1ycntkAA5XPGEHEFz7jFAiYD0hJYnf1rZe5Je9jnU5sL0eeG1enQaDpYzX2uN9jZ9VCVofRIsQyuXxPFqu0Y%2FIsYzJKRt1RnHQtcflgRGwKR3JsxsYEjkFrBfa48ElpXd5QZRLWUb5NT6mYCHuLmBeRIa5vLHJD6ZKqxdBbvaGlkRTV8zoMo5ODt2Zsy9D%2FClrJduMv9ee42Ig%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/127387877712?_skw=lego+2099&hash=item1da8e8c150%3Ag%3AhGoAAeSwIdVoveZu&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7niYyc%2FgYOPaqerraqHTJnl0FVVuDlS1XjIQsGx36lF864umAaRZCkZQVMSrI3yBqYWHI2F9AG5MLMj3ystt9VWU2RTL%2FVs1ycntkAA5XPGEHEFz7jFAiYD0hJYnf1rZe4gdo71ffFeEDp%2FLYe%2FI3zt3XH9nO3flnYtumCvxJc3dPFNh9VT6ia54GkZAfTwHFbk3WRlDddutlvVq%2F9ep%2BfBtZtaySFC67Xmgg6Ao23lLpIPCir03EDlxpnLy7IWC%2B9yYauInO1sAIrfG0ejX2FOhwpYJz4LeOCU3GayUMb0hA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO(R) Spider-Man - Spiderman 2099 - Miguel O`Hara -  colspi - 5 -Serie 71050"
     },
@@ -2615,7 +2615,7 @@
      "precio": 33.0,
      "envio": 0.0,
      "total": 33.0,
-     "url": "https://www.ebay.de/itm/366378905609?_skw=lego+75444&hash=item554de27009%3Ag%3AMKQAAeSwZe5q3-Ih&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lGOhafY5NB8JaWgvjd4SHNDXE7QfCD3kxU6AGLl%2B2coKwx7CSs6dyRsbqsq5TF%2Bo%2FpqMKN01zd4P7fga%2F9XmU29ySqoGQPfOq1ne94TWnX9dGqNdH2FkyywoJkf%2BOjGSkrHscW4cXmUpUE0Hu0mH54%2Bb7z4XrECzlCu9EgBPW%2BLZgIQdnFEvPxUSrYMeqL%2Fq%2Bpf8ba1fTLIaIG4iK%2BWGxfLQWKJ69H2yZbz0UPAWn6X3WvL4Th78%2F3QLLp99y8lO2zHE%2Ff1CZuxvSqhKOlmhofK4M613bTK13%2BT3mXZ6aYfw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/366378905609?_skw=lego+75444&hash=item554de27009%3Ag%3AMKQAAeSwZe5q3-Ih&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lGOhafY5NB8JaWgvjd4SHNDXE7QfCD3kxU6AGLl%2B2coKwx7CSs6dyRsbqsq5TF%2Bo%2FpqMKN01zd4P7fga%2F9XmU29ySqoGQPfOq1ne94TWnX9dGqNdH2FkyywoJkf%2BOjGSkRli6NqORzT9zLPPoeZBjQr8kBtLqwypUQCmjeqcgB1gNZ%2BVG6WmfL08X58ChFBne3j3MWohnsp23MdlRIh%2Fw9t6tGhXnRVPGtfcxTatwEcQru6hryxpphoRHojsChdxTQA4CSy2I9zTqdGrC7DubPry64JbtEooESjM3ojfMwPA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "6588614 LEGO® STAR WARS™ Angriff des AT-RT™ (75444), Bauset"
     }
@@ -2764,7 +2764,7 @@
      "precio": 14.99,
      "envio": 5.49,
      "total": 20.48,
-     "url": "https://www.ebay.de/itm/236628453770?_skw=lego+75437&hash=item371827a98a%3Ag%3AF8oAAeSw0SJpi2X3&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk4SvJz2j0Bx8Fig5NvswJ1PrcZr6YFBvurX6pA%2FZo5cR3JI6Unk4O62FFPC91QBh7c%2FfwPTBW%2BhVjqvRT1XvcDtaI%2FnwmICwO7j3s1u3QCOUxX8u5vxomayMQROep5mcG2YTrkJAghA9086XQZTlP%2F4YgqP3nZLEARO%2F7jNY%2FvA3GuTTgpOyc00qKkARfqznxEZTaAxwyCpZ9Sgg4wHpTGd%2BqfVWn5aYczw82LbHJcfaH1FBPgKgxjNx%2BZ27gyOvCkcZZRskmCCyqNZ%2FsrtFVOmcRdCKv3i5ryuEbMUR%2BpQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/236628453770?_skw=lego+75437&hash=item371827a98a%3Ag%3AF8oAAeSw0SJpi2X3&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kk4SvJz2j0Bx8Fig5NvswJ1PrcZr6YFBvurX6pA%2FZo5cR3JI6Unk4O62FFPC91QBh7c%2FfwPTBW%2BhVjqvRT1XvcDtaI%2FnwmICwO7j3s1u3QCOUxX8u5vxomayMQROep5mclyRzH205ssKDyhs7H3JWzm8p2QuoVUKmfYru99%2Bbacql0EuEgR2VkGo2zSJWXs8iSL%2B%2B3bNXEiLQbtf4sEJhHBq8RNx8NNqSFTE%2Fi1I9R%2BSW86fo3Y2EsLS%2FGjuEQGHl2Sig90YzQP7DdX2l5aqz7X5UCbtgyjWtm1sTvzeFtDg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO 75437 COBB VANTHS SPEEDER, OHNE CAD BANE - Siehe Beschreibung"
     },
@@ -4449,21 +4449,21 @@
     },
     {
      "tienda": "ebay",
+     "precio": 1.5,
+     "envio": 2.5,
+     "total": 4.0,
+     "url": "https://www.ebay.de/itm/146326976522?_skw=lego+21268&hash=item2211c4780a%3Ag%3AOuwAAeSw%7EJtq5PpY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "1x LEGO 21268 • Figurteil Haare Hair • beige • tan"
+    },
+    {
+     "tienda": "ebay",
      "precio": 12.0,
      "envio": 6.0,
      "total": 18.0,
      "url": "https://www.ebay.de/itm/128124550750?_skw=lego+21268&hash=item1dd4d17e5e%3Ag%3ANAoAAeSwwilp817a&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft: Das Babyschwein-Haus (21268)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 18.99,
-     "envio": 0.0,
-     "total": 18.99,
-     "url": "https://www.ebay.de/itm/357763707978?_skw=lego+21268&hash=item534c60f44a%3Ag%3ASwsAAeSwBPVrD1V9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21268 Das Babyschwein-Haus, Gamer Spielzeug für Kinder"
     }
    ],
    "u": "/de/set/21268-la-casa-cerdo-bebe/",
@@ -4804,9 +4804,9 @@
      "precio": 27.99,
      "envio": 0.0,
      "total": 27.99,
-     "url": "https://www.ebay.de/itm/267782694423?_skw=lego+42219&hash=item3e5917a617%3Ag%3AqIIAAeSwM0NqpFld&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/920131932821?_skw=lego+42219&hash=itemd63c231295%3Ag%3AhnkAAeSwfZhq9NEN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Technic Monster Jam Grave Digger Rückziehmotor Spielzeugauto Kinder 42219"
+     "titulo": "LEGO Technic Monster Jam Grave Digger Feuer Eis Monstertruck Rückziehmotor 42219"
     }
    ],
    "u": "/de/set/42219-monster-jam-grave-digger/",
@@ -5082,7 +5082,7 @@
      "precio": 18.53,
      "envio": 10.41,
      "total": 28.94,
-     "url": "https://www.ebay.de/itm/316138039217?_skw=lego+75402&hash=item499b4ba7b1%3Ag%3Ae6kAAOSwMJlniR%7EX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRyBfRCZjQWXTdpij235YrdeAWJte7nbIopGJ3SU0QgzwcxxN0L33xo6GA9F7ydiy%2Bj5cpdbxFfbNVGvdXSfoYg2tHfO6iVz%2F%2BO0XMjQ%2BonmD%2BRGLQSiIsw3vGpyTP9pzb3%2FVUUAb0j2vAX7%2F8ifgE1yXrUS9BtzHy3eFlpPge7WsbgZbVshWSqcNUbZrAu8OZzHWliw88kU4q5iSqmXBx%2BY3f06Zdgjk3psRvjtX7fjhpJzFKpWxPmMYJJMKrd9JwkBQGopjdXLYVjHBKnZKfF1kzBEpahaMpFY11dGXmrg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/316138039217?_skw=lego+75402&hash=item499b4ba7b1%3Ag%3Ae6kAAOSwMJlniR%7EX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kRyBfRCZjQWXTdpij235YrdeAWJte7nbIopGJ3SU0QgzwcxxN0L33xo6GA9F7ydiy%2Bj5cpdbxFfbNVGvdXSfoYg2tHfO6iVz%2F%2BO0XMjQ%2BonmD%2BRGLQSiIsw3vGpyTP9pxUMKAVJ1eLUONXRYK%2BcHAyxm%2FqWhTDYjF1xzaDnYUSyT05Lxwe1HmhxQoOaLoRUKLwzOqlNF6MMe29fIWIKk81E89q7XL72E22m4MEICsemf9CUC47pyz8WbsTsAlPC5qQUORh495je1cs25D22STwilB6GuC7i2XrLqgkPppN0Q%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Verstellbarer Aufsteller für LEGO Star Wars 75402 ARC-170"
     },
@@ -5556,7 +5556,7 @@
      "precio": 22.09,
      "envio": 6.19,
      "total": 28.28,
-     "url": "https://www.ebay.de/itm/226678197666?_skw=lego+10311&hash=item34c712cda2%3Ag%3A16wAAeSwt5Jn7R%7EU&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAvcaXw8nRXQH4fEYzAPdwRb9e2f5kufSBueX3gLc%2FKO69WaI9wi8RBaZf3FLFGq43RtZS7zQPKXAgG8ou1mZGSD9NlDS1uXkKx3%2Fc8Zv%2FB0%2FGCuT2MAUMdtduH0AkZKkW36dyxgm%2Bm09rwT4icfbCIMGQXXLo4lWBT0qlFoC%2F8spkdyCD6hOkVGxNXysOKsCbmNwZjrhzOGO0vXkluaLa3o8pz4Uog8NhjuOKntZNQP7PtYGyfb1X4vqraXq79AnWeR9iJE6BqLZvjHpssd3WX6xy4mBIx0EfxO8oHKQ7Jg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/226678197666?_skw=lego+10311&hash=item34c712cda2%3Ag%3A16wAAeSwt5Jn7R%7EU&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kAvcaXw8nRXQH4fEYzAPdwRb9e2f5kufSBueX3gLc%2FKO69WaI9wi8RBaZf3FLFGq43RtZS7zQPKXAgG8ou1mZGSD9NlDS1uXkKx3%2Fc8Zv%2FB0%2FGCuT2MAUMdtduH0AkZKl02Nlp96XZeWWvgbm2S%2BEzlXV%2BVaVBFAl4I3dsgBOIVecgk%2BUniGnwUIyXre0OdktdvczpgTnZL9O%2BVDAh9XSv%2FgCh2UsnDvyw7VrOUGbRoDJah6ZrUXYzs%2BgPL3jgghfSDe5qrw1BeL98XPw1XRd9x8%2BnuJ98miUfPPDewQfVLg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Botanical Collection 10311 Orchidee Bausatz Mehrfarbig"
     },
@@ -5603,18 +5603,18 @@
      "precio": 13.99,
      "envio": 0.0,
      "total": 13.99,
-     "url": "https://www.ebay.de/itm/257881987289?_skw=lego+11506&hash=item3c0af6d8d9%3Ag%3A7mEAAeSw9yprD%7E9g&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/128210032839?_skw=lego+11506&hash=item1dd9e9d8c7%3Ag%3AvPwAAeSwatdrArVb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Botanicals 11506 Schaukelnde Pflanzen Klemmbausteine Bausatz"
+     "titulo": "LEGO Botanicals Rocking Plants Artificial Flowers Set (11506)"
     },
     {
      "tienda": "ebay",
      "precio": 13.99,
      "envio": 0.0,
      "total": 13.99,
-     "url": "https://www.ebay.de/itm/128210032839?_skw=lego+11506&hash=item1dd9e9d8c7%3Ag%3AvPwAAeSwatdrArVb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/257881987289?_skw=lego+11506&hash=item3c0af6d8d9%3Ag%3A7mEAAeSw9yprD%7E9g&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Botanicals Rocking Plants Artificial Flowers Set (11506)"
+     "titulo": "LEGO Botanicals 11506 Schaukelnde Pflanzen Klemmbausteine Bausatz"
     },
     {
      "tienda": "ebay",
@@ -7942,7 +7942,7 @@
      "precio": 19.9,
      "envio": 3.95,
      "total": 23.85,
-     "url": "https://www.ebay.de/itm/374547121488?_skw=lego+41717&hash=item5734bf8550%3Ag%3A8RwAAOSwksxkBNqz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/374547121488?_skw=lego+41717&hash=item5734bf8550%3Ag%3A8RwAAOSwksxkBNqz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7kqFrBe8ymLUAyTfueTidTXSN27dMOBcQsbJLprM7LxYtbQRVoM6%2FYOHEiTVEFwpzPX2sruYDC0y20YABUov9zZr%2BXiY9AKv80vJBBz0jan%2Fw5YXrHbSGiGteBk0mKOuE9S3G6HIqQX%2Bqu2%2BFWNd3Or9iGDRiSvizj4MnGNVeiOpBTas7bLJF%2F7jUw3zpM5HtZiZB01b3soUMkc%2F3iwg2ZrtclJf5I9k6MpASW6xmZbYDcrKb6Sq8tc8uRngA%2F2%2BVyhpCyZ1qvZgbg2UHB9h6cr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO® Giraffe und Zebra Friends 41717  Tiere Figuren Safari Zoo"
     },
@@ -8322,7 +8322,7 @@
      "precio": 94.99,
      "envio": 0.0,
      "total": 94.99,
-     "url": "https://www.ebay.de/itm/800597343089?_skw=lego+10358&hash=itemba6751fb71%3Ag%3ACYcAAeSwRjVqlw4x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k4OadULVpFTLOyxdzwbhXnjr%2BnnEN2PeI9TPZeolAUEDG%2B%2B48Ss4WJcImoMXidkmDjjTSQfg6MwABH0sPKgn%2Bmu8rlEpFzeJBaameUc%2Fk6ON4CglLxz9xuOTWxXC7HvmH26Uq%2FsNqZbf4O5QQ13QFFkW5P7uU%2BF5GWNaGL0%2Fykw%2B7NrWYdg1xVZU8C93FMLzcsqTrJLISCul0Tx314SB00UqxQ8jyTa9DxtdqVB0t%2FDxwS1H1dUwGwE%2BlMLVnxTqFgyYrFqizxu5uTG%2BBilLGAehqxJIQjs4kRvVnXMoOXHg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/800597343089?_skw=lego+10358&hash=itemba6751fb71%3Ag%3ACYcAAeSwRjVqlw4x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k4OadULVpFTLOyxdzwbhXnjr%2BnnEN2PeI9TPZeolAUEDG%2B%2B48Ss4WJcImoMXidkmDjjTSQfg6MwABH0sPKgn%2Bmu8rlEpFzeJBaameUc%2Fk6ON4CglLxz9xuOTWxXC7HvmFe%2BBtXfg09IqqipdyMA6l%2FU56XzgKOJlLII84p5OMGPQ7jAkZKhlwOR9Vbs6eNjcqbZKd9qs0H3Hy%2FAfcJJ%2FbWQFIVdZMY7r%2FpG4fiF7chh%2BTukCriL12rucI3SiUrPhDjH5Y3vRVZ6IQSbTe8Odg%2FbAH6w24ukzklU72ggtsIBQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "Nifeliz (10358) 🛣️ Deutscher Sportwagen GTR 🚦 1.587 Klemmbausteine"
     },
@@ -8840,7 +8840,7 @@
      "precio": 39.99,
      "envio": 6.19,
      "total": 46.18,
-     "url": "https://www.ebay.de/itm/318154539775?_skw=lego+71811&hash=item4a137d02ff%3Ag%3AjUkAAeSwEJpp39U8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m19yTy%2BFYcmjefmQGZ6KbFbmr6n6Bhs3Y4MZBww7JXwkRXWGLiT5UvSVfn4%2FxtI1yZNE9E1FA11jr36KAIix58bt2P0kGqdF8Ue8A5CABJPQ7VEv1ZvPH9HLDJwCzBziNaPtwzN4P1k3uzj3R0ADCsgbd08Q0veAW7WgwFmHInhkYMSqmfAnKhvaB0yq%2F5Uq8koI4AQ8pKQIBWTOO3cPGIqd%2BiEtN2BZ0krOGkgkx3iGXm12MFVhTCpWQHxJYvUcowuGebv2qK1aqiYlRQ9duRxABSMt%2BrP%2BhydWnwIFPipw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/318154539775?_skw=lego+71811&hash=item4a137d02ff%3Ag%3AjUkAAeSwEJpp39U8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m19yTy%2BFYcmjefmQGZ6KbFbmr6n6Bhs3Y4MZBww7JXwkRXWGLiT5UvSVfn4%2FxtI1yZNE9E1FA11jr36KAIix58bt2P0kGqdF8Ue8A5CABJPQ7VEv1ZvPH9HLDJwCzBziObqjazIbyk9ys3s6w0NG5xOJYv%2BdtS1ryP3MX%2ByepooU2sJhk8Oj711GSMp%2BO09Up6KauVgpgKK6t%2FZtH3b4%2FuN7RVu0tvACvkenA5qvuyyK%2FRdIJJejAm0jyszyXe%2BaLrVYKEIYpt7XpvEB%2BpvcJnBMRTHXjS6%2BO9KDESjay5ug%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO NINJAGO: Arins Ninja-Geländebuggy (71811)"
     }
@@ -9850,7 +9850,7 @@
      "precio": 36.99,
      "envio": 0.0,
      "total": 36.99,
-     "url": "https://www.ebay.de/itm/900139871035?_skw=lego+77238&hash=itemd194846b3b%3Ag%3ATB8AAeSw40drECva&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "url": "https://www.ebay.de/itm/227643207991?_skw=lego+77238&hash=item350097b137%3Ag%3A8kYAAeSwSkhrEDUV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions 77238 Lamborghini Revuelto und Huracán STO Klemmbausteine"
     }
@@ -10120,9 +10120,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-112278.htm",
      "stock": true,
      "titulo": null
@@ -10980,9 +10980,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 109.79,
+     "precio": 107.99,
      "envio": 0.0,
-     "total": 109.79,
+     "total": 107.99,
      "url": "https://www.juguetilandia.de/produkt/x-131638.htm",
      "stock": true,
      "titulo": null
@@ -12240,9 +12240,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.de/produkt/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -12568,8 +12568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Formula 1 F1-Autos Williams Racing und Haas F1",
    "u": "/de/set/n-lego-city-formula-1-coches-de-f1-williams-racing-y-haas-f1-city-form/",
-   "n": "City Formula 1 Coches de F1 Williams Racing y Haas F1"
+   "n": "City Formula 1 F1-Autos Williams Racing und Haas F1"
   },
   {
    "id": "n:lego city formula 1 piloto de f1 con coche mclaren",
@@ -12587,8 +12588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Formula 1 F1-Pilot mit McLaren Auto",
    "u": "/de/set/n-lego-city-formula-1-piloto-de-f1-con-coche-mclaren-city-formula-1-pi/",
-   "n": "City Formula 1 Piloto de F1 con Coche McLaren"
+   "n": "City Formula 1 F1-Pilot mit McLaren Auto"
   },
   {
    "id": "n:lego city furgoneta de transporte penitenciario de polic a",
@@ -12606,8 +12608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Polizeigefangenentransporter",
    "u": "/de/set/n-lego-city-furgoneta-de-transporte-penitenciario-de-polic-a-furgoneta/",
-   "n": "Furgoneta de Transporte Penitenciario de Policía"
+   "n": "City Polizeigefangenentransporter"
   },
   {
    "id": "n:lego city helic ptero de guardacostas",
@@ -12625,8 +12628,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Küstenwache-Hubschrauber",
    "u": "/de/set/n-lego-city-helic-ptero-de-guardacostas-helicoptero-de-guardacostas/",
-   "n": "Helicóptero de Guardacostas"
+   "n": "City Küstenwache-Hubschrauber"
   },
   {
    "id": "60411",
@@ -12644,6 +12648,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Feuerwehr-Rettungshubschrauber 60411",
    "u": "/de/set/60411-helicoptero-de-rescate-de-bomberos/",
    "n": "Fire Rescue Helicopter"
   },
@@ -12663,8 +12668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Betonmischer",
    "u": "/de/set/n-lego-city-hormigonera-hormigonera/",
-   "n": "Hormigonera"
+   "n": "City Betonmischer"
   },
   {
    "id": "n:lego city jet vs coche",
@@ -12682,8 +12688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Jet vs Auto",
    "u": "/de/set/n-lego-city-jet-vs-coche-jet-vs-coche/",
-   "n": "Jet vs Coche"
+   "n": "City Jet vs Auto"
   },
   {
    "id": "n:lego city persecuci n en moto de policia",
@@ -12701,8 +12708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Polizei-Motorrad Verfolgungsjagd",
    "u": "/de/set/n-lego-city-persecuci-n-en-moto-de-policia-persecucion-en-moto-de-poli/",
-   "n": "Persecución en Moto de Policia"
+   "n": "City Polizei-Motorrad Verfolgungsjagd"
   },
   {
    "id": "60312",
@@ -12720,6 +12728,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Polizeiauto 60312",
    "u": "/de/set/60312-police-coche-de-policia/",
    "n": "Police Car"
   },
@@ -12739,8 +12748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Schneepflug",
    "u": "/de/set/n-lego-city-quitanieves-quitanieves/",
-   "n": "Quitanieves"
+   "n": "City Schneepflug"
   },
   {
    "id": "n:lego city remix avi n cami n t cnico y aerodeslizador",
@@ -12758,8 +12768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Remix: Flugzeug Technischer LKW und Luftkissenfahrzeug",
    "u": "/de/set/n-lego-city-remix-avi-n-cami-n-t-cnico-y-aerodeslizador-remix-avion-ca/",
-   "n": "Remix: Avión Camión Técnico y Aerodeslizador"
+   "n": "City Remix: Flugzeug Technischer LKW und Luftkissenfahrzeug"
   },
   {
    "id": "n:lego city remix helic ptero cami n de bomberos y submarino",
@@ -12777,8 +12788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Remix: Hubschrauber Feuerwehrwagen und U-Boot",
    "u": "/de/set/n-lego-city-remix-helic-ptero-cami-n-de-bomberos-y-submarino-remix-hel/",
-   "n": "Remix: Helicóptero Camión de Bomberos y Submarino"
+   "n": "City Remix: Hubschrauber Feuerwehrwagen und U-Boot"
   },
   {
    "id": "n:lego city rides veh culos cami n de bomberos",
@@ -12796,8 +12808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Rides Fahrzeuge: Feuerwehrwagen",
    "u": "/de/set/n-lego-city-rides-veh-culos-cami-n-de-bomberos-rides-vehiculos-camion/",
-   "n": "Rides Vehículos: Camión de Bomberos"
+   "n": "City Rides Fahrzeuge: Feuerwehrwagen"
   },
   {
    "id": "n:lego city rides veh culos cargadora de obra",
@@ -12815,8 +12828,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Rides Fahrzeuge: Radlader",
    "u": "/de/set/n-lego-city-rides-veh-culos-cargadora-de-obra-rides-vehiculos-cargador/",
-   "n": "Rides Vehículos: Cargadora de Obra"
+   "n": "City Rides Fahrzeuge: Radlader"
   },
   {
    "id": "n:lego city rides veh culos coche de carreras de videojuegos",
@@ -12834,8 +12848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Rides Fahrzeuge: Videospiel-Rennwagen",
    "u": "/de/set/n-lego-city-rides-veh-culos-coche-de-carreras-de-videojuegos-rides-veh/",
-   "n": "Rides Vehículos: Coche de Carreras de Videojuegos"
+   "n": "City Rides Fahrzeuge: Videospiel-Rennwagen"
   },
   {
    "id": "n:lego city rides veh culos furgoneta de polic a",
@@ -12853,8 +12868,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Rides Fahrzeuge: Polizeitransporter",
    "u": "/de/set/n-lego-city-rides-veh-culos-furgoneta-de-polic-a-rides-vehiculos-furgo/",
-   "n": "Rides Vehículos: Furgoneta de Policía"
+   "n": "City Rides Fahrzeuge: Polizeitransporter"
   },
   {
    "id": "60341",
@@ -12872,6 +12888,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Stuntz Stunt Challenge: Takedown 60341",
    "u": "/de/set/60341-stuntz-desafio-acrobatico-derribo/",
    "n": "The Knockdown Stunt Challenge"
   },
@@ -12891,6 +12908,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Stuntz Stunt Track mit Doppel Kurven 60339",
    "u": "/de/set/60339-stuntz-pista-acrobatica-con-doble-rizo/",
    "n": "Double Loop Stunt Arena"
   },
@@ -12910,8 +12928,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Elektro-Supersportwagen",
    "u": "/de/set/n-lego-city-supercoche-el-ctrico-supercoche-electrico/",
-   "n": "Supercoche Eléctrico"
+   "n": "City Elektro-Supersportwagen"
   },
   {
    "id": "n:lego city tractor",
@@ -12929,8 +12948,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Traktor",
    "u": "/de/set/n-lego-city-tractor-tractor/",
-   "n": "Tractor"
+   "n": "City Traktor"
   },
   {
    "id": "n:lego city tranv a cl sico de la costa",
@@ -12948,8 +12968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Küstenstraßenbahn",
    "u": "/de/set/n-lego-city-tranv-a-cl-sico-de-la-costa-tranvia-clasico-de-la-costa/",
-   "n": "Tranvía Clásico de la Costa"
+   "n": "City Küstenstraßenbahn"
   },
   {
    "id": "n:lego city tren de vapor cl sico",
@@ -12967,8 +12988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Klassische Dampflokomotive",
    "u": "/de/set/n-lego-city-tren-de-vapor-cl-sico-tren-de-vapor-clasico/",
-   "n": "Tren de Vapor Clásico"
+   "n": "City Klassische Dampflokomotive"
   },
   {
    "id": "n:lego city t nel de autolavado",
@@ -12986,8 +13008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "City Waschanlage",
    "u": "/de/set/n-lego-city-t-nel-de-autolavado-tunel-de-autolavado/",
-   "n": "Túnel de Autolavado"
+   "n": "City Waschanlage"
   },
   {
    "id": "n:lego classic amigos nutritivos creativos",
@@ -13005,8 +13028,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Classic Kreative Nahrungsfreunde",
    "u": "/de/set/n-lego-classic-amigos-nutritivos-creativos-classic-amigos-nutritivos-c/",
-   "n": "Classic Amigos Nutritivos Creativos"
+   "n": "Classic Kreative Nahrungsfreunde"
   },
   {
    "id": "11025",
@@ -13024,6 +13048,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Classic Blaues Basis 11025",
    "u": "/de/set/11025-classic-base-color-azul/",
    "n": "Blue Baseplate"
   },
@@ -13043,8 +13068,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Classic Kreative Dinosaurier",
    "u": "/de/set/n-lego-classic-dinosaurios-creativos-classic-dinosaurios-creativos/",
-   "n": "Classic Dinosaurios Creativos"
+   "n": "Classic Kreative Dinosaurier"
   },
   {
    "id": "n:lego classic ladrillos creativos a todo color",
@@ -13062,8 +13088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Classic Kreative bunte Bausteine",
    "u": "/de/set/n-lego-classic-ladrillos-creativos-a-todo-color-classic-ladrillos-crea/",
-   "n": "Classic Ladrillos Creativos a Todo Color"
+   "n": "Classic Kreative bunte Bausteine"
   },
   {
    "id": "n:lego corona de halloween",
@@ -13081,8 +13108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Halloween-Kranz",
    "u": "/de/set/n-lego-corona-de-halloween-corona-de-halloween/",
-   "n": "Corona de Halloween"
+   "n": "Halloween-Kranz"
   },
   {
    "id": "n:lego creator 3 en 1 animales marinos hermosos delfines",
@@ -13100,8 +13128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Meerestiere: Wunderschöne Delfine",
    "u": "/de/set/n-lego-creator-3-en-1-animales-marinos-hermosos-delfines-creator-3-en/",
-   "n": "Creator 3 en 1 Animales Marinos: Hermosos Delfines"
+   "n": "Creator 3-in-1 Meerestiere: Wunderschöne Delfine"
   },
   {
    "id": "n:lego creator 3 en 1 barco pirata cl sico",
@@ -13119,8 +13148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Klassisches Piratenschiff",
    "u": "/de/set/n-lego-creator-3-en-1-barco-pirata-cl-sico-creator-3-en-1-barco-pirata/",
-   "n": "Creator 3 en 1 Barco Pirata Clásico"
+   "n": "Creator 3-in-1 Klassisches Piratenschiff"
   },
   {
    "id": "n:lego creator 3 en 1 bolso de dise o art stico con compartimento",
@@ -13138,8 +13168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Design-Handtasche mit Aufbewahrungsfach",
    "u": "/de/set/n-lego-creator-3-en-1-bolso-de-dise-o-art-stico-con-compartimento-crea/",
-   "n": "Creator 3 en 1 Bolso de Diseño Artístico con Compartimento"
+   "n": "Creator 3-in-1 Design-Handtasche mit Aufbewahrungsfach"
   },
   {
    "id": "n:lego creator 3 en 1 caballo noble",
@@ -13157,8 +13188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3 in 1 Edles Pferd",
    "u": "/de/set/n-lego-creator-3-en-1-caballo-noble-creator-3-en-1-caballo-noble/",
-   "n": "Creator 3 en 1 Caballo Noble"
+   "n": "Creator 3 in 1 Edles Pferd"
   },
   {
    "id": "n:lego creator 3 en 1 castillo medieval de los caballeros del corcel",
@@ -13176,8 +13208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Mittelalterliche Ritterburg",
    "u": "/de/set/n-lego-creator-3-en-1-castillo-medieval-de-los-caballeros-del-corcel-c/",
-   "n": "Creator 3 en 1 Castillo Medieval de los Caballeros del Corcel"
+   "n": "Creator 3-in-1 Mittelalterliche Ritterburg"
   },
   {
    "id": "n:lego creator 3 en 1 consola de videojuegos retro",
@@ -13195,27 +13228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Retro-Videospielkonsole",
    "u": "/de/set/n-lego-creator-3-en-1-consola-de-videojuegos-retro-creator-3-en-1-cons/",
-   "n": "Creator 3 en 1 Consola de Videojuegos Retro"
-  },
-  {
-   "id": "n:lego creator 3 en 1 fauna salvaje ara a misteriosa",
-   "set": null,
-   "nombre": "Creator 3 en 1 Fauna Salvaje: Araña Misteriosa",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980154g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 11.69,
-     "envio": 9.99,
-     "total": 21.68,
-     "url": "https://www.juguetilandia.de/produkt/x-129868.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-creator-3-en-1-fauna-salvaje-ara-a-misteriosa-creator-3-en-1-fa/",
-   "n": "Creator 3 en 1 Fauna Salvaje: Araña Misteriosa"
+   "n": "Creator 3-in-1 Retro-Videospielkonsole"
   },
   {
    "id": "n:lego creator 3 en 1 fauna salvaje colibr de colores",
@@ -13233,8 +13248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3 in 1 Wilde Tiere: Bunter Kolibri",
    "u": "/de/set/n-lego-creator-3-en-1-fauna-salvaje-colibr-de-colores-creator-3-en-1-f/",
-   "n": "Creator 3 en 1 Fauna Salvaje: Colibrí de Colores"
+   "n": "Creator 3 in 1 Wilde Tiere: Bunter Kolibri"
   },
   {
    "id": "n:lego creator 3 en 1 fauna salvaje familia de pandas",
@@ -13252,27 +13268,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Wilde Fauna: Pandafamilie",
    "u": "/de/set/n-lego-creator-3-en-1-fauna-salvaje-familia-de-pandas-creator-3-en-1-f/",
-   "n": "Creator 3 en 1 Fauna Salvaje: Familia de Pandas"
-  },
-  {
-   "id": "n:lego creator 3 en 1 fauna salvaje flamenco rosa",
-   "set": null,
-   "nombre": "Creator 3 en 1 Fauna Salvaje: Flamenco Rosa",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980171g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 22.49,
-     "envio": 9.99,
-     "total": 32.48,
-     "url": "https://www.juguetilandia.de/produkt/x-129871.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-creator-3-en-1-fauna-salvaje-flamenco-rosa-creator-3-en-1-fauna/",
-   "n": "Creator 3 en 1 Fauna Salvaje: Flamenco Rosa"
+   "n": "Creator 3-in-1 Wilde Fauna: Pandafamilie"
   },
   {
    "id": "n:lego creator 3 en 1 fauna salvaje le n majestuoso",
@@ -13290,8 +13288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Wilde Tiere: Majestätischer Löwe",
    "u": "/de/set/n-lego-creator-3-en-1-fauna-salvaje-le-n-majestuoso-creator-3-en-1-fau/",
-   "n": "Creator 3 en 1 Fauna Salvaje: León Majestuoso"
+   "n": "Creator 3-in-1 Wilde Tiere: Majestätischer Löwe"
   },
   {
    "id": "n:lego creator 3 en 1 fauna salvaje tuc n tropical",
@@ -13309,8 +13308,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Wildtiere: Tropischer Tukan",
    "u": "/de/set/n-lego-creator-3-en-1-fauna-salvaje-tuc-n-tropical-creator-3-en-1-faun/",
-   "n": "Creator 3 en 1 Fauna Salvaje: Tucán Tropical"
+   "n": "Creator 3-in-1 Wildtiere: Tropischer Tukan"
   },
   {
    "id": "n:lego creator 3 en 1 feroz tibur n con cofre del tesoro",
@@ -13320,16 +13320,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 31.89,
+     "precio": 31.49,
      "envio": 9.99,
-     "total": 41.88,
+     "total": 41.48,
      "url": "https://www.juguetilandia.de/produkt/x-135132.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Wildes Hai mit Schatztruhe",
    "u": "/de/set/n-lego-creator-3-en-1-feroz-tibur-n-con-cofre-del-tesoro-creator-3-en/",
-   "n": "Creator 3 en 1 Feroz Tiburón con Cofre del Tesoro"
+   "n": "Creator 3-in-1 Wildes Hai mit Schatztruhe"
   },
   {
    "id": "n:lego creator 3 en 1 frasco decorativo de perfume floral",
@@ -13347,8 +13348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Dekorativer Parfümflakon mit Blumen",
    "u": "/de/set/n-lego-creator-3-en-1-frasco-decorativo-de-perfume-floral-creator-3-en/",
-   "n": "Creator 3 en 1 Frasco Decorativo de Perfume Floral"
+   "n": "Creator 3-in-1 Dekorativer Parfümflakon mit Blumen"
   },
   {
    "id": "n:lego creator 3 en 1 gato juguet n",
@@ -13366,8 +13368,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1: Verspielte Katze",
    "u": "/de/set/n-lego-creator-3-en-1-gato-juguet-n-creator-3-en-1-gato-jugueton/",
-   "n": "Creator 3 en 1 Gato Juguetón"
+   "n": "Creator 3-in-1: Verspielte Katze"
   },
   {
    "id": "n:lego creator 3 en 1 lindo conejito",
@@ -13385,8 +13388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1: Niedliches Kaninchen",
    "u": "/de/set/n-lego-creator-3-en-1-lindo-conejito-creator-3-en-1-lindo-conejito/",
-   "n": "Creator 3 en 1 Lindo Conejito"
+   "n": "Creator 3-in-1: Niedliches Kaninchen"
   },
   {
    "id": "n:lego creator 3 en 1 lindo h mster con flor",
@@ -13404,8 +13408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3 in 1 Niedlicher Hamster mit Blume",
    "u": "/de/set/n-lego-creator-3-en-1-lindo-h-mster-con-flor-creator-3-en-1-lindo-hams/",
-   "n": "Creator 3 en 1 Lindo Hámster con Flor"
+   "n": "Creator 3 in 1 Niedlicher Hamster mit Blume"
   },
   {
    "id": "n:lego creator 3 en 1 mansi n encantada",
@@ -13423,8 +13428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Spukvilla",
    "u": "/de/set/n-lego-creator-3-en-1-mansi-n-encantada-creator-3-en-1-mansion-encanta/",
-   "n": "Creator 3 en 1 Mansión Encantada"
+   "n": "Creator 3-in-1 Spukvilla"
   },
   {
    "id": "n:lego creator 3 en 1 piano musical decorativo con gato",
@@ -13442,8 +13448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Dekoratives Klavier mit Katze",
    "u": "/de/set/n-lego-creator-3-en-1-piano-musical-decorativo-con-gato-creator-3-en-1/",
-   "n": "Creator 3 en 1 Piano Musical Decorativo con Gato"
+   "n": "Creator 3-in-1 Dekoratives Klavier mit Katze"
   },
   {
    "id": "n:lego creator 3 en 1 simp ticos animales cachorro juguet n",
@@ -13461,8 +13468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Süße Tiere: Verspielter Welpe",
    "u": "/de/set/n-lego-creator-3-en-1-simp-ticos-animales-cachorro-juguet-n-creator-3/",
-   "n": "Creator 3 en 1 Simpáticos Animales: Cachorro Juguetón"
+   "n": "Creator 3-in-1 Süße Tiere: Verspielter Welpe"
   },
   {
    "id": "n:lego creator 3 en 1 tel fono retro",
@@ -13480,8 +13488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Retro-Telefon",
    "u": "/de/set/n-lego-creator-3-en-1-tel-fono-retro-creator-3-en-1-telefono-retro/",
-   "n": "Creator 3 en 1 Teléfono Retro"
+   "n": "Creator 3-in-1 Retro-Telefon"
   },
   {
    "id": "n:lego creator pintura decorativa de arte floral",
@@ -13499,8 +13508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator 3-in-1 Dekoratives Blumenkunstwerk",
    "u": "/de/set/n-lego-creator-pintura-decorativa-de-arte-floral-creator-pintura-decor/",
-   "n": "Creator Pintura Decorativa de Arte Floral"
+   "n": "Creator 3-in-1 Dekoratives Blumenkunstwerk"
   },
   {
    "id": "n:lego creator tortuga con flor de nen far",
@@ -13518,8 +13528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Creator Schildkröte mit Seerosenblume",
    "u": "/de/set/n-lego-creator-tortuga-con-flor-de-nen-far-creator-tortuga-con-flor-de/",
-   "n": "Creator Tortuga con Flor de Nenúfar"
+   "n": "Creator Schildkröte mit Seerosenblume"
   },
   {
    "id": "n:lego dc batman batm vil de batman v superman",
@@ -13537,8 +13548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "DC Batman Batmobil aus Batman v Superman",
    "u": "/de/set/n-lego-dc-batman-batm-vil-de-batman-v-superman-dc-batman-batmovil-de-b/",
-   "n": "DC Batman Batmóvil de Batman v Superman"
+   "n": "DC Batman Batmobil aus Batman v Superman"
   },
   {
    "id": "n:lego dc batman batm vil de the batman",
@@ -13556,8 +13568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "DC Batman Batmobil aus Batman v Superman",
    "u": "/de/set/n-lego-dc-batman-batm-vil-de-the-batman-dc-batman-batmovil-de-the-batm/",
-   "n": "DC Batman Batmóvil de The Batman"
+   "n": "DC Batman Batmobil aus Batman v Superman"
   },
   {
    "id": "n:lego disney 101 d lmatas cachorro de 101 d lmatas",
@@ -13575,8 +13588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney 101 Dalmatiner Welpe aus 101 Dalmatiner",
    "u": "/de/set/n-lego-disney-101-d-lmatas-cachorro-de-101-d-lmatas-101-dalmatas-cacho/",
-   "n": "101 Dálmatas Cachorro de 101 Dálmatas"
+   "n": "Disney 101 Dalmatiner Welpe aus 101 Dalmatiner"
   },
   {
    "id": "n:lego disney casa de la aldea y barco",
@@ -13594,8 +13608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Dorfhaus und Boot",
    "u": "/de/set/n-lego-disney-casa-de-la-aldea-y-barco-casa-de-la-aldea-y-barco/",
-   "n": "Casa de la Aldea y Barco"
+   "n": "Disney Dorfhaus und Boot"
   },
   {
    "id": "n:lego disney castillo encantado de bella y bestia",
@@ -13613,8 +13628,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Das verzauberte Schloss von Die Schöne und das Biest",
    "u": "/de/set/n-lego-disney-castillo-encantado-de-bella-y-bestia-castillo-encantado/",
-   "n": "Castillo Encantado de Bella y Bestia"
+   "n": "Disney Das verzauberte Schloss von Die Schöne und das Biest"
   },
   {
    "id": "n:lego disney castillo de rapunzel",
@@ -13632,8 +13648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Rapunzels Schloss",
    "u": "/de/set/n-lego-disney-castillo-de-rapunzel-castillo-de-rapunzel/",
-   "n": "Castillo de Rapunzel"
+   "n": "Disney Rapunzels Schloss"
   },
   {
    "id": "n:lego disney cinderella animal friends castle",
@@ -13651,8 +13668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Cinderellas Schloss und ihre tierischen Freunde",
    "u": "/de/set/n-lego-disney-cinderella-animal-friends-castle-cinderella-animal-frien/",
-   "n": "Cinderella Animal Friends Castle"
+   "n": "Disney Cinderellas Schloss und ihre tierischen Freunde"
   },
   {
    "id": "n:lego disney diversi n en la playa con lilo y stitch",
@@ -13670,27 +13688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Strandspaß mit Lilo und Stitch",
    "u": "/de/set/n-lego-disney-diversi-n-en-la-playa-con-lilo-y-stitch-diversion-en-la/",
-   "n": "Diversión en la Playa con Lilo y Stitch"
-  },
-  {
-   "id": "n:lego disney frozen divertido p cnic de olaf y bruni",
-   "set": null,
-   "nombre": "Disney Frozen Divertido Pícnic de Olaf y Bruni",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999985928g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.de/produkt/x-135065.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-disney-frozen-divertido-p-cnic-de-olaf-y-bruni-frozen-divertido/",
-   "n": "Frozen Divertido Pícnic de Olaf y Bruni"
+   "n": "Disney Strandspaß mit Lilo und Stitch"
   },
   {
    "id": "n:lego disney kakamora",
@@ -13708,27 +13708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Kakamora",
    "u": "/de/set/n-lego-disney-kakamora-kakamora/",
-   "n": "Kakamora"
-  },
-  {
-   "id": "n:lego disney los aristogatos adorable marie",
-   "set": null,
-   "nombre": "Disney Los Aristogatos: Adorable Marie",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999985940g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 35.99,
-     "envio": 9.99,
-     "total": 45.98,
-     "url": "https://www.juguetilandia.de/produkt/x-135064.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-disney-los-aristogatos-adorable-marie-los-aristogatos-adorable/",
-   "n": "Los Aristogatos: Adorable Marie"
+   "n": "Disney Kakamora"
   },
   {
    "id": "n:lego disney mini anna y elsa",
@@ -13746,8 +13728,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Mini Anna und Elsa",
    "u": "/de/set/n-lego-disney-mini-anna-y-elsa-mini-anna-y-elsa/",
-   "n": "Mini Anna y Elsa"
+   "n": "Disney Mini Anna und Elsa"
   },
   {
    "id": "n:lego disney mini bella y tiana con castillo",
@@ -13765,8 +13748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Prinzessin Mini Bella und Tiana mit Schloss",
    "u": "/de/set/n-lego-disney-mini-bella-y-tiana-con-castillo-mini-bella-y-tiana-con-c/",
-   "n": "Mini Bella y Tiana con Castillo"
+   "n": "Disney Prinzessin Mini Bella und Tiana mit Schloss"
   },
   {
    "id": "n:lego disney mini jasmine y rapunzel",
@@ -13784,8 +13768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Mini Jasmine und Rapunzel",
    "u": "/de/set/n-lego-disney-mini-jasmine-y-rapunzel-mini-jasmine-y-rapunzel/",
-   "n": "Mini Jasmine y Rapunzel"
+   "n": "Disney Mini Jasmine und Rapunzel"
   },
   {
    "id": "n:lego disney pesadilla antes de navidad maceta de sally",
@@ -13803,8 +13788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Nightmare Before Christmas Sallys Blumentopf",
    "u": "/de/set/n-lego-disney-pesadilla-antes-de-navidad-maceta-de-sally-pesadilla-ant/",
-   "n": "Pesadilla Antes de Navidad Maceta de Sally"
+   "n": "Disney Nightmare Before Christmas Sallys Blumentopf"
   },
   {
    "id": "n:lego disney pixar up kevin y dug",
@@ -13822,8 +13808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Pixar Up Kevin und Dug",
    "u": "/de/set/n-lego-disney-pixar-up-kevin-y-dug-pixar-up-kevin-y-dug/",
-   "n": "Pixar Up Kevin y Dug"
+   "n": "Disney Pixar Up Kevin und Dug"
   },
   {
    "id": "43276",
@@ -13841,6 +13828,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Princess Schneewittchens Schmuckkästchen 43276",
    "u": "/de/set/43276-princess-joyero-de-blancanieves/",
    "n": "Snow White's Jewellery Box"
   },
@@ -13860,8 +13848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Princess Kleid von Aschenputtel",
    "u": "/de/set/n-lego-disney-princess-traje-de-cenicienta-princess-traje-de-cenicient/",
-   "n": "Princess Traje de Cenicienta"
+   "n": "Disney Princess Kleid von Aschenputtel"
   },
   {
    "id": "n:lego disney pua",
@@ -13879,6 +13868,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Pua",
    "u": "/de/set/n-lego-disney-pua-disney-pua/",
    "n": "Disney Pua"
   },
@@ -13898,8 +13888,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Stitch Angel",
    "u": "/de/set/n-lego-disney-stitch-angel-stitch-angel/",
-   "n": "Stitch Angel"
+   "n": "Disney Stitch Angel"
   },
   {
    "id": "n:lego disney stitch casa en la playa de lilo y stitch",
@@ -13917,8 +13908,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Stitch Strandhaus von Lilo & Stitch",
    "u": "/de/set/n-lego-disney-stitch-casa-en-la-playa-de-lilo-y-stitch-stitch-casa-en/",
-   "n": "Stitch Casa en la Playa de Lilo y Stitch"
+   "n": "Disney Stitch Strandhaus von Lilo & Stitch"
   },
   {
    "id": "n:lego disney stitch y scrump",
@@ -13936,8 +13928,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Stitch und Scrump",
    "u": "/de/set/n-lego-disney-stitch-y-scrump-stitch-y-scrump/",
-   "n": "Stitch y Scrump"
+   "n": "Disney Stitch und Scrump"
   },
   {
    "id": "n:lego disney trajes de mal fica y cruela de vil",
@@ -13955,8 +13948,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Outfits von Maleficent und Cruella De Vil",
    "u": "/de/set/n-lego-disney-trajes-de-mal-fica-y-cruela-de-vil-trajes-de-malefica-y/",
-   "n": "Trajes de Maléfica y Cruela De Vil"
+   "n": "Disney Outfits von Maleficent und Cruella De Vil"
   },
   {
    "id": "n:lego disney vaiana 2 barcaza de los kakamora",
@@ -13974,8 +13968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Vaiana 2 Kakamora-Barke",
    "u": "/de/set/n-lego-disney-vaiana-2-barcaza-de-los-kakamora-vaiana-2-barcaza-de-los/",
-   "n": "Vaiana 2 Barcaza de los Kakamora"
+   "n": "Disney Vaiana 2 Kakamora-Barke"
   },
   {
    "id": "n:lego disney vaiana 2 canoa de aventuras de vaiana",
@@ -13993,8 +13988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Vaiana 2 Vaianas Abenteuer-Kanu",
    "u": "/de/set/n-lego-disney-vaiana-2-canoa-de-aventuras-de-vaiana-vaiana-2-canoa-de/",
-   "n": "Vaiana 2 Canoa de Aventuras de Vaiana"
+   "n": "Disney Vaiana 2 Vaianas Abenteuer-Kanu"
   },
   {
    "id": "n:lego disney winnie the pooh",
@@ -14012,8 +14008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Disney Winnie The Pooh",
    "u": "/de/set/n-lego-disney-winnie-the-pooh-winnie-the-pooh/",
-   "n": "Winnie The Pooh"
+   "n": "Disney Winnie The Pooh"
   },
   {
    "id": "41958",
@@ -14031,6 +14028,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dots Extra 7 Sports Edition 41958",
    "u": "/de/set/41958-dots-extra-edicion-7-deportes/",
    "n": "Extra DOTS Series 7 - Sport"
   },
@@ -14050,6 +14048,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dots Ultimate Party-Kit 41806",
    "u": "/de/set/41806-dots-kit-de-fiesta-definitivo/",
    "n": "Ultimate Party Kit"
   },
@@ -14069,6 +14068,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dots Adhesive Patch 41954",
    "u": "/de/set/41954-dots-parche-adhesivo/",
    "n": "Adhesive Patch"
   },
@@ -14088,8 +14088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Flammender Chamäleon von Mateo",
    "u": "/de/set/n-lego-dreamzzz-camale-n-llameante-de-mateo-dreamzzz-camaleon-llameant/",
-   "n": "Dreamzzz Camaleón Llameante de Mateo"
+   "n": "Dreamzzz Flammender Chamäleon von Mateo"
   },
   {
    "id": "n:lego dreamzzz camion spray de pintura de mateo",
@@ -14107,8 +14108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Mateos Sprayfarben-LKW",
    "u": "/de/set/n-lego-dreamzzz-camion-spray-de-pintura-de-mateo-dreamzzz-camion-spray/",
-   "n": "Dreamzzz Camion Spray de Pintura de Mateo"
+   "n": "Dreamzzz Mateos Sprayfarben-LKW"
   },
   {
    "id": "n:lego dreamzzz excavadora escorpi n de pesadilla",
@@ -14126,8 +14128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Alptraum-Skorpion-Bagger",
    "u": "/de/set/n-lego-dreamzzz-excavadora-escorpi-n-de-pesadilla-dreamzzz-excavadora/",
-   "n": "Dreamzzz Excavadora Escorpión de Pesadilla"
+   "n": "Dreamzzz Alptraum-Skorpion-Bagger"
   },
   {
    "id": "n:lego dreamzzz izzie y bunchurro el conejo jug n",
@@ -14145,8 +14148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Izzie und Bunchurro der Spielfreudige Hase",
    "u": "/de/set/n-lego-dreamzzz-izzie-y-bunchurro-el-conejo-jug-n-dreamzzz-izzie-y-bun/",
-   "n": "Dreamzzz Izzie y Bunchurro el Conejo Jugón"
+   "n": "Dreamzzz Izzie und Bunchurro der Spielfreudige Hase"
   },
   {
    "id": "n:lego dreamzzz jet dinosaurio",
@@ -14164,8 +14168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Dinosaurier-Jet",
    "u": "/de/set/n-lego-dreamzzz-jet-dinosaurio-dreamzzz-jet-dinosaurio/",
-   "n": "Dreamzzz Jet Dinosaurio"
+   "n": "Dreamzzz Dinosaurier-Jet"
   },
   {
    "id": "n:lego dreamzzz mateo vs meca con cibercerebro",
@@ -14183,8 +14188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Mateo VS Meca mit Cyber-Gehirn",
    "u": "/de/set/n-lego-dreamzzz-mateo-vs-meca-con-cibercerebro-dreamzzz-mateo-vs-meca/",
-   "n": "Dreamzzz Mateo VS Meca con Cibercerebro"
+   "n": "Dreamzzz Mateo VS Meca mit Cyber-Gehirn"
   },
   {
    "id": "n:lego dreamzzz mateo y z blob coche de carreras",
@@ -14202,8 +14208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Mateo und Z-Blob Rennwagen",
    "u": "/de/set/n-lego-dreamzzz-mateo-y-z-blob-coche-de-carreras-dreamzzz-mateo-y-z-bl/",
-   "n": "Dreamzzz Mateo y Z-Blob Coche de Carreras"
+   "n": "Dreamzzz Mateo und Z-Blob Rennwagen"
   },
   {
    "id": "n:lego dreamzzz meca guardi n zorro",
@@ -14221,8 +14228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Fuchs-Wächter-Mech",
    "u": "/de/set/n-lego-dreamzzz-meca-guardi-n-zorro-dreamzzz-meca-guardian-zorro/",
-   "n": "Dreamzzz Meca Guardián Zorro"
+   "n": "Dreamzzz Fuchs-Wächter-Mech"
   },
   {
    "id": "n:lego dreamzzz meca tigre de cooper y b lido de zero",
@@ -14240,8 +14248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Meca Tiger von Cooper und Zero's Racer",
    "u": "/de/set/n-lego-dreamzzz-meca-tigre-de-cooper-y-b-lido-de-zero-dreamzzz-meca-ti/",
-   "n": "Dreamzzz Meca Tigre de Cooper y Bólido de Zero"
+   "n": "Dreamzzz Meca Tiger von Cooper und Zero's Racer"
   },
   {
    "id": "71479",
@@ -14259,6 +14268,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Moto Felina de Zoey 71479",
    "u": "/de/set/71479-dreamzzz-moto-felina-de-zoey/",
    "n": "Zoey's Cat Motorcycle"
   },
@@ -14278,8 +14288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Krokodil-U-Boot",
    "u": "/de/set/n-lego-dreamzzz-submarino-cocodrilo-dreamzzz-submarino-cocodrilo/",
-   "n": "Dreamzzz Submarino Cocodrilo"
+   "n": "Dreamzzz Krokodil-U-Boot"
   },
   {
    "id": "71477",
@@ -14297,6 +14308,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Dreamzzz Sandmanns Turm 71477",
    "u": "/de/set/71477-dreamzzz-torre-del-sandman/",
    "n": "The Sandman's Tower"
   },
@@ -14316,8 +14328,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Krankenwagen und Fahrer",
    "u": "/de/set/n-lego-duplo-ambulancia-y-conductor-duplo-ambulancia-y-conductor/",
-   "n": "Duplo Ambulancia y Conductor"
+   "n": "Duplo Krankenwagen und Fahrer"
   },
   {
    "id": "n:lego duplo animales sobre ruedas 3 en 1",
@@ -14335,8 +14348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo 3-in-1 Tiere auf Rädern",
    "u": "/de/set/n-lego-duplo-animales-sobre-ruedas-3-en-1-duplo-animales-sobre-ruedas/",
-   "n": "Duplo Animales Sobre Ruedas 3 en 1"
+   "n": "Duplo 3-in-1 Tiere auf Rädern"
   },
   {
    "id": "10435",
@@ -14354,6 +14368,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Ariel Disney Junior Magisches Unterwasserpalast von Ariel 10435",
    "u": "/de/set/10435-duplo-ariel-disney-junior-palacio-submarino-magico-de-ariel/",
    "n": "Ariel's Magical Underwater Palace"
   },
@@ -14373,8 +14388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Interaktives Eisenbahn-Abenteuer",
    "u": "/de/set/n-lego-duplo-aventura-ferroviaria-interactiva-duplo-aventura-ferroviar/",
-   "n": "Duplo Aventura Ferroviaria Interactiva"
+   "n": "Duplo Interaktives Eisenbahn-Abenteuer"
   },
   {
    "id": "n:lego duplo base de construcci n verde",
@@ -14392,8 +14408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Bauplatte Grün",
    "u": "/de/set/n-lego-duplo-base-de-construcci-n-verde-duplo-base-de-construccion-ver/",
-   "n": "Duplo Base de Construcción Verde"
+   "n": "Duplo Bauplatte Grün"
   },
   {
    "id": "n:lego duplo bluey casa familiar de bluey con juego de memoria",
@@ -14411,8 +14428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Bluey Blueys Familienhaus mit Memory-Spiel",
    "u": "/de/set/n-lego-duplo-bluey-casa-familiar-de-bluey-con-juego-de-memoria-duplo-b/",
-   "n": "Duplo Bluey Casa Familiar de Bluey con Juego de Memoria"
+   "n": "Duplo Bluey Blueys Familienhaus mit Memory-Spiel"
   },
   {
    "id": "n:lego duplo bluey excursi n a la helader a con bluey",
@@ -14430,8 +14448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Bluey Ausflug zur Eisdiele mit Bluey",
    "u": "/de/set/n-lego-duplo-bluey-excursi-n-a-la-helader-a-con-bluey-duplo-bluey-excu/",
-   "n": "Duplo Bluey Excursión a la Heladería con Bluey"
+   "n": "Duplo Bluey Ausflug zur Eisdiele mit Bluey"
   },
   {
    "id": "n:lego duplo bluey pizzeras con muffin y bluey",
@@ -14449,8 +14468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "DUPLO Bluey Pizzabäckerinnen mit Muffin und Bluey",
    "u": "/de/set/n-lego-duplo-bluey-pizzeras-con-muffin-y-bluey-duplo-bluey-pizzeras-co/",
-   "n": "Duplo Bluey Pizzeras con Muffin y Bluey"
+   "n": "DUPLO Bluey Pizzabäckerinnen mit Muffin und Bluey"
   },
   {
    "id": "n:lego duplo cami n de bomberos con manguera y bomberos",
@@ -14468,8 +14488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Feuerwehrauto mit Schlauch und Feuerwehrleuten",
    "u": "/de/set/n-lego-duplo-cami-n-de-bomberos-con-manguera-y-bomberos-duplo-camion-d/",
-   "n": "Duplo Camión de Bomberos con Manguera y Bomberos"
+   "n": "Duplo Feuerwehrauto mit Schlauch und Feuerwehrleuten"
   },
   {
    "id": "n:lego duplo clasificador de formas casa de los perritos",
@@ -14487,8 +14508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Formensortierer Welpenhaus",
    "u": "/de/set/n-lego-duplo-clasificador-de-formas-casa-de-los-perritos-duplo-clasifi/",
-   "n": "Duplo Clasificador de Formas Casa de los Perritos"
+   "n": "Duplo Formensortierer Welpenhaus"
   },
   {
    "id": "n:lego duplo dinosaurios sobre ruedas 3 en 1",
@@ -14506,8 +14528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo 3-in-1 Dinosaurier auf Rädern",
    "u": "/de/set/n-lego-duplo-dinosaurios-sobre-ruedas-3-en-1-duplo-dinosaurios-sobre-r/",
-   "n": "Duplo Dinosaurios Sobre Ruedas 3 en 1"
+   "n": "Duplo 3-in-1 Dinosaurier auf Rädern"
   },
   {
    "id": "n:lego duplo disney frozen caja creativa con elsa y olaf",
@@ -14525,8 +14548,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "DUPLO Disney Frozen: Kreativbox mit Elsa und Olaf",
    "u": "/de/set/n-lego-duplo-disney-frozen-caja-creativa-con-elsa-y-olaf-duplo-disney/",
-   "n": "Duplo Disney Frozen: Caja Creativa con Elsa y Olaf"
+   "n": "DUPLO Disney Frozen: Kreativbox mit Elsa und Olaf"
   },
   {
    "id": "10966",
@@ -14544,6 +14568,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Badespaß Schwimmende Tierinsel 10966",
    "u": "/de/set/10966-duplo-diversion-en-el-bano-isla-de-los-animales-flotante/",
    "n": "Bath Time Fun: Floating Animal Island"
   },
@@ -14563,8 +14588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Wildtiere Familien: Pinguine und Löwen",
    "u": "/de/set/n-lego-duplo-familias-de-la-fauna-salvaje-ping-inos-y-leones-duplo-fam/",
-   "n": "Duplo Familias de la Fauna Salvaje: Pingüinos y Leones"
+   "n": "Duplo Wildtiere Familien: Pinguine und Löwen"
   },
   {
    "id": "n:lego duplo formula 1 coches de carreras y pilotos del equipo de f1",
@@ -14582,8 +14608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Formula 1 Rennwagen und F1-Teamfahrer",
    "u": "/de/set/n-lego-duplo-formula-1-coches-de-carreras-y-pilotos-del-equipo-de-f1-d/",
-   "n": "Duplo Formula 1 Coches de Carreras y Pilotos del Equipo de F1"
+   "n": "Duplo Formula 1 Rennwagen und F1-Teamfahrer"
   },
   {
    "id": "10423",
@@ -14601,6 +14628,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo baubare Menschen mit großen Emotionen 10423",
    "u": "/de/set/10423-duplo-gente-construible-con-grandes-emociones/",
    "n": "Buildable People with Big Emotions"
   },
@@ -14620,8 +14648,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "DUPLO Bauset: Tiere",
    "u": "/de/set/n-lego-duplo-juego-de-construcci-n-animales-duplo-juego-de-construccio/",
-   "n": "Duplo Juego de Construcción: Animales"
+   "n": "DUPLO Bauset: Tiere"
   },
   {
    "id": "n:lego duplo juego del castillo de hopsy",
@@ -14639,8 +14668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Hopsy’s Schloss-Spiel",
    "u": "/de/set/n-lego-duplo-juego-del-castillo-de-hopsy-duplo-juego-del-castillo-de-h/",
-   "n": "Duplo Juego del Castillo de Hopsy"
+   "n": "Duplo Hopsy’s Schloss-Spiel"
   },
   {
    "id": "n:lego duplo marvel spidey and his amazing friends dinosaurio spidey vs duende verde",
@@ -14658,8 +14688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Marvel Spidey And His Amazing Friends Dinosaurier Spidey vs. Grüner Kobold",
    "u": "/de/set/n-lego-duplo-marvel-spidey-and-his-amazing-friends-dinosaurio-spidey-v/",
-   "n": "Duplo Marvel Spidey And His Amazing Friends Dinosaurio Spidey vs Duende Verde"
+   "n": "Duplo Marvel Spidey And His Amazing Friends Dinosaurier Spidey vs. Grüner Kobold"
   },
   {
    "id": "10983",
@@ -14677,6 +14708,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Biomarkt 10983",
    "u": "/de/set/10983-duplo-mercado-organico/",
    "n": "Organic Market"
   },
@@ -14696,27 +14728,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Meine ersten Welpen und Kätzchen mit Geräusch 10977",
    "u": "/de/set/10977-duplo-mis-primeros-cachorritos-y-gatito-con-sonido/",
    "n": "My First Puppy & Kitten with Sounds"
-  },
-  {
-   "id": "n:lego duplo moto de polic a azul",
-   "set": null,
-   "nombre": "Duplo Moto de Policía Azul",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999985881g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 9.99,
-     "envio": 9.99,
-     "total": 19.98,
-     "url": "https://www.juguetilandia.de/produkt/x-135093.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/de/set/n-lego-duplo-moto-de-polic-a-azul-duplo-moto-de-policia-azul/",
-   "n": "Duplo Moto de Policía Azul"
   },
   {
    "id": "10989",
@@ -14734,6 +14748,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Wasserpark 10989",
    "u": "/de/set/10989-duplo-parque-acuatico/",
    "n": "Water Park"
   },
@@ -14753,8 +14768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Peppa Pig Familienhaus",
    "u": "/de/set/n-lego-duplo-peppa-pig-casa-familiar-duplo-peppa-pig-casa-familiar/",
-   "n": "Duplo Peppa Pig Casa Familiar"
+   "n": "Duplo Peppa Pig Familienhaus"
   },
   {
    "id": "n:lego duplo peppa pig excursi n campestre",
@@ -14772,8 +14788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Peppa Pig Campingausflug",
    "u": "/de/set/n-lego-duplo-peppa-pig-excursi-n-campestre-duplo-peppa-pig-excursion-c/",
-   "n": "Duplo Peppa Pig Excursión Campestre"
+   "n": "Duplo Peppa Pig Campingausflug"
   },
   {
    "id": "n:lego duplo peppa pig tractor y mercado",
@@ -14791,8 +14808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Peppa Pig Traktor und Markt",
    "u": "/de/set/n-lego-duplo-peppa-pig-tractor-y-mercado-duplo-peppa-pig-tractor-y-mer/",
-   "n": "Duplo Peppa Pig Tractor y Mercado"
+   "n": "Duplo Peppa Pig Traktor und Markt"
   },
   {
    "id": "10981",
@@ -14810,6 +14828,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Möhrenpflanze 10981",
    "u": "/de/set/10981-duplo-planta-de-zanahoria/",
    "n": "Growing Carrot"
   },
@@ -14829,8 +14848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Mein erster Flughafen",
    "u": "/de/set/n-lego-duplo-primera-vez-en-el-aeropuerto-duplo-primera-vez-en-el-aero/",
-   "n": "Duplo Primera Vez en el Aeropuerto"
+   "n": "Duplo Mein erster Flughafen"
   },
   {
    "id": "n:lego duplo rampas creativas 3 en 1 con veh culos",
@@ -14848,8 +14868,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "DUPLO Kreative Rampen 3-in-1 mit Fahrzeugen",
    "u": "/de/set/n-lego-duplo-rampas-creativas-3-en-1-con-veh-culos-duplo-rampas-creati/",
-   "n": "Duplo Rampas Creativas 3 en 1 con Vehículos"
+   "n": "DUPLO Kreative Rampen 3-in-1 mit Fahrzeugen"
   },
   {
    "id": "n:lego duplo set de expansi n puente y v as ferroviarias",
@@ -14867,8 +14888,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Erweiterungsset: Brücke und Eisenbahnschienen",
    "u": "/de/set/n-lego-duplo-set-de-expansi-n-puente-y-v-as-ferroviarias-duplo-set-de/",
-   "n": "Duplo Set de Expansión: Puente y Vías Ferroviarias"
+   "n": "Duplo Erweiterungsset: Brücke und Eisenbahnschienen"
   },
   {
    "id": "n:lego duplo set de expansi n t nel y v as ferroviarias",
@@ -14886,8 +14908,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Erweiterungsset: Tunnel und Eisenbahnschienen",
    "u": "/de/set/n-lego-duplo-set-de-expansi-n-t-nel-y-v-as-ferroviarias-duplo-set-de-e/",
-   "n": "Duplo Set de Expansión: Túnel y Vías Ferroviarias"
+   "n": "Duplo Erweiterungsset: Tunnel und Eisenbahnschienen"
   },
   {
    "id": "10412",
@@ -14905,6 +14928,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Tierzug 10412",
    "u": "/de/set/10412-duplo-tren-de-los-animales/",
    "n": "Animal Train"
   },
@@ -14924,8 +14948,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Baufahrzeuge 3-in-1",
    "u": "/de/set/n-lego-duplo-veh-culos-de-construcci-n-3-en-1-duplo-vehiculos-de-const/",
-   "n": "Duplo Vehículos de Construcción 3 en 1"
+   "n": "Duplo Baufahrzeuge 3-in-1"
   },
   {
    "id": "n:lego duplo rbol equilibra y apila",
@@ -14943,8 +14968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Duplo Balancierbaum Stapelspaß",
    "u": "/de/set/n-lego-duplo-rbol-equilibra-y-apila-duplo-arbol-equilibra-y-apila/",
-   "n": "Duplo Árbol Equilibra y Apila"
+   "n": "Duplo Balancierbaum Stapelspaß"
   },
   {
    "id": "n:lego editions almac n secreto de olivia rodrigo",
@@ -14962,8 +14988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Olivias Rodrigos geheimes Lager",
    "u": "/de/set/n-lego-editions-almac-n-secreto-de-olivia-rodrigo-editions-almacen-sec/",
-   "n": "Editions Almacén Secreto de Olivia Rodrigo"
+   "n": "Editions Olivias Rodrigos geheimes Lager"
   },
   {
    "id": "n:lego editions bal n de f tbol",
@@ -14981,8 +15008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Fußball",
    "u": "/de/set/n-lego-editions-bal-n-de-f-tbol-editions-balon-de-futbol/",
-   "n": "Editions Balón de Fútbol"
+   "n": "Editions Fußball"
   },
   {
    "id": "n:lego editions botanicals ramo de flores de olivia rodrigo",
@@ -15000,8 +15028,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Botanicals Olivia Rodrigo Blumenstrauß",
    "u": "/de/set/n-lego-editions-botanicals-ramo-de-flores-de-olivia-rodrigo-editions-b/",
-   "n": "Editions Botanicals Ramo de Flores de Olivia Rodrigo"
+   "n": "Editions Botanicals Olivia Rodrigo Blumenstrauß"
   },
   {
    "id": "n:lego editions casco de ayrton senna",
@@ -15019,8 +15048,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Ayrton Senna Helm",
    "u": "/de/set/n-lego-editions-casco-de-ayrton-senna-editions-casco-de-ayrton-senna/",
-   "n": "Editions Casco de Ayrton Senna"
+   "n": "Editions Ayrton Senna Helm"
   },
   {
    "id": "n:lego editions cristiano ronaldo leyenda del f tbol",
@@ -15038,8 +15068,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Cristiano Ronaldo: Fußballlegende",
    "u": "/de/set/n-lego-editions-cristiano-ronaldo-leyenda-del-f-tbol-editions-cristian/",
-   "n": "Editions Cristiano Ronaldo: Leyenda del Fútbol"
+   "n": "Editions Cristiano Ronaldo: Fußballlegende"
   },
   {
    "id": "n:lego editions kylian mbapp fen menos del f tbol",
@@ -15057,8 +15088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Kylian Mbappé: Fußballphänomene",
    "u": "/de/set/n-lego-editions-kylian-mbapp-fen-menos-del-f-tbol-editions-kylian-mbap/",
-   "n": "Editions Kylian Mbappé: Fenómenos del Fútbol"
+   "n": "Editions Kylian Mbappé: Fußballphänomene"
   },
   {
    "id": "n:lego editions lionel messi celebraci n",
@@ -15076,8 +15108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Lionel Messi: Jubel",
    "u": "/de/set/n-lego-editions-lionel-messi-celebraci-n-editions-lionel-messi-celebra/",
-   "n": "Editions Lionel Messi: Celebración"
+   "n": "Editions Lionel Messi: Jubel"
   },
   {
    "id": "n:lego editions lionel messi fen menos del f tbol",
@@ -15095,8 +15128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Lionel Messi: Fußballphänomene",
    "u": "/de/set/n-lego-editions-lionel-messi-fen-menos-del-f-tbol-editions-lionel-mess/",
-   "n": "Editions Lionel Messi: Fenómenos del Fútbol"
+   "n": "Editions Lionel Messi: Fußballphänomene"
   },
   {
    "id": "n:lego editions lionel messi leyenda del f tbol",
@@ -15114,8 +15148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Lionel Messi: Fußballlegende",
    "u": "/de/set/n-lego-editions-lionel-messi-leyenda-del-f-tbol-editions-lionel-messi/",
-   "n": "Editions Lionel Messi: Leyenda del Fútbol"
+   "n": "Editions Lionel Messi: Fußballlegende"
   },
   {
    "id": "n:lego editions mclaren mastercard f1 team casco de lando norris",
@@ -15133,8 +15168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions McLaren Mastercard Formula 1 Team: Lando Norris Helm",
    "u": "/de/set/n-lego-editions-mclaren-mastercard-f1-team-casco-de-lando-norris-editi/",
-   "n": "Editions McLaren Mastercard F1 Team: Casco de Lando Norris"
+   "n": "Editions McLaren Mastercard Formula 1 Team: Lando Norris Helm"
   },
   {
    "id": "n:lego editions mclaren mastercard f1 team casco de oscar piastri",
@@ -15152,8 +15188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions McLaren Mastercard Formula 1 Team: Oscar Piastri Helm",
    "u": "/de/set/n-lego-editions-mclaren-mastercard-f1-team-casco-de-oscar-piastri-edit/",
-   "n": "Editions McLaren Mastercard F1 Team: Casco de Oscar Piastri"
+   "n": "Editions McLaren Mastercard Formula 1 Team: Oscar Piastri Helm"
   },
   {
    "id": "n:lego editions scuderia ferrari hp casco de charles leclerc",
@@ -15171,8 +15208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Scuderia Ferrari HP: Charles Leclerc Helm",
    "u": "/de/set/n-lego-editions-scuderia-ferrari-hp-casco-de-charles-leclerc-editions/",
-   "n": "Editions Scuderia Ferrari HP: Casco de Charles Leclerc"
+   "n": "Editions Scuderia Ferrari HP: Charles Leclerc Helm"
   },
   {
    "id": "n:lego editions scuderia ferrari hp casco de lewis hamilton",
@@ -15190,8 +15228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Scuderia Ferrari HP: Lewis Hamilton Helm",
    "u": "/de/set/n-lego-editions-scuderia-ferrari-hp-casco-de-lewis-hamilton-editions-s/",
-   "n": "Editions Scuderia Ferrari HP: Casco de Lewis Hamilton"
+   "n": "Editions Scuderia Ferrari HP: Lewis Hamilton Helm"
   },
   {
    "id": "n:lego editions vini jr fen menos del f tbol",
@@ -15209,8 +15248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Vini Jr.: Fußballphänomene",
    "u": "/de/set/n-lego-editions-vini-jr-fen-menos-del-f-tbol-editions-vini-jr-fenomeno/",
-   "n": "Editions Vini Jr.: Fenómenos del Fútbol"
+   "n": "Editions Vini Jr.: Fußballphänomene"
   },
   {
    "id": "n:lego editions vinilo de olivia rodrigo",
@@ -15228,8 +15268,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Editions Olivia Rodrigo Schallplatte",
    "u": "/de/set/n-lego-editions-vinilo-de-olivia-rodrigo-editions-vinilo-de-olivia-rod/",
-   "n": "Editions Vinilo de Olivia Rodrigo"
+   "n": "Editions Olivia Rodrigo Schallplatte"
   },
   {
    "id": "n:lego exclusivos momentos de viaje",
@@ -15247,8 +15288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Exklusive Reisemomente",
    "u": "/de/set/n-lego-exclusivos-momentos-de-viaje-exclusivos-momentos-de-viaje/",
-   "n": "Exclusivos Momentos de Viaje"
+   "n": "Exklusive Reisemomente"
   },
   {
    "id": "41725",
@@ -15266,6 +15308,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Flego Friends Fun Buggy Playeri 41725",
    "u": "/de/set/41725-flego-friends-divertido-buggy-playeri/",
    "n": "Beach Buggy Fun"
   },
@@ -15285,8 +15328,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Fortnite Battle-Bus",
    "u": "/de/set/n-lego-fortnite-autob-s-de-batalla-fortnite-autobus-de-batalla/",
-   "n": "Fortnite Autobús de Batalla"
+   "n": "Fortnite Battle-Bus"
   },
   {
    "id": "n:lego fortnite entrega de suministros",
@@ -15304,8 +15348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Fortnite Vorratslieferung",
    "u": "/de/set/n-lego-fortnite-entrega-de-suministros-fortnite-entrega-de-suministros/",
-   "n": "Fortnite Entrega de Suministros"
+   "n": "Fortnite Vorratslieferung"
   },
   {
    "id": "n:lego fortnite klombo",
@@ -15323,6 +15368,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Fortnite Klombo",
    "u": "/de/set/n-lego-fortnite-klombo-fortnite-klombo/",
    "n": "Fortnite Klombo"
   },
@@ -15342,8 +15388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Fortnite Teamleiter Mecha",
    "u": "/de/set/n-lego-fortnite-l-der-de-equipo-meca-fortnite-lider-de-equipo-meca/",
-   "n": "Fortnite Líder de Equipo Meca"
+   "n": "Fortnite Teamleiter Mecha"
   },
   {
    "id": "n:lego fortnite restaurante hamburrrguesa",
@@ -15361,8 +15408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Fortnite Restaurant Hamburrrguesa",
    "u": "/de/set/n-lego-fortnite-restaurante-hamburrrguesa-fortnite-restaurante-hamburr/",
-   "n": "Fortnite Restaurante Hamburrrguesa"
+   "n": "Fortnite Restaurant Hamburrrguesa"
   },
   {
    "id": "n:lego fortnite tomatoide",
@@ -15380,8 +15428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Fortnite Tomatenkopf",
    "u": "/de/set/n-lego-fortnite-tomatoide-fortnite-tomatoide/",
-   "n": "Fortnite Tomatoide"
+   "n": "Fortnite Tomatenkopf"
   },
   {
    "id": "n:lego friends amistad excursi n en el coche por carretera",
@@ -15399,8 +15448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Freundschafts-Ausflug mit dem Auto",
    "u": "/de/set/n-lego-friends-amistad-excursi-n-en-el-coche-por-carretera-amistad-exc/",
-   "n": "Amistad Excursión en el Coche por Carretera"
+   "n": "Friends Freundschafts-Ausflug mit dem Auto"
   },
   {
    "id": "n:lego friends amistad noche de cine",
@@ -15418,8 +15468,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Freundschaft Filmabend",
    "u": "/de/set/n-lego-friends-amistad-noche-de-cine-amistad-noche-de-cine/",
-   "n": "Amistad Noche de Cine"
+   "n": "Friends Freundschaft Filmabend"
   },
   {
    "id": "n:lego friends apartamento y tienda de m sica",
@@ -15437,8 +15488,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Apartment und Musikladen",
    "u": "/de/set/n-lego-friends-apartamento-y-tienda-de-m-sica-apartamento-y-tienda-de/",
-   "n": "Apartamento y Tienda de Música"
+   "n": "Friends Apartment und Musikladen"
   },
   {
    "id": "n:lego friends aventura en el barco de viaje",
@@ -15456,8 +15508,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Abenteuer auf dem Reisenschiff",
    "u": "/de/set/n-lego-friends-aventura-en-el-barco-de-viaje-aventura-en-el-barco-de-v/",
-   "n": "Aventura en el Barco de Viaje"
+   "n": "Friends Abenteuer auf dem Reisenschiff"
   },
   {
    "id": "n:lego friends aventuras en el barco ajolote",
@@ -15475,8 +15528,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Abenteuer im Axolotl-Boot",
    "u": "/de/set/n-lego-friends-aventuras-en-el-barco-ajolote-aventuras-en-el-barco-ajo/",
-   "n": "Aventuras en el Barco Ajolote"
+   "n": "Friends Abenteuer im Axolotl-Boot"
   },
   {
    "id": "41752",
@@ -15494,6 +15548,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Seenotrettungsflugzeug 41752",
    "u": "/de/set/41752-avion-de-rescate-maritimo/",
    "n": "Sea Rescue Plane"
   },
@@ -15513,8 +15568,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Einhorntraum-Café",
    "u": "/de/set/n-lego-friends-cafeter-a-sue-os-de-unicornio-cafeteria-suenos-de-unico/",
-   "n": "Cafetería Sueños de Unicornio"
+   "n": "Friends Einhorntraum-Café"
   },
   {
    "id": "n:lego friends caf bot nico y florister a",
@@ -15532,8 +15588,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Botanisches Café und Blumenladen",
    "u": "/de/set/n-lego-friends-caf-bot-nico-y-florister-a-cafe-botanico-y-floristeria/",
-   "n": "Café Botánico y Floristería"
+   "n": "Friends Botanisches Café und Blumenladen"
   },
   {
    "id": "n:lego friends cami n de los helados de heartlake city",
@@ -15551,8 +15608,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Eislaufwagen von Heartlake City",
    "u": "/de/set/n-lego-friends-cami-n-de-los-helados-de-heartlake-city-friends-camion/",
-   "n": "Friends Camión de los Helados de Heartlake City"
+   "n": "Friends Eislaufwagen von Heartlake City"
   },
   {
    "id": "42624",
@@ -15570,6 +15628,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Abenteuer-Camp: Bequeme Hütten 42624",
    "u": "/de/set/42624-campamento-de-aventura-cabanas-confortables/",
    "n": "Adventure Camp Cosy Cabins "
   },
@@ -15589,6 +15648,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Freunde Paisley Häuser 41724",
    "u": "/de/set/41724-casa-de-paisley/",
    "n": "Paisley's House"
   },
@@ -15608,8 +15668,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Imkerhaus und Blumen-Garten",
    "u": "/de/set/n-lego-friends-casa-de-los-apicultores-y-jard-n-de-flores-casa-de-los/",
-   "n": "Casa de los Apicultores y Jardín de Flores"
+   "n": "Friends Imkerhaus und Blumen-Garten"
   },
   {
    "id": "n:lego friends casa en la playa con focas",
@@ -15627,8 +15688,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Strandhaus mit Robben",
    "u": "/de/set/n-lego-friends-casa-en-la-playa-con-focas-casa-en-la-playa-con-focas/",
-   "n": "Casa en la Playa con Focas"
+   "n": "Friends Strandhaus mit Robben"
   },
   {
    "id": "n:lego friends cl nica veterinaria de animales",
@@ -15646,8 +15708,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Tierarztpraxis",
    "u": "/de/set/n-lego-friends-cl-nica-veterinaria-de-animales-clinica-veterinaria-de/",
-   "n": "Clínica Veterinaria de Animales"
+   "n": "Friends Tierarztpraxis"
   },
   {
    "id": "n:lego friends coche unicornio de reparto de pasteles",
@@ -15665,8 +15728,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Einhorn-Kuchenlieferwagen",
    "u": "/de/set/n-lego-friends-coche-unicornio-de-reparto-de-pasteles-coche-unicornio/",
-   "n": "Coche Unicornio de Reparto de Pasteles"
+   "n": "Friends Einhorn-Kuchenlieferwagen"
   },
   {
    "id": "n:lego friends d a divertido en el parque acu tico",
@@ -15684,8 +15748,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Spaßtag im Wasserpark",
    "u": "/de/set/n-lego-friends-d-a-divertido-en-el-parque-acu-tico-dia-divertido-en-el/",
-   "n": "Día Divertido en el Parque Acuático"
+   "n": "Friends Spaßtag im Wasserpark"
   },
   {
    "id": "n:lego friends establo y academia de equitaci n",
@@ -15703,8 +15768,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Reitstall und Reitschule",
    "u": "/de/set/n-lego-friends-establo-y-academia-de-equitaci-n-establo-y-academia-de/",
-   "n": "Establo y Academia de Equitación"
+   "n": "Friends Reitstall und Reitschule"
   },
   {
    "id": "n:lego friends fiesta de disfraces con unicornio y hada",
@@ -15722,8 +15788,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Verkleidungsparty mit Einhorn und Fee",
    "u": "/de/set/n-lego-friends-fiesta-de-disfraces-con-unicornio-y-hada-fiesta-de-disf/",
-   "n": "Fiesta de Disfraces con Unicornio y Hada"
+   "n": "Friends Verkleidungsparty mit Einhorn und Fee"
   },
   {
    "id": "n:lego friends fiesta de t en el bosque",
@@ -15741,8 +15808,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Wald-Teeparty",
    "u": "/de/set/n-lego-friends-fiesta-de-t-en-el-bosque-fiesta-de-te-en-el-bosque/",
-   "n": "Fiesta de Té en el Bosque"
+   "n": "Friends Wald-Teeparty"
   },
   {
    "id": "n:lego friends fiesta en la piscina con flamenco y unicornio",
@@ -15760,8 +15828,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Poolparty mit Flamingo und Einhorn",
    "u": "/de/set/n-lego-friends-fiesta-en-la-piscina-con-flamenco-y-unicornio-fiesta-en/",
-   "n": "Fiesta en la Piscina con Flamenco y Unicornio"
+   "n": "Friends Poolparty mit Flamingo und Einhorn"
   },
   {
    "id": "n:lego friends furgoneta de accesorios caninos",
@@ -15779,8 +15848,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Hundezubehör-Van",
    "u": "/de/set/n-lego-friends-furgoneta-de-accesorios-caninos-furgoneta-de-accesorios/",
-   "n": "Furgoneta de Accesorios Caninos"
+   "n": "Friends Hundezubehör-Van"
   },
   {
    "id": "41754",
@@ -15798,6 +15868,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Leos Zimmer 41754",
    "u": "/de/set/41754-habitacion-de-leo/",
    "n": "Leo's Room"
   },
@@ -15817,8 +15888,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Heartlake City Modenschau",
    "u": "/de/set/n-lego-friends-heartlake-city-fashion-show-friends-heartlake-city-fash/",
-   "n": "Friends Heartlake City Fashion Show"
+   "n": "Friends Heartlake City Modenschau"
   },
   {
    "id": "n:lego friends hotel de conejitos de heartlake city",
@@ -15836,8 +15908,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Heartlake City Kaninchenhotel",
    "u": "/de/set/n-lego-friends-hotel-de-conejitos-de-heartlake-city-friends-hotel-de-c/",
-   "n": "Friends Hotel de Conejitos de Heartlake City"
+   "n": "Friends Heartlake City Kaninchenhotel"
   },
   {
    "id": "n:lego friends mascotas surferas y aventura sobre ruedas",
@@ -15855,8 +15928,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Surfer-Tiere und Abenteuer auf Rädern",
    "u": "/de/set/n-lego-friends-mascotas-surferas-y-aventura-sobre-ruedas-mascotas-surf/",
-   "n": "Mascotas Surferas y Aventura Sobre Ruedas"
+   "n": "Friends Surfer-Tiere und Abenteuer auf Rädern"
   },
   {
    "id": "42623",
@@ -15874,6 +15948,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Strand-Wasser-Scooter 42623",
    "u": "/de/set/42623-moto-acuatica-de-la-playa/",
    "n": "Beach Water Scooter"
   },
@@ -15893,8 +15968,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Riesenrad: Cupcakes und Süßigkeiten",
    "u": "/de/set/n-lego-friends-noria-cupcakes-y-golosinas-noria-cupcakes-y-golosinas/",
-   "n": "Noria: Cupcakes y Golosinas"
+   "n": "Friends Riesenrad: Cupcakes und Süßigkeiten"
   },
   {
    "id": "n:lego friends parque de aventuras para cachorros",
@@ -15912,8 +15988,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Abenteuerpark für Welpen",
    "u": "/de/set/n-lego-friends-parque-de-aventuras-para-cachorros-parque-de-aventuras/",
-   "n": "Parque de Aventuras para Cachorros"
+   "n": "Friends Abenteuerpark für Welpen"
   },
   {
    "id": "n:lego friends parques de juegos cubierto",
@@ -15931,8 +16008,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Überdachter Spielplatz",
    "u": "/de/set/n-lego-friends-parques-de-juegos-cubierto-parques-de-juegos-cubierto/",
-   "n": "Parques de Juegos Cubierto"
+   "n": "Friends Überdachter Spielplatz"
   },
   {
    "id": "42606",
@@ -15950,6 +16028,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Mobile Kniescheibe 42606",
    "u": "/de/set/42606-pasteleria-movil/",
    "n": "Mobile Bakery Food Cart"
   },
@@ -15969,8 +16048,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Hundesüßigkeiten-Bäckerei",
    "u": "/de/set/n-lego-friends-pasteler-a-de-dulces-caninos-pasteleria-de-dulces-canin/",
-   "n": "Pastelería de Dulces Caninos"
+   "n": "Friends Hundesüßigkeiten-Bäckerei"
   },
   {
    "id": "42635",
@@ -15988,6 +16068,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Mobiler Hundefriseur 42635",
    "u": "/de/set/42635-peluqueria-canina-movil/",
    "n": "Dog-Grooming Car "
   },
@@ -16007,8 +16088,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Friseursalon und Accessoires-Shop",
    "u": "/de/set/n-lego-friends-peluquer-a-y-tienda-de-complementos-peluqueria-y-tienda/",
-   "n": "Peluquería y Tienda de Complementos"
+   "n": "Friends Friseursalon und Accessoires-Shop"
   },
   {
    "id": "n:lego friends pizzer a m vil",
@@ -16026,8 +16108,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Mobile Pizzeria",
    "u": "/de/set/n-lego-friends-pizzer-a-m-vil-pizzeria-movil/",
-   "n": "Pizzería Móvil"
+   "n": "Friends Mobile Pizzeria"
   },
   {
    "id": "n:lego friends playa creativa y maleta de viaje",
@@ -16045,8 +16128,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Kreativer Strand und Reisekoffer",
    "u": "/de/set/n-lego-friends-playa-creativa-y-maleta-de-viaje-playa-creativa-y-malet/",
-   "n": "Playa Creativa y Maleta de Viaje"
+   "n": "Friends Kreativer Strand und Reisekoffer"
   },
   {
    "id": "n:lego friends puesto de helados y globos",
@@ -16064,8 +16148,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Eis- und Ballonstand",
    "u": "/de/set/n-lego-friends-puesto-de-helados-y-globos-puesto-de-helados-y-globos/",
-   "n": "Puesto de Helados y Globos"
+   "n": "Friends Eis- und Ballonstand"
   },
   {
    "id": "n:lego friends rancho y establo de ponis",
@@ -16083,8 +16168,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Ponyhof und Stall",
    "u": "/de/set/n-lego-friends-rancho-y-establo-de-ponis-rancho-y-establo-de-ponis/",
-   "n": "Rancho y Establo de Ponis"
+   "n": "Friends Ponyhof und Stall"
   },
   {
    "id": "n:lego friends remolque para caballo y potrillo",
@@ -16102,8 +16188,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Pferde- und Fohlenanhänger",
    "u": "/de/set/n-lego-friends-remolque-para-caballo-y-potrillo-remolque-para-caballo/",
-   "n": "Remolque para Caballo y Potrillo"
+   "n": "Friends Pferde- und Fohlenanhänger"
   },
   {
    "id": "n:lego friends tazas locas flores y hadas",
@@ -16121,8 +16208,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Verrückte Tassen: Blumen und Feen",
    "u": "/de/set/n-lego-friends-tazas-locas-flores-y-hadas-tazas-locas-flores-y-hadas/",
-   "n": "Tazas Locas: Flores y Hadas"
+   "n": "Friends Verrückte Tassen: Blumen und Feen"
   },
   {
    "id": "n:lego friends tienda de accesorios para mascotas",
@@ -16140,8 +16228,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Tierzubehörladen",
    "u": "/de/set/n-lego-friends-tienda-de-accesorios-para-mascotas-tienda-de-accesorios/",
-   "n": "Tienda de Accesorios para Mascotas"
+   "n": "Friends Tierzubehörladen"
   },
   {
    "id": "n:lego friends unidad m vil de noticias",
@@ -16159,8 +16248,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Mobile News Unit",
    "u": "/de/set/n-lego-friends-unidad-m-vil-de-noticias-unidad-movil-de-noticias/",
-   "n": "Unidad Móvil de Noticias"
+   "n": "Friends Mobile News Unit"
   },
   {
    "id": "42603",
@@ -16178,6 +16268,7 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Sternenbeobachtungsfahrzeug 42603",
    "u": "/de/set/42603-vehiculo-de-observacion-de-estrellas/",
    "n": "Stargazing Camping Vehicle"
   },
@@ -16197,8 +16288,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Halloween Scheune",
    "u": "/de/set/n-lego-granero-de-halloween-granero-de-halloween/",
-   "n": "Granero de Halloween"
+   "n": "Halloween Scheune"
   },
   {
    "id": "n:lego harry potter bosque prohibido expecto patronum",
@@ -16216,8 +16308,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Verbotener Wald: Expecto Patronum",
    "u": "/de/set/n-lego-harry-potter-bosque-prohibido-expecto-patronum-bosque-prohibido/",
-   "n": "Bosque Prohibido: Expecto Patronum"
+   "n": "Harry Potter Verbotener Wald: Expecto Patronum"
   },
   {
    "id": "n:lego harry potter caldero aula de pociones secretas",
@@ -16235,8 +16328,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Kessel: Geheimes Zaubertrank-Labor",
    "u": "/de/set/n-lego-harry-potter-caldero-aula-de-pociones-secretas-caldero-aula-de/",
-   "n": "Caldero: Aula de Pociones Secretas"
+   "n": "Harry Potter Kessel: Geheimes Zaubertrank-Labor"
   },
   {
    "id": "n:lego harry potter castillo de hogwarts ala este",
@@ -16254,8 +16348,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Schloss Hogwarts™: Ostflügel",
    "u": "/de/set/n-lego-harry-potter-castillo-de-hogwarts-ala-este-castillo-de-hogwarts/",
-   "n": "Castillo de Hogwarts: Ala Este"
+   "n": "Harry Potter Schloss Hogwarts™: Ostflügel"
   },
   {
    "id": "n:lego harry potter castillo de hogwarts ala de enfermer a",
@@ -16273,8 +16368,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Schloss von Hogwarts: Krankenflügel",
    "u": "/de/set/n-lego-harry-potter-castillo-de-hogwarts-ala-de-enfermer-a-castillo-de/",
-   "n": "Castillo de Hogwarts: Ala de Enfermería"
+   "n": "Harry Potter Schloss von Hogwarts: Krankenflügel"
   },
   {
    "id": "n:lego harry potter duendecillo de cornualles",
@@ -16292,8 +16388,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Kornukopia Kobold",
    "u": "/de/set/n-lego-harry-potter-duendecillo-de-cornualles-duendecillo-de-cornualle/",
-   "n": "Duendecillo de Cornualles"
+   "n": "Harry Potter Kornukopia Kobold"
   },
   {
    "id": "n:lego harry potter escudo de casa de hogwarts",
@@ -16311,8 +16408,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Hogwarts-Wappen",
    "u": "/de/set/n-lego-harry-potter-escudo-de-casa-de-hogwarts-escudo-de-casa-de-hogwa/",
-   "n": "Escudo de Casa de Hogwarts"
+   "n": "Harry Potter Hogwarts-Wappen"
   },
   {
    "id": "n:lego harry potter ford anglia volador encantado",
@@ -16330,8 +16428,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Verzauberter Ford Anglia",
    "u": "/de/set/n-lego-harry-potter-ford-anglia-volador-encantado-ford-anglia-volador/",
-   "n": "Ford Anglia Volador Encantado"
+   "n": "Harry Potter Verzauberter Ford Anglia"
   },
   {
    "id": "n:lego harry potter hogwarts plantas de herbolog a",
@@ -16349,8 +16448,9 @@
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Hogwarts™: Pflanzenkunde",
    "u": "/de/set/n-lego-harry-potter-hogwarts-plantas-de-herbolog-a-hogwarts-plantas-de/",
-   "n": "Hogwarts: Plantas de Herbología"
+   "n": "Harry Potter Hogwarts™: Pflanzenkunde"
   },
   {
    "id": "n:lego harry potter piedra filosofal edici n para coleccionistas",
@@ -17538,9 +17638,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 46.4,
+     "precio": 49.39,
      "envio": 9.99,
-     "total": 56.39,
+     "total": 59.38,
      "url": "https://www.juguetilandia.de/produkt/x-129853.htm",
      "stock": true,
      "titulo": null
