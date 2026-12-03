@@ -41,8 +41,26 @@ T = {
   ch_intro="Les meilleures offres du jour, par prix et par boutique. Elles se mettent à jour toutes seules plusieurs fois par jour.",
   ch_n="{k} bons plans", ch_desde="dès {d}", ch_hoy=" · {k} bons plans aujourd'hui, dès {d}", ch_ver="Voir les bons plans →", ch_tienda="Bons plans chez {t}", ch_tienda_sub="Là où cette boutique est la moins chère",
   bar_sub="Les moins chers du jour", of_sub="Au moins 15 % sous le prix officiel", desde="à partir de {d}", migas="Fil d'Ariane"),
+ "nl": dict(
+  pais="Nederland", envio="inclusief verzending naar Nederland", plural={"sets": "sets", "productos": "producten"}, cosa_b="LEGO-sets", cosa_c="verzamelkaarten",
+  tema_h1="{n}: prijzen en aanbiedingen", tema_tit="{n} goedkoop: {k} {pl} vergeleken · {sitio}",
+  tema_desc="Vergelijk {k} {pl} van {n} in {t} winkels die naar Nederland verzenden. Vanaf {d} inclusief verzending.",
+  tema_intro="We vergelijken <b>{k} {pl}</b> van {n} in {t} winkels. De goedkoopste kost vandaag <b>{d}</b>, de duurste {h}.",
+  lista="{k} {pl}, van goedkoop naar duur", fuente="Prijzen inclusief verzending, gecontroleerd op {f}.",
+  bar_h1="{cuerpo} onder {x} €", bar_tit="Goedkope {cosa} onder {x} € · {sitio}", bar_desc="{k} {pl} onder {x} € inclusief verzending naar Nederland.",
+  bar_intro="Alles wat vandaag {x} € of minder kost, inclusief verzending. Ideaal als cadeau of om te beginnen.",
+  of_h1="LEGO-aanbiedingen: de sterkst afgeprijsde sets", of_tit="LEGO-aanbiedingen vandaag: {k} afgeprijsde sets · {sitio}",
+  of_desc="De {k} LEGO-sets met de grootste korting op de officiële prijs, in winkels die naar Nederland verzenden.",
+  of_intro="Sets die vandaag minstens 15 % onder de officiële LEGO-prijs zitten, gesorteerd op korting.",
+  ex_h1="{pl} ontdekken", ex_tit="{pl} ontdekken per {por} · {sitio}", ex_desc="Alle {porpl} en zoekopdrachten van {sitio}.", por_b="thema", por_c="spel", porpl_b="thema's", porpl_c="spellen",
+  ex_temas_b="Thema's", ex_temas_c="Spellen", ex_busq="Populaire zoekopdrachten",
+  ch_h1="🔥 {que} van vandaag", ch_que_b="LEGO-koopjes", ch_que_c="Koopjes in verzamelkaarten", ch_tit="{que} vandaag: aanbiedingen per prijs en winkel · {sitio}",
+  ch_desc="De beste aanbiedingen van vandaag in winkels die naar Nederland verzenden, per prijs en per winkel. Meerdere keren per dag bijgewerkt.",
+  ch_intro="De beste aanbiedingen van vandaag, per prijs en per winkel. Ze worden meerdere keren per dag vanzelf bijgewerkt.",
+  ch_n="{k} koopjes", ch_desde="vanaf {d}", ch_hoy=" · {k} koopjes vandaag, vanaf {d}", ch_ver="Koopjes bekijken →", ch_tienda="Koopjes bij {t}", ch_tienda_sub="Waar deze winkel het goedkoopst is",
+  bar_sub="De goedkoopste van vandaag", of_sub="Minstens 15 % onder de officiële prijs", desde="vanaf {d}", migas="Kruimelpad"),
 }
-CUERPO = {"de": {"sets": "LEGO-Sets", "productos": "Sammelkarten"}, "fr": {"sets": "Sets LEGO", "productos": "Cartes à collectionner"}}
+CUERPO = {"de": {"sets": "LEGO-Sets", "productos": "Sammelkarten"}, "fr": {"sets": "Sets LEGO", "productos": "Cartes à collectionner"}, "nl": {"sets": "LEGO-sets", "productos": "Verzamelkaarten"}}
 LOGOS_T = {"lego": "lego.com", "ebay": "ebay.com", "juguetilandia": "juguetilandia.com", "tcgacademy": "tcgacademy.es", "pokemillon": "pokemillon.com", "cardzone": "cardzone.es"}
 
 
@@ -54,7 +72,7 @@ def generar(c, o, pais, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, e
             return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:n].strip("-")
     L = T[pais]; pre = f"/{pais}"; urls = []
     pl = L["plural"][c["plural"]]; sitio = c["nombre"]
-    fecha = f"{HOY.day}.{HOY.month}.{HOY.year}" if pais == "de" else f"{HOY.day}/{HOY.month}/{HOY.year}"
+    fecha = f"{HOY.day}.{HOY.month}.{HOY.year}" if pais == "de" else f"{HOY.day}-{HOY.month}-{HOY.year}" if pais == "nl" else f"{HOY.day}/{HOY.month}/{HOY.year}"
 
     def escribir(ruta, titulo, desc, cuerpo, ld):
         os.makedirs(o + ruta.strip("/"), exist_ok=True)

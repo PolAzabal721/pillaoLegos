@@ -220,7 +220,7 @@ def main():
     for repo, c in SITIOS.items():
         if AQUI and c["sitio"] != AQUI: continue
         d = (os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/") if AQUI else RAIZ + repo + "/"
-        PAISES_D = [None] + [x for x in ("de", "fr") if os.path.exists(d + f"datos/productos-{x}.json")]
+        PAISES_D = [None] + [x for x in ("de", "fr", "nl") if os.path.exists(d + f"datos/productos-{x}.json")]
         URLS_TODAS, POR_PAIS = [], {}
         if len(PAISES_D) > 1:
             import region; region.poner(d + "index.html", "var(--ama)")   # selector «Región e idioma» en la portada
@@ -274,14 +274,14 @@ def main():
                     if p["_tema"] == "Otros" and t0: p["_tema"] = t0
             # fichas
             if FS:
-                tiendas.setdefault("lego", {"nombre": "LEGO (tienda oficial)" if not pais else {"de": "LEGO (offizieller Shop)", "fr": "LEGO (boutique officielle)"}[pais]})
+                tiendas.setdefault("lego", {"nombre": "LEGO (tienda oficial)" if not pais else {"de": "LEGO (offizieller Shop)", "fr": "LEGO (boutique officielle)", "nl": "LEGO (officiële winkel)"}[pais]})
                 for p in prods:
                     fs0 = FS.get(str(p.get("set") or "")) or {}
                     pvp0 = (fs0.get("pvp") or {}).get("DE")
                     hoy_ok = not fs0.get("retirada") or datetime.date.fromisoformat(fs0["retirada"]) >= HOY
                     if pvp0 and hoy_ok and not any(o["tienda"] == "lego" for o in p["ofertas"]):
                         p["ofertas"].append({"tienda": "lego", "precio": pvp0, "envio": 0.0, "total": pvp0, "stock": True, "titulo": None, "oficial": True,
-                                             "url": f'https://www.lego.com/{ {"de": "de-de", "fr": "fr-fr"}.get(pais, "es-es")}/search?q={p["set"]}'})
+                                             "url": f'https://www.lego.com/{ {"de": "de-de", "fr": "fr-fr", "nl": "nl-nl"}.get(pais, "es-es")}/search?q={p["set"]}'})
             for p in prods:
                 b = mejor(p); ofs = p["ofertas"]; nt = len({o["tienda"] for o in ofs}); h = hist.get(slug(p["id"]), [])
                 mn = min([q[1] for q in h] + [b["total"]]); mx = max([q[1] for q in h] + [b["total"]])
@@ -458,7 +458,7 @@ def main():
             for f in fs:
                 if not f.endswith(".html"): continue
                 ruta = os.path.join(raiz, f); h = open(ruta, encoding="utf-8").read()
-                h2 = re.sub(r'((?:href|src)="(?:/(?:de|fr))?/?(?:estilos|comun)\.(?:css|js)|src="(?:/(?:de|fr))?/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
+                h2 = re.sub(r'((?:href|src)="(?:/(?:de|fr|nl))?/?(?:estilos|comun)\.(?:css|js)|src="(?:/(?:de|fr|nl))?/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
                 h2 = re.sub(r'<nav class="migas"[^>]*>.*?</nav>', "", h2, flags=re.S)   # sin migas: solo el botón «Todos los …» para volver
                 if h2 != h: open(ruta, "w", encoding="utf-8").write(h2)
         print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")

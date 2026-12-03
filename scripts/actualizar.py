@@ -32,7 +32,7 @@ JUEGO = re.compile(r"\b(ps5|ps4|playstation|switch|xbox|nintendo|wii|3ds|vita|vi
 NO_SET = re.compile(r"minifig|figura|figur\b|\bled\b|iluminaci|light ?kit|luces|\bluz\b|\blights?\b|lighting|brickbling|briksmax|lightailing|vonado|game of bricks|instrucciones|instructions|piezas sueltas|compatible|adecuado|bolsa|polybag|sticker|pegatina|hojas? adhesivas?|sticker ?sheet|adhesive sheet|aufkleberbogen|calcoman|\d{4,6}stk\d|\d+stk\d+|vitrina|display|dvd|blu-?ray|pel[ií]cula|libro|book|funda|acr[ií]lic|expositor|soporte|plexigl|showcase|teca\b|kit de actualizaci|upgrade|cuerpo|torso|unbespielt|minifigura|personaje|\b(sw|op|sh|col|njo|hp|sp|lor)\d{3,4}\b|\d+pb\d+", re.I)
 NUM = re.compile(r"\b(\d{4,6})\b")
 # Lo mismo en alemán y francés (anuncios de eBay.de / eBay.fr)
-NO_SET_EU = re.compile(r"beleuchtung|licht|leucht|éclairage|eclairage|lumi[eè]re|autocollant|aufkleber|minifigur|vitrine|bauanleitung|anleitung|notice|ohne ovp|ohne karton|sans bo[iî]te|gebraucht|occasion|teile|pi[eè]ces d[eé]tach|kompatibel|compatible|halterung|support|staubschutz", re.I)
+NO_SET_EU = re.compile(r"beleuchtung|licht|leucht|éclairage|eclairage|lumi[eè]re|autocollant|aufkleber|minifigur|vitrine|bauanleitung|anleitung|notice|ohne ovp|ohne karton|sans bo[iî]te|gebraucht|occasion|teile|pi[eè]ces d[eé]tach|kompatibel|compatible|halterung|support|staubschutz|verlichting|handleiding|minifiguur|zonder doos|geen doos|onderdelen|gebruikt|houder|stofkap", re.I)
 
 
 def pedir(url, datos=None, cab=None, tiempo=600):

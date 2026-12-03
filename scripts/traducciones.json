@@ -216,7 +216,10 @@
   "Apariencia": "Design",
   "Claro": "Hell",
   "Oscuro": "Dunkel",
-  "Auto": "Auto"
+  "Auto": "Auto",
+  "Países Bajos": "Niederlande",
+  "Tiendas que envían a Países Bajos": "Shops mit Versand in die Niederlande",
+  "Nederlands": "Nederlands"
  },
  "fr": {
   "Pillao Bloques, inicio": "Pillao Bloques, accueil",
@@ -435,635 +438,985 @@
   "Apariencia": "Apparence",
   "Claro": "Clair",
   "Oscuro": "Sombre",
-  "Auto": "Auto"
+  "Auto": "Auto",
+  "Países Bajos": "Pays-Bas",
+  "Tiendas que envían a Países Bajos": "Boutiques qui livrent aux Pays-Bas",
+  "Nederlands": "Nederlands"
+ },
+ "nl": {
+  "Pillao Bloques, inicio": "Pillao Bloques, startpagina",
+  "Pillao Cartas, inicio": "Pillao Cartas, startpagina",
+  "← Todos los sets": "← Alle sets",
+  "← Todos los productos": "← Alle producten",
+  "Saltar al contenido": "Naar de inhoud",
+  "Cambiar entre tema oscuro y claro": "Wisselen tussen donker en licht thema",
+  "compara precios de sets de construcción y no vende productos.": "vergelijkt prijzen van bouwsets en verkoopt zelf niets.",
+  "compara precios de cartas coleccionables y no vende productos.": "vergelijkt prijzen van verzamelkaarten en verkoopt zelf niets.",
+  "Los precios son orientativos y se actualizan varias veces al día: el precio válido es siempre el de cada tienda.": "De prijzen zijn indicatief en worden meerdere keren per dag bijgewerkt: de prijs van de winkel geldt altijd.",
+  "Algunos enlaces son de afiliado: si compras tras pulsarlos, la tienda puede pagarnos una pequeña comisión, sin coste para ti.": "Sommige links zijn affiliatelinks: als je via zo'n link koopt, kan de winkel ons een kleine commissie betalen, zonder extra kosten voor jou.",
+  "LEGO es una marca de LEGO Group, que no patrocina ni respalda esta web.": "LEGO is een merk van de LEGO Groep, die deze website niet sponsort of steunt.",
+  "Pokémon, Lorcana, Magic, Dragon Ball y el resto de marcas son de sus respectivos dueños, que no patrocinan ni respaldan esta web.": "Pokémon, Lorcana, Magic, Dragon Ball en alle andere merken zijn van hun respectieve eigenaren, die deze website niet sponsoren of steunen.",
+  "Los precios incluyen IVA y envío a España.": "De prijzen zijn inclusief btw en verzending naar Nederland.",
+  "Explorar": "Ontdekken",
+  "Explorar por tema": "Ontdekken per thema",
+  "Explorar por juego": "Ontdekken per spel",
+  "Información legal": "Juridische informatie",
+  "Aviso legal": "Colofon",
+  "Condiciones de uso": "Gebruiksvoorwaarden",
+  "Privacidad": "Privacy",
+  "Cookies": "Cookies",
+  "Configurar cookies": "Cookie-instellingen",
+  "Chollos": "Koopjes",
+  "Los mejores chollos de LEGO de hoy, por precio y por tienda.": "De beste LEGO-koopjes van vandaag, per prijs en per winkel.",
+  "Los mejores chollos de cartas de hoy, por precio y por tienda.": "De beste koopjes in verzamelkaarten van vandaag, per prijs en per winkel.",
+  "Tiendas que comparamos": "Winkels die we vergelijken",
+  "Qué es cada una, lo bueno, lo malo y sus cupones.": "Wat elke winkel is, de voor- en nadelen en zijn kortingscodes.",
+  "Telegram de ofertas: Pillao Bloques": "Deals op Telegram: Pillao Bloques",
+  "Telegram de ofertas: Pillao Cartas": "Deals op Telegram: Pillao Cartas",
+  "Te avisamos de los chollos de sets de LEGO en cuanto aparecen.": "We melden LEGO-koopjes zodra ze verschijnen (in het Spaans).",
+  "Te avisamos de los chollos de sobres y cajas en cuanto aparecen.": "We melden koopjes op boosters en displays zodra ze verschijnen (in het Spaans).",
+  "Gratis y sin spam.": "Gratis en zonder spam.",
+  "Unirme →": "Meedoen →",
+  "Vídeos de los mejores chollos y novedades de LEGO, cada día.": "Video's van de beste LEGO-koopjes en nieuwigheden, elke dag.",
+  "Vídeos de los mejores chollos y novedades de cartas coleccionables, cada día.": "Video's van de beste koopjes en nieuwigheden in verzamelkaarten, elke dag.",
+  "Seguir →": "Volgen →",
+  "Ver →": "Bekijken →",
+  "Ver sets →": "Sets bekijken →",
+  "Ver productos →": "Producten bekijken →",
+  "Tienda online": "Webwinkel",
+  "Tienda oficial": "Officiële winkel",
+  "Particulares y tiendas": "Particulieren en winkels",
+  "LEGO (tienda oficial)": "LEGO (officiële winkel)",
+  "El envío se paga aparte": "Verzending wordt apart betaald",
+  "El envío se paga aparte salvo en pedidos grandes": "Verzending wordt apart betaald, behalve bij grote bestellingen",
+  "Mucho catálogo de LEGO y juguetes": "Ruim aanbod LEGO en speelgoed",
+  "Tienda oficial: todos los sets y exclusivos": "Officiële winkel: alle sets en exclusieve modellen",
+  "Puntos LEGO Insiders en cada compra": "LEGO Insiders-punten bij elke aankoop",
+  "Casi siempre al precio oficial, sin descuento": "Bijna altijd tegen de officiële prijs, zonder korting",
+  "Especialistas en cartas coleccionables": "Gespecialiseerd in verzamelkaarten",
+  "Mucho producto en español": "Veel producten in het Spaans",
+  "Especialistas en Pokémon, también en japonés": "Gespecialiseerd in Pokémon, ook in het Japans",
+  "Precios muy variados, a veces por debajo de las tiendas": "Zeer uiteenlopende prijzen, soms lager dan in de winkels",
+  "Protección al comprador de eBay": "eBay-kopersbescherming",
+  "Venden tiendas y particulares: revisa el estado y al vendedor": "Er verkopen winkels en particulieren: controleer staat en verkoper",
+  "Juguetería online española con mucho catálogo de LEGO.": "Spaanse online speelgoedwinkel met een ruim LEGO-aanbod.",
+  "Tienda española especializada en juegos de cartas coleccionables.": "Spaanse winkel gespecialiseerd in verzamelkaartspellen.",
+  "Tienda española especializada en cartas Pokémon.": "Spaanse winkel gespecialiseerd in Pokémonkaarten.",
+  "Sus precios llegan a Pillao desde sus fichas de producto.": "Pillao haalt de prijzen direct van de productpagina's van de winkel.",
+  "Pillao no cobra comisión por las ofertas de esta tienda.": "Pillao krijgt geen commissie op de aanbiedingen van deze winkel.",
+  "Ahora comparamos": "Op dit moment vergelijken we",
+  "de esta tienda.": "van deze winkel.",
+  "Pillao Bloques · Comparador de precios de sets de construcción": "Pillao Bloques · Prijsvergelijker voor bouwsets",
+  "Pillao Cartas · Comparador de precios de cartas coleccionables": "Pillao Cartas · Prijsvergelijker voor verzamelkaarten",
+  "Comparador de precios de videojuegos.": "Prijsvergelijker voor videogames.",
+  "Comparador de precios de sets de construcción.": "Prijsvergelijker voor bouwsets.",
+  "Comparador de precios de cartas coleccionables.": "Prijsvergelijker voor verzamelkaarten.",
+  "Copiar": "Kopiëren",
+  "Novedad": "Nieuw",
+  "Comparamos": "We vergelijken",
+  "de": "van",
+  "Mejor precio": "Beste prijs",
+  "Historial de precios": "Prijsgeschiedenis",
+  "Dónde comprarlo": "Waar kopen",
+  "Más barato": "Goedkoopst",
+  "Ir a la tienda": "Naar de winkel",
+  "En stock": "Op voorraad",
+  "Agotado": "Uitverkocht",
+  "En stock · Envío incluido": "Op voorraad · verzending inbegrepen",
+  "Envío incluido": "Verzending inbegrepen",
+  "Precio oficial de LEGO": "Officiële LEGO-prijs",
+  "Precio oficial de LEGO · comprueba la disponibilidad en su web": "Officiële LEGO-prijs · controleer de beschikbaarheid op de LEGO-website",
+  "Otros": "Overige",
+  "Ficha del set": "Setgegevens",
+  "Número de set": "Setnummer",
+  "Tema": "Thema",
+  "Año": "Jaar",
+  "Piezas": "Onderdelen",
+  "Minifiguras": "Minifiguren",
+  "Edad recomendada": "Aanbevolen leeftijd",
+  "Datos del set:": "Setgegevens:",
+  "Precio por pieza (al mejor precio)": "Prijs per onderdeel (tegen de beste prijs)",
+  "A la venta desde": "Te koop sinds",
+  "Retirada prevista": "Verwacht uit productie",
+  "Valoración de los fans": "Beoordeling van de fans",
+  "Código de barras (EAN)": "Barcode (EAN)",
+  "Se retira pronto": "Gaat binnenkort uit productie",
+  "Luces y pegatinas para este set": "Verlichting en stickers voor deze set",
+  "Precio actualizado y aviso por email cuando baje.": "Actuele prijs.",
+  "Mínimo": "Laagste prijs",
+  "Máximo": "Hoogste prijs",
+  "Precio medio": "Gemiddelde prijs",
+  "Más caro": "Duurst",
+  "Particular o tienda": "Particulier of winkel",
+  "Sets": "Sets",
+  "sets": "Sets",
+  "productos": "Producten",
+  "Productos": "Producten",
+  "Cartas": "Cartas",
+  "Bloques": "Bloques",
+  "Busca un set: Pikachu, 75401…": "Zoek een set: Pikachu, 75401…",
+  "Buscar set por nombre o número": "Set zoeken op naam of nummer",
+  "Compara el precio de cada set en tiendas de España con el envío incluido y encuentra el más barato.": "Vergelijk de prijs van elke set in winkels die naar Nederland verzenden, inclusief verzending, en vind de goedkoopste.",
+  "Comparamos los sets de LEGO en las tiendas españolas, con el envío ya sumado, y te avisamos cuando bajan.": "We vergelijken LEGO-sets in winkels die naar Nederland verzenden, met de verzendkosten al meegerekend.",
+  "Construye más,": "Bouw meer,",
+  "paga menos": "betaal minder",
+  "Kits de luces": "Verlichtingssets",
+  "Luces y pegatinas": "Verlichting en stickers",
+  "LEGO deja de fabricarlos": "LEGO stopt er binnenkort mee",
+  "Más ahorro": "Grootste besparing",
+  "Más baratos": "Goedkoopst",
+  "Más de un 20 % bajo el oficial": "Meer dan 20 % onder de officiële prijs",
+  "Ordenar": "Sorteren",
+  "Ordenar por": "Sorteren op",
+  "Pegatinas": "Stickers",
+  "Ponerlas todas": "Alles tonen",
+  "Por pieza": "Per onderdeel",
+  "Qué quieres ver": "Wat wil je zien?",
+  "Rebajados": "Afgeprijsd",
+  "Rebajados más de un 20 %": "Meer dan 20 % afgeprijsd",
+  "Se retiran pronto": "Gaan binnenkort uit productie",
+  "Secciones": "Onderdelen",
+  "Temas": "Thema's",
+  "Temas que se muestran": "Getoonde thema's",
+  "Temas quitados": "Verborgen thema's",
+  "Aquí caen las que quites": "Hier komen de thema's die je weghaalt",
+  "Tipo de accesorio": "Soort accessoire",
+  "Toca una pieza para quitarla; tócala abajo para volver a ponerla.": "Tik op een steen om hem weg te halen; tik hem onderaan aan om hem terug te zetten.",
+  "Todo": "Alles",
+  "Todos": "Alle",
+  "Todo el catálogo": "Hele catalogus",
+  "Todos los sets": "Alle sets",
+  "Todos los temas": "Alle thema's",
+  "Ver más sets": "Meer sets tonen",
+  "Ver más productos": "Meer producten tonen",
+  "Ver productos": "Producten bekijken",
+  "Pillao Bloques: comparador de precios de sets de construcción. Compara cada set en tiendas de España y elige la oferta más barata con el envío incluido.": "Pillao Bloques: prijsvergelijker voor bouwsets. Vergelijk elke set in winkels die naar Nederland verzenden en kies de goedkoopste aanbieding, inclusief verzending.",
+  "Abre más sobres por menos dinero": "Open meer boosters, betaal minder",
+  "Borrar todo": "Alles wissen",
+  "Busca una colección: Dominio Delta…": "Zoek een uitbreiding: 151…",
+  "Buscar producto": "Product zoeken",
+  "Cajas, latas y colecciones divididas entre los sobres que traen.": "Displays, tins en collecties, gedeeld door het aantal boosters.",
+  "Compara cajas, sobres y blísters de Pokémon, Lorcana, Magic y más en tiendas de España, con el precio por sobre.": "Vergelijk displays, boosters en blisters van Pokémon, Lorcana, Magic en meer in winkels die naar Nederland verzenden, met de prijs per booster.",
+  "Comparamos cajas, sobres y blísters en tiendas españolas, con el envío incluido, y te decimos cuánto te sale cada sobre.": "We vergelijken displays, boosters en blisters, inclusief verzending, en vertellen je wat elke booster je kost.",
+  "Filtrar por cartas": "Filteren op kaarten",
+  "Filtrar y ordenar": "Filteren en sorteren",
+  "Idioma de las cartas": "Taal van de kaarten",
+  "Lo más barato por sobre": "Goedkoopst per booster",
+  "Más baratos ahora": "Nu het goedkoopst",
+  "Más tiendas": "Meer winkels",
+  "Precio por sobre": "Prijs per booster",
+  "Solo en stock": "Alleen op voorraad",
+  "Tipo de producto": "Producttype",
+  "Pillao Cartas: comparador de precios de cartas coleccionables. Compara cajas, sobres, blísters y Elite Trainer Box en tiendas de España, con el precio por sobre.": "Pillao Cartas: prijsvergelijker voor verzamelkaarten. Vergelijk displays, boosters, blisters en Elite Trainer Boxen in winkels die naar Nederland verzenden, met de prijs per booster.",
+  "Kits de luces y pegatinas para LEGO: precios · Pillao Bloques": "Verlichtingssets en stickers voor LEGO: prijzen · Pillao Bloques",
+  "Región e idioma": "Regio en taal",
+  "Región": "Regio",
+  "País": "Land",
+  "Idioma": "Taal",
+  "Región Europa": "Regio Europa",
+  "Europa": "Europa",
+  "España": "Spanje",
+  "Alemania": "Duitsland",
+  "Francia": "Frankrijk",
+  "Cambiar región e idioma": "Regio en taal wijzigen",
+  "Cerrar": "Sluiten",
+  "Caja de sobres": "Display",
+  "Sobre": "Booster",
+  "Sobre en cartón": "Booster (karton)",
+  "Baraja": "Deck",
+  "Colección": "Collectie",
+  "Blíster": "Blister",
+  "Lata": "Tin",
+  "Cajas de sobres": "Displays",
+  "Sobres": "Boosters",
+  "Barajas": "Decks",
+  "Colecciones": "Collecties",
+  "Blísters": "Blisters",
+  "Latas": "Tins",
+  "Español": "Spaans",
+  "Inglés": "Engels",
+  "Japonés": "Japans",
+  "Francés": "Frans",
+  "Alemán": "Duits",
+  "Italiano": "Italiaans",
+  "Coreano": "Koreaans",
+  "Chino": "Chinees",
+  "En más tiendas": "In meer winkels",
+  "Más baratos por sobre": "Goedkoopst per booster",
+  "Precios en euros": "Prijzen in euro",
+  "con el envío incluido": "inclusief verzending",
+  "Tiendas que envían a España": "Winkels die naar Spanje verzenden",
+  "Tiendas que envían a Alemania": "Winkels die naar Duitsland verzenden",
+  "Tiendas que envían a Francia": "Winkels die naar Frankrijk verzenden",
+  "Elegir región": "Regio kiezen",
+  "Elegir país": "Land kiezen",
+  "Elegir idioma": "Taal kiezen",
+  "Deutsch": "Deutsch",
+  "Français": "Français",
+  "Mercado online donde venden tanto tiendas como particulares.": "Online marktplaats waar zowel winkels als particulieren verkopen.",
+  "En Pillao marcamos esas ofertas como «Particular o tienda» y sumamos el envío al precio para que la comparación sea justa.": "Bij Pillao markeren we die aanbiedingen als ‘Particulier of winkel’ en tellen we de verzending bij de prijs op, zodat de vergelijking eerlijk is.",
+  "Tienda online española de cartas coleccionables.": "Spaanse webwinkel voor verzamelkaarten.",
+  "Región, idioma y apariencia": "Regio, taal en weergave",
+  "Apariencia": "Weergave",
+  "Claro": "Licht",
+  "Oscuro": "Donker",
+  "Auto": "Auto",
+  "Países Bajos": "Nederland",
+  "Tiendas que envían a Países Bajos": "Winkels die naar Nederland verzenden",
+  "Nederlands": "Nederlands"
  },
  "reglas": [
   {
    "es": "desde (\\d[\\d.,]* €)",
    "de": "ab {1}",
-   "fr": "à partir de {1}"
+   "fr": "à partir de {1}",
+   "nl": "vanaf {1}"
   },
   {
    "es": "Desde (\\d[\\d.,]* €) con el envío incluido\\.",
    "de": "Ab {1} inklusive Versand.",
-   "fr": "À partir de {1}, livraison comprise."
+   "fr": "À partir de {1}, livraison comprise.",
+   "nl": "Vanaf {1} inclusief verzending."
   },
   {
    "es": "(\\d[\\d.,]* €) en Toypro \\(envío aparte\\)",
    "de": "{1} bei Toypro (zzgl. Versand)",
-   "fr": "{1} chez Toypro (livraison en sus)"
+   "fr": "{1} chez Toypro (livraison en sus)",
+   "nl": "{1} bij Toypro (excl. verzending)"
   },
   {
    "es": "1 oferta",
    "de": "1 Angebot",
-   "fr": "1 offre"
+   "fr": "1 offre",
+   "nl": "1 aanbieding"
   },
   {
    "es": "(\\d+) ofertas",
    "de": "{1} Angebote",
-   "fr": "{1} offres"
+   "fr": "{1} offres",
+   "nl": "{1} aanbiedingen"
   },
   {
    "es": "1 tienda",
    "de": "1 Shop",
-   "fr": "1 boutique"
+   "fr": "1 boutique",
+   "nl": "1 winkel"
   },
   {
    "es": "(\\d+) tiendas",
    "de": "{1} Shops",
-   "fr": "{1} boutiques"
+   "fr": "{1} boutiques",
+   "nl": "{1} winkels"
   },
   {
    "es": "En stock · (\\d[\\d.,]* €) \\+ (\\d[\\d.,]* €) de envío",
    "de": "Auf Lager · {1} + {2} Versand",
-   "fr": "En stock · {1} + {2} de livraison"
+   "fr": "En stock · {1} + {2} de livraison",
+   "nl": "Op voorraad · {1} + {2} verzending"
   },
   {
    "es": "Agotado · (\\d[\\d.,]* €) \\+ (\\d[\\d.,]* €) de envío",
    "de": "Ausverkauft · {1} + {2} Versand",
-   "fr": "Épuisé · {1} + {2} de livraison"
+   "fr": "Épuisé · {1} + {2} de livraison",
+   "nl": "Uitverkocht · {1} + {2} verzending"
   },
   {
    "es": "([\\d.]+) sets ahora",
    "de": "{1} Sets aktuell",
-   "fr": "{1} sets actuellement"
+   "fr": "{1} sets actuellement",
+   "nl": "{1} sets op dit moment"
   },
   {
    "es": "([\\d.]+) productos ahora",
    "de": "{1} Produkte aktuell",
-   "fr": "{1} produits actuellement"
+   "fr": "{1} produits actuellement",
+   "nl": "{1} producten op dit moment"
   },
   {
    "es": "([\\d.]+) sets",
    "de": "{1} Sets",
-   "fr": "{1} sets"
+   "fr": "{1} sets",
+   "nl": "{1} sets"
   },
   {
    "es": "([\\d.]+) productos",
    "de": "{1} Produkte",
-   "fr": "{1} produits"
+   "fr": "{1} produits",
+   "nl": "{1} producten"
   },
   {
    "es": "(\\d[\\d,]*) céntimos",
    "de": "{1} Cent",
-   "fr": "{1} centimes"
+   "fr": "{1} centimes",
+   "nl": "{1} cent"
   },
   {
    "es": "(\\d[\\d.,]* €) por sobre",
    "de": "{1} pro Booster",
-   "fr": "{1} par booster"
+   "fr": "{1} par booster",
+   "nl": "{1} per booster"
   },
   {
    "es": "(\\d[\\d.,]* €) más caro",
    "de": "{1} teurer",
-   "fr": "{1} plus cher"
+   "fr": "{1} plus cher",
+   "nl": "{1} duurder"
   },
   {
    "es": "Ahorras (\\d[\\d.,]* €) \\(−(\\d+) %\\)",
    "de": "Du sparst {1} (−{2} %)",
-   "fr": "Vous économisez {1} (−{2} %)"
+   "fr": "Vous économisez {1} (−{2} %)",
+   "nl": "Je bespaart {1} (−{2} %)"
   },
   {
    "es": "(\\d+) sobres",
    "de": "{1} Booster",
-   "fr": "{1} boosters"
+   "fr": "{1} boosters",
+   "nl": "{1} boosters"
   },
   {
    "es": "· Actualizado el (\\d+)/(\\d+)/(\\d+)",
    "de": "· Aktualisiert am {1}.{2}.{3}",
-   "fr": "· Mis à jour le {1}/{2}/{3}"
+   "fr": "· Mis à jour le {1}/{2}/{3}",
+   "nl": "· Bijgewerkt op {1}-{2}-{3}"
   },
   {
    "es": "Actualizado el (\\d+)/(\\d+)/(\\d+)",
    "de": "Aktualisiert am {1}.{2}.{3}",
-   "fr": "Mis à jour le {1}/{2}/{3}"
+   "fr": "Mis à jour le {1}/{2}/{3}",
+   "nl": "Bijgewerkt op {1}-{2}-{3}"
   },
   {
    "es": "Otros sets de (.+)",
    "de": "Weitere Sets: {1}",
-   "fr": "Autres sets : {1}"
+   "fr": "Autres sets : {1}",
+   "nl": "Meer sets: {1}"
   },
   {
    "es": "Otros productos de (.+)",
    "de": "Weitere Produkte: {1}",
-   "fr": "Autres produits : {1}"
+   "fr": "Autres produits : {1}",
+   "nl": "Meer producten: {1}"
   },
   {
    "es": "(.+): precio y ofertas · (Pillao \\w+)",
    "de": "{1}: Preis und Angebote · {2}",
-   "fr": "{1} : prix et offres · {2}"
+   "fr": "{1} : prix et offres · {2}",
+   "nl": "{1}: prijs en aanbiedingen · {2}"
   },
   {
    "es": "Sets de construcción en (.+): precios y ofertas · Pillao Bloques",
    "de": "Klemmbaustein-Sets bei {1}: Preise und Angebote · Pillao Bloques",
-   "fr": "Sets de construction chez {1} : prix et offres · Pillao Bloques"
+   "fr": "Sets de construction chez {1} : prix et offres · Pillao Bloques",
+   "nl": "Bouwsets bij {1}: prijzen en aanbiedingen · Pillao Bloques"
   },
   {
    "es": "Cartas coleccionables en (.+): precios y ofertas · Pillao Cartas",
    "de": "Sammelkarten bei {1}: Preise und Angebote · Pillao Cartas",
-   "fr": "Cartes à collectionner chez {1} : prix et offres · Pillao Cartas"
+   "fr": "Cartes à collectionner chez {1} : prix et offres · Pillao Cartas",
+   "nl": "Verzamelkaarten bij {1}: prijzen en aanbiedingen · Pillao Cartas"
   },
   {
    "es": "Sets en (.+)",
    "de": "Sets bei {1}",
-   "fr": "Sets chez {1}"
+   "fr": "Sets chez {1}",
+   "nl": "Sets bij {1}"
   },
   {
    "es": "Productos en (.+)",
    "de": "Produkte bei {1}",
-   "fr": "Produits chez {1}"
+   "fr": "Produits chez {1}",
+   "nl": "Producten bij {1}"
   },
   {
    "es": "Todos los sets de (.+)",
    "de": "Alle Sets von {1}",
-   "fr": "Tous les sets de {1}"
+   "fr": "Tous les sets de {1}",
+   "nl": "Alle sets van {1}"
   },
   {
    "es": "Todos los productos de (.+)",
    "de": "Alle Produkte von {1}",
-   "fr": "Tous les produits de {1}"
+   "fr": "Tous les produits de {1}",
+   "nl": "Alle producten van {1}"
   },
   {
    "es": "Compara los precios de (\\d+) sets de (.+) y mira si hay una tienda más barata\\.",
    "de": "Vergleiche die Preise von {1} Sets bei {2} und sieh nach, ob ein anderer Shop günstiger ist.",
-   "fr": "Comparez les prix de {1} sets chez {2} et voyez si une autre boutique est moins chère."
+   "fr": "Comparez les prix de {1} sets chez {2} et voyez si une autre boutique est moins chère.",
+   "nl": "Vergelijk de prijzen van {1} sets bij {2} en kijk of een andere winkel goedkoper is."
   },
   {
    "es": "Compara los precios de (\\d+) productos de (.+) y mira si hay una tienda más barata\\.",
    "de": "Vergleiche die Preise von {1} Produkten bei {2} und sieh nach, ob ein anderer Shop günstiger ist.",
-   "fr": "Comparez les prix de {1} produits chez {2} et voyez si une autre boutique est moins chère."
+   "fr": "Comparez les prix de {1} produits chez {2} et voyez si une autre boutique est moins chère.",
+   "nl": "Vergelijk de prijzen van {1} producten bij {2} en kijk of een andere winkel goedkoper is."
   },
   {
    "es": "Precios con envío incluido, actualizados cada pocas horas\\.",
    "de": "Preise inklusive Versand, alle paar Stunden aktualisiert.",
-   "fr": "Prix livraison comprise, mis à jour toutes les quelques heures."
+   "fr": "Prix livraison comprise, mis à jour toutes les quelques heures.",
+   "nl": "Prijzen inclusief verzending, om de paar uur bijgewerkt."
   },
   {
    "es": "Compara 1 oferta de (.+)",
    "de": "Vergleiche 1 Angebot für {1}",
-   "fr": "Comparez 1 offre pour {1}"
+   "fr": "Comparez 1 offre pour {1}",
+   "nl": "Vergelijk 1 aanbieding voor {1}"
   },
   {
    "es": "Compara (\\d+) ofertas de (.+)",
    "de": "Vergleiche {1} Angebote für {2}",
-   "fr": "Comparez {1} offres pour {2}"
+   "fr": "Comparez {1} offres pour {2}",
+   "nl": "Vergelijk {1} aanbiedingen voor {2}"
   },
   {
    "es": "LEGO Pegatina para (?:el )?[Ss]et (\\d+) - Hoja (\\d+)",
    "de": "LEGO Aufkleber für Set {1} – Bogen {2}",
-   "fr": "Autocollant LEGO pour le set {1} – feuille {2}"
+   "fr": "Autocollant LEGO pour le set {1} – feuille {2}",
+   "nl": "LEGO-sticker voor set {1} – vel {2}"
   },
   {
    "es": "LEGO Pegatina para (?:el )?[Ss]et (\\d+) \\(Versión internacional\\)",
    "de": "LEGO Aufkleber für Set {1} (internationale Version)",
-   "fr": "Autocollant LEGO pour le set {1} (version internationale)"
+   "fr": "Autocollant LEGO pour le set {1} (version internationale)",
+   "nl": "LEGO-sticker voor set {1} (internationale versie)"
   },
   {
    "es": "LEGO Pegatina para (?:el )?[Ss]et (\\d+) \\(Versión norteamericana\\)",
    "de": "LEGO Aufkleber für Set {1} (nordamerikanische Version)",
-   "fr": "Autocollant LEGO pour le set {1} (version nord-américaine)"
+   "fr": "Autocollant LEGO pour le set {1} (version nord-américaine)",
+   "nl": "LEGO-sticker voor set {1} (Noord-Amerikaanse versie)"
   },
   {
    "es": "LEGO Pegatina para (?:el )?[Ss]et (\\d+)",
    "de": "LEGO Aufkleber für Set {1}",
-   "fr": "Autocollant LEGO pour le set {1}"
+   "fr": "Autocollant LEGO pour le set {1}",
+   "nl": "LEGO-sticker voor set {1}"
   },
   {
    "es": "LEGO Hoja de pegatinas para el set (\\d+) - \\((\\d+)/(\\d+)\\)",
    "de": "LEGO Aufkleberbogen für Set {1} ({2}/{3})",
-   "fr": "Planche d'autocollants LEGO pour le set {1} ({2}/{3})"
+   "fr": "Planche d'autocollants LEGO pour le set {1} ({2}/{3})",
+   "nl": "LEGO-stickervel voor set {1} ({2}/{3})"
   },
   {
    "es": "(\\d+) · LEGO Pegatina para (?:el )?[Ss]et (\\d+)(.*)",
    "de": "{1} · LEGO Aufkleber für Set {2}{3}",
-   "fr": "{1} · Autocollant LEGO pour le set {2}{3}"
+   "fr": "{1} · Autocollant LEGO pour le set {2}{3}",
+   "nl": "{1} · LEGO-sticker voor set {2}{3}"
   },
   {
    "es": "(.+) · (\\d[\\d.,]* €)",
    "de": "{1} · {2}",
-   "fr": "{1} · {2}"
+   "fr": "{1} · {2}",
+   "nl": "{1} · {2}"
   },
   {
    "es": "Ahora (\\d[\\d.,]* €)",
    "de": "Jetzt {1}",
-   "fr": "Maintenant {1}"
+   "fr": "Maintenant {1}",
+   "nl": "Nu {1}"
   }
  ],
  "js": [
   {
    "es": "n.toLocaleString(\"es-ES\", { style: \"currency\", currency: \"EUR\" })",
    "de": "n.toLocaleString(\"de-DE\", { style: \"currency\", currency: \"EUR\" })",
-   "fr": "n.toLocaleString(\"fr-FR\", { style: \"currency\", currency: \"EUR\" })"
+   "fr": "n.toLocaleString(\"fr-FR\", { style: \"currency\", currency: \"EUR\" })",
+   "nl": "n.toLocaleString(\"nl-NL\", { style: \"currency\", currency: \"EUR\" })"
   },
   {
    "es": "Math.round(v).toLocaleString(\"es-ES\")",
    "de": "Math.round(v).toLocaleString(\"de-DE\")",
-   "fr": "Math.round(v).toLocaleString(\"fr-FR\")"
+   "fr": "Math.round(v).toLocaleString(\"fr-FR\")",
+   "nl": "Math.round(v).toLocaleString(\"nl-NL\")"
   },
   {
    "es": "\">Tu privacidad<",
    "de": "\">Deine Privatsphäre<",
-   "fr": "\">Votre confidentialité<"
+   "fr": "\">Votre confidentialité<",
+   "nl": "\">Jouw privacy<"
   },
   {
    "es": " no usa cookies de publicidad ni de analítica. Solo te pedimos permiso para recordar <b>tu tema (claro u oscuro) y tus avisos de precio</b> en este navegador. <a href=\"legal.html#cookies\">Más información</a>",
    "de": " verwendet keine Werbe- oder Analyse-Cookies. Wir fragen nur, ob wir <b>dein Design (hell oder dunkel)</b> in diesem Browser speichern dürfen. <a href=\"/legal.html#cookies\">Mehr erfahren</a>",
-   "fr": " n’utilise aucun cookie publicitaire ni d’analyse. Nous vous demandons seulement de pouvoir mémoriser <b>votre thème (clair ou sombre)</b> dans ce navigateur. <a href=\"/legal.html#cookies\">En savoir plus</a>"
+   "fr": " n’utilise aucun cookie publicitaire ni d’analyse. Nous vous demandons seulement de pouvoir mémoriser <b>votre thème (clair ou sombre)</b> dans ce navigateur. <a href=\"/legal.html#cookies\">En savoir plus</a>",
+   "nl": " gebruikt geen advertentie- of analysecookies. We vragen alleen of we <b>je thema (licht of donker)</b> in deze browser mogen onthouden. <a href=\"/legal.html#cookies\">Meer informatie</a>"
   },
   {
    "es": "<span>Necesarias<small>Solo guardan tu elección sobre cookies. Siempre activas.</small>",
    "de": "<span>Notwendig<small>Speichern nur deine Cookie-Auswahl. Immer aktiv.</small>",
-   "fr": "<span>Nécessaires<small>Elles ne mémorisent que votre choix sur les cookies. Toujours actives.</small>"
+   "fr": "<span>Nécessaires<small>Elles ne mémorisent que votre choix sur les cookies. Toujours actives.</small>",
+   "nl": "<span>Noodzakelijk<small>Onthouden alleen je cookiekeuze. Altijd actief.</small>"
   },
   {
    "es": "<span>Preferencias<small>Recuerdan tu tema y tus avisos de precio.</small>",
    "de": "<span>Einstellungen<small>Speichern dein Design.</small>",
-   "fr": "<span>Préférences<small>Elles mémorisent votre thème.</small>"
+   "fr": "<span>Préférences<small>Elles mémorisent votre thème.</small>",
+   "nl": "<span>Voorkeuren<small>Onthouden je thema.</small>"
   },
   {
    "es": "id=\"c-no\">Rechazar todo<",
    "de": "id=\"c-no\">Alle ablehnen<",
-   "fr": "id=\"c-no\">Tout refuser<"
+   "fr": "id=\"c-no\">Tout refuser<",
+   "nl": "id=\"c-no\">Alles weigeren<"
   },
   {
    "es": "id=\"c-guardar\" hidden>Guardar elección<",
    "de": "id=\"c-guardar\" hidden>Auswahl speichern<",
-   "fr": "id=\"c-guardar\" hidden>Enregistrer mon choix<"
+   "fr": "id=\"c-guardar\" hidden>Enregistrer mon choix<",
+   "nl": "id=\"c-guardar\" hidden>Keuze opslaan<"
   },
   {
    "es": "id=\"c-si\">Aceptar todo<",
    "de": "id=\"c-si\">Alle akzeptieren<",
-   "fr": "id=\"c-si\">Tout accepter<"
+   "fr": "id=\"c-si\">Tout accepter<",
+   "nl": "id=\"c-si\">Alles accepteren<"
   },
   {
    "es": "[\"barato\", \"Más barato\", 1,",
    "de": "[\"barato\", \"Am günstigsten\", 1,",
-   "fr": "[\"barato\", \"Le moins cher\", 1,"
+   "fr": "[\"barato\", \"Le moins cher\", 1,",
+   "nl": "[\"barato\", \"Goedkoopst\", 1,"
   },
   {
    "es": "[\"medio\", \"Precio medio\", 2,",
    "de": "[\"medio\", \"Durchschnittspreis\", 2,",
-   "fr": "[\"medio\", \"Prix moyen\", 2,"
+   "fr": "[\"medio\", \"Prix moyen\", 2,",
+   "nl": "[\"medio\", \"Gemiddelde prijs\", 2,"
   },
   {
    "es": "[\"caro\", \"Más caro\", 3,",
    "de": "[\"caro\", \"Am teuersten\", 3,",
-   "fr": "[\"caro\", \"Le plus cher\", 3,"
+   "fr": "[\"caro\", \"Le plus cher\", 3,",
+   "nl": "[\"caro\", \"Duurst\", 3,"
   },
   {
    "es": "Todavía no tenemos historial de este producto. Empezamos a guardarlo cada día: vuelve pronto.",
    "de": "Für dieses Produkt gibt es noch keinen Preisverlauf. Wir speichern ihn ab jetzt täglich: Schau bald wieder vorbei.",
-   "fr": "Pas encore d’historique pour ce produit. Nous l’enregistrons chaque jour : revenez bientôt."
+   "fr": "Pas encore d’historique pour ce produit. Nous l’enregistrons chaque jour : revenez bientôt.",
+   "nl": "Voor dit product is er nog geen prijsgeschiedenis. We slaan hem vanaf nu elke dag op: kom snel terug."
   },
   {
    "es": "aria-label=\"Gráfico del historial de precios\"",
    "de": "aria-label=\"Diagramm des Preisverlaufs\"",
-   "fr": "aria-label=\"Graphique de l’historique des prix\""
+   "fr": "aria-label=\"Graphique de l’historique des prix\"",
+   "nl": "aria-label=\"Grafiek van de prijsgeschiedenis\""
   },
   {
    "es": "var MESES = [\"ene\", \"feb\", \"mar\", \"abr\", \"may\", \"jun\", \"jul\", \"ago\", \"sep\", \"oct\", \"nov\", \"dic\"];",
    "de": "var MESES = [\"Jan.\", \"Feb.\", \"März\", \"Apr.\", \"Mai\", \"Juni\", \"Juli\", \"Aug.\", \"Sep.\", \"Okt.\", \"Nov.\", \"Dez.\"];",
-   "fr": "var MESES = [\"janv.\", \"févr.\", \"mars\", \"avr.\", \"mai\", \"juin\", \"juil.\", \"août\", \"sept.\", \"oct.\", \"nov.\", \"déc.\"];"
+   "fr": "var MESES = [\"janv.\", \"févr.\", \"mars\", \"avr.\", \"mai\", \"juin\", \"juil.\", \"août\", \"sept.\", \"oct.\", \"nov.\", \"déc.\"];",
+   "nl": "var MESES = [\"jan.\", \"feb.\", \"mrt.\", \"apr.\", \"mei\", \"jun.\", \"jul.\", \"aug.\", \"sep.\", \"okt.\", \"nov.\", \"dec.\"];"
   },
   {
    "es": "\"/datos/historial.json\"",
    "de": "\"/datos/historial-de.json\"",
-   "fr": "\"/datos/historial-fr.json\""
+   "fr": "\"/datos/historial-fr.json\"",
+   "nl": "\"/datos/historial-nl.json\""
   },
   {
    "es": "aria-label=\"Cerrar\"",
    "de": "aria-label=\"Schließen\"",
-   "fr": "aria-label=\"Fermer\""
+   "fr": "aria-label=\"Fermer\"",
+   "nl": "aria-label=\"Sluiten\""
   },
   {
    "es": ">Tiendas que comparamos</h2><p class=\"av-ahora\">Qué es cada una, lo bueno, lo malo y sus cupones.</p>",
    "de": ">Shops, die wir vergleichen</h2><p class=\"av-ahora\">Was jeder Shop ist, Vor- und Nachteile und seine Gutscheine.</p>",
-   "fr": ">Boutiques comparées</h2><p class=\"av-ahora\">Ce qu’est chacune, ses points forts, ses points faibles et ses codes promo.</p>"
+   "fr": ">Boutiques comparées</h2><p class=\"av-ahora\">Ce qu’est chacune, ses points forts, ses points faibles et ses codes promo.</p>",
+   "nl": ">Winkels die we vergelijken</h2><p class=\"av-ahora\">Wat elke winkel is, de voor- en nadelen en zijn kortingscodes.</p>"
   },
   {
    "es": "aria-label=\"Filtrar por cupones\"",
    "de": "aria-label=\"Nach Gutscheinen filtern\"",
-   "fr": "aria-label=\"Filtrer par codes promo\""
+   "fr": "aria-label=\"Filtrer par codes promo\"",
+   "nl": "aria-label=\"Filteren op kortingscodes\""
   },
   {
    "es": "aria-pressed=\"true\">Todas</button>",
    "de": "aria-pressed=\"true\">Alle</button>",
-   "fr": "aria-pressed=\"true\">Toutes</button>"
+   "fr": "aria-pressed=\"true\">Toutes</button>",
+   "nl": "aria-pressed=\"true\">Alle</button>"
   },
   {
    "es": "aria-pressed=\"false\">🎟️ Con cupones</button>",
    "de": "aria-pressed=\"false\">🎟️ Mit Gutscheinen</button>",
-   "fr": "aria-pressed=\"false\">🎟️ Avec codes promo</button>"
+   "fr": "aria-pressed=\"false\">🎟️ Avec codes promo</button>",
+   "nl": "aria-pressed=\"false\">🎟️ Met kortingscodes</button>"
   },
   {
    "es": "aria-pressed=\"false\">Sin cupones</button>",
    "de": "aria-pressed=\"false\">Ohne Gutscheine</button>",
-   "fr": "aria-pressed=\"false\">Sans code promo</button>"
+   "fr": "aria-pressed=\"false\">Sans code promo</button>",
+   "nl": "aria-pressed=\"false\">Zonder kortingscodes</button>"
   },
   {
    "es": "<span class=\"sr\">Buscar una tienda</span>",
    "de": "<span class=\"sr\">Shop suchen</span>",
-   "fr": "<span class=\"sr\">Chercher une boutique</span>"
+   "fr": "<span class=\"sr\">Chercher une boutique</span>",
+   "nl": "<span class=\"sr\">Winkel zoeken</span>"
   },
   {
    "es": "placeholder=\"Busca una tienda…\"",
    "de": "placeholder=\"Shop suchen…\"",
-   "fr": "placeholder=\"Chercher une boutique…\""
+   "fr": "placeholder=\"Chercher une boutique…\"",
+   "nl": "placeholder=\"Zoek een winkel…\""
   },
   {
    "es": "\"No hay ninguna tienda que se llame «\" + $(\"ti-q\").value + \"»\" + (tiCu !== \"todas\" ? \" con este filtro.\" : \".\") : \"No hay tiendas con este filtro.\"",
    "de": "\"Kein Shop heißt „\" + $(\"ti-q\").value + \"“\" + (tiCu !== \"todas\" ? \" mit diesem Filter.\" : \".\") : \"Keine Shops mit diesem Filter.\"",
-   "fr": "\"Aucune boutique ne s’appelle « \" + $(\"ti-q\").value + \" »\" + (tiCu !== \"todas\" ? \" avec ce filtre.\" : \".\") : \"Aucune boutique avec ce filtre.\""
+   "fr": "\"Aucune boutique ne s’appelle « \" + $(\"ti-q\").value + \" »\" + (tiCu !== \"todas\" ? \" avec ce filtre.\" : \".\") : \"Aucune boutique avec ce filtre.\"",
+   "nl": "\"Geen winkel heet ‘\" + $(\"ti-q\").value + \"’\" + (tiCu !== \"todas\" ? \" met dit filter.\" : \".\") : \"Geen winkels met dit filter.\""
   },
   {
    "es": "\"¡Copiado!\"",
    "de": "\"Kopiert!\"",
-   "fr": "\"Copié !\""
+   "fr": "\"Copié !\"",
+   "nl": "\"Gekopieerd!\""
   },
   {
    "es": "\"Copiar\"",
    "de": "\"Kopieren\"",
-   "fr": "\"Copier\""
+   "fr": "\"Copier\"",
+   "nl": "\"Kopiëren\""
   },
   {
    "es": "\">Copiar</button>",
    "de": "\">Kopieren</button>",
-   "fr": "\">Copier</button>"
+   "fr": "\">Copier</button>",
+   "nl": "\">Kopiëren</button>"
   },
   {
    "es": "\"Hasta el \" + new Date(c.hasta + \"T12:00:00\").toLocaleDateString(\"es-ES\", { day: \"numeric\", month: \"long\" }) : \"Sin fecha de fin\"",
    "de": "\"Bis \" + new Date(c.hasta + \"T12:00:00\").toLocaleDateString(\"de-DE\", { day: \"numeric\", month: \"long\" }) : \"Ohne Enddatum\"",
-   "fr": "\"Jusqu’au \" + new Date(c.hasta + \"T12:00:00\").toLocaleDateString(\"fr-FR\", { day: \"numeric\", month: \"long\" }) : \"Sans date de fin\""
+   "fr": "\"Jusqu’au \" + new Date(c.hasta + \"T12:00:00\").toLocaleDateString(\"fr-FR\", { day: \"numeric\", month: \"long\" }) : \"Sans date de fin\"",
+   "nl": "\"Tot \" + new Date(c.hasta + \"T12:00:00\").toLocaleDateString(\"nl-NL\", { day: \"numeric\", month: \"long\" }) : \"Zonder einddatum\""
   },
   {
    "es": "(cs.length === 1 ? \" cupón\" : \" cupones\") + \" de \"",
    "de": "(cs.length === 1 ? \" Gutschein\" : \" Gutscheine\") + \" von \"",
-   "fr": "(cs.length === 1 ? \" code promo\" : \" codes promo\") + \" chez \""
+   "fr": "(cs.length === 1 ? \" code promo\" : \" codes promo\") + \" chez \"",
+   "nl": "(cs.length === 1 ? \" kortingscode\" : \" kortingscodes\") + \" van \""
   },
   {
    "es": "\" · a este set le faltan \" + eur((c.minimo || 0) - o.precio) + \" para usarlo\"",
    "de": "\" · diesem Set fehlen noch \" + eur((c.minimo || 0) - o.precio) + \" bis zum Mindestbestellwert\"",
-   "fr": "\" · il manque \" + eur((c.minimo || 0) - o.precio) + \" à ce set pour l’utiliser\""
+   "fr": "\" · il manque \" + eur((c.minimo || 0) - o.precio) + \" à ce set pour l’utiliser\"",
+   "nl": "\" · deze set mist nog \" + eur((c.minimo || 0) - o.precio) + \" om hem te gebruiken\""
   },
   {
    "es": "\" · a este producto le faltan \" + eur((c.minimo || 0) - o.precio) + \" para usarlo\"",
    "de": "\" · diesem Produkt fehlen noch \" + eur((c.minimo || 0) - o.precio) + \" bis zum Mindestbestellwert\"",
-   "fr": "\" · il manque \" + eur((c.minimo || 0) - o.precio) + \" à ce produit pour l’utiliser\""
+   "fr": "\" · il manque \" + eur((c.minimo || 0) - o.precio) + \" à ce produit pour l’utiliser\"",
+   "nl": "\" · dit product mist nog \" + eur((c.minimo || 0) - o.precio) + \" om hem te gebruiken\""
   },
   {
    "es": "<span class=\"etq\">Más barato</span>",
    "de": "<span class=\"etq\">Am günstigsten</span>",
-   "fr": "<span class=\"etq\">Le moins cher</span>"
+   "fr": "<span class=\"etq\">Le moins cher</span>",
+   "nl": "<span class=\"etq\">Goedkoopst</span>"
   },
   {
    "es": "<span class=\"etq etq--gris\">Particular o tienda</span>",
    "de": "<span class=\"etq etq--gris\">Privat oder Shop</span>",
-   "fr": "<span class=\"etq etq--gris\">Particulier ou boutique</span>"
+   "fr": "<span class=\"etq etq--gris\">Particulier ou boutique</span>",
+   "nl": "<span class=\"etq etq--gris\">Particulier of winkel</span>"
   },
   {
    "es": "(o.stock ? \"En stock\" : \"Agotado\") + \" · \" + (o.envio ? eur(o.precio) + \" + \" + eur(o.envio) + \" de envío\" : \"Envío incluido\")",
    "de": "(o.stock ? \"Auf Lager\" : \"Ausverkauft\") + \" · \" + (o.envio ? eur(o.precio) + \" + \" + eur(o.envio) + \" Versand\" : \"Versand inklusive\")",
-   "fr": "(o.stock ? \"En stock\" : \"Épuisé\") + \" · \" + (o.envio ? eur(o.precio) + \" + \" + eur(o.envio) + \" de livraison\" : \"Livraison incluse\")"
+   "fr": "(o.stock ? \"En stock\" : \"Épuisé\") + \" · \" + (o.envio ? eur(o.precio) + \" + \" + eur(o.envio) + \" de livraison\" : \"Livraison incluse\")",
+   "nl": "(o.stock ? \"Op voorraad\" : \"Uitverkocht\") + \" · \" + (o.envio ? eur(o.precio) + \" + \" + eur(o.envio) + \" verzending\" : \"Verzending inbegrepen\")"
   },
   {
    "es": "<span class=\"agot\">Agotado</span>",
    "de": "<span class=\"agot\">Ausverkauft</span>",
-   "fr": "<span class=\"agot\">Épuisé</span>"
+   "fr": "<span class=\"agot\">Épuisé</span>",
+   "nl": "<span class=\"agot\">Uitverkocht</span>"
   },
   {
    "es": "aria-label=\"Ver las ofertas de ",
    "de": "aria-label=\"Angebote ansehen: ",
-   "fr": "aria-label=\"Voir les offres : "
+   "fr": "aria-label=\"Voir les offres : ",
+   "nl": "aria-label=\"Aanbiedingen bekijken: "
   },
   {
    "es": "\" oferta\" + (p.ofertas.length > 1 ? \"s\" : \"\") + \" de \" + nt + \" tienda\" + (nt > 1 ? \"s\" : \"\") + \", con el envío incluido",
    "de": "(p.ofertas.length > 1 ? \" Angebote\" : \" Angebot\") + \" von \" + nt + (nt > 1 ? \" Shops\" : \" Shop\") + \", inklusive Versand",
-   "fr": "(p.ofertas.length > 1 ? \" offres\" : \" offre\") + \" de \" + nt + (nt > 1 ? \" boutiques\" : \" boutique\") + \", livraison comprise"
+   "fr": "(p.ofertas.length > 1 ? \" offres\" : \" offre\") + \" de \" + nt + (nt > 1 ? \" boutiques\" : \" boutique\") + \", livraison comprise",
+   "nl": "(p.ofertas.length > 1 ? \" aanbiedingen\" : \" aanbieding\") + \" van \" + nt + (nt > 1 ? \" winkels\" : \" winkel\") + \", inclusief verzending"
   },
   {
    "es": "\">Ver ficha y gráfico de precios<",
    "de": "\">Details und Preisverlauf<",
-   "fr": "\">Fiche et historique des prix<"
+   "fr": "\">Fiche et historique des prix<",
+   "nl": "\">Details en prijsgeschiedenis<"
   },
   {
    "es": "\"Resultados para «\" + f.q + \"»\"",
    "de": "\"Ergebnisse für „\" + f.q + \"“\"",
-   "fr": "\"Résultats pour « \" + f.q + \" »\""
+   "fr": "\"Résultats pour « \" + f.q + \" »\"",
+   "nl": "\"Resultaten voor ‘\" + f.q + \"’\""
   },
   {
    "es": "\"No se han podido cargar los precios. Recarga la página en un momento.\"",
    "de": "\"Die Preise konnten nicht geladen werden. Lade die Seite gleich neu.\"",
-   "fr": "\"Impossible de charger les prix. Rechargez la page dans un instant.\""
+   "fr": "\"Impossible de charger les prix. Rechargez la page dans un instant.\"",
+   "nl": "\"De prijzen konden niet worden geladen. Laad de pagina zo opnieuw.\""
   },
   {
    "es": "No se han podido cargar los precios. Recarga la página en un momento.",
    "de": "Die Preise konnten nicht geladen werden. Lade die Seite gleich neu.",
-   "fr": "Impossible de charger les prix. Rechargez la page dans un instant."
+   "fr": "Impossible de charger les prix. Rechargez la page dans un instant.",
+   "nl": "De prijzen konden niet worden geladen. Laad de pagina zo opnieuw."
   },
   {
    "es": "\"En \" + esc(tiendaN(b.tienda)) : tiendas(p).length + \" tiendas\"",
    "de": "\"Bei \" + esc(tiendaN(b.tienda)) : tiendas(p).length + \" Shops\"",
-   "fr": "\"Chez \" + esc(tiendaN(b.tienda)) : tiendas(p).length + \" boutiques\""
+   "fr": "\"Chez \" + esc(tiendaN(b.tienda)) : tiendas(p).length + \" boutiques\"",
+   "nl": "\"Bij \" + esc(tiendaN(b.tienda)) : tiendas(p).length + \" winkels\""
   },
   {
    "es": "\"En \" + esc(tiendaN(b.tienda)) : nt + \" tiendas\"",
    "de": "\"Bei \" + esc(tiendaN(b.tienda)) : nt + \" Shops\"",
-   "fr": "\"Chez \" + esc(tiendaN(b.tienda)) : nt + \" boutiques\""
+   "fr": "\"Chez \" + esc(tiendaN(b.tienda)) : nt + \" boutiques\"",
+   "nl": "\"Bij \" + esc(tiendaN(b.tienda)) : nt + \" winkels\""
   },
   {
    "es": "noopener\">Ir a la tienda",
    "de": "noopener\">Zum Shop",
-   "fr": "noopener\">Aller à la boutique"
+   "fr": "noopener\">Aller à la boutique",
+   "nl": "noopener\">Naar de winkel"
   },
   {
    "es": "\"<s>Oficial \"",
    "de": "\"<s>Offiziell \"",
-   "fr": "\"<s>Officiel \""
+   "fr": "\"<s>Officiel \"",
+   "nl": "\"<s>Officieel \""
   },
   {
    "es": "mil(n) + \" piezas\"",
    "de": "mil(n) + \" Teile\"",
-   "fr": "mil(n) + \" pièces\""
+   "fr": "mil(n) + \" pièces\"",
+   "nl": "mil(n) + \" onderdelen\""
   },
   {
    "es": "toLocaleString(\"es-ES\", { maximumFractionDigits: 1 }) + \" cts/pieza",
    "de": "toLocaleString(\"de-DE\", { maximumFractionDigits: 1 }) + \" ct/Teil",
-   "fr": "toLocaleString(\"fr-FR\", { maximumFractionDigits: 1 }) + \" cts/pièce"
+   "fr": "toLocaleString(\"fr-FR\", { maximumFractionDigits: 1 }) + \" cts/pièce",
+   "nl": "toLocaleString(\"nl-NL\", { maximumFractionDigits: 1 }) + \" ct/onderdeel"
   },
   {
    "es": "var TIT = { todos: \"Todos los sets\", rebajados: \"Rebajados\", retiran: \"Se retiran pronto\" };",
    "de": "var TIT = { todos: \"Alle Sets\", rebajados: \"Reduziert\", retiran: \"Laufen bald aus\" };",
-   "fr": "var TIT = { todos: \"Tous les sets\", rebajados: \"En promo\", retiran: \"Bientôt retirés\" };"
+   "fr": "var TIT = { todos: \"Tous les sets\", rebajados: \"En promo\", retiran: \"Bientôt retirés\" };",
+   "nl": "var TIT = { todos: \"Alle sets\", rebajados: \"Afgeprijsd\", retiran: \"Gaan binnenkort uit productie\" };"
   },
   {
    "es": "\"Luces y pegatinas para «\" + f.q + \"»\" : \"Luces y pegatinas\"",
    "de": "\"Beleuchtung und Aufkleber für „\" + f.q + \"“\" : \"Beleuchtung und Aufkleber\"",
-   "fr": "\"Éclairages et autocollants pour « \" + f.q + \" »\" : \"Éclairages et autocollants\""
+   "fr": "\"Éclairages et autocollants pour « \" + f.q + \" »\" : \"Éclairages et autocollants\"",
+   "nl": "\"Verlichting en stickers voor ‘\" + f.q + \"’\" : \"Verlichting en stickers\""
   },
   {
    "es": "la.length === 1 ? \"1 producto\" : la.length.toLocaleString(\"es-ES\") + \" productos\"",
    "de": "la.length === 1 ? \"1 Produkt\" : la.length.toLocaleString(\"de-DE\") + \" Produkte\"",
-   "fr": "la.length === 1 ? \"1 produit\" : la.length.toLocaleString(\"fr-FR\") + \" produits\""
+   "fr": "la.length === 1 ? \"1 produit\" : la.length.toLocaleString(\"fr-FR\") + \" produits\"",
+   "nl": "la.length === 1 ? \"1 product\" : la.length.toLocaleString(\"nl-NL\") + \" producten\""
   },
   {
    "es": "'<li class=\"vacio\"><p>No hay ' + (f.acc === \"luces\" ? \"kits de luces\" : f.acc === \"pegatinas\" ? \"pegatinas\" : \"luces ni pegatinas\") + (f.q ? \" para «\" + esc(f.q) + \"»\" : \"\")",
    "de": "'<li class=\"vacio\"><p>Keine ' + (f.acc === \"luces\" ? \"Beleuchtungssets\" : f.acc === \"pegatinas\" ? \"Aufkleber\" : \"Beleuchtung oder Aufkleber\") + (f.q ? \" für „\" + esc(f.q) + \"“\" : \"\")",
-   "fr": "'<li class=\"vacio\"><p>Aucun ' + (f.acc === \"luces\" ? \"kit d’éclairage\" : f.acc === \"pegatinas\" ? \"autocollant\" : \"éclairage ni autocollant\") + (f.q ? \" pour « \" + esc(f.q) + \" »\" : \"\")"
+   "fr": "'<li class=\"vacio\"><p>Aucun ' + (f.acc === \"luces\" ? \"kit d’éclairage\" : f.acc === \"pegatinas\" ? \"autocollant\" : \"éclairage ni autocollant\") + (f.q ? \" pour « \" + esc(f.q) + \" »\" : \"\")",
+   "nl": "'<li class=\"vacio\"><p>Geen ' + (f.acc === \"luces\" ? \"verlichtingssets\" : f.acc === \"pegatinas\" ? \"stickers\" : \"verlichting of stickers\") + (f.q ? \" voor ‘\" + esc(f.q) + \"’\" : \"\")"
   },
   {
    "es": "id=\"acc-todo\">Ver luces y pegatinas<",
    "de": "id=\"acc-todo\">Beleuchtung und Aufkleber ansehen<",
-   "fr": "id=\"acc-todo\">Voir éclairages et autocollants<"
+   "fr": "id=\"acc-todo\">Voir éclairages et autocollants<",
+   "nl": "id=\"acc-todo\">Verlichting en stickers bekijken<"
   },
   {
    "es": "$(\"mas\").textContent = \"Ver más\";",
    "de": "$(\"mas\").textContent = \"Mehr anzeigen\";",
-   "fr": "$(\"mas\").textContent = \"Voir plus\";"
+   "fr": "$(\"mas\").textContent = \"Voir plus\";",
+   "nl": "$(\"mas\").textContent = \"Meer tonen\";"
   },
   {
    "es": "$(\"mas\").textContent = \"Ver más sets\";",
    "de": "$(\"mas\").textContent = \"Mehr Sets anzeigen\";",
-   "fr": "$(\"mas\").textContent = \"Voir plus de sets\";"
+   "fr": "$(\"mas\").textContent = \"Voir plus de sets\";",
+   "nl": "$(\"mas\").textContent = \"Meer sets tonen\";"
   },
   {
    "es": "No hay ningún set con estos filtros.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Ver todos los sets<",
    "de": "Kein Set passt zu diesen Filtern.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Alle Sets anzeigen<",
-   "fr": "Aucun set ne correspond à ces filtres.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Voir tous les sets<"
+   "fr": "Aucun set ne correspond à ces filtres.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Voir tous les sets<",
+   "nl": "Geen set past bij deze filters.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Alle sets tonen<"
   },
   {
    "es": "<span class=\"eti\">El chollo de hoy</span>",
    "de": "<span class=\"eti\">Schnäppchen des Tages</span>",
-   "fr": "<span class=\"eti\">Le bon plan du jour</span>"
+   "fr": "<span class=\"eti\">Le bon plan du jour</span>",
+   "nl": "<span class=\"eti\">Koopje van de dag</span>"
   },
   {
    "es": "\"Todos los temas\" : dentro === 0 ? \"Ningún tema\"",
    "de": "\"Alle Themen\" : dentro === 0 ? \"Kein Thema\"",
-   "fr": "\"Tous les thèmes\" : dentro === 0 ? \"Aucun thème\""
+   "fr": "\"Tous les thèmes\" : dentro === 0 ? \"Aucun thème\"",
+   "nl": "\"Alle thema's\" : dentro === 0 ? \"Geen thema\""
   },
   {
    "es": "dentro + \" de \" + tot + \" temas\"",
    "de": "dentro + \" von \" + tot + \" Themen\"",
-   "fr": "dentro + \" thèmes sur \" + tot"
+   "fr": "dentro + \" thèmes sur \" + tot",
+   "nl": "dentro + \" van \" + tot + \" thema's\""
   },
   {
    "es": "esc((luz ? \"Kit de luces\" : \"Pegatinas\") + \" para el set \" + x.set + \" en Toypro\")",
    "de": "esc((luz ? \"Beleuchtungsset\" : \"Aufkleber\") + \" für Set \" + x.set + \" bei Toypro\")",
-   "fr": "esc((luz ? \"Kit d’éclairage\" : \"Autocollants\") + \" pour le set \" + x.set + \" chez Toypro\")"
+   "fr": "esc((luz ? \"Kit d’éclairage\" : \"Autocollants\") + \" pour le set \" + x.set + \" chez Toypro\")",
+   "nl": "esc((luz ? \"Verlichtingsset\" : \"Stickers\") + \" voor set \" + x.set + \" bij Toypro\")"
   },
   {
    "es": "<span class=\"tipo-n\">' + (luz ? \"Kit de luces\" : \"Pegatinas\")",
    "de": "<span class=\"tipo-n\">' + (luz ? \"Beleuchtungsset\" : \"Aufkleber\")",
-   "fr": "<span class=\"tipo-n\">' + (luz ? \"Kit d’éclairage\" : \"Autocollants\")"
+   "fr": "<span class=\"tipo-n\">' + (luz ? \"Kit d’éclairage\" : \"Autocollants\")",
+   "nl": "<span class=\"tipo-n\">' + (luz ? \"Verlichtingsset\" : \"Stickers\")"
   },
   {
    "es": "\">Comparar el set</a>",
    "de": "\">Set vergleichen</a>",
-   "fr": "\">Comparer le set</a>"
+   "fr": "\">Comparer le set</a>",
+   "nl": "\">Set vergelijken</a>"
   },
   {
    "es": "<span class=\"envio\">En Toypro · envío aparte</span>",
    "de": "<span class=\"envio\">Bei Toypro · zzgl. Versand</span>",
-   "fr": "<span class=\"envio\">Chez Toypro · livraison en sus</span>"
+   "fr": "<span class=\"envio\">Chez Toypro · livraison en sus</span>",
+   "nl": "<span class=\"envio\">Bij Toypro · excl. verzending</span>"
   },
   {
    "es": "[\"Fórmula 1\", /",
    "de": "[\"Formel 1\", /",
-   "fr": "[\"Formule 1\", /"
+   "fr": "[\"Formule 1\", /",
+   "nl": "[\"Formule 1\", /"
   },
   {
    "es": "var IDIOMA = { ES: \"Español\", EN: \"Inglés\", LAT: \"Latino\", JP: \"Japonés\", KO: \"Coreano\", ZH: \"Chino\" };",
    "de": "var IDIOMA = { ES: \"Spanisch\", EN: \"Englisch\", LAT: \"Lateinamerika\", JP: \"Japanisch\", KO: \"Koreanisch\", ZH: \"Chinesisch\" };",
-   "fr": "var IDIOMA = { ES: \"Espagnol\", EN: \"Anglais\", LAT: \"Latino\", JP: \"Japonais\", KO: \"Coréen\", ZH: \"Chinois\" };"
+   "fr": "var IDIOMA = { ES: \"Espagnol\", EN: \"Anglais\", LAT: \"Latino\", JP: \"Japonais\", KO: \"Coréen\", ZH: \"Chinois\" };",
+   "nl": "var IDIOMA = { ES: \"Spaans\", EN: \"Engels\", LAT: \"Latijns-Amerika\", JP: \"Japans\", KO: \"Koreaans\", ZH: \"Chinees\" };"
   },
   {
    "es": "var IDI_N = { ES: \"Español\", EN: \"Inglés\", LAT: \"Latino\", JP: \"Japonés\", KO: \"Coreano\", ZH: \"Chino\" };",
    "de": "var IDI_N = { ES: \"Spanisch\", EN: \"Englisch\", LAT: \"Lateinamerika\", JP: \"Japanisch\", KO: \"Koreanisch\", ZH: \"Chinesisch\" };",
-   "fr": "var IDI_N = { ES: \"Espagnol\", EN: \"Anglais\", LAT: \"Latino\", JP: \"Japonais\", KO: \"Coréen\", ZH: \"Chinois\" };"
+   "fr": "var IDI_N = { ES: \"Espagnol\", EN: \"Anglais\", LAT: \"Latino\", JP: \"Japonais\", KO: \"Coréen\", ZH: \"Chinois\" };",
+   "nl": "var IDI_N = { ES: \"Spaans\", EN: \"Engels\", LAT: \"Latijns-Amerika\", JP: \"Japans\", KO: \"Koreaans\", ZH: \"Chinees\" };"
   },
   {
    "es": "esc(p.tipo)",
    "de": "esc(_t(p.tipo))",
-   "fr": "esc(_t(p.tipo))"
+   "fr": "esc(_t(p.tipo))",
+   "nl": "esc(_t(p.tipo))"
   },
   {
    "es": "\" + \" + eur(b.envio) + \" envío · \"",
    "de": "\" + \" + eur(b.envio) + \" Versand · \"",
-   "fr": "\" + \" + eur(b.envio) + \" livraison · \""
+   "fr": "\" + \" + eur(b.envio) + \" livraison · \"",
+   "nl": "\" + \" + eur(b.envio) + \" verzending · \""
   },
   {
    "es": "\" · \" + p.sobres + \" sobres\"",
    "de": "\" · \" + p.sobres + \" Booster\"",
-   "fr": "\" · \" + p.sobres + \" boosters\""
+   "fr": "\" · \" + p.sobres + \" boosters\"",
+   "nl": "\" · \" + p.sobres + \" boosters\""
   },
   {
    "es": "p.sobres + \" sobres · \"",
    "de": "p.sobres + \" Booster · \"",
-   "fr": "p.sobres + \" boosters · \""
+   "fr": "p.sobres + \" boosters · \"",
+   "nl": "p.sobres + \" boosters · \""
   },
   {
    "es": "var TITULO = { precio: \"Más baratos ahora\", sobre: \"Más baratos por sobre\", tiendas: \"En más tiendas\", nombre: \"De la A a la Z\" };",
    "de": "var TITULO = { precio: \"Jetzt am günstigsten\", sobre: \"Am günstigsten pro Booster\", tiendas: \"In den meisten Shops\", nombre: \"Von A bis Z\" };",
-   "fr": "var TITULO = { precio: \"Les moins chers maintenant\", sobre: \"Les moins chers par booster\", tiendas: \"Dans le plus de boutiques\", nombre: \"De A à Z\" };"
+   "fr": "var TITULO = { precio: \"Les moins chers maintenant\", sobre: \"Les moins chers par booster\", tiendas: \"Dans le plus de boutiques\", nombre: \"De A à Z\" };",
+   "nl": "var TITULO = { precio: \"Nu het goedkoopst\", sobre: \"Goedkoopst per booster\", tiendas: \"In de meeste winkels\", nombre: \"Van A tot Z\" };"
   },
   {
    "es": "(f.tema !== \"Todos\" ? f.tema + \": \" + TITULO[f.orden].charAt(0).toLowerCase() + TITULO[f.orden].slice(1) : TITULO[f.orden])",
    "de": "(f.tema !== \"Todos\" ? f.tema + \": \" + TITULO[f.orden] : TITULO[f.orden])",
-   "fr": "(f.tema !== \"Todos\" ? f.tema + \" : \" + TITULO[f.orden].charAt(0).toLowerCase() + TITULO[f.orden].slice(1) : TITULO[f.orden])"
+   "fr": "(f.tema !== \"Todos\" ? f.tema + \" : \" + TITULO[f.orden].charAt(0).toLowerCase() + TITULO[f.orden].slice(1) : TITULO[f.orden])",
+   "nl": "(f.tema !== \"Todos\" ? f.tema + \": \" + TITULO[f.orden].charAt(0).toLowerCase() + TITULO[f.orden].slice(1) : TITULO[f.orden])"
   },
   {
    "es": "No hay ningún producto con esa búsqueda.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Ver todos los productos<",
    "de": "Kein Produkt passt zu dieser Suche.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Alle Produkte anzeigen<",
-   "fr": "Aucun produit ne correspond à cette recherche.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Voir tous les produits<"
+   "fr": "Aucun produit ne correspond à cette recherche.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Voir tous les produits<",
+   "nl": "Geen product past bij deze zoekopdracht.</p><button type=\"button\" class=\"boton\" id=\"limpiar\">Alle producten tonen<"
   },
   {
    "es": "(t === \"Todos\" ? \"Todas las cartas\" : esc(t))",
    "de": "(t === \"Todos\" ? \"Alle Karten\" : esc(t))",
-   "fr": "(t === \"Todos\" ? \"Toutes les cartes\" : esc(t))"
+   "fr": "(t === \"Todos\" ? \"Toutes les cartes\" : esc(t))",
+   "nl": "(t === \"Todos\" ? \"Alle kaarten\" : esc(t))"
   },
   {
    "es": "(t === \"Todos\" ? \"Todo\" : esc(t))",
    "de": "(t === \"Todos\" ? \"Alles\" : esc(_t(t)))",
-   "fr": "(t === \"Todos\" ? \"Tout\" : esc(_t(t)))"
+   "fr": "(t === \"Todos\" ? \"Tout\" : esc(_t(t)))",
+   "nl": "(t === \"Todos\" ? \"Alles\" : esc(_t(t)))"
   },
   {
    "es": "\"Ver \" + (n === 1 ? \"1 producto\" : n.toLocaleString(\"es-ES\") + \" productos\") : \"Ningún producto con estos filtros\"",
    "de": "(n === 1 ? \"1 Produkt anzeigen\" : n.toLocaleString(\"de-DE\") + \" Produkte anzeigen\") : \"Kein Produkt mit diesen Filtern\"",
-   "fr": "\"Voir \" + (n === 1 ? \"1 produit\" : n.toLocaleString(\"fr-FR\") + \" produits\") : \"Aucun produit avec ces filtres\""
+   "fr": "\"Voir \" + (n === 1 ? \"1 produit\" : n.toLocaleString(\"fr-FR\") + \" produits\") : \"Aucun produit avec ces filtres\"",
+   "nl": "(n === 1 ? \"1 product tonen\" : n.toLocaleString(\"nl-NL\") + \" producten tonen\") : \"Geen product met deze filters\""
   },
   {
    "es": "act.push([\"stock\", \"En stock\"])",
    "de": "act.push([\"stock\", \"Auf Lager\"])",
-   "fr": "act.push([\"stock\", \"En stock\"])"
+   "fr": "act.push([\"stock\", \"En stock\"])",
+   "nl": "act.push([\"stock\", \"Op voorraad\"])"
   },
   {
    "es": "aria-label=\"Quitar ' + esc(a[1])",
    "de": "aria-label=\"Entfernen: ' + esc(a[1])",
-   "fr": "aria-label=\"Retirer : ' + esc(a[1])"
+   "fr": "aria-label=\"Retirer : ' + esc(a[1])",
+   "nl": "aria-label=\"Verwijderen: ' + esc(a[1])"
   },
   {
    "es": "var TIT = { tipo: \"Tipo de producto\", idioma: \"Idioma de las cartas\", orden: \"Ordenar por\" };",
    "de": "var TIT = { tipo: \"Produktart\", idioma: \"Kartensprache\", orden: \"Sortieren nach\" };",
-   "fr": "var TIT = { tipo: \"Type de produit\", idioma: \"Langue des cartes\", orden: \"Trier par\" };"
+   "fr": "var TIT = { tipo: \"Type de produit\", idioma: \"Langue des cartes\", orden: \"Trier par\" };",
+   "nl": "var TIT = { tipo: \"Producttype\", idioma: \"Taal van de kaarten\", orden: \"Sorteren op\" };"
   },
   {
    "es": ": \"Filtrar y ordenar\"",
    "de": ": \"Filtern und sortieren\"",
-   "fr": ": \"Filtrer et trier\""
+   "fr": ": \"Filtrer et trier\"",
+   "nl": ": \"Filteren en sorteren\""
   },
   {
    "es": "\"Comparamos <b>\" + d.productos.length + \" productos</b> de cartas en <b>\" + nt + \" tiendas</b> españolas, con el envío incluido, y te decimos cuánto te sale cada sobre.\"",
    "de": "\"Wir vergleichen <b>\" + d.productos.length + \" Sammelkarten-Produkte</b> in <b>\" + nt + \" Shops</b>, die nach Deutschland liefern, inklusive Versand, und sagen dir, was jeder Booster kostet.\"",
-   "fr": "\"Nous comparons <b>\" + d.productos.length + \" produits</b> de cartes dans <b>\" + nt + \" boutiques</b> qui livrent en France, livraison comprise, et vous disons combien coûte chaque booster.\""
+   "fr": "\"Nous comparons <b>\" + d.productos.length + \" produits</b> de cartes dans <b>\" + nt + \" boutiques</b> qui livrent en France, livraison comprise, et vous disons combien coûte chaque booster.\"",
+   "nl": "\"We vergelijken <b>\" + d.productos.length + \" producten</b> met verzamelkaarten in <b>\" + nt + \" winkels</b> die naar Nederland verzenden, inclusief verzending, en vertellen je wat elke booster kost.\""
   },
   {
    "es": "lista.length.toLocaleString(\"es-ES\") + \" sets\"",
    "de": "lista.length.toLocaleString(\"de-DE\") + \" Sets\"",
-   "fr": "lista.length.toLocaleString(\"fr-FR\") + \" sets\""
+   "fr": "lista.length.toLocaleString(\"fr-FR\") + \" sets\"",
+   "nl": "lista.length.toLocaleString(\"nl-NL\") + \" sets\""
   },
   {
    "es": "lista.length === 1 ? \"1 producto\" : lista.length.toLocaleString(\"es-ES\") + \" productos\"",
    "de": "lista.length === 1 ? \"1 Produkt\" : lista.length.toLocaleString(\"de-DE\") + \" Produkte\"",
-   "fr": "lista.length === 1 ? \"1 produit\" : lista.length.toLocaleString(\"fr-FR\") + \" produits\""
+   "fr": "lista.length === 1 ? \"1 produit\" : lista.length.toLocaleString(\"fr-FR\") + \" produits\"",
+   "nl": "lista.length === 1 ? \"1 product\" : lista.length.toLocaleString(\"nl-NL\") + \" producten\""
   }
  ]
 }
