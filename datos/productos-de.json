@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T09:21:26+00:00",
+ "actualizado": "2026-12-04T20:30:30+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -719,9 +719,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 14.85,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 24.84,
+     "total": 23.48,
      "url": "https://www.juguetilandia.de/produkt/x-125979.htm",
      "stock": true,
      "titulo": null
@@ -1280,53 +1280,6 @@
    "n": "Plum Blossom"
   },
   {
-   "id": "10698",
-   "set": "10698",
-   "nombre": "Caja grande de ladrillos creativos lego classic",
-   "img": "https://cdn.juguetilandia.com/images/articulos/7922g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 29.49,
-     "envio": 7.69,
-     "total": 37.18,
-     "url": "https://www.ebay.de/itm/800871908824?_skw=lego+10698&hash=itemba77af85d8%3Ag%3ACmoAAeSw7dRq6gGX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classik Gemischte Bausteine Box 10698"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 32.0,
-     "envio": 7.69,
-     "total": 39.69,
-     "url": "https://www.ebay.de/itm/880165060720?_skw=lego+10698&hash=itemcceded0070%3Ag%3AqWwAAeSwHSNrDVhj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO CLASSIC 10698 Bausteine Vollständiges Set in Aufbewahrungsbox, 4-99"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 43.39,
-     "envio": 0.0,
-     "total": 43.39,
-     "url": "https://www.ebay.de/itm/287618806905?_skw=lego+10698&hash=item42f76ab479%3Ag%3ANDwAAeSwJS9qvWlC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10698 Classic Große Bausteine-Box Aufbewahrungsbox Bunte Steine NEU OVP"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 49.99,
-     "envio": 9.99,
-     "total": 59.98,
-     "url": "https://www.juguetilandia.de/produkt/x-56789.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Classic Große Creative Blöcke Schachtel 10698",
-   "u": "/de/set/10698-caja-grande-de-ladrillos-creativos/",
-   "n": "Large Creative Brick Box"
-  },
-  {
    "id": "60415",
    "set": "60415",
    "nombre": "City Coche de Policía y Potente Deportivo 60415 Lego city LEGO",
@@ -1372,53 +1325,6 @@
    "nombre_pais": "City Polizeiauto und leistungsstarker Sportwagen 60415",
    "u": "/de/set/60415-coche-de-policia-y-potente-deportivo/",
    "n": "Police Car and Muscle Car Chase"
-  },
-  {
-   "id": "10713",
-   "set": "10713",
-   "nombre": "Classic 10713 Maletín creativo, Juegos de construcción",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1011142659g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 11.2,
-     "envio": 4.95,
-     "total": 16.15,
-     "url": "https://www.ebay.de/itm/257879206706?_skw=lego+10713&hash=item3c0acc6b32%3Ag%3Az60AAeSw60RrDaOQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Kreativtasche 10713"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.15,
-     "envio": 5.95,
-     "total": 18.1,
-     "url": "https://www.ebay.de/itm/920202018074?_skw=lego+10713&hash=itemd640507d1a%3Ag%3AvyAAAeSwrGxrDaLb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Kreativtasche 10713"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 18.99,
-     "envio": 0.0,
-     "total": 18.99,
-     "url": "https://www.ebay.de/itm/358779219178?_skw=lego+10713&hash=item5388e86cea%3Ag%3ATbkAAeSwcJZrBhV3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Classic LEGO® Bausteine Starterkoffer – Farben sortieren 10713"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.de/produkt/x-97557.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Classic Kreativer Koffer 10713",
-   "u": "/de/set/10713-classic-maletin-creativo-juegos-de-construccion/",
-   "n": "Creative Suitcase"
   },
   {
    "id": "11026",
@@ -1596,9 +1502,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 19.65,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.64,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-125106.htm",
      "stock": true,
      "titulo": null
@@ -2789,9 +2695,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 67.49,
+     "precio": 68.4,
      "envio": 9.99,
-     "total": 77.48,
+     "total": 78.39,
      "url": "https://www.juguetilandia.de/produkt/x-135124.htm",
      "stock": true,
      "titulo": null
@@ -2836,9 +2742,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 49.85,
+     "precio": 49.75,
      "envio": 9.99,
-     "total": 59.84,
+     "total": 59.74,
      "url": "https://www.juguetilandia.de/produkt/x-128326.htm",
      "stock": true,
      "titulo": null
@@ -4813,43 +4719,6 @@
    "n": "Heartlake City Bunny Hotel"
   },
   {
-   "id": "43220",
-   "set": "43220",
-   "nombre": "43220 Cuentos Historias de Peter Pan Disney",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5NDQwfGltYWdlL2pwZWd8YUdGa0wyZ3haUzh4TWpjeU1qVXdNVGMzT1RRNE5nfDIxYWJmZThiYzExOWVhZmIzMWViYzQxMTViNjUwMTYzMGVjNTVmMThjZWM1MDU4YzA3MzdmMWI2ZTM0YTY4Njg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 7.0,
-     "envio": 6.19,
-     "total": 13.19,
-     "url": "https://www.ebay.de/itm/267856385870?_skw=lego+43220&hash=item3e5d7c174e%3Ag%3A1PoAAeSwuRxrCbsb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney 43220 Peter Pan & Wendy Märchenbuch incl. OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 15.0,
-     "envio": 0.0,
-     "total": 15.0,
-     "url": "https://www.ebay.de/itm/900025399277?_skw=lego+43220&hash=itemd18db1b7ed%3Ag%3AkQYAAeSwpzJq1kcc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Set 43220 „Peter Pan & Wendy Märchenbuch“ NEU & OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.0,
-     "envio": 5.0,
-     "total": 15.0,
-     "url": "https://www.ebay.de/itm/257763292031?_skw=lego+43220&hash=item3c03e3b37f%3Ag%3AoRMAAeSwsGZqtWPr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DISNEY 43220 / Peter Pan & Wendy / Original verpakt OVP"
-    }
-   ],
-   "u": "/de/set/43220-cuentos-historias-de-peter-pan-disney/",
-   "n": "Peter Pan & Wendy's Storybook Adventure"
-  },
-  {
    "id": "60479",
    "set": "60479",
    "nombre": "60479 Furgoneta de Transporte Penitenciario Lego City",
@@ -5485,7 +5354,7 @@
    "id": "10311",
    "set": "10311",
    "nombre": "Botanicals - Orquídeas -",
-   "img": "https://www.juguetilandia.com/images/articulos/1999962851g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999962851g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -5712,6 +5581,43 @@
    ],
    "u": "/de/set/31167-mansion-encantada/",
    "n": "Haunted Mansion"
+  },
+  {
+   "id": "10698",
+   "set": "10698",
+   "nombre": "Caja grande de ladrillos creativos lego classic",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMjMwfGltYWdlL2pwZWd8YURRMUwyZ3paaTh5T1RFek5ETTJNalUzTkRnM09BfDQ0ZjRlMWIzM2IwYWZiNzcwYjhlZTI0NjUwMDcwN2EzNThiZWM0NTFmOGFlMzA5MjZiYWM1OGUyZGE2NGM5N2Q",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 29.49,
+     "envio": 7.69,
+     "total": 37.18,
+     "url": "https://www.ebay.de/itm/800871908824?_skw=lego+10698&hash=itemba77af85d8%3Ag%3ACmoAAeSw7dRq6gGX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classik Gemischte Bausteine Box 10698"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 32.0,
+     "envio": 7.69,
+     "total": 39.69,
+     "url": "https://www.ebay.de/itm/880165060720?_skw=lego+10698&hash=itemcceded0070%3Ag%3AqWwAAeSwHSNrDVhj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO CLASSIC 10698 Bausteine Vollständiges Set in Aufbewahrungsbox, 4-99"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 43.39,
+     "envio": 0.0,
+     "total": 43.39,
+     "url": "https://www.ebay.de/itm/287618806905?_skw=lego+10698&hash=item42f76ab479%3Ag%3ANDwAAeSwJS9qvWlC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10698 Classic Große Bausteine-Box Aufbewahrungsbox Bunte Steine NEU OVP"
+    }
+   ],
+   "u": "/de/set/10698-caja-grande-de-ladrillos-creativos/",
+   "n": "Large Creative Brick Box"
   },
   {
    "id": "60456",
@@ -6058,6 +5964,43 @@
    "nombre_pais": "Classic Grünes Basis 11023",
    "u": "/de/set/11023-classic-base-verde/",
    "n": "Green Baseplate"
+  },
+  {
+   "id": "10713",
+   "set": "10713",
+   "nombre": "Classic 10713 Maletín creativo, Juegos de construcción",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIwNzc0fGltYWdlL2pwZWd8YUdJeUwyaGhaUzg0T0RJM05EVXdOekl3TWpnMnw0ZmNhOWU1N2JlMDQwZTgyNjljM2I4YWYwYTYzNmI0NGVlN2Q5NWVlZGI3ZmFiZTYxOTBkMTYzMzBmYTRiYTI3",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 11.2,
+     "envio": 4.95,
+     "total": 16.15,
+     "url": "https://www.ebay.de/itm/257879206706?_skw=lego+10713&hash=item3c0acc6b32%3Ag%3Az60AAeSw60RrDaOQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Kreativtasche 10713"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.15,
+     "envio": 5.95,
+     "total": 18.1,
+     "url": "https://www.ebay.de/itm/920202018074?_skw=lego+10713&hash=itemd640507d1a%3Ag%3AvyAAAeSwrGxrDaLb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Kreativtasche 10713"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 18.99,
+     "envio": 0.0,
+     "total": 18.99,
+     "url": "https://www.ebay.de/itm/358779219178?_skw=lego+10713&hash=item5388e86cea%3Ag%3ATbkAAeSwcJZrBhV3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Classic LEGO® Bausteine Starterkoffer – Farben sortieren 10713"
+    }
+   ],
+   "u": "/de/set/10713-classic-maletin-creativo-juegos-de-construccion/",
+   "n": "Creative Suitcase"
   },
   {
    "id": "42632",
@@ -7283,7 +7226,7 @@
    "id": "41716",
    "set": "41716",
    "nombre": "FRIENDS 41716: Aventura Marinera de Stephanie",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965678g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965678g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -7683,7 +7626,7 @@
    "id": "41717",
    "set": "41717",
    "nombre": "Friends Rescate de Vida Silvestre de Mia 41717 Lego friends LEGO",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965868g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965868g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -8169,43 +8112,6 @@
    ],
    "u": "/de/set/21273-el-ataque-a-la-aldea-del-globo-de-ghast/",
    "n": "The Ghast Balloon Village Attack"
-  },
-  {
-   "id": "21279",
-   "set": "21279",
-   "nombre": "MINECRAFT TORRE DEL ENDERMAN",
-   "img": "https://media.game.es/COVERV2/3D_L/256/256966.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 85.79,
-     "envio": 0.0,
-     "total": 85.79,
-     "url": "https://www.ebay.de/itm/327486500858?_skw=lego+21279&hash=item4c3fb76ffa%3Ag%3Al%7EwAAeSwNRhrET51&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Minecraft™ 21279 Der Enderman-Turm"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 82.62,
-     "envio": 6.19,
-     "total": 88.81,
-     "url": "https://www.ebay.de/itm/257880711132?_skw=lego+21279&hash=item3c0ae35fdc%3Ag%3AycUAAeSwd4prDvjX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Minecraft™ 21279 Der Enderman-Turm"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 84.99,
-     "envio": 5.89,
-     "total": 90.88,
-     "url": "https://www.ebay.de/itm/236205302850?_skw=lego+21279&hash=item36feeee442%3Ag%3ArTYAAeSwETZq8gz9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® MINECRAFT 21279 DER ENDERMANN-TURM NEU OVP"
-    }
-   ],
-   "u": "/de/set/21279-minecraft-torre-del-enderman/",
-   "n": "The Enderman Tower"
   },
   {
    "id": "21596",
@@ -8790,15 +8696,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 39.99,
-     "envio": 4.99,
-     "total": 44.98,
-     "url": "https://www.ebay.de/itm/318673322042?_skw=lego+72160&hash=item4a3269003a%3Ag%3AfW0AAeSw1L1rBVXP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Acryl Case passend für Lego Pokemon 72160 Arkani Set"
-    },
-    {
-     "tienda": "ebay",
      "precio": 74.99,
      "envio": 0.0,
      "total": 74.99,
@@ -8814,6 +8711,15 @@
      "url": "https://www.ebay.de/itm/128202966806?_skw=lego+72160&hash=item1dd97e0716%3Ag%3A5ToAAeSwSAdq%7Ebft&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO Pokemon 72160 Arkani OVP Neu"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 74.9,
+     "envio": 6.5,
+     "total": 81.4,
+     "url": "https://www.ebay.de/itm/377630256235?_skw=lego+72160&hash=item57ec846c6b%3Ag%3AAB8AAeSwP8Fq01an&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "85603667   LEGO Arkani (72160), LEGO Pokémon *NEU*"
     }
    ],
    "u": "/de/set/72160-arcanine/",
@@ -8857,43 +8763,6 @@
    "n": "Horse & Baby Foal Trailer"
   },
   {
-   "id": "77006",
-   "set": "77006",
-   "nombre": "SONIC 77006: Camión de Operaciones del Equipo Sonic",
-   "img": "https://media.game.es/COVERV2/3D_L/244/244782.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 89.17,
-     "envio": 0.0,
-     "total": 89.17,
-     "url": "https://www.ebay.de/itm/146774911939?_skw=lego+77006&hash=item222c776bc3%3Ag%3AF-oAAeSw%7Ee9q6mTN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "77006 Lego 77006 Sonic Team Sonics Kommando-Truck"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 77.99,
-     "envio": 12.9,
-     "total": 90.89,
-     "url": "https://www.ebay.de/itm/257652112017?_skw=lego+77006&hash=item3bfd433a91%3Ag%3Ag3sAAeSwkr9rEjro&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 77006 Sonic - Team Sonic Command Truck"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 82.28,
-     "envio": 11.49,
-     "total": 93.77,
-     "url": "https://www.ebay.de/itm/366785273210?_skw=lego+77006&hash=item55661b1d7a%3Ag%3Azh4AAeSw6ttq62E1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Sonic 77006 Sonic i pojazd do zadań specjalnych LEGO"
-    }
-   ],
-   "u": "/de/set/77006-camion-de-operaciones-del-equipo-sonic/",
-   "n": "Team Sonic Command Truck"
-  },
-  {
    "id": "76934",
    "set": "76934",
    "nombre": "SPEED CHAMPIONS 76934: Supercoche Ferrari F40",
@@ -8928,9 +8797,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 25.54,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 35.53,
      "url": "https://www.juguetilandia.de/produkt/x-128432.htm",
      "stock": true,
      "titulo": null
@@ -9314,7 +9183,7 @@
    "id": "77249",
    "set": "77249",
    "nombre": "Speed Champions - Coche de carreras Williams Racing FW46 F1 -",
-   "img": "https://media.game.es/COVERV2/3D_L/238/238977.png",
+   "img": "https://media.game.es/COVERV2/3D_L/245/245101.png",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -9950,9 +9819,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.74,
+     "precio": 35.8,
      "envio": 9.99,
-     "total": 46.73,
+     "total": 45.79,
      "url": "https://www.juguetilandia.de/produkt/x-127688.htm",
      "stock": true,
      "titulo": null
@@ -10150,9 +10019,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.99,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.98,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-120710.htm",
      "stock": true,
      "titulo": null
@@ -10161,6 +10030,43 @@
    "nombre_pais": "Creator Exotischer Papagei 31136",
    "u": "/de/set/31136-creator-3-en-1-loro-exotico-pez-o-rana/",
    "n": "Exotic Parrot"
+  },
+  {
+   "id": "43220",
+   "set": "43220",
+   "nombre": "43220 Cuentos Historias de Peter Pan Disney",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5NDQwfGltYWdlL2pwZWd8YUdGa0wyZ3haUzh4TWpjeU1qVXdNVGMzT1RRNE5nfDIxYWJmZThiYzExOWVhZmIzMWViYzQxMTViNjUwMTYzMGVjNTVmMThjZWM1MDU4YzA3MzdmMWI2ZTM0YTY4Njg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 7.0,
+     "envio": 6.19,
+     "total": 13.19,
+     "url": "https://www.ebay.de/itm/267856385870?_skw=lego+43220&hash=item3e5d7c174e%3Ag%3A1PoAAeSwuRxrCbsb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney 43220 Peter Pan & Wendy Märchenbuch incl. OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 15.0,
+     "envio": 0.0,
+     "total": 15.0,
+     "url": "https://www.ebay.de/itm/900025399277?_skw=lego+43220&hash=itemd18db1b7ed%3Ag%3AkQYAAeSwpzJq1kcc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Set 43220 „Peter Pan & Wendy Märchenbuch“ NEU & OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.0,
+     "envio": 5.0,
+     "total": 15.0,
+     "url": "https://www.ebay.de/itm/257763292031?_skw=lego+43220&hash=item3c03e3b37f%3Ag%3AoRMAAeSwsGZqtWPr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DISNEY 43220 / Peter Pan & Wendy / Original verpakt OVP"
+    }
+   ],
+   "u": "/de/set/43220-cuentos-historias-de-peter-pan-disney/",
+   "n": "Peter Pan & Wendy's Storybook Adventure"
   },
   {
    "id": "21061",
@@ -10301,26 +10207,6 @@
    "nombre_pais": "City Passagierflugzeug 60367",
    "u": "/de/set/60367-avion-de-pasajeros/",
    "n": "Passenger Airplane"
-  },
-  {
-   "id": "n:lego city cami n de bomberos con escalera",
-   "set": null,
-   "nombre": "City Camión de Bomberos con Escalera",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980284g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.de/produkt/x-129931.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "City Feuerwehrwagen mit Leiter",
-   "u": "/de/set/n-lego-city-cami-n-de-bomberos-con-escalera-camion-de-bomberos-con-esc/",
-   "n": "City Feuerwehrwagen mit Leiter"
   },
   {
    "id": "n:lego city cami n de transporte de motos",
@@ -10790,9 +10676,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 225.45,
+     "precio": 225.35,
      "envio": 0.0,
-     "total": 225.45,
+     "total": 225.35,
      "url": "https://www.juguetilandia.de/produkt/x-131447.htm",
      "stock": true,
      "titulo": null
@@ -10863,6 +10749,43 @@
    "n": "Horizon Adventures Aloy & Varl vs. Krabbe & Säbelzahn"
   },
   {
+   "id": "21279",
+   "set": "21279",
+   "nombre": "MINECRAFT TORRE DEL ENDERMAN",
+   "img": "https://img3.slatic.net/g/fb/kf/Ecb9c1b0454074abfa61254c12eb0630bp.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 85.79,
+     "envio": 0.0,
+     "total": 85.79,
+     "url": "https://www.ebay.de/itm/327486500858?_skw=lego+21279&hash=item4c3fb76ffa%3Ag%3Al%7EwAAeSwNRhrET51&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Minecraft™ 21279 Der Enderman-Turm"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 82.62,
+     "envio": 6.19,
+     "total": 88.81,
+     "url": "https://www.ebay.de/itm/257880711132?_skw=lego+21279&hash=item3c0ae35fdc%3Ag%3AycUAAeSwd4prDvjX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Minecraft™ 21279 Der Enderman-Turm"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 84.99,
+     "envio": 5.89,
+     "total": 90.88,
+     "url": "https://www.ebay.de/itm/236205302850?_skw=lego+21279&hash=item36feeee442%3Ag%3ArTYAAeSwETZq8gz9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® MINECRAFT 21279 DER ENDERMANN-TURM NEU OVP"
+    }
+   ],
+   "u": "/de/set/21279-minecraft-torre-del-enderman/",
+   "n": "The Enderman Tower"
+  },
+  {
    "id": "n:lego marvel avengers armadura rob tica de iron man vs ultr n",
    "set": null,
    "nombre": "Marvel Avengers Armadura Robótica de Iron Man vs. Ultrón",
@@ -10901,6 +10824,26 @@
    "nombre_pais": "Marvel Iron Man and His Awesome Friends Loki vs. Team Iron Man",
    "u": "/de/set/n-lego-marvel-iron-man-and-his-awesome-friends-loki-vs-equipo-iron-man/",
    "n": "Marvel Iron Man and His Awesome Friends Loki vs. Team Iron Man"
+  },
+  {
+   "id": "n:lego ninjago batalla de veh culos ninja junto a la casa del rbol",
+   "set": null,
+   "nombre": "Ninjago Batalla de Vehículos Ninja Junto a la Casa del Árbol",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986260g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 79.99,
+     "envio": 9.99,
+     "total": 89.98,
+     "url": "https://www.juguetilandia.de/produkt/x-135176.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Ninjago Ninja-Fahrzeugschlacht am Baumhaus",
+   "u": "/de/set/n-lego-ninjago-batalla-de-veh-culos-ninja-junto-a-la-casa-del-rbol-bat/",
+   "n": "Ninjago Ninja-Fahrzeugschlacht am Baumhaus"
   },
   {
    "id": "n:lego ninjago coche transformable de jay",
@@ -10970,9 +10913,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 107.99,
+     "precio": 109.79,
      "envio": 0.0,
-     "total": 107.99,
+     "total": 109.79,
      "url": "https://www.juguetilandia.de/produkt/x-131638.htm",
      "stock": true,
      "titulo": null
@@ -11021,6 +10964,43 @@
    "nombre_pais": "One Piece Schwebendes Restaurant Baratie",
    "u": "/de/set/n-lego-one-piece-restaurante-flotante-baratie-restaurante-flotante-bar/",
    "n": "One Piece Schwebendes Restaurant Baratie"
+  },
+  {
+   "id": "77006",
+   "set": "77006",
+   "nombre": "SONIC 77006: Camión de Operaciones del Equipo Sonic",
+   "img": "https://img3.slatic.net/g/fb/kf/Eb0f1365918694d1282b3656d4af8d27eS.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 89.17,
+     "envio": 0.0,
+     "total": 89.17,
+     "url": "https://www.ebay.de/itm/146774911939?_skw=lego+77006&hash=item222c776bc3%3Ag%3AF-oAAeSw%7Ee9q6mTN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "77006 Lego 77006 Sonic Team Sonics Kommando-Truck"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 77.99,
+     "envio": 12.9,
+     "total": 90.89,
+     "url": "https://www.ebay.de/itm/257652112017?_skw=lego+77006&hash=item3bfd433a91%3Ag%3Ag3sAAeSwkr9rEjro&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 77006 Sonic - Team Sonic Command Truck"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 82.28,
+     "envio": 11.49,
+     "total": 93.77,
+     "url": "https://www.ebay.de/itm/366785273210?_skw=lego+77006&hash=item55661b1d7a%3Ag%3Azh4AAeSw6ttq62E1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Sonic 77006 Sonic i pojazd do zadań specjalnych LEGO"
+    }
+   ],
+   "u": "/de/set/77006-camion-de-operaciones-del-equipo-sonic/",
+   "n": "Team Sonic Command Truck"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras bwt alpine f1 team a524",
@@ -11250,9 +11230,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 55.69,
+     "precio": 55.59,
      "envio": 9.99,
-     "total": 65.68,
+     "total": 65.58,
      "url": "https://www.juguetilandia.de/produkt/x-130152.htm",
      "stock": true,
      "titulo": null
@@ -11850,9 +11830,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 35.99,
+     "precio": 36.89,
      "envio": 9.99,
-     "total": 45.98,
+     "total": 46.88,
      "url": "https://www.juguetilandia.de/produkt/x-136247.htm",
      "stock": true,
      "titulo": null
@@ -12510,9 +12490,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.de/produkt/x-135143.htm",
      "stock": true,
      "titulo": null
@@ -12786,7 +12766,7 @@
    "id": "60341",
    "set": "60341",
    "nombre": "City Stuntz Desafío Acrobático: Derribo",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965933g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965933g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -12806,7 +12786,7 @@
    "id": "60339",
    "set": "60339",
    "nombre": "City Stuntz Pista Acrobática con Doble Rizo",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965909g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965909g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -13250,9 +13230,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.99,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.98,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-135148.htm",
      "stock": true,
      "titulo": null
@@ -13470,9 +13450,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.89,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 39.88,
      "url": "https://www.juguetilandia.de/produkt/x-136317.htm",
      "stock": true,
      "titulo": null
@@ -13650,9 +13630,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.89,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.88,
      "url": "https://www.juguetilandia.de/produkt/x-136302.htm",
      "stock": true,
      "titulo": null
@@ -13750,9 +13730,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 49.4,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 59.39,
      "url": "https://www.juguetilandia.de/produkt/x-135303.htm",
      "stock": true,
      "titulo": null
@@ -13970,9 +13950,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 69.99,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 79.98,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-132953.htm",
      "stock": true,
      "titulo": null
@@ -14250,9 +14230,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-128516.htm",
      "stock": true,
      "titulo": null
@@ -14526,7 +14506,7 @@
    "id": "10966",
    "set": "10966",
    "nombre": "Duplo Diversión en el Baño Isla de los Animales Flotante",
-   "img": "https://www.juguetilandia.com/images/articulos/1999962728g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999962728g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -14686,7 +14666,7 @@
    "id": "10977",
    "set": "10977",
    "nombre": "Duplo Mis Primeros Cachorritos y Gatito con Sonido",
-   "img": "https://www.juguetilandia.com/images/articulos/1999963315g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999963315g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -14770,9 +14750,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-135341.htm",
      "stock": true,
      "titulo": null
@@ -14810,9 +14790,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-132441.htm",
      "stock": true,
      "titulo": null
@@ -15001,26 +14981,6 @@
    "nombre_pais": "Editions Ayrton Senna Helm",
    "u": "/de/set/n-lego-editions-casco-de-ayrton-senna-editions-casco-de-ayrton-senna/",
    "n": "Editions Ayrton Senna Helm"
-  },
-  {
-   "id": "n:lego editions cristiano ronaldo fen menos del f tbol",
-   "set": null,
-   "nombre": "Editions Cristiano Ronaldo: Fenómenos del Fútbol",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986412g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 29.99,
-     "envio": 9.99,
-     "total": 39.98,
-     "url": "https://www.juguetilandia.de/produkt/x-135812.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Editions Cristiano Ronaldo: Fußballphänomene",
-   "u": "/de/set/n-lego-editions-cristiano-ronaldo-fen-menos-del-f-tbol-editions-cristi/",
-   "n": "Editions Cristiano Ronaldo: Fußballphänomene"
   },
   {
    "id": "n:lego editions cristiano ronaldo leyenda del f tbol",
@@ -15443,26 +15403,6 @@
    "n": "Friends Freundschaft Filmabend"
   },
   {
-   "id": "n:lego friends apartamento y tienda de m sica",
-   "set": null,
-   "nombre": "Friends Apartamento y Tienda de Música",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999982001g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.de/produkt/x-131474.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Friends Apartment und Musikladen",
-   "u": "/de/set/n-lego-friends-apartamento-y-tienda-de-m-sica-apartamento-y-tienda-de/",
-   "n": "Friends Apartment und Musikladen"
-  },
-  {
    "id": "n:lego friends aventura en el barco de viaje",
    "set": null,
    "nombre": "Friends Aventura en el Barco de Viaje",
@@ -15690,9 +15630,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 46.85,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 56.84,
+     "total": 54.98,
      "url": "https://www.juguetilandia.de/produkt/x-135163.htm",
      "stock": true,
      "titulo": null
@@ -15930,9 +15870,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 24.85,
      "envio": 9.99,
-     "total": 32.48,
+     "total": 34.84,
      "url": "https://www.juguetilandia.de/produkt/x-135165.htm",
      "stock": true,
      "titulo": null
@@ -15970,16 +15910,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.de/produkt/x-135183.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Friends Heartlake City Mini-Supermarkt",
    "u": "/de/set/n-lego-friends-minis-per-de-heartlake-city-friends-minisuper-de-heartl/",
-   "n": "Friends Minisúper de Heartlake City"
+   "n": "Friends Heartlake City Mini-Supermarkt"
   },
   {
    "id": "42623",
@@ -16089,9 +16030,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.85,
+     "precio": 27.89,
      "envio": 9.99,
-     "total": 37.84,
+     "total": 37.88,
      "url": "https://www.juguetilandia.de/produkt/x-135166.htm",
      "stock": true,
      "titulo": null
@@ -16160,26 +16101,6 @@
    "nombre_pais": "Friends Mobile Pizzeria",
    "u": "/de/set/n-lego-friends-pizzer-a-m-vil-pizzeria-movil/",
    "n": "Friends Mobile Pizzeria"
-  },
-  {
-   "id": "n:lego friends playa creativa y maleta de viaje",
-   "set": null,
-   "nombre": "Friends Playa Creativa y Maleta de Viaje",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980209g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 20.99,
-     "envio": 9.99,
-     "total": 30.98,
-     "url": "https://www.juguetilandia.de/produkt/x-129998.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Friends Kreativer Strand und Reisekoffer",
-   "u": "/de/set/n-lego-friends-playa-creativa-y-maleta-de-viaje-playa-creativa-y-malet/",
-   "n": "Friends Kreativer Strand und Reisekoffer"
   },
   {
    "id": "n:lego friends puesto de helados y globos",
@@ -16389,36 +16310,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
+     "precio": 89.99,
+     "envio": 9.99,
+     "total": 99.98,
      "url": "https://www.juguetilandia.de/produkt/x-135055.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Harry Potter Luna Lovegoods Haus",
    "u": "/de/set/n-lego-harry-potter-casa-de-luna-lovegood-casa-de-luna-lovegood/",
-   "n": "Casa de Luna Lovegood"
-  },
-  {
-   "id": "n:lego harry potter castillo de hogwarts ala este",
-   "set": null,
-   "nombre": "Harry Potter Castillo de Hogwarts: Ala Este",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986229g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 224.99,
-     "envio": 0.0,
-     "total": 224.99,
-     "url": "https://www.juguetilandia.de/produkt/x-136259.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Harry Potter Schloss Hogwarts™: Ostflügel",
-   "u": "/de/set/n-lego-harry-potter-castillo-de-hogwarts-ala-este-castillo-de-hogwarts/",
-   "n": "Harry Potter Schloss Hogwarts™: Ostflügel"
+   "n": "Harry Potter Luna Lovegoods Haus"
   },
   {
    "id": "n:lego harry potter castillo de hogwarts ala de enfermer a",
@@ -16668,9 +16570,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 71.99,
+     "precio": 73.86,
      "envio": 9.99,
-     "total": 81.98,
+     "total": 83.85,
      "url": "https://www.juguetilandia.de/produkt/x-129828.htm",
      "stock": true,
      "titulo": null
@@ -16839,6 +16741,26 @@
    "nombre_pais": "Icons Villa der Bürgermeisterin",
    "u": "/de/set/n-lego-icons-mansi-n-de-la-alcaldesa-mansion-de-la-alcaldesa/",
    "n": "Icons Villa der Bürgermeisterin"
+  },
+  {
+   "id": "n:lego icons m quina voladora de leonardo da vinci",
+   "set": null,
+   "nombre": "Icons Máquina Voladora de Leonardo Da Vinci",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980105g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 59.99,
+     "envio": 9.99,
+     "total": 69.98,
+     "url": "https://www.juguetilandia.de/produkt/x-129775.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Icons Leonardo da Vincis Flugmaschine",
+   "u": "/de/set/n-lego-icons-m-quina-voladora-de-leonardo-da-vinci-maquina-voladora-de/",
+   "n": "Icons Leonardo da Vincis Flugmaschine"
   },
   {
    "id": "n:lego icons telescopio espacial hubble",
@@ -17021,26 +16943,6 @@
    "n": "Ideas Peanuts: Snoopys Hundehütte 3-in-1"
   },
   {
-   "id": "n:lego jurassic world ataque del dinosaurio marino mosasaurus",
-   "set": null,
-   "nombre": "Jurassic World Ataque del Dinosaurio Marino Mosasaurus",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986236g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
-     "url": "https://www.juguetilandia.de/produkt/x-137518.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Jurassic World Angriff des Meeresdinosauriers Mosasaurus",
-   "u": "/de/set/n-lego-jurassic-world-ataque-del-dinosaurio-marino-mosasaurus-jurassic/",
-   "n": "Jurassic World Angriff des Meeresdinosauriers Mosasaurus"
-  },
-  {
    "id": "n:lego jurassic world cami n de transporte del t rex joven",
    "set": null,
    "nombre": "Jurassic World Camión de Transporte del T. Rex Joven",
@@ -17068,9 +16970,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 22.89,
      "envio": 9.99,
-     "total": 32.48,
+     "total": 32.88,
      "url": "https://www.juguetilandia.de/produkt/x-137515.htm",
      "stock": true,
      "titulo": null
@@ -17079,6 +16981,26 @@
    "nombre_pais": "Jurassic World Dinosaurierbaby: Pteranodon",
    "u": "/de/set/n-lego-jurassic-world-cr-a-de-dinosaurio-pteranodon-jurassic-world-cri/",
    "n": "Jurassic World Dinosaurierbaby: Pteranodon"
+  },
+  {
+   "id": "n:lego jurassic world f siles de dinosaurio cr neo de triceratops",
+   "set": null,
+   "nombre": "Jurassic World Fósiles de Dinosaurio: Cráneo de Triceratops",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980167g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 44.99,
+     "envio": 9.99,
+     "total": 54.98,
+     "url": "https://www.juguetilandia.de/produkt/x-129789.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Jurassic World Dinosaurier-Fossilien: Triceratops-Schädel",
+   "u": "/de/set/n-lego-jurassic-world-f-siles-de-dinosaurio-cr-neo-de-triceratops-jura/",
+   "n": "Jurassic World Dinosaurier-Fossilien: Triceratops-Schädel"
   },
   {
    "id": "n:lego jurassic world f siles de dinosaurio triceratops",
@@ -17128,9 +17050,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 32.89,
+     "precio": 34.4,
      "envio": 9.99,
-     "total": 42.88,
+     "total": 44.39,
      "url": "https://www.juguetilandia.de/produkt/x-132353.htm",
      "stock": true,
      "titulo": null
@@ -17268,9 +17190,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.99,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 59.98,
+     "total": 54.98,
      "url": "https://www.juguetilandia.de/produkt/x-135079.htm",
      "stock": true,
      "titulo": null
@@ -17288,16 +17210,17 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.99,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.98,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-135136.htm",
      "stock": true,
      "titulo": null
     }
    ],
+   "nombre_pais": "Marvel Legendärer Kampf: Spiderman vs Sandman",
    "u": "/de/set/n-lego-marvel-batalla-legendaria-spiderman-vs-sandman-batalla-legendar/",
-   "n": "Batalla Legendaria: Spiderman vs Sandman"
+   "n": "Marvel Legendärer Kampf: Spiderman vs Sandman"
   },
   {
    "id": "n:lego marvel busto de iron man mk4",
@@ -17327,9 +17250,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-135077.htm",
      "stock": true,
      "titulo": null
@@ -17547,9 +17470,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 109.99,
+     "precio": 98.99,
      "envio": 0.0,
-     "total": 109.99,
+     "total": 98.99,
      "url": "https://www.juguetilandia.de/produkt/x-135076.htm",
      "stock": true,
      "titulo": null
@@ -17558,6 +17481,26 @@
    "nombre_pais": "Marvel Spiderman vs. Mysterio: Das Daily Bugle",
    "u": "/de/set/n-lego-marvel-spiderman-vs-mysterio-el-daily-bugle-spiderman-vs-myster/",
    "n": "Marvel Spiderman vs. Mysterio: Das Daily Bugle"
+  },
+  {
+   "id": "n:lego marvel spidey and his amazing friends spin y electro duelo de veh culos dinosaurio",
+   "set": null,
+   "nombre": "Marvel Spidey And His Amazing Friends Spin y Electro: Duelo de Vehículos Dinosaurio",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980143g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 19.99,
+     "envio": 9.99,
+     "total": 29.98,
+     "url": "https://www.juguetilandia.de/produkt/x-129805.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Marvel Spidey And His Amazing Friends Spin und Electro: Dino-Fahrzeug-Duell",
+   "u": "/de/set/n-lego-marvel-spidey-and-his-amazing-friends-spin-y-electro-duelo-de-v/",
+   "n": "Marvel Spidey And His Amazing Friends Spin und Electro: Dino-Fahrzeug-Duell"
   },
   {
    "id": "n:lego marvel spidey en su moto vs rino",
@@ -17800,26 +17743,6 @@
    "n": "Minecraft Der Blasse Garten"
   },
   {
-   "id": "n:lego minecraft el puesto de avanzada de los saqueadores y el devastador",
-   "set": null,
-   "nombre": "Minecraft El Puesto de Avanzada de los Saqueadores y el Devastador",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986195g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 71.99,
-     "envio": 9.99,
-     "total": 81.98,
-     "url": "https://www.juguetilandia.de/produkt/x-135338.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Minecraft Außenposten der Plünderer und der Zerstörer",
-   "u": "/de/set/n-lego-minecraft-el-puesto-de-avanzada-de-los-saqueadores-y-el-devasta/",
-   "n": "Minecraft Außenposten der Plünderer und der Zerstörer"
-  },
-  {
    "id": "n:lego minecraft el ring de combate de la mansi n del bosque",
    "set": null,
    "nombre": "Minecraft El Ring de Combate de la Mansión del Bosque",
@@ -17947,9 +17870,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.49,
+     "precio": 58.85,
      "envio": 9.99,
-     "total": 68.48,
+     "total": 68.84,
      "url": "https://www.juguetilandia.de/produkt/x-135115.htm",
      "stock": true,
      "titulo": null
@@ -17987,9 +17910,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-129892.htm",
      "stock": true,
      "titulo": null
@@ -18027,9 +17950,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 39.84,
      "url": "https://www.juguetilandia.de/produkt/x-131969.htm",
      "stock": true,
      "titulo": null
@@ -18047,9 +17970,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.65,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.64,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-129891.htm",
      "stock": true,
      "titulo": null
@@ -18067,9 +17990,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-135116.htm",
      "stock": true,
      "titulo": null
@@ -18087,9 +18010,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-135114.htm",
      "stock": true,
      "titulo": null
@@ -18220,26 +18143,6 @@
    "n": "NINJAGO Dragons Rising 3-in-1 Land-Bounty"
   },
   {
-   "id": "n:lego ninjago dragons rising drag n de la concentraci n arc",
-   "set": null,
-   "nombre": "Ninjago Dragons Rising Dragón de la Concentración: Arc",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980262g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
-     "url": "https://www.juguetilandia.de/produkt/x-129881.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Ninjago Dragons Rising Konzentrationsdrache: Arc",
-   "u": "/de/set/n-lego-ninjago-dragons-rising-drag-n-de-la-concentraci-n-arc-dragons-r/",
-   "n": "Ninjago Dragons Rising Konzentrationsdrache: Arc"
-  },
-  {
    "id": "n:lego ninjago dragons rising meca drag n transformable de wyldfyre 2 en 1",
    "set": null,
    "nombre": "Ninjago Dragons Rising Meca Dragón Transformable de Wyldfyre 2 en 1",
@@ -18367,9 +18270,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-129948.htm",
      "stock": true,
      "titulo": null
@@ -19287,9 +19190,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.99,
+     "precio": 24.89,
      "envio": 9.99,
-     "total": 34.98,
+     "total": 34.88,
      "url": "https://www.juguetilandia.de/produkt/x-122300.htm",
      "stock": true,
      "titulo": null
@@ -20080,26 +19983,6 @@
    "n": "Picnic at Mario's House"
   },
   {
-   "id": "71388",
-   "set": "71388",
-   "nombre": "Super Mario Set de Expansión: Torre Bamboleante del Hermano Sumo Jefe",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999959774g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 23.99,
-     "envio": 9.99,
-     "total": 33.98,
-     "url": "https://www.juguetilandia.de/produkt/x-114084.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Super Mario Set Erweiterung: Der schwankende Turm von Bruder Sumo Chef 71388",
-   "u": "/de/set/71388-set-de-expansion-torre-bamboleante-del-hermano-sumo-jefe/",
-   "n": "Boss Sumo Bro Topple"
-  },
-  {
    "id": "n:lego technic 2 fast 2 furious nissan skyline gt r r34",
    "set": null,
    "nombre": "Technic 2 Fast 2 Furious Nissan Skyline GT-R R34",
@@ -20187,9 +20070,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 15.99,
+     "precio": 15.85,
      "envio": 9.99,
-     "total": 25.98,
+     "total": 25.84,
      "url": "https://www.juguetilandia.de/produkt/x-125116.htm",
      "stock": true,
      "titulo": null
@@ -20238,26 +20121,6 @@
    "nombre_pais": "Technic Volvo FMX Lkw und Volvo EC230 Elektrischer Bagger 42175",
    "u": "/de/set/42175-camion-fmx-y-excavadora-electrica-ec230-volvo/",
    "n": "Volvo FMX Truck & EC230 Electric Excavator"
-  },
-  {
-   "id": "42129",
-   "set": "42129",
-   "nombre": "Technic Camión de Trial 4x4 Mercedes-Benz Zetros",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999959834g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 197.99,
-     "envio": 0.0,
-     "total": 197.99,
-     "url": "https://www.juguetilandia.de/produkt/x-114098.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Technic 4x4 Mercedes-Benz Zetros Trial Truck 42129",
-   "u": "/de/set/42129-camion-de-trial-4x4-mercedes-benz-zetros/",
-   "n": "4x4 Mercedes-Benz Zetros Trial Truck"
   },
   {
    "id": "n:lego technic cargadora con ruedas volvo l120 electric",
@@ -20527,9 +20390,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.75,
+     "precio": 58.85,
      "envio": 9.99,
-     "total": 68.74,
+     "total": 68.84,
      "url": "https://www.juguetilandia.de/produkt/x-130150.htm",
      "stock": true,
      "titulo": null
