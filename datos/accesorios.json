@@ -922,7 +922,7 @@
    "tipo": "pegatinas",
    "set": "41122",
    "nombre": "LEGO Pegatina para Set 41122",
-   "precio": 5.98,
+   "precio": 9.07,
    "url": "https://www.toypro.com/es/product/21980/pegatina-para-set-41122",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/22/47855.webp",
    "tienda": "toypro"
@@ -1102,7 +1102,7 @@
    "tipo": "pegatinas",
    "set": "75150",
    "nombre": "LEGO Pegatina para Set 75150",
-   "precio": 22.05,
+   "precio": 25.11,
    "url": "https://www.toypro.com/es/product/23793/pegatina-para-set-75150",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/24/52852.webp",
    "tienda": "toypro"
@@ -1514,6 +1514,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "70607",
+   "nombre": "LEGO Pegatina para Set 70607",
+   "precio": 1.27,
+   "url": "https://www.toypro.com/es/product/28497/pegatina-para-set-70607",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/29/63313.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "76084",
    "nombre": "LEGO Pegatina para Set 76084",
    "precio": 0.84,
@@ -1753,6 +1762,15 @@
    "precio": 2.7,
    "url": "https://www.toypro.com/es/product/30128/pegatina-para-set-7596",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/31/68073.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
+   "set": "40195",
+   "nombre": "LEGO Pegatina para Set 40195",
+   "precio": 3.47,
+   "url": "https://www.toypro.com/es/product/30237/pegatina-para-set-40195",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/31/68204.webp",
    "tienda": "toypro"
   },
   {
@@ -2263,7 +2281,7 @@
    "tipo": "pegatinas",
    "set": "70640",
    "nombre": "LEGO Pegatina para Set 70640",
-   "precio": 3.22,
+   "precio": 3.54,
    "url": "https://www.toypro.com/es/product/32193/pegatina-para-set-70640",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/33/70555.webp",
    "tienda": "toypro"
@@ -3028,7 +3046,7 @@
    "tipo": "pegatinas",
    "set": "60214",
    "nombre": "LEGO Pegatina para Set 60214",
-   "precio": 3.18,
+   "precio": 3.66,
    "url": "https://www.toypro.com/es/product/35972/pegatina-para-set-60214",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/36/78741.webp",
    "tienda": "toypro"
@@ -3064,7 +3082,7 @@
    "tipo": "pegatinas",
    "set": "70666",
    "nombre": "LEGO Pegatina para Set 70666",
-   "precio": 3.27,
+   "precio": 4.96,
    "url": "https://www.toypro.com/es/product/36158/pegatina-para-set-70666",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/37/78926.webp",
    "tienda": "toypro"
@@ -3692,6 +3710,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "71709",
+   "nombre": "LEGO Pegatina para Set 71709",
+   "precio": 1.72,
+   "url": "https://www.toypro.com/es/product/39226/pegatina-para-set-71709",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/40/88725.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "42102",
    "nombre": "LEGO Pegatina para Set 42102",
    "precio": 1.21,
@@ -3796,24 +3823,6 @@
    "precio": 6.0,
    "url": "https://www.toypro.com/es/product/39480/pegatina-para-set-76148",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/40/89138.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "43175",
-   "nombre": "LEGO Pegatina para Set 43175 - Hoja 1",
-   "precio": 1.35,
-   "url": "https://www.toypro.com/es/product/39494/pegatina-para-set-43175-hoja-1",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/40/89166.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "43175",
-   "nombre": "LEGO Pegatina para Set 43175 - Hoja 2",
-   "precio": 1.58,
-   "url": "https://www.toypro.com/es/product/39495/pegatina-para-set-43175-hoja-2",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/40/89167.webp",
    "tienda": "toypro"
   },
   {
@@ -4178,15 +4187,6 @@
   },
   {
    "tipo": "pegatinas",
-   "set": "71720",
-   "nombre": "LEGO Pegatina para Set 71720",
-   "precio": 1.51,
-   "url": "https://www.toypro.com/es/product/40612/pegatina-para-set-71720",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/41/93913.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
    "set": "71721",
    "nombre": "LEGO Pegatina para Set 71721",
    "precio": 0.91,
@@ -4225,7 +4225,7 @@
    "tipo": "pegatinas",
    "set": "75940",
    "nombre": "LEGO Pegatina para Set 75940",
-   "precio": 3.2,
+   "precio": 6.57,
    "url": "https://www.toypro.com/es/product/40801/pegatina-para-set-75940",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/41/94276.webp",
    "tienda": "toypro"
@@ -4534,15 +4534,6 @@
    "precio": 3.5,
    "url": "https://www.toypro.com/es/product/42328/pegatina-para-set-10277",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/43/100270.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "71735",
-   "nombre": "LEGO Pegatina para Set 71735",
-   "precio": 0.53,
-   "url": "https://www.toypro.com/es/product/42389/pegatina-para-set-71735",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/43/100457.webp",
    "tienda": "toypro"
   },
   {
@@ -5429,15 +5420,6 @@
   },
   {
    "tipo": "pegatinas",
-   "set": "60320",
-   "nombre": "LEGO Pegatina para Set 60320",
-   "precio": 0.67,
-   "url": "https://www.toypro.com/es/product/45579/pegatina-para-set-60320",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/46/111082.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
    "set": "60295",
    "nombre": "LEGO Pegatina para Set 60295",
    "precio": 2.83,
@@ -6302,24 +6284,6 @@
   },
   {
    "tipo": "pegatinas",
-   "set": "76178",
-   "nombre": "LEGO Pegatina para Set 76178 - Hoja 1",
-   "precio": 14.08,
-   "url": "https://www.toypro.com/es/product/48809/pegatina-para-set-76178-hoja-1",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/49/118850.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "76178",
-   "nombre": "LEGO Pegatina para Set 76178 - Hoja 2",
-   "precio": 13.73,
-   "url": "https://www.toypro.com/es/product/48810/pegatina-para-set-76178-hoja-2",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/49/118851.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
    "set": "10303",
    "nombre": "LEGO Pegatina para Set 10303",
    "precio": 36.72,
@@ -7081,6 +7045,15 @@
    "precio": 4.82,
    "url": "https://www.toypro.com/es/product/52772/pegatina-para-set-76416",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/53/128998.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
+   "set": "76959",
+   "nombre": "LEGO Pegatina para Set 76959",
+   "precio": 1.27,
+   "url": "https://www.toypro.com/es/product/52773/pegatina-para-set-76959",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/53/128999.webp",
    "tienda": "toypro"
   },
   {
@@ -8310,6 +8283,15 @@
   {
    "tipo": "pegatinas",
    "set": "60423",
+   "nombre": "LEGO Pegatina para Set 60423 - Hoja 1",
+   "precio": 1.99,
+   "url": "https://www.toypro.com/es/product/58486/pegatina-para-set-60423-hoja-1",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/156866.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
+   "set": "60423",
    "nombre": "LEGO Pegatina para Set 60423 - Hoja 2",
    "precio": 1.64,
    "url": "https://www.toypro.com/es/product/58487/pegatina-para-set-60423-hoja-2",
@@ -8651,6 +8633,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "77242",
+   "nombre": "LEGO Sticker for Set 77242 - International Version",
+   "precio": 2.89,
+   "url": "https://www.toypro.com/es/product/59455/sticker-for-set-77242-international-version",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/60/158931.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "77246",
    "nombre": "LEGO Sticker for Set 77246 - International Version",
    "precio": 2.3,
@@ -8840,20 +8831,20 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "10353",
+   "nombre": "LEGO Pegatina para Set 10353",
+   "precio": 6.0,
+   "url": "https://www.toypro.com/es/product/60222/pegatina-para-set-10353",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/61/161612.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "76433",
    "nombre": "LEGO Pegatina para Set 76433",
    "precio": 2.76,
    "url": "https://www.toypro.com/es/product/60226/pegatina-para-set-76433",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/61/161608.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "76446",
-   "nombre": "LEGO Pegatina para Set 76446",
-   "precio": 1.99,
-   "url": "https://www.toypro.com/es/product/60267/pegatina-para-set-76446",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/61/161831.webp",
    "tienda": "toypro"
   },
   {
@@ -9560,6 +9551,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "60499",
+   "nombre": "LEGO Pegatina para Set 60499",
+   "precio": 1.58,
+   "url": "https://www.toypro.com/es/product/63100/pegatina-para-set-60499",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/64/168969.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "71508",
    "nombre": "LEGO Pegatina para Set 71508",
    "precio": 1.27,
@@ -9641,6 +9641,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "10333",
+   "nombre": "LEGO Pegatina para Set 10333",
+   "precio": 19.05,
+   "url": "https://www.toypro.com/es/product/63497/pegatina-para-set-10333",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/64/169704.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "42695",
    "nombre": "LEGO Pegatina para Set 42695",
    "precio": 0.97,
@@ -9679,7 +9688,7 @@
    "tipo": "pegatinas",
    "set": "42221",
    "nombre": "LEGO Pegatina para Set 42221",
-   "precio": 6.59,
+   "precio": 4.97,
    "url": "https://www.toypro.com/es/product/63901/pegatina-para-set-42221",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/64/169926.webp",
    "tienda": "toypro"
@@ -9803,6 +9812,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "43301",
+   "nombre": "LEGO Pegatina para el set 43301",
+   "precio": 3.87,
+   "url": "https://www.toypro.com/es/product/64493/pegatina-para-el-set-43301",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/65/171656.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "43014",
    "nombre": "LEGO Pegatina para el set 43014 - Hoja 2",
    "precio": 2.91,
@@ -9880,6 +9898,15 @@
    "precio": 2.86,
    "url": "https://www.toypro.com/es/product/64747/pegatina-para-el-set-75444",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/65/172227.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
+   "set": "75447",
+   "nombre": "LEGO Pegatina para el set 75447",
+   "precio": 12.42,
+   "url": "https://www.toypro.com/es/product/64752/pegatina-para-el-set-75447",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/65/172222.webp",
    "tienda": "toypro"
   },
   {
@@ -10219,7 +10246,7 @@
    "tipo": "pegatinas",
    "set": "31392",
    "nombre": "LEGO Hoja de pegatinas para el set 31392 - (10117650/6607017)",
-   "precio": 1.74,
+   "precio": 2.03,
    "url": "https://www.toypro.com/es/product/65836/hoja-de-pegatinas-para-el-set-31392-10117650-6607017",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/66/173898.webp",
    "tienda": "toypro"
