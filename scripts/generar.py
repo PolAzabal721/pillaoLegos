@@ -184,7 +184,8 @@ def pie(c, tiendas, script=True):
                 + (f'<p>{esc(desc)}</p>' if desc else "") + ('<ul class="si">' + "".join(f"<li>{esc(x)}</li>" for x in si) + "</ul>" if si else "")
                 + ('<ul class="no">' + "".join(f"<li>{esc(x)}</li>" for x in no) + "</ul>" if no else "") + cu
                 + f'<div class="ti-pie"><span>{f"{n:,}".replace(",", ".") + " " + c["plural"] + " ahora" if n else ""}</span><a href="/tienda/{t}/">Ver {c["plural"]} →</a></div></li>')
-    lista = "".join(tarjeta(t) for t in tiendas)
+    # solo las tiendas que tienen algún producto ahora mismo (una tienda sin productos no se enseña)
+    lista = "".join(tarjeta(t) for t in tiendas if not EXTRA["conteo"] or EXTRA["conteo"].get(t, 0) > 0)
     otras = [k for k in ("juegos", "bloques", "cartas") if k != c["sitio"]]
     que = "de LEGO" if c["sitio"] == "bloques" else "de cartas"
     redes = (f'<a class="pie-tg" href="/chollos/"><span class="pie-tg-ico pie-fuego" aria-hidden="true">🔥</span><span><b>Chollos</b>Los mejores chollos {que} de hoy, por precio y por tienda.</span><span class="pie-tg-btn">Ver →</span></a>'
