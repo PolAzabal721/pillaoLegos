@@ -1,5 +1,5 @@
 {
-"_t": 1796255632.6097007,
+"_t": 1796376586.7307968,
 "sets": {
 "10342": {
 "nombre": "Pretty Pink Flower Bouquet",
@@ -4669,6 +4669,96 @@
 "retirada": "2028-12-31",
 "piezas": 820,
 "edad": 5,
+"anio": 2026
+},
+"11088": {
+"nombre": "Princess Belle in the Enchanted Castle",
+"tema": "Duplo",
+"pvp": 29.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11091": {
+"nombre": "Baby Farm Animal Nursery",
+"tema": "Duplo",
+"pvp": 9.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11092": {
+"nombre": "Fire Station and Fire Truck with Ladder",
+"tema": "Duplo",
+"pvp": 59.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11093": {
+"nombre": "F1 LEGO Racing F1 ACADEMY Race Cars",
+"tema": "Duplo",
+"pvp": 19.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11094": {
+"nombre": "Farm Animals at the Barn with Tractor",
+"tema": "Duplo",
+"pvp": 39.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11096": {
+"nombre": "3 in 1 Wild Animals with Babies",
+"tema": "Duplo",
+"pvp": 69.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11098": {
+"nombre": "Hopsy Stacking Counting Tower",
+"tema": "Duplo",
+"pvp": 9.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11100": {
+"nombre": "Bath Time Fun Animals in Floating Rings",
+"tema": "Duplo",
+"pvp": 19.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
+"anio": 2026
+},
+"11102": {
+"nombre": "Airport First Time Flying on an Airplane",
+"tema": "Duplo",
+"pvp": 19.99,
+"img": null,
+"retirada": null,
+"piezas": null,
+"edad": null,
 "anio": 2026
 },
 "11206": {
