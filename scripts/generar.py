@@ -475,7 +475,7 @@ def main():
             idx = re.sub(r'<footer class="pie">.*?</footer>\n', lambda m: pie(c, tiendas, False), idx, count=1, flags=re.S)
             idx = idx.replace("Ver más sets</button>", f"Ver más {c['plural']}</button>")
             import portada_seo   # título, texto y enlaces HTML en la portada + llms.txt para las IAs
-            idx = portada_seo.portada(c, idx, prods, tiendas, set(urls), slug, mejor, eur)
+            idx = portada_seo.portada(c, idx, prods, tiendas, set(urls), slug, mejor, eur, d)
             portada_seo.llms(c, d, prods, tiendas, set(urls), slug, mejor)
             open(d + "index.html", "w", encoding="utf-8").write(idx)
         escribir_sitemap(c, d, URLS_TODAS)
