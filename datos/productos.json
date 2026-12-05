@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:54:52+00:00",
+ "actualizado": "2026-12-05T00:54:11+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -15383,9 +15383,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 109.79,
+     "precio": 107.99,
      "envio": 0.0,
-     "total": 109.79,
+     "total": 107.99,
      "url": "https://www.juguetilandia.com/producto/lego-ninjago-meca-caballero-del-fuego-131638.htm",
      "stock": true,
      "titulo": null
@@ -18626,9 +18626,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 35.8,
+     "precio": 36.74,
      "envio": 0.0,
-     "total": 35.8,
+     "total": 36.74,
      "url": "https://www.juguetilandia.com/producto/lego-star-wars-caza-estelar-del-jedi-bob-75388-127688.htm",
      "stock": true,
      "titulo": null
@@ -20923,9 +20923,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.75,
+     "precio": 18.85,
      "envio": 0.0,
-     "total": 18.75,
+     "total": 18.85,
      "url": "https://www.juguetilandia.com/producto/lego-my-city-town-placas-de-carretera-60304-112278.htm",
      "stock": true,
      "titulo": null
@@ -28314,9 +28314,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.89,
+     "precio": 35.99,
      "envio": 0.0,
-     "total": 36.89,
+     "total": 35.99,
      "url": "https://www.juguetilandia.com/producto/lego-botanical-nenufares-136247.htm",
      "stock": true,
      "titulo": null
@@ -34707,9 +34707,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.89,
+     "precio": 17.99,
      "envio": 0.0,
-     "total": 19.89,
+     "total": 17.99,
      "url": "https://www.juguetilandia.com/producto/lego-disney-diversion-en-la-playa-con-lilo-y-stitch-136302.htm",
      "stock": true,
      "titulo": null
@@ -44157,26 +44157,6 @@
    "n": "Indiana Jones II"
   },
   {
-   "id": "116394",
-   "set": "116394",
-   "nombre": "Jurassic World",
-   "img": "https://pillaobloques.com/img/m/88edcdea49f0e408.webp",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "url": "https://www.game.es/lego-jurassic-world-seminuevo-wii-u/116394",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/116/116394.png",
-   "u": "/set/116394-jurassic-world/",
-   "n": "Jurassic World"
-  },
-  {
    "id": "116302",
    "set": "116302",
    "nombre": "Jurassic World",
@@ -44194,6 +44174,26 @@
    ],
    "img_orig": "https://media.game.es/COVERV2/3D_L/116/116302.png",
    "u": "/set/116302-jurassic-world/",
+   "n": "Jurassic World"
+  },
+  {
+   "id": "116394",
+   "set": "116394",
+   "nombre": "Jurassic World",
+   "img": "https://pillaobloques.com/img/m/88edcdea49f0e408.webp",
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "url": "https://www.game.es/lego-jurassic-world-seminuevo-wii-u/116394",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/116/116394.png",
+   "u": "/set/116394-jurassic-world/",
    "n": "Jurassic World"
   },
   {
@@ -46500,9 +46500,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.85,
+     "precio": 49.39,
      "envio": 0.0,
-     "total": 49.85,
+     "total": 49.39,
      "url": "https://www.juguetilandia.com/producto/lego-minecraft-el-ring-de-combate-de-la-mansion-del-bosque-129853.htm",
      "stock": true,
      "titulo": null
