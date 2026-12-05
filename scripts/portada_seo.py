@@ -67,11 +67,11 @@ def bloque(c, prods, tiendas, urls, slug, mejor, eur):
 
 
 def portada(c, idx, prods, tiendas, urls, slug, mejor, eur, d=None):
-    """El bloque de texto y enlaces va en /explorar/ (enlazada desde el pie), no en la portada."""
+    """El bloque de texto y enlaces va al final de /chollos/, no en la portada."""
     t = TITULO[c["sitio"]]
     idx = re.sub(r"<title>[^<]*</title>", f"<title>{esc(t)}</title>", idx, count=1)
     idx = re.sub(r"<!--seo-->.*?<!--/seo-->\n?", "", idx, flags=re.S)
-    f = os.path.join(d or "", "explorar", "index.html")
+    f = os.path.join(d or "", "chollos", "index.html")
     if d and os.path.exists(f):
         b = bloque(c, prods, tiendas, urls, slug, mejor, eur)
         h = re.sub(r"<!--seo-->.*?<!--/seo-->\n?", "", open(f, encoding="utf-8").read(), flags=re.S)
