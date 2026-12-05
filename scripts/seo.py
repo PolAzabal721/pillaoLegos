@@ -54,7 +54,7 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
 
     def tarjetas(lista, extra=lambda p: ""):
         return '<ul class="rel">' + "".join(
-            f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b>'
+            f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="{esc(p["_titulo"])}" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b>'
             f'<small>desde {eur(mejor(p)["total"])}{extra(p)}</small></span></a></li>' for p in lista) + "</ul>"
 
     def faq(preguntas):
@@ -279,8 +279,8 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
                  (" A Canarias, Ceuta y Melilla no todas envían: compruébalo en cada tienda." if zona in ("canarias", "ceuta") else ""))]
         intro = f'<p>Si vives en {esc(ciudades)} o en cualquier otro sitio de {esc(nom)}, aquí tienes los {c["plural"]} más baratos de hoy en tiendas online que envían a casa. {esc(ZONA_TXT[zona])}</p>' + (f"<p>{esc(nota)}</p>" if nota else "")
         temas_html = '<section class="panel"><h2>Buscar por ' + ("juego" if cartas else "tema") + '</h2><p>' + " · ".join(f'<a href="{r}">{esc(t)}</a>' for t, r, n in enlaces_temas[:20]) + "</p></section>"
-        pagina(f"/comprar/{sl}/", f'Comprar {frase} en {nom}', f'{frase.capitalize()} baratos en {nom}: comparador de precios · {c["nombre"]}',
-               f'Dónde comprar {frase} más baratos en {nom}: precios con envío de tiendas online, gastos de envío e impuestos de la zona.',
+        pagina(f"/comprar/{sl}/", f'Comprar {frase} en {nom}', f'{frase.capitalize()} {"baratas" if frase.startswith("cartas") else "baratos"} en {nom}: precios · {c["nombre"]}',
+               f'Dónde comprar {frase} más {"baratas" if frase.startswith("cartas") else "baratos"} en {nom}: precios con envío de tiendas online, gastos de envío e impuestos de la zona.',
                intro, top, [("Comprar en tu comunidad", "/comprar/"), (nom, None)], preg, mas=temas_html)
     # índice de comunidades
     lista_c = "".join(f'<li><a href="/comprar/{sl}/"><span><b>{esc(n)}</b><small>{esc(ci)}</small></span></a></li>' for n, sl, z, ci, _ in COMUNIDADES)
@@ -316,13 +316,13 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
         des = min(mejor(p)["total"] for p in l)
         return (f'<a class="banner" href="{href}" style="--c1:{c1};--c2:{c2}"><span class="b-logo">{ico}</span><span class="b-txt"><b>{esc(tit)}</b>'
                 f'<small>{esc(sub)}<span class="b-cnt"> · {len(l)} chollos hoy, desde {eur(des)}</span></small><span class="b-num">{len(l)} chollos<small>desde {eur(des)}</small></span>'
-                f'<span class="b-ir">Ver chollos →</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' for p in cov(l)) + "</span></a>")
+                f'<span class="b-ir">Ver chollos →</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="{esc(p["_titulo"])}" loading="lazy" referrerpolicy="no-referrer">' for p in cov(l)) + "</span></a>")
     for r, c1, c2, emo, sub in BAN:
         if r in LISTAS: tarjetas_b.append(tarjeta_b(r, nom_i[r], sub, c1, c2, f'<span class="b-emo">{emo}</span>', LISTAS[r]))
     for t, inf in tiendas.items():
         l = por_precio([p for p in con_stock if mejor(p)["tienda"] == t])
         if len(l) < 3: continue
-        ico = f'<img src="/logos/{LOGOS_T[t]}.png" alt="">' if t in LOGOS_T else f'<span class="b-emo">{esc(inf.get("nombre", t)[:1])}</span>'
+        ico = f'<img src="/logos/{LOGOS_T[t]}.png" alt="Logo de {esc(inf.get("nombre", t))}">' if t in LOGOS_T else f'<span class="b-emo">{esc(inf.get("nombre", t)[:1])}</span>'
         tarjetas_b.append(tarjeta_b(f"/tienda/{t}/", f'Chollos de {inf.get("nombre", t)}', "Donde es la tienda más barata", "#1f2937", "#111827" if t not in LOGOS_T else "#374151", ico, l))
     if tarjetas_b:
         qu = "sets de LEGO" if not cartas else "cartas coleccionables (sobres, cajas y ETB)"

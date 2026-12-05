@@ -88,7 +88,7 @@ def limpio_c(p):
 
 ACC = []
 def acc_li(x):
-    return (f'<li><a href="{esc(x["url"])}" rel="nofollow noopener sponsored" target="_blank"><img src="{esc(x["img"] or "")}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+    return (f'<li><a href="{esc(x["url"])}" rel="nofollow noopener sponsored" target="_blank"><img src="{esc(x["img"] or "")}" alt="{esc(x["nombre"])}" loading="lazy" referrerpolicy="no-referrer">'
             f'<span><b>{esc(x["nombre"])}</b><small>{eur(x["precio"])} en Toypro (envío aparte)</small></span></a></li>')
 def acc_set(p):
     xs = sorted([x for x in ACC if x["set"] == p.get("set")], key=lambda x: (x["tipo"], x["precio"]))
@@ -113,8 +113,23 @@ def historial_ejemplo(prods):
         out[slug(p["id"])] = pts
     return out
 
+def titulo_corto(base, nombre, maxi=65):
+    """Título de la ficha para Google: corto (≤65 letras) para que no salga cortado en los resultados."""
+    base = re.sub(r"\s*\([^)]{20,}\)", "", base).strip()          # fuera los paréntesis largos de descripción
+    for t in (f"{base}: precio y ofertas · {nombre}", f"{base}: precio · {nombre}", f"{base} · {nombre}", f"{base}: precio y ofertas", base):
+        if len(t) <= maxi: return t
+    return base[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,:·-–(") + "…"
+
+def acortar(t, nombre, maxi=65):
+    """Cualquier título de página: si pasa de 65 letras, fuera « · Pillao …» y luego la coletilla tras «:»."""
+    if len(t) <= maxi: return t
+    t = t[:-len(" · " + nombre)] if t.endswith(" · " + nombre) else t
+    if len(t) <= maxi: return t
+    if ":" in t and len(t.split(":")[0]) >= 20: t = t.split(":")[0]
+    return t if len(t) <= maxi else t[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,:·-–(") + "…"
+
 def cabecera(c, titulo, desc, canon, extra=""):
-    d = c["dominio"]
+    d = c["dominio"]; titulo = acortar(titulo, c["nombre"])
     return f'''<!doctype html>
 <html lang="es">
 <head>
@@ -166,7 +181,7 @@ def pie(c, tiendas, script=True):
     def logo_tienda(t, nom):
         d = LOGOS_T.get(t)
         if d and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logos", d + ".png")):
-            return f'<img class="ti-logo" src="/logos/{d}.png" alt="" width="38" height="38" loading="lazy">'
+            return f'<img class="ti-logo" src="/logos/{d}.png" alt="Logo de {esc(nom)}" width="38" height="38" loading="lazy">'
         return f'<span class="ti-ini" aria-hidden="true">{esc(nom[:1])}</span>'
     def tarjeta(t):
         nom, desc = DESC_TIENDA.get(t, (tiendas[t]["nombre"], ""))
@@ -292,7 +307,7 @@ def main():
                     term = f'<div class="barra"><div class="linea"><span class="punto" style="left:{pos:.1f}%"></span></div><div class="eti"><span>Mínimo <b>{eur(mn)}</b></span><span class="ya">Ahora {eur(b["total"])}</span><span>Máximo <b>{eur(mx)}</b></span></div></div>'
                 hermanos = [q for q in prods if q is not p and q["_tema"] == p["_tema"]]
                 hermanos = sorted(hermanos, key=lambda q: abs(mejor(q)["total"] - b["total"]))[:6]
-                rel = "".join(f'<li><a href="{q["_url"]}"><img src="{esc(q["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(q["_titulo"])}</b><small>desde {eur(mejor(q)["total"])}</small></span></a></li>' for q in hermanos)
+                rel = "".join(f'<li><a href="{q["_url"]}"><img src="{esc(q["img"])}" alt="{esc(q["_titulo"])}" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(q["_titulo"])}</b><small>desde {eur(mejor(q)["total"])}</small></span></a></li>' for q in hermanos)
                 nombre_h1 = p["_titulo"]
                 fs = FS.get(str(p.get("set") or "")) or {}
                 pvp = (fs.get("pvp") or {}).get("DE")
@@ -325,7 +340,7 @@ def main():
                 tabla = f'<section class="panel"><h2>Ficha del set</h2><table class="ficha-tec">{"".join(filas)}</table><p class="fuente">Datos del set: <a href="https://brickset.com/sets/{esc(p.get("set"))}-1" rel="nofollow noopener" target="_blank">Brickset</a></p></section>' if filas else ""
                 if cartas: desc_corta = f'{p["_limpio"]} ({p["idioma"]}) de {p["juego"]}'
                 else: desc_corta = f'LEGO {p["_titulo"]}'
-                titulo = f'{desc_corta}: precio y ofertas · {c["nombre"]}'
+                titulo = titulo_corto(desc_corta, c["nombre"])
                 desc = f'Compara {nt} oferta{"s" if nt != 1 else ""} de {desc_corta}. Desde {eur(b["total"])} con el envío incluido. Precio actualizado y aviso por email cuando baje.'
                 ld = {"@context": "https://schema.org", "@graph": [
                   {"@type": "Product", "name": desc_corta, "image": p["img"], "category": p["_tema"],
@@ -374,7 +389,7 @@ def main():
                         ok = [o for o in os_ if o["stock"]]; mios.append((min(ok or os_, key=lambda o: o["total"]), p, bool(ok)))
                 mios.sort(key=lambda x: (not x[2], x[0]["total"]))
                 afil = "Esta tienda es afiliada: si compras desde Pillao, nos paga una comisión y a ti no te cuesta más." if t.get("afiliado") else "Pillao no cobra comisión por las ofertas de esta tienda."
-                lista = "".join(f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b><small>{eur(o["total"])}{"" if ok else " · agotado"}</small></span></a></li>' for o, p, ok in mios)
+                lista = "".join(f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="{esc(p["_titulo"])}" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b><small>{eur(o["total"])}{"" if ok else " · agotado"}</small></span></a></li>' for o, p, ok in mios)
                 titulo = f'{c["cosa"].capitalize()} en {nom}: precios y ofertas · {c["nombre"]}'
                 desc = f'Compara los precios de {len(mios)} {c["plural"]} de {nom} y mira si hay una tienda más barata. Precios con envío incluido, actualizados cada pocas horas.'
                 ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f'{c["cuerpo"]} en {nom}', "numberOfItems": len(mios),
@@ -422,6 +437,16 @@ def main():
             else:
                 urls += seo.generar(c, o, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, slug, HOY)
             URLS_TODAS.extend(urls); POR_PAIS[pais or "es"] = urls
+            # Fichas viejas (productos que ya no están en ninguna tienda): fuera, para que Google no enseñe precios caducados.
+            # Solo si el catálogo es normal (si una descarga falla y vienen pocos productos, no se borra nada).
+            if len(prods) >= 100:
+                import shutil
+                vivas = {u.strip("/") for u in urls}
+                for carpeta in {c["ruta"], "coleccion", "tienda", "juego", "tema", "ano", "edad", "piezas"}:
+                    for raiz, dirs, fs in sorted(os.walk(o + carpeta), key=lambda x: -x[0].count("/")):
+                        if "index.html" not in fs or not os.path.isdir(raiz): continue
+                        rel = os.path.relpath(raiz, d).replace(os.sep, "/")
+                        if rel not in vivas and not any(v.startswith(rel + "/") for v in vivas): shutil.rmtree(raiz)
 
             if pais:
                 portada_pais(c, d, o, pais, tiendas, pie)
@@ -449,6 +474,9 @@ def main():
             idx = open(d + "index.html", encoding="utf-8").read()
             idx = re.sub(r'<footer class="pie">.*?</footer>\n', lambda m: pie(c, tiendas, False), idx, count=1, flags=re.S)
             idx = idx.replace("Ver más sets</button>", f"Ver más {c['plural']}</button>")
+            import portada_seo   # título, texto y enlaces HTML en la portada + llms.txt para las IAs
+            idx = portada_seo.portada(c, idx, prods, tiendas, set(urls), slug, mejor, eur)
+            portada_seo.llms(c, d, prods, tiendas, set(urls), slug, mejor)
             open(d + "index.html", "w", encoding="utf-8").write(idx)
         escribir_sitemap(c, d, URLS_TODAS)
         if len(PAISES_D) > 1: hreflang_todo(c, d, POR_PAIS)
@@ -460,7 +488,8 @@ def main():
                 if not f.endswith(".html"): continue
                 ruta = os.path.join(raiz, f); h = open(ruta, encoding="utf-8").read()
                 h2 = re.sub(r'((?:href|src)="(?:/(?:de|fr|nl))?/?(?:estilos|comun)\.(?:css|js)|src="(?:/(?:de|fr|nl))?/?app\.js)(?:\?v=\w+)?"', lambda m: m.group(1) + "?v=" + ver + '"', h)
-                h2 = re.sub(r'<nav class="migas"[^>]*>.*?</nav>', "", h2, flags=re.S)   # sin migas: solo el botón «Todos los …» para volver
+                h2 = re.sub(r'<nav class="migas"[^>]*>.*?</nav>', "", h2, flags=re.S)
+                h2 = re.sub(r"<title>([^<]*)</title>", lambda m: "<title>" + esc(acortar(html.unescape(m.group(1)), c["nombre"])) + "</title>", h2, count=1)   # sin migas: solo el botón «Todos los …» para volver
                 if h2 != h: open(ruta, "w", encoding="utf-8").write(h2)
         print(repo, len(prods), "fichas,", len(tiendas), "tiendas,", len(urls), "urls")
 

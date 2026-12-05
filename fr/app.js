@@ -112,7 +112,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     var meta = [n ? mil(n) + " pièces" : "", ed ? ed + "+" : ""].filter(Boolean).join(" · ");
     return '<li class="set" data-k="' + k + '"><div class="t" style="--c:' + color(t) + '">' +
       '<button type="button" class="t__abre" aria-expanded="false" aria-label="Voir les offres : ' + esc(nombreLimpio(p)) + '"></button>' +
-      '<div class="t__img"><img src="' + esc(foto(p)) + '" alt="" loading="' + (i < 8 ? "eager" : "lazy") + '" decoding="async" referrerpolicy="no-referrer">' +
+      '<div class="t__img"><img src="' + esc(foto(p)) + '" alt="' + esc("LEGO " + nombreLimpio(p)) + '" loading="' + (i < 8 ? "eager" : "lazy") + '" decoding="async" referrerpolicy="no-referrer">' +
       (d >= 3 ? '<span class="dto">−' + d + " %</span>" : "") + (b.stock ? "" : '<span class="agot">Épuisé</span>') + "</div>" +
       '<div class="t__c"><p class="t__m"><span class="tema-n">' + esc(t) + "</span>" + (p.set ? '<span class="num" translate="no">' + esc(p.set) + "</span>" : "") + "</p>" +
       '<h3><span class="t__nom">' + esc(nombreLimpio(p)) + '</span></h3>' +
@@ -169,7 +169,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     var p = D.productos[+li.dataset.k], nt = tiendas(p).length, t = tema(p), fila = li, top = li.offsetTop;
     while (fila.nextElementSibling && fila.nextElementSibling.classList.contains("set") && fila.nextElementSibling.offsetTop === top) fila = fila.nextElementSibling;
     var d = document.createElement("li"); d.className = "desp"; d.id = "desp";
-    d.innerHTML = '<div class="desp__cab"><a class="desp__foto" href="' + fichaUrl(p) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(foto(p)) + '" alt="" referrerpolicy="no-referrer"></a><div><p class="t__m" style="--cl:' + color(t) + '"><span class="tema-n">' + esc(t) + "</span>" + (p.set ? '<span class="num">' + esc(p.set) + "</span>" : "") + "</p>" +
+    d.innerHTML = '<div class="desp__cab"><a class="desp__foto" href="' + fichaUrl(p) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(foto(p)) + '" alt="' + esc("LEGO " + nombreLimpio(p)) + '" referrerpolicy="no-referrer"></a><div><p class="t__m" style="--cl:' + color(t) + '"><span class="tema-n">' + esc(t) + "</span>" + (p.set ? '<span class="num">' + esc(p.set) + "</span>" : "") + "</p>" +
       "<h3><a class=\"desp__nom\" href=\"" + fichaUrl(p) + "\">" + esc(nombreLimpio(p)) + '</a></h3><p class="desp__n">' + p.ofertas.length + (p.ofertas.length > 1 ? " offres" : " offre") + " de " + nt + (nt > 1 ? " boutiques" : " boutique") + ", livraison comprise</p></div>" +
       '<a class="desp__ficha" href="' + fichaUrl(p) + '">Fiche et historique des prix<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>' +
       '<button type="button" class="desp__x" aria-label="Fermer">' + X + "</button></div>" + '<ol class="ofertas">' + ofertasHtml(p) + "</ol>";
@@ -219,7 +219,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     var est = D.productos.filter(function (p) { return pct(p) > 0 && mejor(p).stock; }).sort(function (a, b) { return pct(b) - pct(a); })[0];
     if (est) {
       $("globo").href = fichaUrl(est); $("globo").hidden = false;
-      $("globo").innerHTML = '<img src="' + esc(foto(est)) + '" alt="" referrerpolicy="no-referrer"><div><span class="eti">Le bon plan du jour</span><span class="nom">' + esc(nombreLimpio(est)) + "</span>" +
+      $("globo").innerHTML = '<img src="' + esc(foto(est)) + '" alt="' + esc("LEGO " + nombreLimpio(est)) + '" referrerpolicy="no-referrer"><div><span class="eti">Le bon plan du jour</span><span class="nom">' + esc(nombreLimpio(est)) + "</span>" +
         precio(mejor(est).total) + "<s>Officiel " + eur(pvp(est)) + "</s></div>";
     }
     var reb = D.productos.filter(function (p) { return pct(p) >= 20 && mejor(p).stock; }).sort(function (a, b) { return pct(b) - pct(a); });
@@ -228,7 +228,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     $("n-retiran").textContent = D.productos.filter(seRetira).length;
     if (reb.length) {
       $("chs").innerHTML = reb.slice(0, 4).map(function (p) {
-        return '<a class="ch" href="' + fichaUrl(p) + '"><img src="' + esc(foto(p)) + '" alt="" loading="lazy" referrerpolicy="no-referrer"><div><span class="ch__dto">−' + pct(p) + " %</span><h3>" +
+        return '<a class="ch" href="' + fichaUrl(p) + '"><img src="' + esc(foto(p)) + '" alt="' + esc("LEGO " + nombreLimpio(p)) + '" loading="lazy" referrerpolicy="no-referrer"><div><span class="ch__dto">−' + pct(p) + " %</span><h3>" +
           esc(nombreLimpio(p)) + "</h3><p>" + precio(mejor(p).total, "pr--s") + " <s>" + eur(pvp(p)) + "</s></p></div></a>";
       }).join("");
       $("franja").hidden = false;
@@ -312,7 +312,7 @@ var _TT = {"Caja de sobres": "Display", "Sobre": "Booster", "Sobre en cartón": 
     var p = setDe(x), t = p ? tema(p) : null, luz = x.tipo === "luces";
     return '<li class="set acc"><div class="t" style="--c:' + (t ? color(t) : "var(--ama)") + '">' +
       '<a class="t__ir" href="' + esc(x.url) + '" target="_blank" rel="nofollow noopener sponsored" aria-label="' + esc((luz ? "Kit d’éclairage" : "Autocollants") + " pour le set " + x.set + " chez Toypro") + '"></a>' +
-      '<div class="t__img"><img src="' + esc(x.img) + '" alt="" loading="' + (i < 8 ? "eager" : "lazy") + '" decoding="async" referrerpolicy="no-referrer"' + (p ? ' data-otra="' + esc(foto(p)) + '"' : "") + ' onerror="if(this.dataset.otra){this.src=this.dataset.otra;this.removeAttribute(\'data-otra\')}else{this.style.visibility=\'hidden\'}"></div>' +
+      '<div class="t__img"><img src="' + esc(x.img) + '" alt="' + esc((luz ? "Kit de luces" : "Pegatinas") + " para LEGO " + x.set) + '" loading="' + (i < 8 ? "eager" : "lazy") + '" decoding="async" referrerpolicy="no-referrer"' + (p ? ' data-otra="' + esc(foto(p)) + '"' : "") + ' onerror="if(this.dataset.otra){this.src=this.dataset.otra;this.removeAttribute(\'data-otra\')}else{this.style.visibility=\'hidden\'}"></div>' +
       '<div class="t__c"><p class="t__m"><span class="tipo-n">' + (luz ? "Kit d’éclairage" : "Autocollants") + '</span><span class="num" translate="no">' + esc(x.set) + "</span></p>" +
       "<h3>" + esc(p ? nombreLimpio(p) : "Set " + x.set) + "</h3>" +
       '<p class="t__d">' + (p ? '<a href="' + fichaUrl(p) + '">Comparer le set</a>' : "Set " + esc(x.set)) + "</p>" +

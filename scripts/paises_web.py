@@ -50,6 +50,7 @@ def portada_pais(c, d, o, pais, tiendas, pie):
     h = re.sub(r'((?:href|src)=")(?!https?:|/|#|data:|mailto:|javascript:)([^"]+")', r"\1/\2", h)
     h = h.replace('href="/datos/productos.json"', f'href="/datos/productos-{pais}.json"')
     h = h.replace("<body ", f'<body data-pais="{pais}" ', 1)
+    import portada_seo; h = portada_seo.para_pais(c, h, pais)
     os.makedirs(o, exist_ok=True)
     open(o + "index.html", "w", encoding="utf-8").write(h)
 

@@ -82,7 +82,7 @@ def generar(c, o, pais, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, e
 
     def tarjetas(lista, extra=lambda p: ""):
         return '<ul class="rel">' + "".join(
-            f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b>'
+            f'<li><a href="{p["_url"]}"><img src="{esc(p["img"])}" alt="{esc(p["_titulo"])}" loading="lazy" referrerpolicy="no-referrer"><span><b>{esc(p["_titulo"])}</b>'
             f'<small>{L["desde"].format(d=eur(mejor(p)["total"]))}{extra(p)}</small></span></a></li>' for p in lista) + "</ul>"
 
     def pagina(ruta, h1, titulo, desc, intro, lista, extra=lambda p: ""):
@@ -149,13 +149,13 @@ def generar(c, o, pais, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, e
         des = eur(min(mejor(p)["total"] for p in l))
         return (f'<a class="banner" href="{href}" style="--c1:{c1};--c2:{c2}"><span class="b-logo">{ico}</span><span class="b-txt"><b>{esc(tit)}</b>'
                 f'<small>{esc(sub)}<span class="b-cnt">{L["ch_hoy"].format(k=len(l), d=des)}</span></small><span class="b-num">{L["ch_n"].format(k=len(l))}<small>{L["ch_desde"].format(d=des)}</small></span>'
-                f'<span class="b-ir">{L["ch_ver"]}</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' for p in cov(l)) + "</span></a>")
+                f'<span class="b-ir">{L["ch_ver"]}</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="{esc(p["_titulo"])}" loading="lazy" referrerpolicy="no-referrer">' for p in cov(l)) + "</span></a>")
     ban = [tarjeta_b(pre + r, v[0], v[2], v[3], v[4], f'<span class="b-emo">{v[5]}</span>', v[1]) for r, v in busq.items()]
     for t, inf in tiendas.items():
         l = por_precio([p for p in con_stock if mejor(p)["tienda"] == t])
         if len(l) < 3: continue
         nom = inf.get("nombre", t)
-        ico = f'<img src="/logos/{LOGOS_T[t]}.png" alt="">' if t in LOGOS_T else f'<span class="b-emo">{esc(nom[:1])}</span>'
+        ico = f'<img src="/logos/{LOGOS_T[t]}.png" alt="{esc(nom)}">' if t in LOGOS_T else f'<span class="b-emo">{esc(nom[:1])}</span>'
         ban.append(tarjeta_b(f"{pre}/tienda/{t}/", L["ch_tienda"].format(t=nom), L["ch_tienda_sub"], "#1f2937", "#374151" if t in LOGOS_T else "#111827", ico, l))
     if ban:
         que = L["ch_que_c"] if cartas else L["ch_que_b"]
