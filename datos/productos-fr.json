@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:38:59+00:00",
+ "actualizado": "2026-12-06T02:45:49+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -330,6 +330,53 @@
    ],
    "u": "/fr/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/",
    "n": "Hutt Palace Sentry Droid Showdown"
+  },
+  {
+   "id": "75372",
+   "set": "75372",
+   "nombre": "Star Wars Pack de Combate Soldado Clon y Droide 75372 Lego star wars LEGO",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999974021g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 30.0,
+     "envio": 0.0,
+     "total": 30.0,
+     "url": "https://www.ebay.fr/itm/158197735565?_skw=lego+75372&hash=item24d551e08d%3Ag%3A2TgAAeSwhVlqguHM&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75372 Clone Trooper & Battle Droid Battle Pack 7+ figurines"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.66,
+     "envio": 5.0,
+     "total": 30.66,
+     "url": "https://www.ebay.fr/itm/137710836599?_skw=lego+75372&hash=item2010349b77%3Ag%3ALR8AAeSwERFoyHEq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Star Wars 75372 Pack de combat des Clone Troopers - NEUF"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.78,
+     "envio": 5.0,
+     "total": 33.78,
+     "url": "https://www.ebay.fr/itm/226090915452?_skw=lego+75372&hash=item34a411967c%3Ag%3AY1YAAOSwVsRmGqCT&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Star Wars 75372 Neuf"
+    },
+    {
+     "tienda": "juguetilandia",
+     "precio": 29.99,
+     "envio": 9.99,
+     "total": 39.98,
+     "url": "https://www.juguetilandia.fr/produit/x-124875.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Clone Trooper et Droid Combat Pack 75372",
+   "u": "/fr/set/75372-pack-de-combate-soldado-clon-y-droide/",
+   "n": "Clone Trooper & Battle Droid Battle Pack"
   },
   {
    "id": "10330",
@@ -2466,53 +2513,6 @@
    "n": "Jedi Bob's Starfighter"
   },
   {
-   "id": "75372",
-   "set": "75372",
-   "nombre": "Star Wars Pack de Combate Soldado Clon y Droide 75372 Lego star wars LEGO",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999974021g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 30.0,
-     "envio": 0.0,
-     "total": 30.0,
-     "url": "https://www.ebay.fr/itm/158197735565?_skw=lego+75372&hash=item24d551e08d%3Ag%3A2TgAAeSwhVlqguHM&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75372 Clone Trooper & Battle Droid Battle Pack 7+ figurines"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 25.66,
-     "envio": 5.0,
-     "total": 30.66,
-     "url": "https://www.ebay.fr/itm/137710836599?_skw=lego+75372&hash=item2010349b77%3Ag%3ALR8AAeSwERFoyHEq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Star Wars 75372 Pack de combat des Clone Troopers - NEUF"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.78,
-     "envio": 5.0,
-     "total": 33.78,
-     "url": "https://www.ebay.fr/itm/226090915452?_skw=lego+75372&hash=item34a411967c%3Ag%3AY1YAAOSwVsRmGqCT&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Star Wars 75372 Neuf"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 29.99,
-     "envio": 9.99,
-     "total": 39.98,
-     "url": "https://www.juguetilandia.fr/produit/x-124875.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Clone Trooper et Droid Combat Pack 75372",
-   "u": "/fr/set/75372-pack-de-combate-soldado-clon-y-droide/",
-   "n": "Clone Trooper & Battle Droid Battle Pack"
-  },
-  {
    "id": "75449",
    "set": "75449",
    "nombre": "Star Wars Pack de Combate: Asedio de Mandalore -",
@@ -2715,9 +2715,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 52.99,
+     "precio": 49.75,
      "envio": 9.99,
-     "total": 62.98,
+     "total": 59.74,
      "url": "https://www.juguetilandia.fr/produit/x-128326.htm",
      "stock": true,
      "titulo": null
@@ -3745,43 +3745,6 @@
    ],
    "u": "/fr/set/77119-sonic-the-hedgehog-tornado-1-de-tails-avion-de-juguete/",
    "n": "Tails' Tornado-1"
-  },
-  {
-   "id": "77264",
-   "set": "77264",
-   "nombre": "® 77264 Speed Champions Jaguar Project 7 y Land Rover Defender – Maquetas de Coches",
-   "img": "https://media.game.es/COVERV2/3D_L/260/260556.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 46.46,
-     "envio": 6.0,
-     "total": 52.46,
-     "url": "https://www.ebay.fr/itm/377567853136?_skw=lego+77264&hash=item57e8cc3a50%3Ag%3ADZcAAeSwhu1qznoL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "77264 LEGO® SPEED CHAMPIONS JAGUAR Project 7 & Land Rover Defender"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 58.98,
-     "envio": 0.0,
-     "total": 58.98,
-     "url": "https://www.ebay.fr/itm/237181945282?_skw=lego+77264&hash=item37392545c2%3Ag%3Asc0AAeSwZktq99nm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "77264 LEGO® SPEED CHAMPIONS JAGUAR Project 7 & Land Rover Defender, Kit de"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 62.48,
-     "envio": 13.95,
-     "total": 76.43,
-     "url": "https://www.ebay.fr/itm/366844816972?_skw=lego+77264&hash=item5569a7ae4c%3Ag%3AOssAAeSwDCZrCrbr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "construction LEGO JAGUAR PROJECT 7 et Land Rover Defender 77264"
-    }
-   ],
-   "u": "/fr/set/77264-speed-champions-jaguar-project-7-y-land-rover-defender-maquetas/",
-   "n": "Jaguar F-TYPE Project 7 & Land Rover Defender Classic"
   },
   {
    "id": "41707",
@@ -4912,43 +4875,6 @@
    ],
    "u": "/fr/set/75405-crucero-stelar-hogar-uno/",
    "n": "Home One Starcruiser"
-  },
-  {
-   "id": "76345",
-   "set": "76345",
-   "nombre": "76345 Busto del Doctor Doom Lego Marvel",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0NTk5fGltYWdlL2pwZWd8YURGaEwyaGxPUzh6TURreU5qZ3dOakkxTXpVNU9BfDEyMWQxMzhjMjNlNWM5MDRlODgwMzAyZWQyOWVmNjU1MGVkMjcxOGU3OTZlNjAwNWNkNjEyMWU4NGI0OWU4Y2Q",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 50.0,
-     "envio": 0.0,
-     "total": 50.0,
-     "url": "https://www.ebay.fr/itm/137942059577?_skw=lego+76345&hash=item201dfcca39%3Ag%3AYIkAAeSw7Khq%7Ec1q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel 76345 Buste Docteur Doom Avengers Doomsday Neuf Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 57.56,
-     "envio": 13.95,
-     "total": 71.51,
-     "url": "https://www.ebay.fr/itm/366844817803?_skw=lego+76345&hash=item5569a7b18b%3Ag%3AabsAAeSw8RJrCrbH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "construction Lego buste du docteur destin 76345 super-héros Avengers"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 83.02,
-     "envio": 0.0,
-     "total": 83.02,
-     "url": "https://www.ebay.fr/itm/960197624075?_skw=lego+76345&hash=itemdf903d010b%3Ag%3As0oAAeSwErFqqsuW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Marvel Buste Du Docteur Destin Kit De Modélisme 76345"
-    }
-   ],
-   "u": "/fr/set/76345-busto-del-doctor-doom/",
-   "n": "Doctor Doom Bust"
   },
   {
    "id": "77250",
@@ -6287,9 +6213,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 39.84,
      "url": "https://www.juguetilandia.fr/produit/x-125110.htm",
      "stock": true,
      "titulo": null
@@ -10932,41 +10858,78 @@
    "n": "Space Shuttle"
   },
   {
-   "id": "21274",
-   "set": "21274",
-   "nombre": "21274 El encuentro con el Custodio Lego Minecraft",
-   "img": "https://img3.slatic.net/g/fb/kf/E3a3f82a8ae994b0f87c4c11b129fb33a7.jpg",
+   "id": "77264",
+   "set": "77264",
+   "nombre": "® 77264 Speed Champions Jaguar Project 7 y Land Rover Defender – Maquetas de Coches",
+   "img": "https://media.game.es/COVERV2/3D_L/260/260556.png",
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 27.0,
-     "envio": 5.49,
-     "total": 32.49,
-     "url": "https://www.ebay.fr/itm/389827748154?_skw=lego+21274&hash=item5ac38b613a%3Ag%3AgdAAAeSwajlpzCyY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 46.46,
+     "envio": 6.0,
+     "total": 52.46,
+     "url": "https://www.ebay.fr/itm/377567853136?_skw=lego+77264&hash=item57e8cc3a50%3Ag%3ADZcAAeSwhu1qznoL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Minecraft 21274 The Warden Encounter neuf scellé"
+     "titulo": "77264 LEGO® SPEED CHAMPIONS JAGUAR Project 7 & Land Rover Defender"
     },
     {
      "tienda": "ebay",
-     "precio": 38.04,
+     "precio": 58.98,
      "envio": 0.0,
-     "total": 38.04,
-     "url": "https://www.ebay.fr/itm/287615317693?_skw=lego+21274&hash=item42f73576bd%3Ag%3A8eoAAeSwzh1quxxQ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "total": 58.98,
+     "url": "https://www.ebay.fr/itm/237181945282?_skw=lego+77264&hash=item37392545c2%3Ag%3Asc0AAeSwZktq99nm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Jeu de construction de la rencontre avec le Gardien MINECRAFT 21274"
+     "titulo": "77264 LEGO® SPEED CHAMPIONS JAGUAR Project 7 & Land Rover Defender, Kit de"
     },
     {
      "tienda": "ebay",
-     "precio": 38.04,
-     "envio": 0.0,
-     "total": 38.04,
-     "url": "https://www.ebay.fr/itm/206589155476?_skw=lego+21274&hash=item3019ac5894%3Ag%3AqQoAAeSwGNRqux-H&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 62.48,
+     "envio": 13.95,
+     "total": 76.43,
+     "url": "https://www.ebay.fr/itm/366844816972?_skw=lego+77264&hash=item5569a7ae4c%3Ag%3AOssAAeSwDCZrCrbr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Jeu de construction de la rencontre avec le Gardien MINECRAFT 21274"
+     "titulo": "construction LEGO JAGUAR PROJECT 7 et Land Rover Defender 77264"
     }
    ],
-   "u": "/fr/set/21274-el-encuentro-con-el-custodio/",
-   "n": "The Warden Encounter"
+   "u": "/fr/set/77264-speed-champions-jaguar-project-7-y-land-rover-defender-maquetas/",
+   "n": "Jaguar F-TYPE Project 7 & Land Rover Defender Classic"
+  },
+  {
+   "id": "76345",
+   "set": "76345",
+   "nombre": "76345 Busto del Doctor Doom Lego Marvel",
+   "img": "https://img3.slatic.net/g/fb/kf/Ef2a5f8494a0d4e7e9d52b14b8ac74775d.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 50.0,
+     "envio": 0.0,
+     "total": 50.0,
+     "url": "https://www.ebay.fr/itm/137942059577?_skw=lego+76345&hash=item201dfcca39%3Ag%3AYIkAAeSw7Khq%7Ec1q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel 76345 Buste Docteur Doom Avengers Doomsday Neuf Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 57.56,
+     "envio": 13.95,
+     "total": 71.51,
+     "url": "https://www.ebay.fr/itm/366844817803?_skw=lego+76345&hash=item5569a7b18b%3Ag%3AabsAAeSw8RJrCrbH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "construction Lego buste du docteur destin 76345 super-héros Avengers"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 83.02,
+     "envio": 0.0,
+     "total": 83.02,
+     "url": "https://www.ebay.fr/itm/960197624075?_skw=lego+76345&hash=itemdf903d010b%3Ag%3As0oAAeSwErFqqsuW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Marvel Buste Du Docteur Destin Kit De Modélisme 76345"
+    }
+   ],
+   "u": "/fr/set/76345-busto-del-doctor-doom/",
+   "n": "Doctor Doom Bust"
   },
   {
    "id": "n:lego adornos de mu ecos de nieve",
@@ -11416,9 +11379,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-132927.htm",
      "stock": true,
      "titulo": null
@@ -14609,9 +14572,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 39.84,
      "url": "https://www.juguetilandia.fr/produit/x-132441.htm",
      "stock": true,
      "titulo": null
@@ -20802,9 +20765,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 68.4,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 78.39,
      "url": "https://www.juguetilandia.fr/produit/x-133269.htm",
      "stock": true,
      "titulo": null

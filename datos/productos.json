@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:38:59+00:00",
+ "actualizado": "2026-12-06T02:45:49+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -59,20 +59,20 @@
      "titulo": null
     },
     {
-     "tienda": "toysrus",
-     "precio": 13.49,
-     "envio": 3.99,
-     "total": 17.48,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1059925)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Rosas-40460%2Fp%2FK1059925%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 18.99,
      "envio": 0.0,
      "total": 18.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1356531640154267-s2070110178756763.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 16.99,
+     "envio": 3.99,
+     "total": 20.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1059925)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Rosas-40460%2Fp%2FK1059925%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -598,6 +598,90 @@
    "img_orig": "https://media.game.es/COVERV2/3D_L/260/260557.png",
    "u": "/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/",
    "n": "Batalla contra el Droide Centinela en el Palacio Hutt"
+  },
+  {
+   "id": "75372",
+   "set": "75372",
+   "nombre": "Star Wars Pack de Combate Soldado Clon y Droide 75372 Lego star wars LEGO",
+   "img": "https://pillaobloques.com/img/m/f247faaaf38eda92.webp",
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "url": "https://www.game.es/lego-star-wars-clone-trooper-and-battle-droid-75372/223520",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "juguetilandia",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "url": "https://www.juguetilandia.com/producto/lego-star-wars-pack-de-combate-soldado-clon-y-droide-75372-124875.htm",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 29.99,
+     "envio": 3.99,
+     "total": 33.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1059848)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Pack-de-Combate%3A-Clon-Trooper-y-Droide-de-Batalla-75372%2Fp%2FK1059848%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "miravia",
+     "precio": 36.43,
+     "envio": 0.0,
+     "total": 36.43,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1359618073052260-s2075322859693156.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.0,
+     "envio": 9.0,
+     "total": 34.0,
+     "url": "https://www.ebay.es/itm/227572654432?_skw=lego+75372&hash=item34fc632160%3Ag%3A0wcAAeSwQ-Vq1LI1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75372 Clone Trooper & Battle Droid Battle Pack 215 piezas 7+ 2024"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.95,
+     "envio": 12.95,
+     "total": 35.9,
+     "url": "https://www.ebay.es/itm/166501724569?_skw=lego+75372&hash=item26c446b199%3Ag%3AwAQAAOSwdAdlfHSE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO STAR WARS (75372) - Clone Trooper & Battle Droid Battle Pack - Nuevo/Embalaje original"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.27,
+     "envio": 14.24,
+     "total": 38.51,
+     "url": "https://www.ebay.es/itm/168907707935?_skw=lego+75372&hash=item2753af161f%3Ag%3AnBwAAeSw3YVrFH6i&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "NUEVO SELLADO LEGO Star Wars Battle Packs 75372 Clone Trooper & Battle Droid 215 un."
+    },
+    {
+     "tienda": "lego",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75372"
+    }
+   ],
+   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999974021g00.jpg",
+   "u": "/set/75372-pack-de-combate-soldado-clon-y-droide/",
+   "n": "Pack de Combate Soldado Clon y Droide"
   },
   {
    "id": "10330",
@@ -1409,9 +1493,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 194.99,
+     "precio": 229.99,
      "envio": 0.0,
-     "total": 194.99,
+     "total": 229.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104060)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Coche-McLaren-MCL39-F1-42228%2Fp%2FK1104060%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -1784,9 +1868,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 84.99,
+     "precio": 99.99,
      "envio": 0.0,
-     "total": 84.99,
+     "total": 99.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100525)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Harry-Potter-Castillo-de-Hogwarts%3A-Ala-de-Enfermer%C3%ADa-76463%2Fp%2FK1100525%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -2137,20 +2221,20 @@
    "img": "https://pillaobloques.com/img/m/4ffd832185e7733f.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 71.62,
-     "envio": 0.0,
-     "total": 71.62,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088534)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Art-Love-31214%2Fp%2FK1088534%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 79.99,
      "envio": 0.0,
      "total": 79.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1368592991076660-s2086145804615988.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088534)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Art-Love-31214%2Fp%2FK1088534%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -2295,15 +2379,6 @@
      "titulo": null
     },
     {
-     "tienda": "toysrus",
-     "precio": 26.99,
-     "envio": 3.99,
-     "total": 30.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1067582)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Flor-de-Ciruelo-10369%2Fp%2FK1067582%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 36.43,
      "envio": 0.0,
@@ -2311,6 +2386,24 @@
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1363897262185769-s2081187303021865.html",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 32.99,
+     "envio": 3.99,
+     "total": 36.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1067582)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Flor-de-Ciruelo-10369%2Fp%2FK1067582%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.0,
+     "envio": 6.28,
+     "total": 28.28,
+     "url": "https://www.ebay.es/itm/128227322591?_skw=lego+10369&hash=item1ddaf1aadf%3Ag%3AmZsAAeSwCStrDsvd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals 10369 flor de ciruelo NUEVO & EMBALAJE ORIGINAL"
     },
     {
      "tienda": "ebay",
@@ -2369,15 +2462,6 @@
      "titulo": null
     },
     {
-     "tienda": "toysrus",
-     "precio": 17.49,
-     "envio": 3.99,
-     "total": 21.48,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1059875)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-City-Coche-de-polic%C3%ADa-y-potente-deportivo-60415%2Fp%2FK1059875%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 25.18,
      "envio": 0.0,
@@ -2385,6 +2469,24 @@
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1360287379280013-s2076767733100685.html",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 21.99,
+     "envio": 3.99,
+     "total": 25.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1059875)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-City-Coche-de-polic%C3%ADa-y-potente-deportivo-60415%2Fp%2FK1059875%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 18.95,
+     "envio": 0.0,
+     "total": 18.95,
+     "url": "https://www.ebay.es/itm/186433813042?_skw=lego+60415&hash=item2b68523a32%3Ag%3AUJ0AAOSwXPVmO504&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO CITY `` POLICE CAR & MUSCLE CAR CHASE ´´ Ref 60415 NUEVO A ESTRENAR"
     },
     {
      "tienda": "ebay",
@@ -3083,20 +3185,20 @@
    "img": "https://pillaobloques.com/img/m/e2ed9ba3ae2b3bad.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088457)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Fortnite-Battle-Bus-77073%2Fp%2FK1088457%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 99.9,
      "envio": 0.0,
      "total": 99.9,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1368472479068158-s2086030697611262.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 99.99,
+     "envio": 0.0,
+     "total": 99.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088457)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Fortnite-Battle-Bus-77073%2Fp%2FK1088457%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -3233,15 +3335,6 @@
    "img": "https://pillaobloques.com/img/m/76f50f3f61a54165.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 25.49,
-     "envio": 3.99,
-     "total": 29.48,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100526)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Harry-Potter-Duendecillo-de-Cornualles-76461%2Fp%2FK1100526%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "game",
      "precio": 29.99,
      "envio": 0.0,
@@ -3258,6 +3351,24 @@
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374576361540592-s6187330503924720.html",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 32.99,
+     "envio": 3.99,
+     "total": 36.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100526)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Harry-Potter-Duendecillo-de-Cornualles-76461%2Fp%2FK1100526%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.0,
+     "envio": 12.39,
+     "total": 28.39,
+     "url": "https://www.ebay.es/itm/287632705914?_skw=lego+76461&hash=item42f83ec97a%3Ag%3A6QwAAeSwPMVqxft4&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Harry Potter 76461 Duende Cornalino"
     },
     {
      "tienda": "ebay",
@@ -3458,9 +3569,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 71.99,
+     "precio": 79.99,
      "envio": 0.0,
-     "total": 71.99,
+     "total": 79.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1051355)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Gabby%27s-Dollhouse-La-casa-de-mu%C3%B1ecas-de-Gabby-10788%2Fp%2FK1051355%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -3803,9 +3914,9 @@
     },
     {
      "tienda": "toysrus",
-     "precio": 24.29,
+     "precio": 27.99,
      "envio": 3.99,
-     "total": 28.28,
+     "total": 31.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1091112)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-Coche-de-carreras-Ferrari-SF-24-F1-77242%2Fp%2FK1091112%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -4168,9 +4279,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 55.24,
+     "precio": 64.99,
      "envio": 0.0,
-     "total": 55.24,
+     "total": 64.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1101749)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-AT-AT-75440%2Fp%2FK1101749%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -4374,81 +4485,6 @@
    "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999974033g00.jpg",
    "u": "/set/75388-caza-estelar-del-jedi-bob/",
    "n": "Caza Estelar del Jedi Bob"
-  },
-  {
-   "id": "75372",
-   "set": "75372",
-   "nombre": "Star Wars Pack de Combate Soldado Clon y Droide 75372 Lego star wars LEGO",
-   "img": "https://pillaobloques.com/img/m/f247faaaf38eda92.webp",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.game.es/lego-star-wars-clone-trooper-and-battle-droid-75372/223520",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.juguetilandia.com/producto/lego-star-wars-pack-de-combate-soldado-clon-y-droide-75372-124875.htm",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 36.43,
-     "envio": 0.0,
-     "total": 36.43,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1359618073052260-s2075322859693156.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 25.0,
-     "envio": 9.0,
-     "total": 34.0,
-     "url": "https://www.ebay.es/itm/227572654432?_skw=lego+75372&hash=item34fc632160%3Ag%3A0wcAAeSwQ-Vq1LI1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75372 Clone Trooper & Battle Droid Battle Pack 215 piezas 7+ 2024"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.95,
-     "envio": 12.95,
-     "total": 35.9,
-     "url": "https://www.ebay.es/itm/166501724569?_skw=lego+75372&hash=item26c446b199%3Ag%3AwAQAAOSwdAdlfHSE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO STAR WARS (75372) - Clone Trooper & Battle Droid Battle Pack - Nuevo/Embalaje original"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.27,
-     "envio": 14.24,
-     "total": 38.51,
-     "url": "https://www.ebay.es/itm/168907707935?_skw=lego+75372&hash=item2753af161f%3Ag%3AnBwAAeSw3YVrFH6i&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "NUEVO SELLADO LEGO Star Wars Battle Packs 75372 Clone Trooper & Battle Droid 215 un."
-    },
-    {
-     "tienda": "lego",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75372"
-    }
-   ],
-   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999974021g00.jpg",
-   "u": "/set/75372-pack-de-combate-soldado-clon-y-droide/",
-   "n": "Pack de Combate Soldado Clon y Droide"
   },
   {
    "id": "75449",
@@ -4737,20 +4773,20 @@
    "img": "https://cdn.juguetilandia.com/images/articulos/1999974129g00.jpg",
    "ofertas": [
     {
+     "tienda": "juguetilandia",
+     "precio": 49.75,
+     "envio": 0.0,
+     "total": 49.75,
+     "url": "https://www.juguetilandia.com/producto/lego-technic-hipercoche-koenigsegg-jesko-absolut-gris-42173-128326.htm",
+     "stock": true,
+     "titulo": null
+    },
+    {
      "tienda": "toysrus",
      "precio": 52.99,
      "envio": 0.0,
      "total": 52.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1063976)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Hipercoche-Koenigsegg-Jesko-Absolut-Gris-42173%2Fp%2FK1063976%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 52.99,
-     "envio": 0.0,
-     "total": 52.99,
-     "url": "https://www.juguetilandia.com/producto/lego-technic-hipercoche-koenigsegg-jesko-absolut-gris-42173-128326.htm",
      "stock": true,
      "titulo": null
     },
@@ -4762,6 +4798,15 @@
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1365136344735325-s2082425744764509.html",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 35.0,
+     "envio": 22.0,
+     "total": 57.0,
+     "url": "https://www.ebay.es/itm/820369155848?_skw=lego+42173&hash=itembf01cfe708%3Ag%3AVy0AAeSwitdq%7EaCB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic Koenigsegg Jesko Absolute Set 42173 NUEVO EN CAJA SELLADO"
     },
     {
      "tienda": "ebay",
@@ -4962,9 +5007,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 152.99,
+     "precio": 179.99,
      "envio": 0.0,
-     "total": 152.99,
+     "total": 179.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097455)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Superdeportivo-Lamborghini-Revuelto-42214%2Fp%2FK1097455%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -5251,20 +5296,20 @@
    "img": "https://pillaobloques.com/img/m/c8cc4b407619d04a.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 111.99,
-     "envio": 0.0,
-     "total": 111.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105302)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Architecture-Ciudad-de-Nueva-York%3A-La-Gran-Manzana-21066%2Fp%2FK1105302%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 139.99,
      "envio": 0.0,
      "total": 139.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374679336019982-s6187674272159758.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 139.99,
+     "envio": 0.0,
+     "total": 139.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105302)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Architecture-Ciudad-de-Nueva-York%3A-La-Gran-Manzana-21066%2Fp%2FK1105302%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -5326,20 +5371,20 @@
    "img": "https://pillaobloques.com/img/m/c6d16268c26f55e3.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 259.99,
-     "envio": 0.0,
-     "total": 259.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1107471)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Architecture-Puente-de-la-Torre-21067%2Fp%2FK1107471%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 299.99,
      "envio": 0.0,
      "total": 299.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374751163497491-s6187891175210003.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 299.99,
+     "envio": 0.0,
+     "total": 299.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1107471)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Architecture-Puente-de-la-Torre-21067%2Fp%2FK1107471%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -5926,20 +5971,20 @@
    "img": "https://pillaobloques.com/img/m/38fb24de0c4ef03a.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 71.99,
-     "envio": 0.0,
-     "total": 71.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104521)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Editions-Formula-1-Scuderia-Ferrari-HP%3A-Casco-de-Lewis-Hamilton-43022%2Fp%2FK1104521%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 89.99,
      "envio": 0.0,
      "total": 89.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374576207358182-s6187329736374502.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 89.99,
+     "envio": 0.0,
+     "total": 89.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104521)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Editions-Formula-1-Scuderia-Ferrari-HP%3A-Casco-de-Lewis-Hamilton-43022%2Fp%2FK1104521%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -6001,6 +6046,15 @@
    "img": "https://pillaobloques.com/img/m/8fd3321fe8e26053.webp",
    "ofertas": [
     {
+     "tienda": "game",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "url": "https://www.game.es/lego-editions-casco-de-ayrton-senna-43024/262813",
+     "stock": true,
+     "titulo": null
+    },
+    {
      "tienda": "miravia",
      "precio": 89.99,
      "envio": 0.0,
@@ -6019,13 +6073,22 @@
      "titulo": null
     },
     {
-     "tienda": "game",
-     "precio": 89.99,
-     "envio": 0.0,
-     "total": 89.99,
-     "url": "https://www.game.es/lego-editions-casco-de-ayrton-senna-43024/262813",
+     "tienda": "ebay",
+     "precio": 61.5,
+     "envio": 11.77,
+     "total": 73.27,
+     "url": "https://www.ebay.es/itm/267849362156?_skw=lego+43024&hash=item3e5d10eaec%3Ag%3AJKMAAeSwCW1rAKgP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
      "stock": true,
-     "titulo": null
+     "titulo": "Lego - 43024 - Ayrton Senna Helmet - Ediciones - Nuevo - Privado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 67.0,
+     "envio": 13.0,
+     "total": 80.0,
+     "url": "https://www.ebay.es/itm/168866790378?_skw=lego+43024&hash=item27513ebbea%3Ag%3AnisAAeSw9IJq-yBa&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43024 NUEVO Ayrton Senna Casco Set completo 931 piezas 14+ en caja"
     },
     {
      "tienda": "ebay",
@@ -6820,81 +6883,6 @@
    "n": "Sonic the Hedgehog™ Tornado-1 de Tails – Avión de Juguete"
   },
   {
-   "id": "77264",
-   "set": "77264",
-   "nombre": "® 77264 Speed Champions Jaguar Project 7 y Land Rover Defender – Maquetas de Coches",
-   "img": "https://pillaobloques.com/img/m/6eb0add41165b72c.webp",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 46.74,
-     "envio": 3.99,
-     "total": 50.73,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105201)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-Jaguar-Project-7-y-Land-Rover-Defender-77264%2Fp%2FK1105201%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 54.99,
-     "envio": 0.0,
-     "total": 54.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374737371314899-s6187852792998611.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 54.99,
-     "envio": 0.0,
-     "total": 54.99,
-     "url": "https://www.game.es/lego-speed-champions-jaguar-project-7-y-land-rover-defender-77264/260556",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 42.99,
-     "envio": 6.54,
-     "total": 49.53,
-     "url": "https://www.ebay.es/itm/178565120515?_skw=lego+77264&hash=item29934f8203%3Ag%3AnpEAAeSwvmlqxotp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Speed Champions 77264 Aston Martin Aramco F1 & Safety Car 740 piezas 10+"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 36.29,
-     "envio": 14.66,
-     "total": 50.95,
-     "url": "https://www.ebay.es/itm/287711498427?_skw=lego+77264&hash=item42fcf110bb%3Ag%3AWCQAAeSwc5Jq7wrg&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuf8fdFHHRbtTOcYsLnv8%2F0pMbFpqeqt51qx3P0h2AfARVTm2q4Ym2yt9n%2FHEjvuKmj55PthNVVXZ%2BdGOmk1dvuIU4jac2LS%2FcXNOGnlUT54RVyh7BVIEtg52%2B%2BvrDucJD5u24TBDeFB7ZUuS1fmJ3ZwITQmyKGgdfFx2ruEtg2kjFSJRNN6a5TfXWRgxjjdMWg4gA20RB915qP%2FC3Z2rO3GQgffGyYZoDO4FXTwbOMwSXNiwVgOLRUZadtpOB56CpWdg34ivxGcXtjgC4Yd3lCIojebV1yTVAZa%2FvJn8IaA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Marco de exhibición para Lego Land Rover Defender Speed Champion set - 77264"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 43.55,
-     "envio": 18.46,
-     "total": 62.01,
-     "url": "https://www.ebay.es/itm/801003217079?_skw=lego+77264&hash=itemba7f8320b7%3Ag%3A0SwAAeSwllFrExsl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed 77264 Jaguar F-Type Project 7 y Land Rover Defender Classic 10+ Nuevo"
-    },
-    {
-     "tienda": "lego",
-     "precio": 54.99,
-     "envio": 0.0,
-     "total": 54.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=77264"
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/260/260556.png",
-   "u": "/set/77264-speed-champions-jaguar-project-7-y-land-rover-defender-maquetas/",
-   "n": "Speed Champions Jaguar Project 7 y Land Rover Defender – Maquetas de Coches"
-  },
-  {
    "id": "41707",
    "set": "41707",
    "nombre": "- Juego de construcción Friends 41707 Vehículo de Plantación de Árboles con vivero, camioneta articulada y accesorios de jardinería para niños 5+ años",
@@ -6957,15 +6945,6 @@
    "img": "https://pillaobloques.com/img/m/0cc4eb5e00d768c1.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 21.19,
-     "envio": 3.99,
-     "total": 25.18,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088421)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Lla-expedici%C3%B3n-a-la-Mina-del-Armadillo-21269%2Fp%2FK1088421%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "game",
      "precio": 29.99,
      "envio": 0.0,
@@ -6973,6 +6952,24 @@
      "url": "https://www.game.es/lego-minecraft-la-expedicion-a-la-mina-del-armadillo-21269/235977",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 32.99,
+     "envio": 3.99,
+     "total": 36.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088421)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Lla-expedici%C3%B3n-a-la-Mina-del-Armadillo-21269%2Fp%2FK1088421%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 13.05,
+     "envio": 13.87,
+     "total": 26.92,
+     "url": "https://www.ebay.es/itm/365564930431?_skw=lego+21269&hash=item551d5e297f%3Ag%3AdwYAAOSwLf5oDUQf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO MINECRAFT ARMADILLO'S DEL SET 21269 (minearmadillo01)"
     },
     {
      "tienda": "ebay",
@@ -8552,9 +8549,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 25.49,
+     "precio": 29.99,
      "envio": 3.99,
-     "total": 29.48,
+     "total": 33.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100491)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-City-Cami%C3%B3n-LEGO-60500%2Fp%2FK1100491%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -8797,71 +8794,6 @@
    "n": "Crucero Stelar Hogar uno"
   },
   {
-   "id": "76345",
-   "set": "76345",
-   "nombre": "76345 Busto del Doctor Doom Lego Marvel",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0NTk5fGltYWdlL2pwZWd8YURGaEwyaGxPUzh6TURreU5qZ3dOakkxTXpVNU9BfDEyMWQxMzhjMjNlNWM5MDRlODgwMzAyZWQyOWVmNjU1MGVkMjcxOGU3OTZlNjAwNWNkNjEyMWU4NGI0OWU4Y2Q",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 49.99,
-     "envio": 3.99,
-     "total": 53.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1108077)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Busto-del-Doctor-Doom-76345%2Fp%2FK1108077%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 58.8,
-     "envio": 0.0,
-     "total": 58.8,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374807796487553-s6188061172667777.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.5,
-     "envio": 10.9,
-     "total": 50.4,
-     "url": "https://www.ebay.es/itm/800977376195?_skw=lego+76345&hash=itemba7df8d3c3%3Ag%3ALDQAAeSwhRxq7ZSY&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Doctor Doom Bust 76345 Busto Doctor Destino Nuevo MIsb"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 40.0,
-     "envio": 12.69,
-     "total": 52.69,
-     "url": "https://www.ebay.es/itm/128235448335?_skw=lego+76345&hash=item1ddb6da80f%3Ag%3ACawAAeSwG6NrFHXt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Avengers Doctor Doom Bust 76345, 379 piezas, 18+, 16 cm"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.49,
-     "envio": 15.0,
-     "total": 61.49,
-     "url": "https://www.ebay.es/itm/206558443534?_skw=lego+76345&hash=item3017d7b80e%3Ag%3ARNMAAeSw9u1q6J1V&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 76345 Marvel Busto del Doctor Destino"
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76345"
-    }
-   ],
-   "u": "/set/76345-busto-del-doctor-doom/",
-   "n": "Busto del Doctor Doom"
-  },
-  {
    "id": "77250",
    "set": "77250",
    "nombre": "77250 MoneyGram Hass F1 Lego Speed Champions",
@@ -9055,9 +8987,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 53.99,
+     "precio": 59.99,
      "envio": 0.0,
-     "total": 53.99,
+     "total": 59.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105854)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Animal-Crossing-Un-d%C3%ADa-divertido-con-Tendo-y-Nendo-77059%2Fp%2FK1105854%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -9214,20 +9146,20 @@
    "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1MjMyfGltYWdlL2pwZWd8YURrMEwyaGxaUzh4TlRJNU9Ea3pORGN3TWpFeE1BfDllODQwYmJjYmZmYTk0ZjQ1NTIzZjRhZjc0NTg4ZDU4N2VlOTg2ZGU2ZWU4ZTkwMzgyZDFhOGQ1NzlmZjczMWM",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 29.6,
-     "envio": 3.99,
-     "total": 33.59,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1067581)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Crisantemo-10368%2Fp%2FK1067581%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 34.99,
      "envio": 0.0,
      "total": 34.99,
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1364068361634384-s2081363846357584.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 32.99,
+     "envio": 3.99,
+     "total": 36.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1067581)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Crisantemo-10368%2Fp%2FK1067581%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -9345,20 +9277,20 @@
    "img": "https://pillaobloques.com/img/m/6290fccbb07cfaab.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 44.99,
-     "envio": 3.99,
-     "total": 48.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1039764)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Orqu%C3%ADdeas-10311%2Fp%2FK1039764%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "juguetilandia",
      "precio": 49.99,
      "envio": 0.0,
      "total": 49.99,
      "url": "https://www.juguetilandia.com/producto/lego-creator-expert-botanicals-orquideas-10311-117008.htm",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 49.99,
+     "envio": 3.99,
+     "total": 53.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1039764)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Orqu%C3%ADdeas-10311%2Fp%2FK1039764%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -10889,9 +10821,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 29.85,
      "envio": 0.0,
-     "total": 29.99,
+     "total": 29.85,
      "url": "https://www.juguetilandia.com/producto/lego-creator-3-en-1-patin-retro-31148-125110.htm",
      "stock": true,
      "titulo": null
@@ -11215,9 +11147,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 98.38,
+     "precio": 99.99,
      "envio": 0.0,
-     "total": 98.38,
+     "total": 99.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097427)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Batm%C3%B3vil-de-Batman-Forever-76304%2Fp%2FK1097427%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -11514,9 +11446,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 55.29,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 55.29,
+     "total": 69.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104509)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Disney-Classic-Stitch-y-Scrump-43296%2Fp%2FK1104509%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -12567,9 +12499,9 @@
     },
     {
      "tienda": "toysrus",
-     "precio": 103.99,
+     "precio": 129.99,
      "envio": 0.0,
-     "total": 103.99,
+     "total": 129.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1107463)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ideas-E-T-the-Extra-Terrestrial-21370%2Fp%2FK1107463%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -13063,9 +12995,9 @@
     },
     {
      "tienda": "toysrus",
-     "precio": 16.99,
+     "precio": 21.99,
      "envio": 3.99,
-     "total": 20.98,
+     "total": 25.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1095558)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Fortnite-Campamento-de-Banano-y-Buj%C3%ADa-77075%2Fp%2FK1095558%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -13195,12 +13127,21 @@
     },
     {
      "tienda": "toysrus",
-     "precio": 195.49,
+     "precio": 229.99,
      "envio": 0.0,
-     "total": 195.49,
+     "total": 229.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097425)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Fortnite-L%C3%ADder-del-equipo-meca-77078%2Fp%2FK1097425%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 160.0,
+     "envio": 15.69,
+     "total": 175.69,
+     "url": "https://www.ebay.es/itm/267853322312?_skw=lego+77078&hash=item3e5d4d5848%3Ag%3ATggAAeSwZ-RrBWp3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "77078 Lego® Fortnite Mecha Guía"
     },
     {
      "tienda": "ebay",
@@ -13747,9 +13688,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 225.45,
+     "precio": 249.99,
      "envio": 0.0,
-     "total": 225.45,
+     "total": 249.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1095569)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Harry-Potter-Castillo-de-Hogwarts%3A-Torre-Central-76454%2Fp%2FK1095569%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -14210,9 +14151,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 152.99,
+     "precio": 179.99,
      "envio": 0.0,
-     "total": 152.99,
+     "total": 179.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1099025)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Icons-Transformers%3A-Soundwave-10358%2Fp%2FK1099025%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -14795,15 +14736,6 @@
    "img": "https://pillaobloques.com/img/m/4c2d773465cf0de6.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 36.42,
-     "envio": 3.99,
-     "total": 40.41,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105127)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Minecraft-El-Esqueleto-21594%2Fp%2FK1105127%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "game",
      "precio": 44.99,
      "envio": 0.0,
@@ -14811,6 +14743,24 @@
      "url": "https://www.game.es/lego-minecraft-el-esqueleto-21594/259186",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 44.99,
+     "envio": 3.99,
+     "total": 48.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105127)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Minecraft-El-Esqueleto-21594%2Fp%2FK1105127%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 11.18,
+     "envio": 14.83,
+     "total": 26.01,
+     "url": "https://www.ebay.es/itm/206745698247?_skw=lego+21594&hash=item302300ffc7%3Ag%3ArFcAAeSwMgxq9BF5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft Diamond Skull Cap Code - The Skeleton 21594 Ropa de cama"
     },
     {
      "tienda": "ebay",
@@ -15914,9 +15864,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 24.29,
+     "precio": 27.99,
      "envio": 3.99,
-     "total": 28.28,
+     "total": 31.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1091186)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-Coche-de-carreras-BWT-Alpine-F1-Team-A524-77248%2Fp%2FK1091186%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -16175,20 +16125,20 @@
    "img": "https://pillaobloques.com/img/m/48cf0527f4fd4702.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 23.99,
-     "envio": 3.99,
-     "total": 27.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104968)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-65-Ford-Mustang-Hoonicorn-V1-de-Ken-Block-77262%2Fp%2FK1104968%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "game",
      "precio": 27.99,
      "envio": 0.0,
      "total": 27.99,
      "url": "https://www.game.es/lego-speed-champions-65-ford-mustang-hoonicorn-v1-de-ken-block-77262/259200",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 27.99,
+     "envio": 3.99,
+     "total": 31.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104968)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-65-Ford-Mustang-Hoonicorn-V1-de-Ken-Block-77262%2Fp%2FK1104968%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -16439,20 +16389,20 @@
    "img": "https://pillaobloques.com/img/m/e6a49ebaec3490c6.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 21.99,
-     "envio": 3.99,
-     "total": 25.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1091183)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-Coche-de-carreras-Aston-Martin-Aramco-F1-AMR24-77245%2Fp%2FK1091183%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "game",
      "precio": 26.99,
      "envio": 0.0,
      "total": 26.99,
      "url": "https://www.game.es/lego-speed-champions-coche-de-carreras-aston-martin-aramco-f1-amr24-77245/238973",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 27.99,
+     "envio": 3.99,
+     "total": 31.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1091183)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Speed-Champions-Coche-de-carreras-Aston-Martin-Aramco-F1-AMR24-77245%2Fp%2FK1091183%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -17053,9 +17003,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 144.49,
+     "precio": 169.99,
      "envio": 0.0,
-     "total": 144.49,
+     "total": 169.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1107462)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Boba-Fett-75455%2Fp%2FK1107462%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -17251,9 +17201,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 58.49,
+     "precio": 64.99,
      "envio": 0.0,
-     "total": 58.49,
+     "total": 64.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097456)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Caza-Estelar-V-19-Torrent-75432%2Fp%2FK1097456%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -17383,9 +17333,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 103.99,
+     "precio": 129.99,
      "envio": 0.0,
-     "total": 103.99,
+     "total": 129.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104522)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Grogu-%28Aprendiz-de-Mandaloriano%29-75446%2Fp%2FK1104522%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -17515,9 +17465,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 62.99,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 62.99,
+     "total": 69.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1094036)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Logotipo-de-Star-Wars-para-construir-75407%2Fp%2FK1094036%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -18398,9 +18348,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 153.99,
+     "precio": 179.99,
      "envio": 0.0,
-     "total": 153.99,
+     "total": 179.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104511)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Mario-Kart%3A-Luigi-y-Mach-8-72050%2Fp%2FK1104511%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -18651,12 +18601,21 @@
     },
     {
      "tienda": "toysrus",
-     "precio": 26.99,
+     "precio": 32.99,
      "envio": 3.99,
-     "total": 30.98,
+     "total": 36.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102077)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Batm%C3%B3vil-de-Batman-v-Superman-76331%2Fp%2FK1102077%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.69,
+     "envio": 4.99,
+     "total": 30.68,
+     "url": "https://www.ebay.es/itm/327064512719?_skw=lego+76331&hash=item4c269068cf%3Ag%3AbuQAAeSw8KRrD81C&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Batmóvil de Batman v Superman. LEGO 76331"
     },
     {
      "tienda": "ebay",
@@ -18840,9 +18799,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 49.49,
-     "envio": 3.99,
-     "total": 53.48,
+     "precio": 54.99,
+     "envio": 0.0,
+     "total": 54.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1094041)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Laboratorio-de-Iron-Man%3A-Sala-de-Armaduras-76315%2Fp%2FK1094041%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -19029,72 +18988,6 @@
    "img_orig": "https://media.game.es/COVERV2/3D_L/263/263813.png",
    "u": "/set/76347-superheroes-quinjet-de-avengers-doomsday/",
    "n": "Superhéroes - Quinjet de Avengers: Doomsday"
-  },
-  {
-   "id": "76325",
-   "set": "76325",
-   "nombre": "Superhéroes - Quinjet de Vengadores: La Era de Ultrón -",
-   "img": "https://pillaobloques.com/img/m/733c9c0b8d02f385.webp",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097449)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Quinjet-de-Vengadores%3A-La-Era-de-Ultr%C3%B3n-76325%2Fp%2FK1097449%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "url": "https://www.game.es/lego-super-heroes-marvel-quinjet-de-vengadores-la-era-de-ultron-76325/244789",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 141.12,
-     "envio": 15.5,
-     "total": 156.62,
-     "url": "https://www.ebay.es/itm/366825131669?_skw=lego+76325&hash=item55687b4e95%3Ag%3AjZcAAeSw1ixrE2xU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Super Heroes 76325 Avengers: Age of Ultron Quinjet 76325"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 149.0,
-     "envio": 25.5,
-     "total": 174.5,
-     "url": "https://www.ebay.es/itm/336914937936?_skw=lego+76325&hash=item4e71b1f850%3Ag%3ASRIAAeSwhdprBfDi&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Super Heroes 76325 Avengers: Age of Ultron Quinjet - Nuevo Sellado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 142.74,
-     "envio": 35.0,
-     "total": 177.74,
-     "url": "https://www.ebay.es/itm/317618921798?_skw=lego+76325&hash=item49f3902146%3Ag%3AEb4AAeSwEPFp6RKp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Marvel Super Heroes Avengers: Age of Ultron Quinjet 76325"
-    },
-    {
-     "tienda": "lego",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=76325"
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/244/244789.png",
-   "u": "/set/76325-superheroes-quinjet-de-vengadores-la-era-de-ultron/",
-   "n": "Superhéroes - Quinjet de Vengadores: La Era de Ultrón"
   },
   {
    "id": "76324",
@@ -19610,9 +19503,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 55.69,
+     "precio": 59.99,
      "envio": 0.0,
-     "total": 55.69,
+     "total": 59.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1091193)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Chevrolet-Corvette-Stingray-42205%2Fp%2FK1091193%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -20462,20 +20355,20 @@
    "img": "https://pillaobloques.com/img/m/c82dfb2aa6391bca.webp",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 35.99,
-     "envio": 3.99,
-     "total": 39.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1108081)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Wednesday-Mochila-de-Mi%C3%A9rcoles-76787%2Fp%2FK1108081%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "game",
      "precio": 39.99,
      "envio": 0.0,
      "total": 39.99,
      "url": "https://www.game.es/lego-miercoles-mochila-de-miercoles-76787/263807",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 39.99,
+     "envio": 3.99,
+     "total": 43.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1108081)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Wednesday-Mochila-de-Mi%C3%A9rcoles-76787%2Fp%2FK1108081%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
     },
@@ -20789,15 +20682,6 @@
    "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0MjE3fGltYWdlL2pwZWd8YUdNNEwyaGhaUzh5T1RBeU5qVXlOREV6TlRRMU5BfDE0MjYzZjFjNzcwNDg4OTk4NjZiN2FmMTNlZjFlYmU0ODM4NmIwM2QzZTQzMGFhNmEwM2ExMjM5OGY3ZjMyY2E",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 59.99,
-     "envio": 0.0,
-     "total": 59.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102376)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Icons-El-Se%C3%B1or-de-los-Anillos%3A-Casco-de-Sauron-11373%2Fp%2FK1102376%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 74.99,
      "envio": 0.0,
@@ -20805,6 +20689,24 @@
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374528587531032-s6187238091633432.html",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102376)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Icons-El-Se%C3%B1or-de-los-Anillos%3A-Casco-de-Sauron-11373%2Fp%2FK1102376%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.0,
+     "envio": 14.27,
+     "total": 60.27,
+     "url": "https://www.ebay.es/itm/860079611134?_skw=lego+11373&hash=itemc840bd5cfe%3Ag%3AGzIAAeSwmOtq3N%7E9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Icons 11373 El Señor de los Anillos: Casco de Sauron ¡NUEVO EMBALAJE ORIGINAL!"
     },
     {
      "tienda": "ebay",
@@ -20919,15 +20821,6 @@
    "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0NzAxfGltYWdlL2pwZWd8YURSaEwyaGxNeTh5T1RVNU1UYzRPVFV3TWpRNU5BfDQ2ZGYxNDE2ZjViN2E4NmQxZmVjMzQ4YTViY2MyMDJkNzIwZjUwYzQwNWY4OTM2MTM0OGViZmU4MmUzNDEwNGQ",
    "ofertas": [
     {
-     "tienda": "toysrus",
-     "precio": 39.99,
-     "envio": 3.99,
-     "total": 43.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104062)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Ramas-de-Magnolia-11510%2Fp%2FK1104062%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "miravia",
      "precio": 49.99,
      "envio": 0.0,
@@ -20935,6 +20828,33 @@
      "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374528646990796-s6187238198934476.html",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 49.99,
+     "envio": 3.99,
+     "total": 53.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104062)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Botanicals-Ramas-de-Magnolia-11510%2Fp%2FK1104062%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 18.89,
+     "envio": 14.06,
+     "total": 32.95,
+     "url": "https://www.ebay.es/itm/198199589275?_skw=lego+11510&hash=item2e259db99b%3Ag%3AKecAAeSwPa9puaWr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Jarrón para LEGO Magnolia Branches 11510 – Jarrón 18 cm – Base de color personalizada"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 32.5,
+     "envio": 13.91,
+     "total": 46.41,
+     "url": "https://www.ebay.es/itm/206726976165?_skw=lego+11510&hash=item3021e352a5%3Ag%3Ax64AAeSw-IxrBwLT&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals (11510) ramas de magnolia - NUEVO Y EMBALAJE ORIGINAL -"
     },
     {
      "tienda": "ebay",
@@ -22351,6 +22271,72 @@
    "n": "Spider-Man vs. Hulk: Choque Épico - Superhéroes de Juguete"
   },
   {
+   "id": "77264",
+   "set": "77264",
+   "nombre": "® 77264 Speed Champions Jaguar Project 7 y Land Rover Defender – Maquetas de Coches",
+   "img": "https://pillaobloques.com/img/m/6eb0add41165b72c.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 54.99,
+     "envio": 0.0,
+     "total": 54.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374737371314899-s6187852792998611.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "game",
+     "precio": 54.99,
+     "envio": 0.0,
+     "total": 54.99,
+     "url": "https://www.game.es/lego-speed-champions-jaguar-project-7-y-land-rover-defender-77264/260556",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 42.99,
+     "envio": 6.54,
+     "total": 49.53,
+     "url": "https://www.ebay.es/itm/178565120515?_skw=lego+77264&hash=item29934f8203%3Ag%3AnpEAAeSwvmlqxotp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Speed Champions 77264 Aston Martin Aramco F1 & Safety Car 740 piezas 10+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 36.29,
+     "envio": 14.66,
+     "total": 50.95,
+     "url": "https://www.ebay.es/itm/287711498427?_skw=lego+77264&hash=item42fcf110bb%3Ag%3AWCQAAeSwc5Jq7wrg&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nuf8fdFHHRbtTOcYsLnv8%2F0pMbFpqeqt51qx3P0h2AfARVTm2q4Ym2yt9n%2FHEjvuKmj55PthNVVXZ%2BdGOmk1dvuIU4jac2LS%2FcXNOGnlUT54RVyh7BVIEtg52%2B%2BvrDucJD5u24TBDeFB7ZUuS1fmJ3ZwITQmyKGgdfFx2ruEtg2kjFSJRNN6a5TfXWRgxjjdMWg4gA20RB915qP%2FC3Z2rO3GQgffGyYZoDO4FXTwbOMwSXNiwVgOLRUZadtpOB56CpWdg34ivxGcXtjgC4Yd3lCIojebV1yTVAZa%2FvJn8IaA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Marco de exhibición para Lego Land Rover Defender Speed Champion set - 77264"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 43.55,
+     "envio": 18.46,
+     "total": 62.01,
+     "url": "https://www.ebay.es/itm/801003217079?_skw=lego+77264&hash=itemba7f8320b7%3Ag%3A0SwAAeSwllFrExsl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed 77264 Jaguar F-Type Project 7 y Land Rover Defender Classic 10+ Nuevo"
+    },
+    {
+     "tienda": "lego",
+     "precio": 54.99,
+     "envio": 0.0,
+     "total": 54.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=77264"
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/260/260556.png",
+   "u": "/set/77264-speed-champions-jaguar-project-7-y-land-rover-defender-maquetas/",
+   "n": "Speed Champions Jaguar Project 7 y Land Rover Defender – Maquetas de Coches"
+  },
+  {
    "id": "77985",
    "set": "77985",
    "nombre": "® 77985 Jurassic World Fósiles de Dinosaurio: Triceratops - Kit de Maquetas",
@@ -22581,9 +22567,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 24.99,
+     "precio": 32.99,
      "envio": 3.99,
-     "total": 28.98,
+     "total": 36.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088409)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Bamb%C3%BA-de-la-suerte-10344%2Fp%2FK1088409%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -22887,12 +22873,21 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 179.99,
+     "precio": 199.99,
      "envio": 0.0,
-     "total": 179.99,
+     "total": 199.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088466)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Harry-Potter-Tiendas-m%C3%A1gicas-del-callej%C3%B3n-Diagon-76444%2Fp%2FK1088466%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 130.0,
+     "envio": 20.0,
+     "total": 150.0,
+     "url": "https://www.ebay.es/itm/237223409234?_skw=lego+76444&hash=item373b9df652%3Ag%3Ar9YAAeSwv81rEJXE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Harry Potter Diagon Alley: Wizarding Shops 76444 2750 piezas 18+ Caja"
     },
     {
      "tienda": "ebay",
@@ -22943,9 +22938,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 49.49,
-     "envio": 3.99,
-     "total": 53.48,
+     "precio": 54.99,
+     "envio": 0.0,
+     "total": 54.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088417)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Marvel-Spidey-y-Gobby-batalla-de-raptores-11200%2Fp%2FK1088417%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -23193,9 +23188,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 57.1,
+     "precio": 59.99,
      "envio": 0.0,
-     "total": 57.1,
+     "total": 59.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088520)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Vaiana-Canoa-de-aventuras-43270%2Fp%2FK1088520%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -25905,6 +25900,63 @@
    "n": "Armadura Robotica de Miles Morales"
   },
   {
+   "id": "76345",
+   "set": "76345",
+   "nombre": "76345 Busto del Doctor Doom Lego Marvel",
+   "img": "https://pillaobloques.com/img/m/ce68d961d566a2a3.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 58.8,
+     "envio": 0.0,
+     "total": 58.8,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374807796487553-s6188061172667777.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.5,
+     "envio": 10.9,
+     "total": 50.4,
+     "url": "https://www.ebay.es/itm/800977376195?_skw=lego+76345&hash=itemba7df8d3c3%3Ag%3ALDQAAeSwhRxq7ZSY&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Doctor Doom Bust 76345 Busto Doctor Destino Nuevo MIsb"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 40.0,
+     "envio": 12.69,
+     "total": 52.69,
+     "url": "https://www.ebay.es/itm/128235448335?_skw=lego+76345&hash=item1ddb6da80f%3Ag%3ACawAAeSwG6NrFHXt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Avengers Doctor Doom Bust 76345, 379 piezas, 18+, 16 cm"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.49,
+     "envio": 15.0,
+     "total": 61.49,
+     "url": "https://www.ebay.es/itm/206558443534?_skw=lego+76345&hash=item3017d7b80e%3Ag%3ARNMAAeSw9u1q6J1V&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 76345 Marvel Busto del Doctor Destino"
+    },
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76345"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/Ef2a5f8494a0d4e7e9d52b14b8ac74775d.jpg",
+   "u": "/set/76345-busto-del-doctor-doom/",
+   "n": "Busto del Doctor Doom"
+  },
+  {
    "id": "76969",
    "set": "76969",
    "nombre": "76969 Fosiles de dinosaurio: Cráneo de Triceratops Lego Jurassic",
@@ -26666,9 +26718,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 175.99,
+     "precio": 199.99,
      "envio": 0.0,
-     "total": 175.99,
+     "total": 199.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1094030)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Art-Vincent-van-Gogh%3A-Los-Girasoles-31215%2Fp%2FK1094030%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -27557,9 +27609,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 13.49,
+     "precio": 14.99,
      "envio": 3.99,
-     "total": 17.48,
+     "total": 18.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105130)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Bluey-Abuelitas-con-Bingo-y-Bluey-11216%2Fp%2FK1105130%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -27613,9 +27665,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 21.99,
+     "precio": 24.99,
      "envio": 3.99,
-     "total": 25.98,
+     "total": 28.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105291)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Bluey-Escuela-con-Rusty-y-Bluey-11221%2Fp%2FK1105291%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -27669,9 +27721,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 55.99,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 55.99,
+     "total": 69.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104494)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Bluey-Familia-de-Bluey-para-Construir-11217%2Fp%2FK1104494%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -27763,9 +27815,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 26.99,
      "envio": 0.0,
-     "total": 29.99,
+     "total": 26.99,
      "url": "https://www.juguetilandia.com/producto/lego-bluey-excursion-familiar-a-la-playa-de-bluey-132927.htm",
      "stock": true,
      "titulo": null
@@ -29631,9 +29683,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 32.85,
+     "precio": 44.99,
      "envio": 3.99,
-     "total": 36.84,
+     "total": 48.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102064)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-City-Cami%C3%B3n-de-Exposici%C3%B3n-de-F1-con-Coche-de-Carreras-Audi-F1-60493%2Fp%2FK1102064%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -29911,9 +29963,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 68.33,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 68.33,
+     "total": 69.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100494)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-City-Remix%3A-Avi%C3%B3n%2C-Cami%C3%B3n-T%C3%A9cnico-y-Aerodeslizador-60505%2Fp%2FK1100494%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -31932,9 +31984,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 106.13,
+     "precio": 119.99,
      "envio": 0.0,
-     "total": 106.13,
+     "total": 119.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097451)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Creator-3-en-1-Castillo-Medieval-de-los-Caballeros-del-Corcel-31168%2Fp%2FK1097451%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -32100,9 +32152,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 29.97,
+     "precio": 29.99,
      "envio": 3.99,
-     "total": 33.96,
+     "total": 33.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104964)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Creator-3-en-1-Pintura-Decorativa-de-Arte-Floral-31390%2Fp%2FK1104964%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -33551,62 +33603,6 @@
    "n": "DREAMZzz Tanque Tiburón Tigre"
   },
   {
-   "id": "10466",
-   "set": "10466",
-   "nombre": "DUPLO - Peppa Pig - Viaje en Tren con Abuelo Pig -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MTA3fGltYWdlL2pwZWd8YURZMkwyaG1ZeTh5T1RBeU5qRTJPRFl3TWpZMU5BfGJmNTRjNTQwODc3Y2FiOTc2OWJlMTExY2RkYWQ4NDIzZjFlOTBjMWMyNDk2YzVmNjVmMDAwY2VkZmNlNzU0YmY",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 44.99,
-     "envio": 3.99,
-     "total": 48.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102073)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-DUPLO-Peppa-Pig-Viaje-en-Tren-con-Abuelo-Pig-10466%2Fp%2FK1102073%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.59,
-     "envio": 27.8,
-     "total": 52.39,
-     "url": "https://www.ebay.es/itm/198818979265?_skw=lego+10466&hash=item2e4a88ddc1%3Ag%3Aq%7EUAAeSwGd9rBJkv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DUPLO Peppa Pig Paseo en Tren con Abuelo Cerdo Edificio Lego 10466"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.75,
-     "envio": 43.23,
-     "total": 59.98,
-     "url": "https://www.ebay.es/itm/168591131684?_skw=lego+10466&hash=item2740d08424%3Ag%3AfHkAAeSwlOZqc1cV&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Duplo 10466 Peppa Pig Paseo en Tren con Abuelo Cerdo Juguete de Construcción 35 Piezas NUEVO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.59,
-     "envio": 35.66,
-     "total": 60.25,
-     "url": "https://www.ebay.es/itm/336838766556?_skw=lego+10466&hash=item4e6d27afdc%3Ag%3AMFcAAeSw0aZqyr7D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DUPLO 10466 Paseo en tren con abuelo cerdo 35 piezas 2+ Peppa George"
-    },
-    {
-     "tienda": "lego",
-     "precio": 44.99,
-     "envio": 0.0,
-     "total": 44.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10466"
-    }
-   ],
-   "u": "/set/10466-duplo-peppa-pig-viaje-en-tren-con-abuelo-pig/",
-   "n": "DUPLO - Peppa Pig - Viaje en Tren con Abuelo Pig"
-  },
-  {
    "id": "10463",
    "set": "10463",
    "nombre": "DUPLO Disney - Dinosaurio Spidey-Rex vs. Duende Verde -",
@@ -34772,9 +34768,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 55.99,
+     "precio": 69.99,
      "envio": 0.0,
-     "total": 55.99,
+     "total": 69.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097439)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Disney-Pixar-WALL-E-y-EVE-43279%2Fp%2FK1097439%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -37181,9 +37177,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 29.85,
      "envio": 0.0,
-     "total": 29.99,
+     "total": 29.85,
      "url": "https://www.juguetilandia.com/producto/lego-duplo-primera-vez-en-el-aeropuerto-132441.htm",
      "stock": true,
      "titulo": null
@@ -37373,9 +37369,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 125.99,
+     "precio": 139.99,
      "envio": 0.0,
-     "total": 125.99,
+     "total": 139.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1088413)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Duplo-Town-Gran-Tren-Comunitario-Interactivo-10428%2Fp%2FK1088413%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -39179,9 +39175,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 24.99,
+     "precio": 32.99,
      "envio": 3.99,
-     "total": 28.98,
+     "total": 36.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100546)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Friends-Cl%C3%ADnica-Veterinaria-de-Animales-42696%2Fp%2FK1100546%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -47534,9 +47530,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 79.99,
+     "precio": 55.99,
      "envio": 0.0,
-     "total": 79.99,
+     "total": 55.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100571)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ninjago-Batalla-de-Veh%C3%ADculos-Ninja-Junto-a-la-Casa-del-%C3%81rbol-71857%2Fp%2FK1100571%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -47590,9 +47586,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 164.99,
+     "precio": 199.99,
      "envio": 0.0,
-     "total": 164.99,
+     "total": 199.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105176)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ninjago-Batalla-del-Ultradrag%C3%B3n-71872%2Fp%2FK1105176%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -47646,9 +47642,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 116.99,
+     "precio": 129.99,
      "envio": 0.0,
-     "total": 116.99,
+     "total": 129.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105139)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ninjago-Bounty-Terrestre-71869%2Fp%2FK1105139%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -47972,9 +47968,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 107.99,
+     "precio": 119.99,
      "envio": 0.0,
-     "total": 107.99,
+     "total": 119.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1095544)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ninjago-Meca-Caballero-del-Fuego-71846%2Fp%2FK1095544%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -48186,9 +48182,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 109.97,
+     "precio": 129.99,
      "envio": 0.0,
-     "total": 109.97,
+     "total": 129.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102075)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ninjago-Tit%C3%A1n-Robot-de-Lloyd%3A-15-Aniversario-71860%2Fp%2FK1102075%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -48242,9 +48238,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 26.97,
+     "precio": 29.99,
      "envio": 3.99,
-     "total": 30.96,
+     "total": 33.98,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104967)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ninjago-Veh%C3%ADculos-Combinables-de-Kai-y-Cole-71864%2Fp%2FK1104967%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -51586,6 +51582,25 @@
    "n": "Diseño de cabeza de Darth Vader"
   },
   {
+   "id": "75378",
+   "set": "75378",
+   "nombre": "Star Wars - Huida en Speeder BARC -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE2NDEzfGltYWdlL2pwZWd8YUdGaEwyaGtPQzh5T0RneE1qZ3lNakU0TXprMk5nfGRhN2YyZjdjODg2ZjhiN2Y4NjY1MTAyYjBlYjgwYTJlYThkMjcxNDk0NDlmYjhiMTA3ZGM0MTU3ODI4NzBiYWY",
+   "ofertas": [
+    {
+     "tienda": "toysrus",
+     "precio": 29.99,
+     "envio": 3.99,
+     "total": 33.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1060821)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Huida-en-Speeder-BARC-75378%2Fp%2FK1060821%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "u": "/set/75378-huida-en-speeder-barc/",
+   "n": "Huida en Speeder BARC"
+  },
+  {
    "id": "75413",
    "set": "75413",
    "nombre": "Star Wars - Juggernaut de la República -",
@@ -51593,9 +51608,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 134.99,
+     "precio": 149.99,
      "envio": 0.0,
-     "total": 134.99,
+     "total": 149.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1097482)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Juggernaut-de-la-Rep%C3%BAblica-75413%2Fp%2FK1097482%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -54308,6 +54323,63 @@
    "n": "Logotipo de Spider-Man 3: 2en1"
   },
   {
+   "id": "76325",
+   "set": "76325",
+   "nombre": "Super Heroes Marvel Quinjet De Vengadores: La Era De Ultrón",
+   "img": "https://pillaobloques.com/img/m/733c9c0b8d02f385.webp",
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 119.99,
+     "envio": 0.0,
+     "total": 119.99,
+     "url": "https://www.game.es/lego-super-heroes-marvel-quinjet-de-vengadores-la-era-de-ultron-76325/244789",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 141.12,
+     "envio": 15.5,
+     "total": 156.62,
+     "url": "https://www.ebay.es/itm/366825131669?_skw=lego+76325&hash=item55687b4e95%3Ag%3AjZcAAeSw1ixrE2xU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Super Heroes 76325 Avengers: Age of Ultron Quinjet 76325"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 149.0,
+     "envio": 25.5,
+     "total": 174.5,
+     "url": "https://www.ebay.es/itm/336914937936?_skw=lego+76325&hash=item4e71b1f850%3Ag%3ASRIAAeSwhdprBfDi&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Super Heroes 76325 Avengers: Age of Ultron Quinjet - Nuevo Sellado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 142.74,
+     "envio": 35.0,
+     "total": 177.74,
+     "url": "https://www.ebay.es/itm/317618921798?_skw=lego+76325&hash=item49f3902146%3Ag%3AEb4AAeSwEPFp6RKp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Super Heroes Avengers: Age of Ultron Quinjet 76325"
+    },
+    {
+     "tienda": "lego",
+     "precio": 119.99,
+     "envio": 0.0,
+     "total": 119.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=76325"
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/244/244789.png",
+   "u": "/set/76325-quinjet-de-vengadores-la-era-de-ultron/",
+   "n": "Quinjet De Vengadores: La Era De Ultrón"
+  },
+  {
    "id": "76309",
    "set": "76309",
    "nombre": "Super Heroes Marvel Spider-Man vs. Coche Brutal de Venom",
@@ -55300,9 +55372,9 @@
    "ofertas": [
     {
      "tienda": "toysrus",
-     "precio": 59.95,
+     "precio": 59.99,
      "envio": 0.0,
-     "total": 59.95,
+     "total": 59.99,
      "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1091192)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Fast-and-Furious-Toyota-Supra-MK4-42204%2Fp%2FK1091192%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
      "stock": true,
      "titulo": null
@@ -57313,9 +57385,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 68.4,
      "envio": 0.0,
-     "total": 62.99,
+     "total": 68.4,
      "url": "https://www.juguetilandia.com/producto/lego-wicked-glinda-y-elphaba-visitan-munchkinland-133269.htm",
      "stock": true,
      "titulo": null
@@ -58126,6 +58198,53 @@
    "img_orig": "https://img3.slatic.net/g/fb/kf/E039dd16aad134b40b29222d9006067adf.jpg",
    "u": "/set/n-lego-technic-coche-mclaren-mcl39-f1-maquetas-de-coche-para-adultos-c/",
    "n": "Coche McLaren MCL39 F1 - Maquetas de Coche para Adultos"
+  },
+  {
+   "id": "10466",
+   "set": "10466",
+   "nombre": "DUPLO - Peppa Pig - Viaje en Tren con Abuelo Pig -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MTA3fGltYWdlL2pwZWd8YURZMkwyaG1ZeTh5T1RBeU5qRTJPRFl3TWpZMU5BfGJmNTRjNTQwODc3Y2FiOTc2OWJlMTExY2RkYWQ4NDIzZjFlOTBjMWMyNDk2YzVmNjVmMDAwY2VkZmNlNzU0YmY",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 24.59,
+     "envio": 27.8,
+     "total": 52.39,
+     "url": "https://www.ebay.es/itm/198818979265?_skw=lego+10466&hash=item2e4a88ddc1%3Ag%3Aq%7EUAAeSwGd9rBJkv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DUPLO Peppa Pig Paseo en Tren con Abuelo Cerdo Edificio Lego 10466"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.75,
+     "envio": 43.23,
+     "total": 59.98,
+     "url": "https://www.ebay.es/itm/168591131684?_skw=lego+10466&hash=item2740d08424%3Ag%3AfHkAAeSwlOZqc1cV&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Duplo 10466 Peppa Pig Paseo en Tren con Abuelo Cerdo Juguete de Construcción 35 Piezas NUEVO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.59,
+     "envio": 35.66,
+     "total": 60.25,
+     "url": "https://www.ebay.es/itm/336838766556?_skw=lego+10466&hash=item4e6d27afdc%3Ag%3AMFcAAeSw0aZqyr7D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DUPLO 10466 Paseo en tren con abuelo cerdo 35 piezas 2+ Peppa George"
+    },
+    {
+     "tienda": "lego",
+     "precio": 44.99,
+     "envio": 0.0,
+     "total": 44.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10466"
+    }
+   ],
+   "u": "/set/10466-duplo-peppa-pig-viaje-en-tren-con-abuelo-pig/",
+   "n": "DUPLO - Peppa Pig - Viaje en Tren con Abuelo Pig"
   },
   {
    "id": "10345",
