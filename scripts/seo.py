@@ -316,7 +316,7 @@ def generar(c, d, prods, tiendas, FS, cartas, cabecera, pie, mejor, esc, eur, sl
         des = min(mejor(p)["total"] for p in l)
         return (f'<a class="banner" href="{href}" style="--c1:{c1};--c2:{c2}"><span class="b-logo">{ico}</span><span class="b-txt"><b>{esc(tit)}</b>'
                 f'<small>{esc(sub)}<span class="b-cnt"> · {len(l)} chollos hoy, desde {eur(des)}</span></small><span class="b-num">{len(l)} chollos<small>desde {eur(des)}</small></span>'
-                f'<span class="b-ir">Ver chollos →</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="{esc(p["_titulo"])}" loading="lazy" referrerpolicy="no-referrer">' for p in cov(l)) + "</span></a>")
+                f'<span class="b-ir">Ver chollos →</span></span><span class="b-covs">' + "".join(f'<img src="{esc(p["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' for p in cov(l)) + "</span></a>")
     for r, c1, c2, emo, sub in BAN:
         if r in LISTAS: tarjetas_b.append(tarjeta_b(r, nom_i[r], sub, c1, c2, f'<span class="b-emo">{emo}</span>', LISTAS[r]))
     for t, inf in tiendas.items():
