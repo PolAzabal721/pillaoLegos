@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T21:40:04+00:00",
+ "actualizado": "2026-12-06T00:38:59+00:00",
  "pais": "nl",
  "tiendas": {
   "ebay": {
@@ -3781,43 +3781,6 @@
    ],
    "u": "/nl/set/21268-la-casa-cerdo-bebe/",
    "n": "The Baby Pig House"
-  },
-  {
-   "id": "21274",
-   "set": "21274",
-   "nombre": "21274 El encuentro con el Custodio Lego Minecraft",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242946.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 26.0,
-     "envio": 5.56,
-     "total": 31.56,
-     "url": "https://www.ebay.nl/itm/227627878727?_skw=lego+21274&hash=item34ffadc947%3Ag%3AR%7EAAAeSwuEJrBFWF&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Minecraft - The Warden Encounter - Set #21274 OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.94,
-     "envio": 8.95,
-     "total": 31.89,
-     "url": "https://www.ebay.nl/itm/366825131564?_skw=lego+21274&hash=item55687b4e2c%3Ag%3AsvIAAeSwTC9rAkN9&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21274 Begegnung mit dem Wächter 21274"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 19.8,
-     "envio": 15.0,
-     "total": 34.8,
-     "url": "https://www.ebay.nl/itm/205508082447?_skw=lego+21274&hash=item2fd93c7b0f%3Ag%3AgM0AAeSwI9RoMjjb&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21274 L'INCONTRO CON IL SORVEGLIANTE MINECRAFT"
-    }
-   ],
-   "u": "/nl/set/21274-el-encuentro-con-el-custodio/",
-   "n": "The Warden Encounter"
   },
   {
    "id": "21345",
@@ -9211,6 +9174,43 @@
    ],
    "u": "/nl/set/75447-the-razor-crest/",
    "n": "The Razor Crest"
+  },
+  {
+   "id": "21274",
+   "set": "21274",
+   "nombre": "21274 El encuentro con el Custodio Lego Minecraft",
+   "img": "https://img3.slatic.net/g/fb/kf/E3a3f82a8ae994b0f87c4c11b129fb33a7.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 26.0,
+     "envio": 5.56,
+     "total": 31.56,
+     "url": "https://www.ebay.nl/itm/227627878727?_skw=lego+21274&hash=item34ffadc947%3Ag%3AR%7EAAAeSwuEJrBFWF&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Minecraft - The Warden Encounter - Set #21274 OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.94,
+     "envio": 8.95,
+     "total": 31.89,
+     "url": "https://www.ebay.nl/itm/366825131564?_skw=lego+21274&hash=item55687b4e2c%3Ag%3AsvIAAeSwTC9rAkN9&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21274 Begegnung mit dem Wächter 21274"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.8,
+     "envio": 15.0,
+     "total": 34.8,
+     "url": "https://www.ebay.nl/itm/205508082447?_skw=lego+21274&hash=item2fd93c7b0f%3Ag%3AgM0AAeSwI9RoMjjb&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21274 L'INCONTRO CON IL SORVEGLIANTE MINECRAFT"
+    }
+   ],
+   "u": "/nl/set/21274-el-encuentro-con-el-custodio/",
+   "n": "The Warden Encounter"
   }
  ],
  "cupones": []
