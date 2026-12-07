@@ -1,5 +1,5 @@
 {
-"_t": 1796507315.5671225,
+"_t": 1796634609.631684,
 "sets": {
 "10342": {
 "nombre": "Pretty Pink Flower Bouquet",
@@ -4669,96 +4669,6 @@
 "retirada": "2028-12-31",
 "piezas": 820,
 "edad": 5,
-"anio": 2026
-},
-"11088": {
-"nombre": "Princess Belle in the Enchanted Castle",
-"tema": "Duplo",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/11088-1.jpg",
-"retirada": null,
-"piezas": 40,
-"edad": 2,
-"anio": 2026
-},
-"11091": {
-"nombre": "Baby Farm Animal Nursery",
-"tema": "Duplo",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/11091-1.jpg",
-"retirada": null,
-"piezas": 15,
-"edad": 2,
-"anio": 2026
-},
-"11092": {
-"nombre": "Fire Station and Fire Truck with Ladder",
-"tema": "Duplo",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/11092-1.jpg",
-"retirada": null,
-"piezas": 80,
-"edad": 2,
-"anio": 2026
-},
-"11093": {
-"nombre": "F1 LEGO Racing F1 ACADEMY Race Cars",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11093-1.jpg",
-"retirada": null,
-"piezas": 25,
-"edad": 2,
-"anio": 2026
-},
-"11094": {
-"nombre": "Farm Animals at the Barn with Tractor",
-"tema": "Duplo",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/11094-1.jpg",
-"retirada": null,
-"piezas": 47,
-"edad": 2,
-"anio": 2026
-},
-"11096": {
-"nombre": "3 in 1 Wild Animals with Babies",
-"tema": "Duplo",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/11096-1.jpg",
-"retirada": null,
-"piezas": 61,
-"edad": 2,
-"anio": 2026
-},
-"11098": {
-"nombre": "Hopsy Stacking Counting Tower",
-"tema": "Duplo",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/11098-1.jpg",
-"retirada": null,
-"piezas": 21,
-"edad": null,
-"anio": 2026
-},
-"11100": {
-"nombre": "Bath Time Fun Animals in Floating Rings",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11100-1.jpg",
-"retirada": null,
-"piezas": 16,
-"edad": null,
-"anio": 2026
-},
-"11102": {
-"nombre": "Airport First Time Flying on an Airplane",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11102-1.jpg",
-"retirada": null,
-"piezas": 23,
-"edad": 2,
 "anio": 2026
 },
 "11206": {
