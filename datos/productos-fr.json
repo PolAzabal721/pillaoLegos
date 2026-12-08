@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T09:10:06+00:00",
+ "actualizado": "2026-12-08T03:07:22+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -179,12 +179,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 63.1,
+     "precio": 54.99,
      "envio": 0.0,
-     "total": 63.1,
-     "url": "https://www.ebay.fr/itm/307148847120?_skw=lego+43249&hash=item47837f7810%3Ag%3AC4EAAeSwbS9qj88Y&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "total": 54.99,
+     "url": "https://www.ebay.fr/itm/900153924138?_skw=lego+43249&hash=itemd1955ada2a%3Ag%3AEFwAAeSwOk1rFzBz&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "NEUF LEGO Disney Classic 43249 Stitch + ANGEL"
+     "titulo": "LEGO Disney Stitch 43249 Lilo & Stitch Jeu de Construction Figurine Enfant 9 ans"
     },
     {
      "tienda": "juguetilandia",
@@ -208,6 +208,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 34.99,
+     "envio": 3.99,
+     "total": 38.98,
+     "url": "https://www.ebay.fr/itm/900153782732?_skw=lego+10328&hash=itemd19558b1cc%3Ag%3ACygAAeSw4NJrFxz4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals 10328 Bouquet of Roses 822 pcs 18+ Construction Plastique Boîte"
+    },
+    {
+     "tienda": "ebay",
      "precio": 37.1,
      "envio": 5.0,
      "total": 42.1,
@@ -223,15 +232,6 @@
      "url": "https://www.ebay.fr/itm/407410896876?_skw=lego+10328&hash=item5edb94efec%3Ag%3ARtMAAeSwyblrEs%7E0&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Botanicals 10328 Bouquet of Roses 822 pcs 18+ Construction Plastique Boîte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 51.66,
-     "envio": 4.58,
-     "total": 56.24,
-     "url": "https://www.ebay.fr/itm/840174101122?_skw=lego+10328&hash=itemc39e476282%3Ag%3Axv8AAeSw6hxrC1ZK&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Botanicals 10328 - Le bouquet de roses"
     },
     {
      "tienda": "juguetilandia",
@@ -255,6 +255,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 62.06,
+     "envio": 4.58,
+     "total": 66.64,
+     "url": "https://www.ebay.fr/itm/168910426223?_skw=lego+75375&hash=item2753d8906f%3Ag%3AcdcAAeSwWq1rFjp2&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star WARS 75375 Millennium Falcon, Neuf Scellé"
+    },
+    {
+     "tienda": "ebay",
      "precio": 63.1,
      "envio": 3.58,
      "total": 66.68,
@@ -270,15 +279,6 @@
      "url": "https://www.ebay.fr/itm/840034581207?_skw=lego+75375&hash=itemc395f67ad7%3Ag%3AeyMAAeSw-MtqlGx%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 75375 Star Wars Millennium Falcon™ Neuf Scellé Collector 25 ans"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 68.3,
-     "envio": 4.58,
-     "total": 72.88,
-     "url": "https://www.ebay.fr/itm/117555119297?_skw=lego+75375&hash=item1b5ed4c4c1%3Ag%3AkTEAAeSw0XhrETzl&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75375 Millennium Falcon Starship Collection scellé "
     },
     {
      "tienda": "juguetilandia",
@@ -686,7 +686,7 @@
      "precio": 20.04,
      "envio": 0.0,
      "total": 20.04,
-     "url": "https://www.ebay.fr/itm/198694531210?_skw=lego+21583&hash=item2e431df08a%3Ag%3A-0kAAeSw2EBq-JVX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/198694531210?_skw=lego+21583&hash=item2e431df08a%3Ag%3ANU0AAeSwUo5rFw05&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft Steve's Taiga Adventure 21583"
     }
@@ -705,6 +705,15 @@
      "precio": 42.99,
      "envio": 0.0,
      "total": 42.99,
+     "url": "https://www.ebay.fr/itm/407416704084?_skw=lego+21588&hash=item5edbed8c54%3Ag%3A3PIAAeSwUHprFmtr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft Renard 21588 Figurine Articulée Construction Jeu Collection Con"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 42.99,
+     "envio": 0.0,
+     "total": 42.99,
      "url": "https://www.ebay.fr/itm/336889896837?_skw=lego+21588&hash=item4e7033df85%3Ag%3A-hsAAeSwy6Fq8t3z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft Le Renard 21588 Figurine Articulée Jeu Construction 10 Ans Gaming"
@@ -717,66 +726,10 @@
      "url": "https://www.ebay.fr/itm/267862854517?_skw=lego+21588&hash=item3e5ddecb75%3Ag%3AQq4AAeSw8ohqALEX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21588 Le Renard Neuf Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 63.24,
-     "envio": 0.0,
-     "total": 63.24,
-     "url": "https://www.ebay.fr/itm/198809477826?_skw=lego+21588&hash=item2e49f7e2c2%3Ag%3A2dUAAeSwt35q%7E-Hc&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft The Fox 21588"
     }
    ],
    "u": "/fr/set/21588-el-zorro/",
    "n": "The Fox"
-  },
-  {
-   "id": "40725",
-   "set": "40725",
-   "nombre": "40725: Flores de Cerezo",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999974143g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 7.69,
-     "envio": 3.99,
-     "total": 11.68,
-     "url": "https://www.ebay.fr/itm/840084242420?_skw=lego+40725&hash=itemc398ec3ff4%3Ag%3AdhQAAeSwN6Nq6Fa2&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Set 40725 - Cherry Blossoms"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 14.01,
-     "envio": 2.78,
-     "total": 16.79,
-     "url": "https://www.ebay.fr/itm/366833025506?_skw=lego+40725&hash=item5568f3c1e2%3Ag%3ALs4AAeSwl1VrBIwE&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Iconic 40725 Cherry Blossoms Plantes et fleurs 8+ Boîte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.94,
-     "envio": 3.99,
-     "total": 16.93,
-     "url": "https://www.ebay.fr/itm/407247606393?_skw=lego+40725&hash=item5ed1d95279%3Ag%3AuZ0AAeSwX6dqt9rM&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego réff : 40725 - Kit de Fleurs \" les fleurs de cerisier \" - boite non ouverte"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 14.85,
-     "envio": 9.99,
-     "total": 24.84,
-     "url": "https://www.juguetilandia.fr/produit/x-125979.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Botanical Collection Cherry Blossoms 40725",
-   "u": "/fr/set/40725-flores-de-cerezo/",
-   "n": "Cherry Blossoms"
   },
   {
    "id": "40747",
@@ -813,9 +766,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 13.85,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.84,
+     "total": 23.48,
      "url": "https://www.juguetilandia.fr/produit/x-124538.htm",
      "stock": true,
      "titulo": null
@@ -888,10 +841,10 @@
     },
     {
      "tienda": "ebay",
-     "precio": 227.99,
+     "precio": 205.99,
      "envio": 0.0,
-     "total": 227.99,
-     "url": "https://www.ebay.fr/itm/306400640120?_skw=lego+72037&hash=item4756e6bc78%3Ag%3AhxAAAeSwSlZoeXc8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lPVxZjfRCOVV9v6hRnFa4C%2FDMP%2FQMkoCxiaYa2thygAx1j%2Fxo%2B2JLdDjJNZDgoNWptRO8C1k7YSI8dn6yaEffoJIcXYFR5FENVWmM1%2BANbL6xtf6PaFEo0YTLkPBSFOVlg5FUPb2kHk5e%2FnvufVlbKR2x7%2FFoFp2z7s76k%2BEFTU0S1kn%2Bl2BSReIqO4oOSUwLCFJ5mX0bj5Jsvg6WFaAOuiABIUgJc1bgQ42Nfe8cYLhoyzlqScBKIbdAc4XvC%2F89IN6VpfLDK1XKFka3Q4MQ6NDy1BlDJ4zUscu1qhpAZaw%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "total": 205.99,
+     "url": "https://www.ebay.fr/itm/306400640120?_skw=lego+72037&hash=item4756e6bc78%3Ag%3AhxAAAeSwSlZoeXc8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lPVxZjfRCOVV9v6hRnFa4C%2FDMP%2FQMkoCxiaYa2thygAx1j%2Fxo%2B2JLdDjJNZDgoNWptRO8C1k7YSI8dn6yaEffoJIcXYFR5FENVWmM1%2BANbL6xtf6PaFEo0YTLkPBSFOVlQuLue5SREKQMW5Z2U8k0myZT%2B47wywfC1Vy4mf3O2CghocEFfiQGVmcE6AGuCf09G6XCVMeo1K%2BwTEow4%2BklHeIVpnamofr9Zx%2B4CkYuAWNrrovW5Ge6co1pGmNr8HGafRvY4itMwKx%2FY959kKsDlLmfuTvZrmVRAWoz6LpUiCQ%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Mario Kart 72037 Mario Kart Standard - Set Construction Adulte Figurine"
     }
@@ -944,21 +897,21 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "url": "https://www.ebay.fr/itm/407416708542?_skw=lego+75436&hash=item5edbed9dbe%3Ag%3ABr4AAeSwTCJrFmwO&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars Speeder Bike Mandalorien Grogu 75436 Construction Collection 7543"
+    },
+    {
+     "tienda": "ebay",
      "precio": 10.0,
      "envio": 0.0,
      "total": 10.0,
      "url": "https://www.ebay.fr/itm/257720235254?_skw=lego+75436&hash=item3c0152b4f6%3Ag%3ALMIAAeSw8NRqmTvY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 75436 STAR WARS"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 11.99,
-     "envio": 0.0,
-     "total": 11.99,
-     "url": "https://www.ebay.fr/itm/920183343726?_skw=lego+75436&hash=itemd63f338a6e%3Ag%3AESsAAeSwXYlrBtRn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75436 Mandalorian & Grogu Speeder Bike Neuf Scellé  "
     },
     {
      "tienda": "ebay",
@@ -1073,12 +1026,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 71.32,
-     "envio": 10.9,
-     "total": 82.22,
-     "url": "https://www.ebay.fr/itm/237208632276?_skw=lego+76463&hash=item373abc7bd4%3Ag%3AHAoAAeSwq4lrB%7E81&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 83.9,
+     "envio": 4.58,
+     "total": 88.48,
+     "url": "https://www.ebay.fr/itm/920218261350?_skw=lego+76463&hash=itemd641485766%3Ag%3A06sAAeSw8rJrCZ9D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Harry Potter 76463 Hogwarts Castle Hospital Wing 907 pièces 9+ boîte"
+     "titulo": "LEGO Harry Potter 76463 Hogwarts Castle: Hospital Wing 907 pièces 9+"
     }
    ],
    "u": "/fr/set/76463-castillo-de-hogwarts/",
@@ -1334,6 +1287,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "url": "https://www.ebay.fr/itm/407416687412?_skw=lego+10369&hash=item5edbed4b34%3Ag%3AEFQAAeSwKGBrFmg5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Botanicals Fleurs Prunier 10369 Plante Artificielle Adulte Édition Artifi"
+    },
+    {
+     "tienda": "ebay",
      "precio": 28.99,
      "envio": 0.0,
      "total": 28.99,
@@ -1358,15 +1320,6 @@
      "url": "https://www.juguetilandia.fr/produit/x-127665.htm",
      "stock": true,
      "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 44.7,
-     "envio": 0.0,
-     "total": 44.7,
-     "url": "https://www.ebay.fr/itm/277971820581?_skw=lego+10369&hash=item40b8696025%3Ag%3AI6MAAeSwWM9rFSsr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Icons 10369 Les Fleurs de Prunier - Décoration Florale d'Intérieur - Bot..."
     }
    ],
    "nombre_pais": "Acheter Lego Botanical Collection Plum Blossom 10369",
@@ -1662,15 +1615,6 @@
    "img": "https://cdn.juguetilandia.com/images/articulos/1999973804g00.jpg",
    "ofertas": [
     {
-     "tienda": "ebay",
-     "precio": 10.8,
-     "envio": 3.0,
-     "total": 13.8,
-     "url": "https://www.ebay.fr/itm/116889756675?_skw=lego+43235&hash=item1b372c2403%3Ag%3AiaIAAeSwsJhpHxCx&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO | Disney Princess 43235 La scene musicale d'Ariel"
-    },
-    {
      "tienda": "juguetilandia",
      "precio": 12.79,
      "envio": 9.99,
@@ -1719,15 +1663,6 @@
     },
     {
      "tienda": "ebay",
-     "precio": 51.09,
-     "envio": 0.0,
-     "total": 51.09,
-     "url": "https://www.ebay.fr/itm/880175196048?_skw=lego+10421&hash=itemccee87a790%3Ag%3A0M0AAeSwqb9rEZ64&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DUPLO Town Camion Alphabet, ensemble de 36 pièces (10421)"
-    },
-    {
-     "tienda": "ebay",
      "precio": 42.27,
      "envio": 19.99,
      "total": 62.26,
@@ -1743,6 +1678,15 @@
      "url": "https://www.ebay.fr/itm/398424431725?_skw=lego+10421&hash=item5cc3f25c6d%3Ag%3AYkcAAeSwiIBqs%7EF3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO DUPLO 10421 Alphabet Truck ABC Learning Building Toy 36 Pieces Age 2+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 48.75,
+     "envio": 19.99,
+     "total": 68.74,
+     "url": "https://www.ebay.fr/itm/880167814887?_skw=lego+10421&hash=itemccee1706e7%3Ag%3AdWMAAeSwt-9rDo27&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DUPLO 10421 Camion de l’alphabet, 36 pièces LEGO"
     }
    ],
    "nombre_pais": "Acheter Lego Duplo Alphabet Truck 10421",
@@ -1785,43 +1729,6 @@
    ],
    "u": "/fr/set/43017-editions-formula-1-mclaren-mastercard-f1-team-casco-de-oscar-pia/",
    "n": "McLaren Mastercard F1 Team Oscar Piastri Helmet"
-  },
-  {
-   "id": "77073",
-   "set": "77073",
-   "nombre": "FORTNITE 77073: Autobús de batalla",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235937.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 63.1,
-     "envio": 3.58,
-     "total": 66.68,
-     "url": "https://www.ebay.fr/itm/900150442918?_skw=lego+77073&hash=itemd19525bba6%3Ag%3ALPgAAeSwA8drFVu5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite Battle Bus 77073 Construction avec mini figurine 10+ Boîte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://www.ebay.fr/itm/117489019581?_skw=lego+77073&hash=item1b5ae42abd%3Ag%3AHOkAAeSwAUBq38uu&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77073 : Bus de combat neuf et scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 78.6,
-     "envio": 10.9,
-     "total": 89.5,
-     "url": "https://www.ebay.fr/itm/237209084914?_skw=lego+77073&hash=item373ac363f2%3Ag%3AXIoAAeSwsqZrCDXD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77073 Battle Bus construction 10+ ensemble complet plastique boîte"
-    }
-   ],
-   "u": "/fr/set/77073-autobus-de-batalla/",
-   "n": "Battle Bus"
   },
   {
    "id": "76470",
@@ -1905,6 +1812,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 40.22,
+     "envio": 0.0,
+     "total": 40.22,
+     "url": "https://www.ebay.fr/itm/287785157554?_skw=lego+10313&hash=item43015503b2%3Ag%3AoTgAAeSwvY9rFrZ1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Boîte Lego Botanicals 10313 neuve"
+    },
+    {
+     "tienda": "ebay",
      "precio": 37.1,
      "envio": 9.9,
      "total": 47.0,
@@ -1920,15 +1836,6 @@
      "url": "https://www.ebay.fr/itm/137811582014?_skw=lego+10313&hash=item201635dc3e%3Ag%3AglwAAeSw8tlqwlp3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Botanicals 10313 Wildflower Bouquet Fleurs 18+ 939 pcs Boîte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.0,
-     "envio": 9.9,
-     "total": 48.9,
-     "url": "https://www.ebay.fr/itm/960058357209?_skw=lego+10313&hash=itemdf87eff5d9%3Ag%3AT34AAeSwJQppxAKs&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "lego neuf 10313 Botanical Collection WildFlower Bouquet New"
     },
     {
      "tienda": "juguetilandia",
@@ -1952,15 +1859,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 60.0,
-     "envio": 0.0,
-     "total": 60.0,
-     "url": "https://www.ebay.fr/itm/227649547384?_skw=lego+10353&hash=item3500f86c78%3Ag%3AzbgAAeSwEPprFX-w&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Icons Williams Racing FW14B et Nigel Mansell 10353 / Voiture de collection"
-    },
-    {
-     "tienda": "ebay",
      "precio": 65.18,
      "envio": 14.5,
      "total": 79.68,
@@ -1976,57 +1874,19 @@
      "url": "https://www.ebay.fr/itm/267652413133?_skw=lego+10353&hash=item3e5153b6cd%3Ag%3Au%7EcAAeSw76JpLyPB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Icons 10353 Williams Racing FW14B et Nigel Mansell"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 90.96,
+     "envio": 0.0,
+     "total": 90.96,
+     "url": "https://www.ebay.fr/itm/880176360538?_skw=lego+10353&hash=itemccee996c5a%3Ag%3AvJ0AAeSwmOJq5XLm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Icons Williams Racing FW14B et Nigel Mansell, ensemble de 799 pièces 10353"
     }
    ],
    "u": "/fr/set/10353-williams-racing-fw14b-y-nigel-mansell/",
    "n": "Williams Racing FW14B & Nigel Mansell"
-  },
-  {
-   "id": "10788",
-   "set": "10788",
-   "nombre": "La Casa de Muñecas de Gabby 10788 Juguetes LEGO",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999968770g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 56.39,
-     "envio": 0.0,
-     "total": 56.39,
-     "url": "https://www.ebay.fr/itm/860205998597?_skw=lego+10788&hash=itemc84845e205%3Ag%3AhYAAAeSw8kZrE-lm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Gabby's Dollhouse La maison magique de Gabby idée cadeau - 10788"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 80.98,
-     "envio": 0.0,
-     "total": 80.98,
-     "url": "https://www.ebay.fr/itm/336794352593?_skw=lego+10788&hash=item4e6a81fbd1%3Ag%3AOOkAAeSwXHVq%7Ed7o&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "10788 LEGO® Gabby’s Dollhouse Maison de poupée de Gabby"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 71.99,
-     "envio": 9.99,
-     "total": 81.98,
-     "url": "https://www.juguetilandia.fr/produit/x-123658.htm",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 91.28,
-     "envio": 0.0,
-     "total": 91.28,
-     "url": "https://www.ebay.fr/itm/880175444621?_skw=lego+10788&hash=itemccee8b728d%3Ag%3AzO8AAeSwtbBq4wH3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "La maison pour chat de Gabi, ensemble LEGO de 498 pièces (10788)"
-    }
-   ],
-   "nombre_pais": "Acheter Maison de poupée Lego Gabby 10788",
-   "u": "/fr/set/10788-la-casa-de-munecas-de-gabby/",
-   "n": "Gabby's Dollhouse"
   },
   {
    "id": "2099",
@@ -2057,7 +1917,7 @@
      "precio": 33.01,
      "envio": 0.0,
      "total": 33.01,
-     "url": "https://www.ebay.fr/itm/188985448187?_skw=lego+2099&hash=item2c006916fb%3Ag%3AfjMAAeSwFmBqtyZ2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kqrTv6%2B02SblmAwmPsirV9VaQg%2BgqeL49xqH22yCnm44n%2FXPyohY0yIvrxUIW%2FkjfxVUu2IfdKZPtaaAUxi%2BhOnedw6bo1GuwfOpHu1nulQ2qGtwYM6L6ATrBVa%2BEPnOPbPqdLLOGUqvND2r2aMiWvQ85Ix0nBBw75meP1zIGFhKV%2BWDC33hBruyjabidgjFjxshVDjj9IjqrTMyrXgmdwEhjzhpZz%2Bjrqj5jcK2BK5M%2Fq4e76UdwgsgZZSRwR0yTKCPVKDNWbxD3IxcvydjxXWVSGieW24zfmp8ZECVnUIw%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/188985448187?_skw=lego+2099&hash=item2c006916fb%3Ag%3AfjMAAeSwFmBqtyZ2&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kqrTv6%2B02SblmAwmPsirV9VaQg%2BgqeL49xqH22yCnm44n%2FXPyohY0yIvrxUIW%2FkjfxVUu2IfdKZPtaaAUxi%2BhOnedw6bo1GuwfOpHu1nulQ2qGtwYM6L6ATrBVa%2BEPnOMguEKmGgxGkvDNSkPKaOXpIVm9m7zQfb7b9gmdY0WgxUdfePxuVnYke8l6Kq70b8058envtI7YQgrkOAY906Z4NsN%2Ff5wbidEjhQNBVQPiNAo%2B5ziYneavzTOwlX1OleMrnYbPrGufNFsBI43AiN%2BGcfaWBkKjipnI8rvRcOhL1g%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Set de construction : mécha de Miles Morales contre Spider-Man MARVEL 2099 76337"
     },
@@ -2203,21 +2063,21 @@
     },
     {
      "tienda": "ebay",
+     "precio": 17.0,
+     "envio": 4.0,
+     "total": 21.0,
+     "url": "https://www.ebay.fr/itm/307310778598?_skw=lego+77242&hash=item478d2658e6%3Ag%3Ab4EAAeSwGuhrDcWD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Speed Champions 77242 Ferrari SF-24 en boîte neuve scellée"
+    },
+    {
+     "tienda": "ebay",
      "precio": 22.55,
      "envio": 0.0,
      "total": 22.55,
      "url": "https://www.ebay.fr/itm/820396195200?_skw=lego+77242&hash=itembf036c7d80%3Ag%3Asc8AAeSwV5NrBr7j&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions 77242 Ferrari SF-24 Formula 1 – 275 pièces – Neuf Scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 21.0,
-     "envio": 4.0,
-     "total": 25.0,
-     "url": "https://www.ebay.fr/itm/307310778598?_skw=lego+77242&hash=item478d2658e6%3Ag%3Ab4EAAeSwGuhrDcWD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Speed Champions 77242 Ferrari SF-24 en boîte neuve scellée"
     }
    ],
    "u": "/fr/set/77242-coche-de-carreras-ferrari-sf-24-f1/",
@@ -2475,7 +2335,7 @@
      "precio": 14.99,
      "envio": 5.25,
      "total": 20.24,
-     "url": "https://www.ebay.fr/itm/366835407342?_skw=lego+75449&hash=item55691819ee%3Ag%3AS7UAAeSwkB5p%7EuYl&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/137968877528?_skw=lego+75449&hash=item201f95ffd8%3Ag%3Aow4AAeSw0Ulp6yi-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "BOITE SET LEGO STAR WARS VAISSEAU 75449 SIEGE OF MANDALORE BATTLE PACK"
     },
@@ -2484,7 +2344,7 @@
      "precio": 14.99,
      "envio": 5.25,
      "total": 20.24,
-     "url": "https://www.ebay.fr/itm/137968877528?_skw=lego+75449&hash=item201f95ffd8%3Ag%3Aow4AAeSw0Ulp6yi-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/366835407342?_skw=lego+75449&hash=item55691819ee%3Ag%3AS7UAAeSwkB5p%7EuYl&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "BOITE SET LEGO STAR WARS VAISSEAU 75449 SIEGE OF MANDALORE BATTLE PACK"
     }
@@ -2718,43 +2578,6 @@
    "n": "McLaren P1"
   },
   {
-   "id": "42225",
-   "set": "42225",
-   "nombre": "Technic Moto Amarilla Vehículo con Motor de 3 Pistones 42225 Lego",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253747.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 6.52,
-     "envio": 2.78,
-     "total": 9.3,
-     "url": "https://www.ebay.fr/itm/920192063383?_skw=lego+42225&hash=itemd63fb89797%3Ag%3ALX0AAeSw6lFq7tt0&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42225 Yellow Motorbike Moto Set plastique 151 pcs Boîte 7+"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.94,
-     "envio": 3.0,
-     "total": 15.94,
-     "url": "https://www.ebay.fr/itm/940142489110?_skw=lego+42225&hash=itemdae4dbee16%3Ag%3AHckAAeSw-WhrEZ8j&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic Moto jaune ref : 42225 neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 21.5,
-     "envio": 3.58,
-     "total": 25.08,
-     "url": "https://www.ebay.fr/itm/407363162280?_skw=lego+42225&hash=item5ed8bc90a8%3Ag%3AthgAAeSwuQNq-Lv1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42225 Yellow Motorbike moto, 151 pcs, 7+, boîte"
-    }
-   ],
-   "u": "/fr/set/42225-moto-amarilla-vehiculo-con-motor-de-3-pistones/",
-   "n": "Yellow Motorcycle"
-  },
-  {
    "id": "42214",
    "set": "42214",
    "nombre": "Technic Superdeportivo Lamborghini Revuelto",
@@ -2811,7 +2634,7 @@
      "precio": 44.8,
      "envio": 0.0,
      "total": 44.8,
-     "url": "https://www.ebay.fr/itm/277971820440?_skw=lego+75681&hash=item40b8695f98%3Ag%3AVREAAeSw68VrFStA&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/277971820440?_skw=lego+75681&hash=item40b8695f98%3Ag%3AAq0AAeSwzLZrFmTj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Wicked 75681 Glinda, Elphaba et Nessarose a l'Université de Shiz - Jeu e..."
     },
@@ -2895,7 +2718,7 @@
      "precio": 52.74,
      "envio": 12.9,
      "total": 65.64,
-     "url": "https://www.ebay.fr/itm/860183978371?_skw=lego+11507&hash=itemc846f5e183%3Ag%3AJiEAAeSwhR5rFVyf&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860183978371?_skw=lego+11507&hash=itemc846f5e183%3Ag%3AU5gAAeSwID1rFq4i&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 11507 Botanicals - Bouquet De Fleurs Olivia Rodrigo"
     },
@@ -2957,15 +2780,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 208.69,
-     "envio": 0.0,
-     "total": 208.69,
-     "url": "https://www.ebay.fr/itm/307296491994?_skw=lego+21067&hash=item478c4c59da%3Ag%3AEi8AAeSwqLprA6e4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Bloc de construction Tower Bridge 21067 3745 pcs"
-    },
-    {
-     "tienda": "ebay",
      "precio": 271.1,
      "envio": 20.5,
      "total": 291.6,
@@ -2981,47 +2795,19 @@
      "url": "https://www.ebay.fr/itm/880145723731?_skw=lego+21067&hash=itemccecc5f153%3Ag%3AqKUAAeSwjqVrA9Cj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO ARCHITECTURE 21067 V29"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 335.09,
+     "envio": 19.99,
+     "total": 355.08,
+     "url": "https://www.ebay.fr/itm/158138770099?_skw=lego+21067&hash=item24d1ce22b3%3Ag%3AUkwAAeSwPFVqbIg3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Bricks Architecture 21067 Tower Bridge LEGO"
     }
    ],
    "u": "/fr/set/21067-architecture-puente-de-la-torre-kit-de-maquetas-3d/",
    "n": "Tower Bridge"
-  },
-  {
-   "id": "42227",
-   "set": "42227",
-   "nombre": "® 42227 Technic SUV Jeep® Wrangler Rubicon Kit de Maqueta de Coche con Dirección, Suspensión y Motor V6 con Tabla de Surf y Patito para Niños y Niñas a partir de 10 Años",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253755.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 42.2,
-     "envio": 3.95,
-     "total": 46.15,
-     "url": "https://www.ebay.fr/itm/307306451674?_skw=lego+42227&hash=item478ce452da%3Ag%3ASdUAAeSwAg9rCrHp&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Technic 42227 - SUV JEEP WRANGLER RUBICON - NEUF"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 42.0,
-     "envio": 7.9,
-     "total": 49.9,
-     "url": "https://www.ebay.fr/itm/900071371068?_skw=lego+42227&hash=itemd1906f313c%3Ag%3AwAsAAeSwQqFq7j0b&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Technic 42227 - SUV JEEP WRANGLER RUBICON - NEUF"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 56.0,
-     "envio": 4.58,
-     "total": 60.58,
-     "url": "https://www.ebay.fr/itm/198811253751?_skw=lego+42227&hash=item2e4a12fbf7%3Ag%3ArVQAAeSw3b5rAKzO&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic NEUF 42227 Jeep Wrangler Rubicon SUV 723 pcs 10+"
-    }
-   ],
-   "u": "/fr/set/42227-suv-jeep-wrangler-rubicon-kit-de-maqueta-de-coche-con-direccion/",
-   "n": "Jeep Wrangler Rubicon"
   },
   {
    "id": "42229",
@@ -3179,15 +2965,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 57.89,
-     "envio": 0.0,
-     "total": 57.89,
-     "url": "https://www.ebay.fr/itm/307301894178?_skw=lego+43014&hash=item478c9ec822%3Ag%3AzmUAAeSwFi9rB29N&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Bloc de construction Casque Scuderia Ferrari HP Leclerc 43014 886 pcs"
-    },
-    {
-     "tienda": "ebay",
      "precio": 73.5,
      "envio": 3.96,
      "total": 77.46,
@@ -3203,6 +2980,15 @@
      "url": "https://www.ebay.fr/itm/198683653086?_skw=lego+43014&hash=item2e4277f3de%3Ag%3ABOMAAeSwvTxqwDbD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Editions Scuderia Ferrari Hp Charles Leclerc Helmet 43014"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 74.54,
+     "envio": 14.5,
+     "total": 89.04,
+     "url": "https://www.ebay.fr/itm/336882075296?_skw=lego+43014&hash=item4e6fbc86a0%3Ag%3A-8YAAeSw8nxq7OT9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Editions 43014 Scuderia Ferrari HP Charles Leclerc Helmet - Neuf scellé"
     }
    ],
    "u": "/fr/set/43014-editions-scuderia-ferrari-hp-casco-de-charles-leclerc-casco-de-f/",
@@ -3290,15 +3076,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 44.38,
-     "envio": 4.0,
-     "total": 48.38,
-     "url": "https://www.ebay.fr/itm/900150964722?_skw=lego+72537&hash=itemd1952db1f2%3Ag%3AjD8AAeSw0kFrFZ0c&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 72537 KPop Demon Hunters Derpy Tiger and Sussie Bird 825 pcs Neuf"
-    },
-    {
-     "tienda": "ebay",
      "precio": 59.99,
      "envio": 0.0,
      "total": 59.99,
@@ -3314,6 +3091,15 @@
      "url": "https://www.ebay.fr/itm/206727021155?_skw=lego+72537&hash=item3021e40263%3Ag%3AZjYAAeSw4HVrBwsf&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO KPOP Demon Hunters 72537: Derpy le tigre et Suzy la pie - Neuf/Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 68.29,
+     "envio": 0.0,
+     "total": 68.29,
+     "url": "https://www.ebay.fr/itm/336881858872?_skw=lego+72537&hash=item4e6fb93938%3Ag%3AH6sAAeSwbgpq7MJ%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO KPOP Demon Hunters 72537 Pony Tiger and Susie Bird 825 pcs 9+"
     }
    ],
    "u": "/fr/set/72537-las-guerreras-k-pop-derpy-tiger-y-sussie-bird-juguete-para-peque/",
@@ -3475,12 +3261,12 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 77.04,
+     "precio": 53.98,
      "envio": 0.0,
-     "total": 77.04,
-     "url": "https://www.ebay.fr/itm/206589151178?_skw=lego+76462&hash=item3019ac47ca%3Ag%3Al0YAAeSwj%7Elqux7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "total": 53.98,
+     "url": "https://www.ebay.fr/itm/237233906669?_skw=lego+76462&hash=item373c3e23ed%3Ag%3AKmkAAeSwOHBrFymZ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Set de construction de l’écusson des maisons de Poudlard HARRY POTTER 76462"
+     "titulo": "76462 LEGO® HARRY POTTER™ Hogwarts™ Armoiries de la maison, jouets de"
     },
     {
      "tienda": "ebay",
@@ -3493,10 +3279,10 @@
     },
     {
      "tienda": "ebay",
-     "precio": 79.46,
+     "precio": 77.04,
      "envio": 0.0,
-     "total": 79.46,
-     "url": "https://www.ebay.fr/itm/178531309264?_skw=lego+76462&hash=item29914b96d0%3Ai%3A178531309264&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "total": 77.04,
+     "url": "https://www.ebay.fr/itm/206589151178?_skw=lego+76462&hash=item3019ac47ca%3Ag%3Al0YAAeSwj%7Elqux7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Set de construction de l’écusson des maisons de Poudlard HARRY POTTER 76462"
     }
@@ -3913,50 +3699,13 @@
      "precio": 24.25,
      "envio": 12.9,
      "total": 37.15,
-     "url": "https://www.ebay.fr/itm/860133546351?_skw=lego+10474&hash=itemc843f4596f%3Ag%3AoNgAAeSw6WRrFVym&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860133546351?_skw=lego+10474&hash=itemc843f4596f%3Ag%3Ao6QAAeSw4C1rFq4u&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 10474 Mon Premier DUPLO - Véhicules Créatifs"
     }
    ],
    "u": "/fr/set/10474-vehiculos-creativos-juego-educativo-para-la-motricidad-fina/",
    "n": "Creative Vehicles"
-  },
-  {
-   "id": "11384",
-   "set": "11384",
-   "nombre": "11384 Cachorro de Golden Retriever Lego Icons",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1ODQzfGltYWdlL2pwZWd8YURZeEwyZzJPQzh5T1RJME56RXhNVFUyTVRJME5nfDU4MzRjYzk3YzUzM2Q5NTE5ZjAwNjljYjAwOGZjZmU1NTNkNjg3Y2I5MzQ0MDZhMjdhMzY0MGUyYTc1NWJkM2Q",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 124.46,
-     "envio": 20.5,
-     "total": 144.96,
-     "url": "https://www.ebay.fr/itm/336930630687?_skw=lego+11384&hash=item4e72a16c1f%3Ag%3APkQAAeSwP3RrFIeC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 11384 Golden Retriever Puppy / Le chiot Golden Retriever - Neuf scellé"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 154.65,
-     "envio": 19.99,
-     "total": 174.64,
-     "url": "https://www.ebay.fr/itm/178136996513?_skw=lego+11384&hash=item2979cadaa1%3Ag%3AubIAAeSwmc1qB04l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "5702018063651 Bricks Icons 11384 Golden Retriever Puppy LEGO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 164.47,
-     "envio": 12.9,
-     "total": 177.37,
-     "url": "https://www.ebay.fr/itm/860163588580?_skw=lego+11384&hash=itemc845bec1e4%3Ag%3ApDUAAeSwFuJqbBPx&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 11384 ICONS - Le Chien Golden Retriever"
-    }
-   ],
-   "u": "/fr/set/11384-cachorro-de-golden-retriever/",
-   "n": "Golden Retriever Puppy"
   },
   {
    "id": "21267",
@@ -3978,7 +3727,7 @@
      "precio": 27.24,
      "envio": 0.0,
      "total": 27.24,
-     "url": "https://www.ebay.fr/itm/198780830778?_skw=lego+21267&hash=item2e4842c43a%3Ag%3AyXEAAeSwsRlrEhbG&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/198780830778?_skw=lego+21267&hash=item2e4842c43a%3Ag%3Ah4kAAeSwPVFrFw1E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft The Illager Desert Patrol 21267"
     },
@@ -3987,7 +3736,7 @@
      "precio": 18.98,
      "envio": 12.9,
      "total": 31.88,
-     "url": "https://www.ebay.fr/itm/860204994195?_skw=lego+21267&hash=itemc848368e93%3Ag%3AYWoAAeSwJqlrFVz%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860204994195?_skw=lego+21267&hash=itemc848368e93%3Ag%3AOsEAAeSwF0JrFq6q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 21267 Minecraft - Patrouille Dans Le Désert De La Bête"
     }
@@ -4003,12 +3752,12 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 25.98,
-     "envio": 0.0,
-     "total": 25.98,
-     "url": "https://www.ebay.fr/itm/237156206156?_skw=lego+21268&hash=item37379c864c%3Ag%3AEh8AAeSwN0Bq9zYZ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 21.9,
+     "envio": 4.0,
+     "total": 25.9,
+     "url": "https://www.ebay.fr/itm/206753185842?_skw=lego+21268&hash=item3023734032%3Ag%3Ap8IAAeSwBlBrFrsd&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "21268 LEGO® MINECRAFT La maison de bébé-porc"
+     "titulo": "Lego Minecraft 21268 :  La maison de Porcelet - Neuf/Scellé"
     },
     {
      "tienda": "ebay",
@@ -4024,7 +3773,7 @@
      "precio": 34.9,
      "envio": 0.0,
      "total": 34.9,
-     "url": "https://www.ebay.fr/itm/287321330035?_skw=lego+21268&hash=item42e5af9173%3Ag%3ARRIAAeSwSaprFStB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/287321330035?_skw=lego+21268&hash=item42e5af9173%3Ag%3A76EAAeSwKnRrFmTa&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21268 La maison de Porcelet - Jeu de construction pour enfant ..."
     }
@@ -4061,7 +3810,7 @@
      "precio": 93.88,
      "envio": 12.9,
      "total": 106.78,
-     "url": "https://www.ebay.fr/itm/860183978613?_skw=lego+21345&hash=itemc846f5e275%3Ag%3ADC0AAeSwJZRrFV0Q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860183978613?_skw=lego+21345&hash=itemc846f5e275%3Ag%3AB7EAAeSwlnprFq7D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 21345 LEGO Idées Appareil Photo Polaroid ONESTEP SX-70"
     },
@@ -4136,7 +3885,7 @@
      "precio": 24.25,
      "envio": 12.9,
      "total": 37.15,
-     "url": "https://www.ebay.fr/itm/257887238549?_skw=lego+21586&hash=item3c0b46f995%3Ag%3ANlAAAeSwSohrFVx9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/257887238549?_skw=lego+21586&hash=item3c0b46f995%3Ag%3AIzUAAeSwEuZrFq4B&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 21586 Minecraft - Jardin Pale"
     },
@@ -4182,7 +3931,7 @@
      "precio": 89.99,
      "envio": 0.0,
      "total": 89.99,
-     "url": "https://www.ebay.fr/itm/327430471664?_skw=lego+21590&hash=item4c3c607ff0%3Ag%3AypcAAeSwWXVrFaho&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/327430471664?_skw=lego+21590&hash=item4c3c607ff0%3Ag%3AUM0AAeSwdXdrF07N&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Minecraft 21590 La Bataille du Wither"
     }
@@ -4228,6 +3977,43 @@
    "n": "Cute Hamster with a Flower"
   },
   {
+   "id": "31377",
+   "set": "31377",
+   "nombre": "31377 Tortuga con Flor de Nenufar Lego Creator",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE2NTE4fGltYWdlL2pwZWd8YURVMUwyZzBNeTh5T0RReE9UUTFOakl3TkRnek1BfDgwY2UzMmFhZGFiM2FhOWE4NDFiYWY3ZTBiNDk3NTk4ZjljNzE0MWJkM2UwMDVkODE0MGE2YzY1MjVhZDM2NmU",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 10.8,
+     "envio": 2.99,
+     "total": 13.79,
+     "url": "https://www.ebay.fr/itm/198828035501?_skw=lego+31377&hash=item2e4b130dad%3Ag%3AuE8AAeSwRvlrDyuE&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Jeu de construction - LEGO Creator la tortue la fleur de nénuphar 31377 - NEUF"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 14.0,
+     "envio": 2.0,
+     "total": 16.0,
+     "url": "https://www.ebay.fr/itm/336918395736?_skw=lego+31377&hash=item4e71e6bb58%3Ag%3A1s8AAeSwuANrCHgm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 31377 La tortue et la fleur de nénuphar - Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.15,
+     "envio": 2.99,
+     "total": 19.14,
+     "url": "https://www.ebay.fr/itm/257476217396?_skw=lego+31377&hash=item3bf2c74a34%3Ag%3AdpIAAeSw3Hxp7hGA&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "lego creator 3 en 1 Tortue (31377)"
+    }
+   ],
+   "u": "/fr/set/31377-tortuga-con-flor-de-nenufar/",
+   "n": "Turtle with a Water Lily"
+  },
+  {
    "id": "31381",
    "set": "31381",
    "nombre": "31381 Feroz Tiburon con Cofre del Tesoro Lego Creator",
@@ -4256,7 +4042,7 @@
      "precio": 41.13,
      "envio": 12.9,
      "total": 54.03,
-     "url": "https://www.ebay.fr/itm/257837899225?_skw=lego+31381&hash=item3c08561dd9%3Ag%3ADuYAAeSwnJ1rFVx8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/257837899225?_skw=lego+31381&hash=item3c08561dd9%3Ag%3AGm8AAeSweh1rFq4H&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 31381 LEGO Creator - Requin Avec Coffre Au Trésor"
     }
@@ -4293,13 +4079,50 @@
      "precio": 35.86,
      "envio": 12.9,
      "total": 48.76,
-     "url": "https://www.ebay.fr/itm/940082981987?_skw=lego+31382&hash=itemdae14fec63%3Ag%3AC-gAAeSwOrdrFVym&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/940082981987?_skw=lego+31382&hash=itemdae14fec63%3Ag%3AdQ4AAeSwUb9rFq45&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 31382 Creator - Adorables Animaux : Chien Joueur"
     }
    ],
    "u": "/fr/set/31382-simpatidcos-animales-cachorros/",
    "n": "Playful Puppy"
+  },
+  {
+   "id": "40725",
+   "set": "40725",
+   "nombre": "40725: Flores de Cerezo",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDEzNzIzfGltYWdlL2pwZWd8YUdJeUwyZzBZUzh4TmpjeU5qZ3dORGsxTlRFMk5nfGJiMzUzOGYxYTYyZTQ5ZmE5MWM3NTQyYzcyNGE5ZWFjOTJmMDY5MDNiZmEzZGQ4YmRmM2RlN2FkNjc0MmE0YWM",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 7.69,
+     "envio": 3.99,
+     "total": 11.68,
+     "url": "https://www.ebay.fr/itm/840084242420?_skw=lego+40725&hash=itemc398ec3ff4%3Ag%3AdhQAAeSwN6Nq6Fa2&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Set 40725 - Cherry Blossoms"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 14.01,
+     "envio": 2.78,
+     "total": 16.79,
+     "url": "https://www.ebay.fr/itm/366833025506?_skw=lego+40725&hash=item5568f3c1e2%3Ag%3ALs4AAeSwl1VrBIwE&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Iconic 40725 Cherry Blossoms Plantes et fleurs 8+ Boîte"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 12.94,
+     "envio": 3.99,
+     "total": 16.93,
+     "url": "https://www.ebay.fr/itm/407247606393?_skw=lego+40725&hash=item5ed1d95279%3Ag%3AuZ0AAeSwX6dqt9rM&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego réff : 40725 - Kit de Fleurs \" les fleurs de cerisier \" - boite non ouverte"
+    }
+   ],
+   "u": "/fr/set/40725-flores-de-cerezo/",
+   "n": "Cherry Blossoms"
   },
   {
    "id": "42200",
@@ -4432,7 +4255,7 @@
      "precio": 24.25,
      "envio": 12.9,
      "total": 37.15,
-     "url": "https://www.ebay.fr/itm/940130548297?_skw=lego+42678&hash=itemdae425ba49%3Ag%3AoCgAAeSw6WRrFVyF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/940130548297?_skw=lego+42678&hash=itemdae425ba49%3Ag%3AYVMAAeSwiedrFq4K&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 42678 LEGO Friends - Camion Accessoires Pour Animaux"
     },
@@ -4531,6 +4354,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 6.4,
+     "envio": 4.5,
+     "total": 10.9,
+     "url": "https://www.ebay.fr/itm/287650723875?_skw=lego+60479&hash=item42f951b823%3Ai%3A287650723875&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "16x LEGO 60479 Plate 1x12 Yellow | 4514844"
+    },
+    {
+     "tienda": "ebay",
      "precio": 7.0,
      "envio": 4.5,
      "total": 11.5,
@@ -4546,15 +4378,6 @@
      "url": "https://www.ebay.fr/itm/287650718706?_skw=lego+60479&hash=item42f951a3f2%3Ai%3A287650718706&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "20x LEGO 60479 Plate 1x12 Black | 4514845"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 11.0,
-     "envio": 4.5,
-     "total": 15.5,
-     "url": "https://www.ebay.fr/itm/287650717755?_skw=lego+60479&hash=item42f951a03b%3Ai%3A287650717755&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "20x LEGO 60479 Plate 1x12 Dark Bluish Gray | 6133611 4666604"
     }
    ],
    "u": "/fr/set/60479-furgoneta-de-transporte-penitenciario/",
@@ -4617,7 +4440,7 @@
      "precio": 17.92,
      "envio": 12.9,
      "total": 30.82,
-     "url": "https://www.ebay.fr/itm/940084371421?_skw=lego+60487&hash=itemdae1651fdd%3Ag%3AJRgAAeSwv5ZrFVyJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/940084371421?_skw=lego+60487&hash=itemdae1651fdd%3Ag%3AJfAAAeSwDi1rFq4L&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 60487 Ville LEGO - Taxi Jaune"
     },
@@ -4725,21 +4548,21 @@
     },
     {
      "tienda": "ebay",
+     "precio": 46.0,
+     "envio": 6.9,
+     "total": 52.9,
+     "url": "https://www.ebay.fr/itm/900153824469?_skw=lego+75402&hash=itemd1955954d5%3Ag%3AF9oAAeSwwFBrFyPi&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75402 - LE CHASSEUR ARC-170 - Neuf et scellé"
+    },
+    {
+     "tienda": "ebay",
      "precio": 50.62,
      "envio": 5.0,
      "total": 55.62,
      "url": "https://www.ebay.fr/itm/307145512003?_skw=lego+75402&hash=item47834c9443%3Ag%3Ak-kAAeSwHXlpvpm-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 75402 - STARWARS - Le Chasseur ARC-170 Neuf Scellée Star Wars"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.36,
-     "envio": 9.9,
-     "total": 56.26,
-     "url": "https://www.ebay.fr/itm/237228109247?_skw=lego+75402&hash=item373be5adbf%3Ag%3AstsAAeSwPWBrEzQP&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars 75402 ARC-170 Starfighter vaisseau spatial 497 pcs 9+ boîte"
     }
    ],
    "u": "/fr/set/75402-caza-estelas-ac-170/",
@@ -4762,21 +4585,21 @@
     },
     {
      "tienda": "ebay",
+     "precio": 57.9,
+     "envio": 3.58,
+     "total": 61.48,
+     "url": "https://www.ebay.fr/itm/168910416142?_skw=lego+75405&hash=item2753d8690e%3Ag%3A9mEAAeSw9AFrFjm7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75405 Starcruiser, Neuf Scellé"
+    },
+    {
+     "tienda": "ebay",
      "precio": 58.0,
      "envio": 6.0,
      "total": 64.0,
      "url": "https://www.ebay.fr/itm/920188200017?_skw=lego+75405&hash=itemd63f7da451%3Ag%3AwO0AAeSwbDlrCHkO&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75405 Le Starcruiser Home One - Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 63.0,
-     "envio": 3.99,
-     "total": 66.99,
-     "url": "https://www.ebay.fr/itm/407249843102?_skw=lego+75405&hash=item5ed1fb739e%3Ag%3APycAAeSwEFNqZM4D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "lego Star Wars Disney- réff : 75405 \" Home One Starcruiser \" (boite non ouverte)"
     }
    ],
    "u": "/fr/set/75405-crucero-stelar-hogar-uno/",
@@ -4799,9 +4622,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 30.73,
+     "precio": 28.08,
      "envio": 8.9,
-     "total": 39.63,
+     "total": 36.98,
      "url": "https://www.ebay.fr/itm/307276970693?_skw=lego+77250&hash=item478b227ac5%3Ag%3ASFMAAeSwSulq8tw3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Speed Champions Voiture F1 MoneyGram Haas F1 Équipe VF-24 77250 LEGO"
@@ -5192,7 +5015,7 @@
      "precio": 70.67,
      "envio": 12.9,
      "total": 83.57,
-     "url": "https://www.ebay.fr/itm/860204994069?_skw=lego+31161&hash=itemc848368e15%3Ag%3AG6AAAeSwv0FrFV2x&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860204994069?_skw=lego+31161&hash=itemc848368e15%3Ag%3AS3AAAeSwMkxrFq6v&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 31161 LEGO Creator - Dragon Médiéval"
     },
@@ -5312,7 +5135,7 @@
      "precio": 35.86,
      "envio": 12.9,
      "total": 48.76,
-     "url": "https://www.ebay.fr/itm/940140040472?_skw=lego+60456&hash=itemdae4b69118%3Ag%3AKXsAAeSw8KRrFVxk&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/940140040472?_skw=lego+60456&hash=itemdae4b69118%3Ag%3AFrgAAeSwp3drFq3l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 60456 City - Poursuite du bateau-ponton de la Police"
     }
@@ -5429,9 +5252,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 18.19,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 28.18,
      "url": "https://www.juguetilandia.fr/produit/x-120632.htm",
      "stock": true,
      "titulo": null
@@ -5495,6 +5318,33 @@
    "img": "https://cdn.juguetilandia.com/images/articulos/1999965909g00.jpg",
    "ofertas": [
     {
+     "tienda": "ebay",
+     "precio": 75.58,
+     "envio": 0.0,
+     "total": 75.58,
+     "url": "https://www.ebay.fr/itm/227442251998?_skw=lego+60339&hash=item34f49d58de%3Ag%3AoQ8AAeSw9apqYJ-U&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego boite City Stuntz cascadeur arène de Cascade avec Double Looping 60339 NEUF"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 72.46,
+     "envio": 6.0,
+     "total": 78.46,
+     "url": "https://www.ebay.fr/itm/940015695183?_skw=lego+60339&hash=itemdadd4d354f%3Ag%3Aog0AAeSwP75q0Pf%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Boîte Lego City Stuntz 60339"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 83.9,
+     "envio": 0.0,
+     "total": 83.9,
+     "url": "https://www.ebay.fr/itm/335712683999?_skw=lego+60339&hash=item4e2a0907df%3Ag%3A8q4AAOSw5z1nUchC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 60339 City Stuntz L'Arene de Cascade avec Double Looping, Monster Truck ..."
+    },
+    {
      "tienda": "juguetilandia",
      "precio": 89.99,
      "envio": 9.99,
@@ -5524,15 +5374,6 @@
      "titulo": "LEGO 60238 Switch Tracks Aiguillages Neuf & Scellé / New & Sealed"
     },
     {
-     "tienda": "ebay",
-     "precio": 25.31,
-     "envio": 0.0,
-     "total": 25.31,
-     "url": "https://www.ebay.fr/itm/336707881449?_skw=lego+60238&hash=item4e655a89e9%3Ag%3AhAkAAeSwEyNq%7Eeet&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "60238 LEGO® CITY Les aiguillages"
-    },
-    {
      "tienda": "juguetilandia",
      "precio": 17.99,
      "envio": 9.99,
@@ -5549,6 +5390,15 @@
      "url": "https://www.ebay.fr/itm/137590309850?_skw=lego+60238&hash=item20090583da%3Ag%3ALIsAAeSwODlpj48F&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "SET BOITE LEGO CITY NEUF 60238 SWITCH TRACKS RAILS DE TRAIN"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.71,
+     "envio": 8.9,
+     "total": 31.61,
+     "url": "https://www.ebay.fr/itm/900082255578?_skw=lego+60238&hash=itemd1911546da%3Ag%3AtIkAAOSw7Z5dm6Lf&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO City Trains Échanges Ferroviaires 60238 LEGO"
     }
    ],
    "nombre_pais": "Acheter Lego City Changements d’aiguilles 602038",
@@ -5741,9 +5591,9 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 19.0,
+     "precio": 21.0,
      "envio": 3.0,
-     "total": 22.0,
+     "total": 24.0,
      "url": "https://www.ebay.fr/itm/336920052335?_skw=lego+76336&hash=item4e7200026f%3Ag%3AccYAAeSwVJJrCepa&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Marvel 76336 Spider-Man et sa voiture contre Wolverine vénomisé - Neuf"
@@ -5762,7 +5612,7 @@
      "precio": 38.04,
      "envio": 0.0,
      "total": 38.04,
-     "url": "https://www.ebay.fr/itm/189007479314?_skw=lego+76336&hash=item2c01b94212%3Ag%3AHUoAAeSwjvBquyBy&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m0pDgws1Vb%2BDDuNhkg%2BOKVfKsOzArt8%2FrfYQ8Lw7nuHfN%2BRhFBjYcPYDZMuzlZfuZ8fRABKHgk35nGdAP89gbtQBS0TsZxbCvahrtW3PjiWJIWVGcq2st2KhPHSm5WgTbLLi28wkXe5k8DBzAkKNNHb0Mdg2OzwA7jkOsquNB2dIjKht33O5aA1SvI0wviM9gHOK1ecgMENVoadi3ZJioXbJlYAdxbKIqdyWLGGHzYSRtZ7HCM4lckYELLacRK1TiGxqrZNXUvcrkqY1kksqT8vYk2xqGjSVdRujKOe1P9FA%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/189007479314?_skw=lego+76336&hash=item2c01b94212%3Ag%3AHUoAAeSwjvBquyBy&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m0pDgws1Vb%2BDDuNhkg%2BOKVfKsOzArt8%2FrfYQ8Lw7nuHfN%2BRhFBjYcPYDZMuzlZfuZ8fRABKHgk35nGdAP89gbtQBS0TsZxbCvahrtW3PjiWJIWVGcq2st2KhPHSm5WgTaHlhQ498JXcr%2FQFENn9sg%2BU25Y%2FCI2QEet8vGqJ0JJ2oqUvRwCPNDXdq55NBGpsKDq7UMwXCveTp%2BX5TPs8B8FTN2FliS8W0JrBqm8eCzyWKev3128LS3szTVlVNXMMBL1HrEx6T7HQTDy3WSlv%2FtpqBUmpT2lbNujRm6uyajkYg%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Set de construction voiture Spider-Man contre Wolverine venomisé MARVEL 76336"
     }
@@ -5786,15 +5636,6 @@
      "titulo": "LEGO Creator 3 en 1 31146 Camion plateau avec hélicoptère Boîte 7+"
     },
     {
-     "tienda": "ebay",
-     "precio": 25.32,
-     "envio": 0.0,
-     "total": 25.32,
-     "url": "https://www.ebay.fr/itm/336622531610?_skw=lego+31146&hash=item4e6044341a%3Ai%3A336622531610&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "31146 LEGO® CREATOR Remorque de type hélicoptère"
-    },
-    {
      "tienda": "juguetilandia",
      "precio": 17.99,
      "envio": 9.99,
@@ -5811,6 +5652,15 @@
      "url": "https://www.ebay.fr/itm/405827619573?_skw=lego+31146&hash=item5e7d360af5%3Ag%3AdnoAAOSwwcNoE81g&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO CREATOR 31146 CAMION SEMI REMORQUE AVEC HELICOPTERE NEUF"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.06,
+     "envio": 9.99,
+     "total": 36.05,
+     "url": "https://www.ebay.fr/itm/860210000988?_skw=lego+31146&hash=itemc84882f45c%3Ag%3AZYkAAeSw8zNrFXrg&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 31146 Camion Monstre Avec Helicopter 3 en 1 Ensemble - Neuf & Boite"
     }
    ],
    "nombre_pais": "Acheter Lego Creator 3 en 1 Camion plate-forme avec hélicoptère 31146",
@@ -6226,12 +6076,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 72.98,
-     "envio": 0.0,
-     "total": 72.98,
-     "url": "https://www.ebay.fr/itm/336796590463?_skw=lego+43296&hash=item4e6aa4217f%3Ag%3ApDYAAeSwJ5hq%7Edo7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 63.1,
+     "envio": 4.58,
+     "total": 67.68,
+     "url": "https://www.ebay.fr/itm/960284588561?_skw=lego+43296&hash=itemdf956bfa11%3Ag%3AA3MAAeSwxAVrFu0o&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "43296 LEGO® DISNEY Stitch jouet et « peluche » à scrump"
+     "titulo": "LEGO Disney Stitch 43296 Ensemble complet 713 pièces 9+ Boîte"
     }
    ],
    "u": "/fr/set/43296-classic-stitch-y-scrump/",
@@ -6257,7 +6107,7 @@
      "precio": 176.08,
      "envio": 12.9,
      "total": 188.98,
-     "url": "https://www.ebay.fr/itm/940132967933?_skw=lego+43300&hash=itemdae44aa5fd%3Ag%3AE6cAAeSwv0FrFVyE&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/940132967933?_skw=lego+43300&hash=itemdae44aa5fd%3Ag%3A%7EJIAAeSweThrFq4F&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 43300 Disney Winnie l’Ourson - Set De Construction"
     },
@@ -6319,12 +6169,12 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 44.99,
-     "envio": 6.0,
-     "total": 50.99,
-     "url": "https://www.ebay.fr/itm/860199454184?_skw=lego+43286&hash=itemc847e205e8%3Ag%3AanMAAeSw5X5rERqp&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 40.77,
+     "envio": 4.58,
+     "total": 45.35,
+     "url": "https://www.ebay.fr/itm/960284573854?_skw=lego+43286&hash=itemdf956bc09e%3Ag%3ACuMAAeSw8KRrFuyd&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Disney – L’adorable Marie, Les Aristochats (43286)"
+     "titulo": "LEGO Disney 43286 The Aristocats Marie chat 369 pièces 7+ boîte"
     },
     {
      "tienda": "ebay",
@@ -6340,7 +6190,7 @@
      "precio": 47.46,
      "envio": 12.9,
      "total": 60.36,
-     "url": "https://www.ebay.fr/itm/860126365514?_skw=lego+43286&hash=itemc84386c74a%3Ag%3AFmoAAeSwZLVrFVx8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860126365514?_skw=lego+43286&hash=itemc84386c74a%3Ag%3AkmgAAeSwcYNrFq39&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 43286 LEGO Disney - Adorable Minou Des Aristochats"
     }
@@ -6365,21 +6215,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 77.73,
+     "precio": 82.24,
      "envio": 0.0,
-     "total": 77.73,
+     "total": 82.24,
      "url": "https://www.ebay.fr/itm/880175168419?_skw=lego+43292&hash=itemccee873ba3%3Ag%3AlNQAAeSwODFq4s1b&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Disney Princesse Pua 43292, ensemble de 885 pièces"
     },
     {
      "tienda": "ebay",
-     "precio": 77.29,
-     "envio": 13.95,
-     "total": 91.24,
-     "url": "https://www.ebay.fr/itm/366784322911?_skw=lego+43292&hash=item55660c9d5f%3Ag%3Ah24AAeSweM5qMuIZ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 82.32,
+     "envio": 0.0,
+     "total": 82.32,
+     "url": "https://www.ebay.fr/itm/880186030736?_skw=lego+43292&hash=itemccef2cfa90%3Ag%3AhjgAAeSwq6prBFiC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "construction LEGO PUA 43292"
+     "titulo": "LEGO Disney 43292 Pua"
     }
    ],
    "u": "/fr/set/43292-princess-vaiana-pua/",
@@ -6590,12 +6440,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 93.8,
-     "envio": 0.0,
-     "total": 93.8,
-     "url": "https://www.ebay.fr/itm/277971822096?_skw=lego+10427&hash=item40b8696610%3Ag%3ALToAAeSwC4FrFStU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 83.48,
+     "envio": 19.99,
+     "total": 103.47,
+     "url": "https://www.ebay.fr/itm/960124261676?_skw=lego+10427&hash=itemdf8bdd952c%3Ag%3ACsgAAeSwuRxq4Td3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO DUPLO Ma ville 10427 Le train d'aventures interactif - Jouets d'éveil de..."
+     "titulo": "5702017583822 LEGO DUPLO 10427 Interactive Adventure Train Lego"
     }
    ],
    "u": "/fr/set/10427-duplo-tren-aventura-ferroviaria-interactiva/",
@@ -6627,12 +6477,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 30.56,
-     "envio": 10.9,
-     "total": 41.46,
-     "url": "https://www.ebay.fr/itm/900082941147?_skw=lego+10913&hash=itemd1911fbcdb%3Ag%3A2JEAAOSwoP1eiJ13&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 42.52,
+     "envio": 0.0,
+     "total": 42.52,
+     "url": "https://www.ebay.fr/itm/198270654967?_skw=lego+10913&hash=item2e29da19f7%3Ag%3AymsAAeSw171p2PSw&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO Duplo Classique Conteneur De Briques 10913 LEGO"
+     "titulo": "[10913] LEGO LEGO 10913 Duplo Classic La Boîte De Briques Jeu De Construction..."
     }
    ],
    "u": "/fr/set/10913-duplo-classic-caja-de-ladrillos/",
@@ -6760,12 +6610,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 25.0,
-     "envio": 19.99,
-     "total": 44.99,
-     "url": "https://www.ebay.fr/itm/157914747142?_skw=lego+10475&hash=item24c473d106%3Ag%3A8goAAeSw9aNqB%7E9F&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 44.07,
+     "envio": 0.0,
+     "total": 44.07,
+     "url": "https://www.ebay.fr/itm/206582509600?_skw=lego+10475&hash=item301946f020%3Ag%3Ala8AAeSwqchqtycp&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "5702018032022 Blocks DUPLO 10475 3 in 1 Construction Vehicles LEGO"
+     "titulo": "LEGO Jeu de construction de véhicules de chantier DUPLO TOWN 3EN1 10475"
     }
    ],
    "u": "/fr/set/10475-duplo-vehiculos-de-construccion-3-en-1/",
@@ -6797,12 +6647,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 101.9,
-     "envio": 25.0,
-     "total": 126.9,
-     "url": "https://www.ebay.fr/itm/158260172805?_skw=lego+21370&hash=item24d90a9805%3Ag%3AnJcAAeSwRUZqm-iq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 116.14,
+     "envio": 14.5,
+     "total": 130.64,
+     "url": "https://www.ebay.fr/itm/336906155173?_skw=lego+21370&hash=item4e712bf4a5%3Ag%3AkgYAAeSwxkBq%7E12z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO 21370 Ideas E.T. The Extra-Terrestrial 1226 pièces"
+     "titulo": "LEGO 21370 E.T. the Extra-Terrestrial - Neuf scellé"
     }
    ],
    "u": "/fr/set/21370-e-t-el-extraterrestre/",
@@ -6853,6 +6703,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 28.99,
+     "envio": 0.0,
+     "total": 28.99,
+     "url": "https://www.ebay.fr/itm/407416693479?_skw=lego+43013&hash=item5edbed62e7%3Ag%3A7UMAAeSw31BrFmk9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Editions Kylian Mbappé Best 43013 Jeu Construction Foot Constru Série Neuf"
+    },
+    {
+     "tienda": "ebay",
      "precio": 31.9,
      "envio": 3.58,
      "total": 35.48,
@@ -6868,15 +6727,6 @@
      "url": "https://www.ebay.fr/itm/198673079484?_skw=lego+43013&hash=item2e41d69cbc%3Ag%3AnGMAAeSwD7NqumSM&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Editions Kylian Mbappé – Best of 43013"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 41.63,
-     "envio": 0.0,
-     "total": 41.63,
-     "url": "https://www.ebay.fr/itm/880182619024?_skw=lego+43013&hash=itemcceef8eb90%3Ag%3A9VEAAeSwnTlq4tIl&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Editions Kylian Mbappé – Piłkarskie chwile, 490 elementów (43013)"
     }
    ],
    "u": "/fr/set/43013-editions-football-kylian-mbappe-fenomenos-del-futbol/",
@@ -6911,7 +6761,7 @@
      "precio": 35.86,
      "envio": 12.9,
      "total": 48.76,
-     "url": "https://www.ebay.fr/itm/860188840590?_skw=lego+43027&hash=itemc84740128e%3Ag%3AYG4AAeSwPQFrFVyH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/860188840590?_skw=lego+43027&hash=itemc84740128e%3Ag%3ANb4AAeSw0NFrFq4K&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 43027 Éditions Football Vini Jr. – Highlights Soccer"
     }
@@ -6955,6 +6805,43 @@
    ],
    "u": "/fr/set/77071-llama-de-suministros/",
    "n": "Supply Llama"
+  },
+  {
+   "id": "77073",
+   "set": "77073",
+   "nombre": "FORTNITE 77073: Autobús de batalla",
+   "img": "https://media.game.es/COVERV2/3D_L/235/235937.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "url": "https://www.ebay.fr/itm/117489019581?_skw=lego+77073&hash=item1b5ae42abd%3Ag%3AHOkAAeSwAUBq38uu&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Fortnite 77073 : Bus de combat neuf et scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 78.6,
+     "envio": 10.9,
+     "total": 89.5,
+     "url": "https://www.ebay.fr/itm/237209084914?_skw=lego+77073&hash=item373ac363f2%3Ag%3AXIoAAeSwsqZrCDXD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Fortnite 77073 Battle Bus construction 10+ ensemble complet plastique boîte"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 89.9,
+     "envio": 10.9,
+     "total": 100.8,
+     "url": "https://www.ebay.fr/itm/860036827291?_skw=lego+77073&hash=itemc83e30889b%3Ag%3AbYgAAeSwahNqzO2e&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Cadre d'exposition bus de combat LEGO Fortnite, ensemble 77073"
+    }
+   ],
+   "u": "/fr/set/77073-autobus-de-batalla/",
+   "n": "Battle Bus"
   },
   {
    "id": "41716",
@@ -7485,12 +7372,12 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 190.0,
-     "envio": 0.0,
-     "total": 190.0,
-     "url": "https://www.ebay.fr/itm/920117816691?_skw=lego+76454&hash=itemd63b4bad73%3Ag%3A-2YAAeSwSS9q8DRC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 187.8,
+     "envio": 9.9,
+     "total": 197.7,
+     "url": "https://www.ebay.fr/itm/128238842704?_skw=lego+76454&hash=item1ddba17350%3Ag%3ASEIAAeSwTqhrFv0q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO HARRY POTER 76454"
+     "titulo": "LEGO Harry Potter 76454 Poudlard : la tour Principale - NEUF - FR "
     },
     {
      "tienda": "ebay",
@@ -7651,12 +7538,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 159.82,
-     "envio": 8.0,
-     "total": 167.82,
-     "url": "https://www.ebay.fr/itm/327492380534?_skw=lego+21367&hash=item4c40112776%3Ag%3Aw3sAAeSwQY5rEtHt&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 147.34,
+     "envio": 14.5,
+     "total": 161.84,
+     "url": "https://www.ebay.fr/itm/336933047393?_skw=lego+21367&hash=item4e72c64c61%3Ag%3AmpgAAeSwAxxrFyHA&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "LEGO IDEAS 21367 - Fusée lunaire de Tintin - NEUF"
+     "titulo": "LEGO 21367 Tintin Moon Rocket / La fusée de Tintin - Neuf scellé"
     }
    ],
    "u": "/fr/set/21367-ideas-cohete-lunar-de-tintin/",
@@ -7679,25 +7566,72 @@
     },
     {
      "tienda": "ebay",
-     "precio": 68.3,
-     "envio": 14.5,
-     "total": 82.8,
-     "url": "https://www.ebay.fr/itm/336926292834?_skw=lego+21368&hash=item4e725f3b62%3Ag%3A%7E8gAAeSwvqtrEEN7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas 21368 Peanuts: Snoopy's Doghouse - Neuf scellé"
-    },
-    {
-     "tienda": "ebay",
      "precio": 85.57,
      "envio": 19.99,
      "total": 105.56,
      "url": "https://www.ebay.fr/itm/398187343383?_skw=lego+21368&hash=item5cb5d0ae17%3Ag%3AFZ8AAeSwyWFqWceP&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Ideas 21368 Peanuts: Snoopys Doghouse LEGO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 105.65,
+     "envio": 0.0,
+     "total": 105.65,
+     "url": "https://www.ebay.fr/itm/128126159622?_skw=lego+21368&hash=item1dd4ea0b06%3Ag%3A1bIAAeSwgw1qye02&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas 21368 Peanuts : La Niche de Snoopy - Set de Construction Adulte - Déc"
     }
    ],
    "u": "/fr/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
    "n": "Peanuts: Snoopy's Doghouse"
+  },
+  {
+   "id": "10788",
+   "set": "10788",
+   "nombre": "La Casa de Muñecas de Gabby 10788 Juguetes LEGO",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999968770g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 56.39,
+     "envio": 0.0,
+     "total": 56.39,
+     "url": "https://www.ebay.fr/itm/860205998597?_skw=lego+10788&hash=itemc84845e205%3Ag%3AhYAAAeSw8kZrE-lm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Gabby's Dollhouse La maison magique de Gabby idée cadeau - 10788"
+    },
+    {
+     "tienda": "juguetilandia",
+     "precio": 71.99,
+     "envio": 9.99,
+     "total": 81.98,
+     "url": "https://www.juguetilandia.fr/produit/x-123658.htm",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 91.28,
+     "envio": 0.0,
+     "total": 91.28,
+     "url": "https://www.ebay.fr/itm/880175444621?_skw=lego+10788&hash=itemccee8b728d%3Ag%3AzO8AAeSwtbBq4wH3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "La maison pour chat de Gabi, ensemble LEGO de 498 pièces (10788)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 80.87,
+     "envio": 19.99,
+     "total": 100.86,
+     "url": "https://www.ebay.fr/itm/178564927820?_skw=lego+10788&hash=item29934c914c%3Ag%3A%7EiUAAeSw--pqxnp5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "5702017424125 LEGO GABBY'S DOLLHOUSE 10788 GABBY'S DOLLHOUSE Lego"
+    }
+   ],
+   "nombre_pais": "Acheter Maison de poupée Lego Gabby 10788",
+   "u": "/fr/set/10788-la-casa-de-munecas-de-gabby/",
+   "n": "Gabby's Dollhouse"
   },
   {
    "id": "21273",
@@ -7735,43 +7669,6 @@
    ],
    "u": "/fr/set/21273-el-ataque-a-la-aldea-del-globo-de-ghast/",
    "n": "The Ghast Balloon Village Attack"
-  },
-  {
-   "id": "21596",
-   "set": "21596",
-   "nombre": "Minecraft - Ataque del Evocador a la Aldea -",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259189.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 98.54,
-     "envio": 13.95,
-     "total": 112.49,
-     "url": "https://www.ebay.fr/itm/366784261165?_skw=lego+21596&hash=item55660bac2d%3Ag%3ASWIAAeSwh05qMt7a&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "construction Lego attache village des vocateurs 21596"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 114.53,
-     "envio": 0.0,
-     "total": 114.53,
-     "url": "https://www.ebay.fr/itm/128126159628?_skw=lego+21596&hash=item1dd4ea0b0c%3Ag%3Axk0AAeSwTmVqye05&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21596 L'Évocateur a l'Attaque du Village - Jeu 9 ans - Maquettes"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 125.11,
-     "envio": 0.0,
-     "total": 125.11,
-     "url": "https://www.ebay.fr/itm/178537669697?_skw=lego+21596&hash=item2991aca441%3Ag%3A-VcAAeSwrX9qux5J&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k2nvpqyYAkJCLeHRzl5chJDKnHCVIIdx8uFlGyOv%2FMkhZflomC3DwPxBjIt53YScTcg8k5ONzXKx%2F5banosaYbypUv9Wqc5yYkUhUfV3JNRxUyWFevnl9%2Br5GTvtmyzfnj%2B%2BShDu0ZfifO3J%2FRrDuPVMyYXDhjsDjgnJyioV5z0h%2BPKmdyxilXn%2Bn8HYPaoXY3VB34EgQzuh7OO5RiSp8aO%2F0huuswSXtOxAf57ZCV7L7fFrDGEAwHVksdJntFUEUM6lbJvzaBRCiXVOIuP3z3PkTlF8vb2s9Tp2KRNxQClg%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Set de construction de l’attaque du sorcier contre le village MINECRAFT 21596"
-    }
-   ],
-   "u": "/fr/set/21596-minecraft-ataque-del-evocador-a-la-aldea/",
-   "n": "Evoker Village Attack"
   },
   {
    "id": "21592",
@@ -7987,7 +7884,7 @@
      "precio": 24.25,
      "envio": 12.9,
      "total": 37.15,
-     "url": "https://www.ebay.fr/itm/257885970041?_skw=lego+21585&hash=item3c0b339e79%3Ag%3AHSgAAeSwxKprFV2f&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/257885970041?_skw=lego+21585&hash=item3c0b339e79%3Ag%3AIcQAAeSwv5ZrFq4J&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO 21585 Minecraft - Ferme De Poules"
     }
@@ -8115,12 +8012,12 @@
     },
     {
      "tienda": "ebay",
-     "precio": 33.98,
-     "envio": 0.0,
-     "total": 33.98,
-     "url": "https://www.ebay.fr/itm/237070960227?_skw=lego+71854&hash=item373287c663%3Ag%3A08cAAeSw0VBq0jNr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "precio": 29.0,
+     "envio": 5.0,
+     "total": 34.0,
+     "url": "https://www.ebay.fr/itm/920192175818?_skw=lego+71854&hash=itemd63fba4eca%3Ag%3Ab%7EoAAeSwgfZrCeqD&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
-     "titulo": "71854 LEGO® NINJAGO"
+     "titulo": "LEGO Ninjago 71854 La mission du robot Cole et du dragon Zane - Neuf"
     }
    ],
    "u": "/fr/set/71854-meca-de-mision-de-cole-y-zane-dragon/",
@@ -8143,62 +8040,25 @@
     },
     {
      "tienda": "ebay",
+     "precio": 159.9,
+     "envio": 0.0,
+     "total": 159.9,
+     "url": "https://www.ebay.fr/itm/267866282084?_skw=lego+75646&hash=item3e5e131864%3Ag%3AudcAAeSw3Q5rFwi8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO ONE PIECE 75646 LE NAVIRE DE LA MARINE DE GARP NEUF ET SCELLÉ"
+    },
+    {
+     "tienda": "ebay",
      "precio": 142.75,
      "envio": 25.0,
      "total": 167.75,
      "url": "https://www.ebay.fr/itm/158221807274?_skw=lego+75646&hash=item24d6c12eaa%3Ag%3A-rsAAeSw92lqjWvk&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Lego Netflix One Piece Garp's Marine Cuirassé 75646"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 163.89,
-     "envio": 17.98,
-     "total": 181.87,
-     "url": "https://www.ebay.fr/itm/407234672840?_skw=lego+75646&hash=item5ed113f8c8%3Ag%3AfgMAAeSwAbdqcvCZ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 75646 One Piece Garps cuirassé naval kit neuf emballage d'origine"
     }
    ],
    "u": "/fr/set/75646-barco-de-la-marina-de-garp/",
    "n": "Garp's Marine Battleship"
-  },
-  {
-   "id": "75640",
-   "set": "75640",
-   "nombre": "One Piece - Restaurante Flotante Baratie -",
-   "img": "https://media.game.es/COVERV2/3D_L/245/245460.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 208.7,
-     "envio": 10.0,
-     "total": 218.7,
-     "url": "https://www.ebay.fr/itm/336928096626?_skw=lego+75640&hash=item4e727ac172%3Ag%3AtTgAAeSw67Fq7tFe&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ONE PIECE 75640 The Baratie Floating Restaurant avec figurines (boîte)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 219.1,
-     "envio": 4.58,
-     "total": 223.68,
-     "url": "https://www.ebay.fr/itm/800978053756?_skw=lego+75640&hash=itemba7e032a7c%3Ag%3Aks8AAeSwdx9rCxbK&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO One Piece 75640 The Baratie Floating Restaurant 3402 pcs 18+ boîte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 224.3,
-     "envio": 9.9,
-     "total": 234.2,
-     "url": "https://www.ebay.fr/itm/366673041705?_skw=lego+75640&hash=item555f6a9929%3Ag%3Aq4IAAeSwABRqqs3s&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO One Piece 75640 The Baratie Floating Restaurant 3402 pcs. Colissimo svp"
-    }
-   ],
-   "u": "/fr/set/75640-restaurante-flotante-baratie/",
-   "n": "The Baratie Floating Restaurant"
   },
   {
    "id": "60442",
@@ -8245,15 +8105,6 @@
    "ofertas": [
     {
      "tienda": "ebay",
-     "precio": 37.09,
-     "envio": 5.49,
-     "total": 42.58,
-     "url": "https://www.ebay.fr/itm/128235479315?_skw=lego+72151&hash=item1ddb6e2113%3Ag%3AkhwAAeSwIbdrFHut&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Neuf - Lego pokemon - 72151 - Evoli"
-    },
-    {
-     "tienda": "ebay",
      "precio": 40.22,
      "envio": 2.78,
      "total": 43.0,
@@ -8269,6 +8120,15 @@
      "url": "https://www.ebay.fr/itm/318348514826?_skw=lego+72151&hash=item4a1f0cd60a%3Ag%3Afj0AAeSwYoJrBVXb&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Etui Acrylique pour Lego Pokemon 72151 Evoli Set"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.0,
+     "envio": 3.49,
+     "total": 48.49,
+     "url": "https://www.ebay.fr/itm/860143664005?_skw=lego+72151&hash=itemc8448ebb85%3Ag%3AoHwAAeSwgI9q-JC4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Pokémon Evoli 72151 Neuf"
     }
    ],
    "u": "/fr/set/72151-eevee/",
@@ -8322,7 +8182,7 @@
      "precio": 40.99,
      "envio": 11.99,
      "total": 52.98,
-     "url": "https://www.ebay.fr/itm/318739936530?_skw=lego+72160&hash=item4a36617512%3Ag%3AZ4AAAeSw289rBVXd&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/318739936530?_skw=lego+72160&hash=item4a36617512%3Ag%3AZ4AAAeSw289rBVXd&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mlmbo3eukIvPZ2pl4ejeDU%2FGgzWOSQ4q9KnJ9gpG%2ByVsh%2F063QzHuDPQSRZ7Dg2cag7OeVi4cxs5nrnzCjw6xlHiBWLX4qgTJEPF3Ofk04vmgXrwAVLnA2WYaE0G0SyVLrIunSO03Nea3ifQfF0jpytSgzidMLjqimTGt5EPyU%2Bc9QPotiDA3cdROvJtpmMYqdMQ75k788SVkso3dwz63ZoygotNlwm5%2Bksticx7kg90c%2FvJOQWTqulscq2FFefVSD%2FhXCn2t6L9o%2FPwL2qA8i97mtw8m%2BWQ%2FGi0Dnq2DjSw%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Etui Acrylique pour Lego Pokemon 72160 Arcanine Set"
     },
@@ -8349,43 +8209,6 @@
    "n": "Arcanine"
   },
   {
-   "id": "42695",
-   "set": "42695",
-   "nombre": "Remolque para Caballo y Potrillo -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5NzE0fGltYWdlL2pwZWd8YUdSa0wyaGlaQzh5T0RReE9UWXpPREl6TVRBM01BfDkxNjFlMDEyMjNkNjI2YmE2Nzk4NmZmOTI2MGFjZDk1NTk3ZDBkYTQwYzIwNzIxNmY4YzNmMjRiYzliZTMwNzU",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 40.08,
-     "envio": 0.0,
-     "total": 40.08,
-     "url": "https://www.ebay.fr/itm/880175941338?_skw=lego+42695&hash=itemccee9306da%3Ag%3AKR4AAeSwjINq5Jml&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Ensemble LEGO Friends Remorque Cheval et Poulain 279 pièces (42695)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 35.86,
-     "envio": 12.9,
-     "total": 48.76,
-     "url": "https://www.ebay.fr/itm/940082982055?_skw=lego+42695&hash=itemdae14feca7%3Ag%3ADYEAAeSw89drFVyl&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 42695 LEGO Friends Remorque Pour Cheval Et Poulain"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.75,
-     "envio": 19.99,
-     "total": 49.74,
-     "url": "https://www.ebay.fr/itm/157914743794?_skw=lego+42695&hash=item24c473c3f2%3Ag%3AeaMAAeSwXSNqB%7E3R&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "5702018033265 Blocks Friends 42695 Horse and Baby Foal Trailer LEGO"
-    }
-   ],
-   "u": "/fr/set/42695-remolque-para-caballo-y-potrillo/",
-   "n": "Horse & Baby Foal Trailer"
-  },
-  {
    "id": "77243",
    "set": "77243",
    "nombre": "SPEED CHAMPIONS 77243: Coche de Carreras Oracle Red Bull Racing RB20 F1®",
@@ -8402,21 +8225,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 26.9,
-     "envio": 0.0,
-     "total": 26.9,
-     "url": "https://www.ebay.fr/itm/267846664408?_skw=lego+77243&hash=item3e5ce7c0d8%3Ag%3AmnQAAeSwmOFqPkQ%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO SPEED CHAMPIONS 77243 VOITURE F1 ORACLE RED BULL NEUF ET SCELLÉ"
-    },
-    {
-     "tienda": "ebay",
      "precio": 23.57,
      "envio": 4.4,
      "total": 27.97,
      "url": "https://www.ebay.fr/itm/327492482160?_skw=lego+77243&hash=item4c4012b470%3Ag%3AGwoAAeSwp5NrEulp&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Lego 77243 - Voiture F1 Oracle Red Bull Racing RB20"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.8,
+     "envio": 3.58,
+     "total": 29.38,
+     "url": "https://www.ebay.fr/itm/318938586465?_skw=lego+77243&hash=item4a42389d61%3Ag%3ATbcAAeSw%7EDpqvSLk&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77243 Voiture de course F1® Oracle Red Bull Racing RB20"
     }
    ],
    "u": "/fr/set/77243-coche-de-carreras-oracle-red-bull-racing-rb20-f1/",
@@ -8513,9 +8336,9 @@
     },
     {
      "tienda": "ebay",
-     "precio": 21.45,
+     "precio": 20.38,
      "envio": 3.5,
-     "total": 24.95,
+     "total": 23.88,
      "url": "https://www.ebay.fr/itm/168892715728?_skw=lego+77255&hash=item2752ca52d0%3Ag%3AgUoAAeSwyIJq5SNY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Lego Speed Champions 77255 - Flash McQueen - Neuf"
@@ -8587,21 +8410,21 @@
     },
     {
      "tienda": "ebay",
-     "precio": 60.18,
-     "envio": 0.0,
-     "total": 60.18,
-     "url": "https://www.ebay.fr/itm/128126155132?_skw=lego+77005&hash=item1dd4e9f97c%3Ag%3AewMAAeSwRJlqyez3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Sonic the Hedgehog 77005 Knuckles contre l'Egg Crusher de Dr. Eggman - Jeu"
-    },
-    {
-     "tienda": "ebay",
      "precio": 66.35,
      "envio": 0.0,
      "total": 66.35,
      "url": "https://www.ebay.fr/itm/900150364054?_skw=lego+77005&hash=itemd195248796%3Ag%3AGXwAAeSw0kFrFVKL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "Lego Sonic 77005 - Knuckles Vs. Il Mech Uova Crusher Del Dr. Eggman"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 69.25,
+     "envio": 0.0,
+     "total": 69.25,
+     "url": "https://www.ebay.fr/itm/960209702171?_skw=lego+77005&hash=itemdf90f54d1b%3Ag%3Aj7UAAeSw2lVouWRR&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Sonic 77005 Sonic The Hedgehog Knuckles Vs. Il Mech Egg Crusher Du Dr. Egg"
     }
    ],
    "u": "/fr/set/77005-sonic-knuckles-vs-meca-egg-crusher-del-dr-eggman/",
@@ -8661,21 +8484,21 @@
     },
     {
      "tienda": "ebay",
+     "precio": 28.99,
+     "envio": 0.0,
+     "total": 28.99,
+     "url": "https://www.ebay.fr/itm/407416696909?_skw=lego+77254&hash=item5edbed704d%3Ag%3A8I4AAeSwzPNrFmni&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions Ferrari SF90 XX Stradale 77254 Voiture Construction 7725"
+    },
+    {
+     "tienda": "ebay",
      "precio": 32.98,
      "envio": 0.0,
      "total": 32.98,
      "url": "https://www.ebay.fr/itm/336796589713?_skw=lego+77254&hash=item4e6aa41e91%3Ag%3AywcAAeSwozdq0jNt&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "77254 LEGO® SPEED CHAMPIONS Ferrari SF90 XX Stradale voiture de sport (77254)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 35.54,
-     "envio": 0.0,
-     "total": 35.54,
-     "url": "https://www.ebay.fr/itm/287783749383?_skw=lego+77254&hash=item43013f8707%3Ag%3ArwkAAeSwkF5rFcLC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions Voiture De Course Ferrari SF90 XX Stradale 77254"
     }
    ],
    "u": "/fr/set/77254-speed-champions-coche-deportivo-ferrari-sf90-xx-stradale/",
@@ -8939,43 +8762,6 @@
    ],
    "u": "/fr/set/77257-speed-champions-mclaren-w1/",
    "n": "McLaren W1"
-  },
-  {
-   "id": "77260",
-   "set": "77260",
-   "nombre": "Speed Champions - Toyota Supra MK4 de A Todo Gas -",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259199.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 21.49,
-     "envio": 3.5,
-     "total": 24.99,
-     "url": "https://www.ebay.fr/itm/168827384041?_skw=lego+77260&hash=item274ee570e9%3Ag%3AvJ0AAeSwgGdq5Q78&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 77260 Speed Champions La Toyota Supra MK4 de Fast and Furious - Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 23.57,
-     "envio": 4.4,
-     "total": 27.97,
-     "url": "https://www.ebay.fr/itm/327492479052?_skw=lego+77260&hash=item4c4012a84c%3Ag%3AdH0AAeSwPjFrEugz&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 77260 Speed Champions La Toyota Supra MK4 de Fast and Furious - Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.77,
-     "envio": 2.78,
-     "total": 31.55,
-     "url": "https://www.ebay.fr/itm/287769996139?_skw=lego+77260&hash=item43006dab6b%3Ag%3AR7AAAeSw6mZrDbHR&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "77260 LEGO® SPEED CHAMPIONS The Fast and The Furious Toyota Supra MK4, Set de"
-    }
-   ],
-   "u": "/fr/set/77260-speed-champions-toyota-supra-mk4-de-a-todo-gas/",
-   "n": "Fast & Furious Toyota Supra MK4"
   },
   {
    "id": "77239",
@@ -9349,7 +9135,7 @@
      "precio": 20.01,
      "envio": 3.58,
      "total": 23.59,
-     "url": "https://www.ebay.fr/itm/840179701588?_skw=lego+75443&hash=itemc39e9cd754%3Ag%3Ab0wAAeSwVbdrBIq4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "url": "https://www.ebay.fr/itm/840200701075?_skw=lego+75443&hash=itemc39fdd4493%3Ag%3Ab0wAAeSwVbdrBIq4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75443 Grogu’s Homestead Maison à construire 107 pièces 4+"
     }
@@ -9550,6 +9336,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 35.02,
+     "envio": 4.2,
+     "total": 39.22,
+     "url": "https://www.ebay.fr/itm/287785825212?_skw=lego+75439&hash=item43015f33bc%3Ag%3A2lAAAeSwJZRrFygX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars 75439 - Buste Dark Vador / Darth Vader - Neuf Scellé"
+    },
+    {
+     "tienda": "ebay",
      "precio": 40.0,
      "envio": 5.0,
      "total": 45.0,
@@ -9565,56 +9360,10 @@
      "url": "https://www.ebay.fr/itm/307308172408?_skw=lego+75439&hash=item478cfe9478%3Ag%3Awd8AAeSw6eRrC-zp&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO Star Wars 75439 Buste de Dark Vador Set de Construction Adulte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 59.07,
-     "envio": 12.9,
-     "total": 71.97,
-     "url": "https://www.ebay.fr/itm/940084367804?_skw=lego+75439&hash=itemdae16511bc%3Ag%3AWmYAAeSws0VrFVyG&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 75439 Star Wars - Buste De Darth Vader"
     }
    ],
    "u": "/fr/set/75439-darth-vader-bust-star-wars/",
    "n": "Darth Vader Bust"
-  },
-  {
-   "id": "75411",
-   "set": "75411",
-   "nombre": "Star Wars TM Meca de Darth Maul",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242961.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 12.99,
-     "envio": 5.25,
-     "total": 18.24,
-     "url": "https://www.ebay.fr/itm/366835473318?_skw=lego+75411&hash=item5569191ba6%3Ag%3A8UgAAeSw5LNrBdK3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "BOITE LEGO SET VAISSEAU STAR WARS 75411 Armure de dark maul darth maul mech"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 15.9,
-     "envio": 4.0,
-     "total": 19.9,
-     "url": "https://www.ebay.fr/itm/206123501940?_skw=lego+75411&hash=item2ffdeb0974%3Ag%3ARrwAAeSwO0ZpNz6i&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO - STAR WARS : DARTH MAUL MECH / 75411 Neuf Scellée"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 21.98,
-     "envio": 0.0,
-     "total": 21.98,
-     "url": "https://www.ebay.fr/itm/267738674480?_skw=lego+75411&hash=item3e5677f530%3Ag%3A35wAAeSw4htq%7Eb29&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "75411 LEGO® STAR WARS™ Barth Maul Mech"
-    }
-   ],
-   "u": "/fr/set/75411-tm-meca-de-darth-maul/",
-   "n": "Darth Maul Mech"
   },
   {
    "id": "75328",
@@ -9758,11 +9507,75 @@
    "n": "Baby Rocket's Ship"
   },
   {
+   "id": "72050",
+   "set": "72050",
+   "nombre": "Super Mario - Mario Kart: Luigi y Mach 8 -",
+   "img": "https://media.game.es/COVERV2/3D_L/258/258460.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 166.06,
+     "envio": 6.28,
+     "total": 172.34,
+     "url": "https://www.ebay.fr/itm/840131917165?_skw=lego+72050&hash=itemc39bc3b56d%3Ag%3AtWsAAeSwuQNq-fO1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Super Mario 72050 - Luigi et Proto 8"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 201.05,
+     "envio": 19.99,
+     "total": 221.04,
+     "url": "https://www.ebay.fr/itm/178321295204?_skw=lego+72050&hash=item2984c70764%3Ag%3AiYIAAeSw9ZVqWcdd&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Super Mario 72050 Mario Kart - Luigi i Mach 8 Blocks LEGO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 223.63,
+     "envio": 0.0,
+     "total": 223.63,
+     "url": "https://www.ebay.fr/itm/128188917095?_skw=lego+72050&hash=item1dd8a7a567%3Ag%3AuEQAAeSw-b5q9IfM&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Mario 72050 Mario Kart : Luigi et Proto 8 - Set pour Adulte - Figurin"
+    }
+   ],
+   "u": "/fr/set/72050-mario-kart-luigi-y-mach-8/",
+   "n": "Mario Kart – Luigi & Mach 8"
+  },
+  {
    "id": "71409",
    "set": "71409",
    "nombre": "Super Mario - Set de Expansión: Desafío en las nubes del Gran Spike -",
    "img": "https://cdn.juguetilandia.com/images/articulos/1999965898g00.jpg",
    "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 43.9,
+     "envio": 0.0,
+     "total": 43.9,
+     "url": "https://www.ebay.fr/itm/226977923640?_skw=lego+71409&hash=item34d8f04238%3Ag%3AYtUAAeSwqmZosMhi&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Mario 71409 Kit d'extension - Le défi du Maxi-Spike sur un nuage -..."
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.41,
+     "envio": 0.0,
+     "total": 45.41,
+     "url": "https://www.ebay.fr/itm/267759046785?_skw=lego+71409&hash=item3e57aed081%3Ag%3Am%7EIAAOSwFcln8UOH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "♣ LEGO SUPER MARIO 71409 - LE DEFI DU MAXI SPIKE SUR UN NUAGE - NEUF NEW ♣"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 40.0,
+     "envio": 8.0,
+     "total": 48.0,
+     "url": "https://www.ebay.fr/itm/267490573452?_skw=lego+71409&hash=item3e47ae3c8c%3Ag%3AA9sAAeSwMjFpJYjo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Mario Ensemble d’Extension Le défi du Maxi-Spike sur un nuage 71409"
+    },
     {
      "tienda": "juguetilandia",
      "precio": 41.99,
@@ -9776,6 +9589,265 @@
    "nombre_pais": "Acheter Lego Super Mario Expansion Set : Big Spike Cloud Challenge 71409",
    "u": "/fr/set/71409-set-de-expansion-desafio-en-las-nubes-del-gran-spike/",
    "n": "Big Spike's Cloudtop Challenge"
+  },
+  {
+   "id": "76343",
+   "set": "76343",
+   "nombre": "Superhéroes - Batalla Legendaria: Hulkbuster vs. Hulk -",
+   "img": "https://media.game.es/COVERV2/3D_L/251/251577.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 42.3,
+     "envio": 3.58,
+     "total": 45.88,
+     "url": "https://www.ebay.fr/itm/398204682702?_skw=lego+76343&hash=item5cb6d941ce%3Ag%3AJ6gAAeSwizZqYRsE&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel: Epic Battle: Hulkbuster vs. The Hulk (76343) Boite Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.0,
+     "envio": 6.0,
+     "total": 51.0,
+     "url": "https://www.ebay.fr/itm/920188199926?_skw=lego+76343&hash=itemd63f7da3f6%3Ag%3AXa4AAeSwu2prCHgU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel 76343 Le combat légendaire entre Hulkbuster et Hulk - Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 66.41,
+     "envio": 0.0,
+     "total": 66.41,
+     "url": "https://www.ebay.fr/itm/840130464665?_skw=lego+76343&hash=itemc39bad8b99%3Ag%3AxTEAAeSwfVdq-Wx0&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Epic Battle: Hulkbuster vs. The Hulk 76343"
+    }
+   ],
+   "u": "/fr/set/76343-superheroes-batalla-legendaria-hulkbuster-vs-hulk/",
+   "n": "Epic Battle: Hulkbuster vs. The Hulk"
+  },
+  {
+   "id": "76341",
+   "set": "76341",
+   "nombre": "Superhéroes - Groot con Traje de Saqueador -",
+   "img": "https://media.game.es/COVERV2/3D_L/251/251541.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 47.5,
+     "envio": 4.58,
+     "total": 52.08,
+     "url": "https://www.ebay.fr/itm/407414624072?_skw=lego+76341&hash=item5edbcdcf48%3Ag%3AV%7E8AAeSwFDxrFTRx&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel Super Heroes 76341 Ravager Jumpsuit Groot 604 pcs 10+ Boîte"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 74.9,
+     "envio": 0.0,
+     "total": 74.9,
+     "url": "https://www.ebay.fr/itm/397455028980?_skw=lego+76341&hash=item5c8a2a72f4%3Ag%3AhRUAAeSwLDFqX8M9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO MARVEL SUPER HEROES 76341 - GROOT EN COSTUME DE RAVAGER"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 57.96,
+     "envio": 25.0,
+     "total": 82.96,
+     "url": "https://www.ebay.fr/itm/336409791277?_skw=lego+76341&hash=item4e53960b2d%3Ag%3AK48AAeSw9ABqYTMC&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 76341 Marvel Groot en combinaison de Ravager"
+    }
+   ],
+   "u": "/fr/set/76341-superheroes-groot-con-traje-de-saqueador/",
+   "n": "Ravager Jumpsuit Groot"
+  },
+  {
+   "id": "76320",
+   "set": "76320",
+   "nombre": "Superhéroes - Iron Man y Máquina de Guerra vs. Drones de Hammer -",
+   "img": "https://media.game.es/COVERV2/3D_L/244/244785.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 19.0,
+     "envio": 4.0,
+     "total": 23.0,
+     "url": "https://www.ebay.fr/itm/336920058012?_skw=lego+76320&hash=item4e7200189c%3Ag%3Au48AAeSwP39rCeuU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel 76320 Iron Man et War Machine contre les drones de Hammer - Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.99,
+     "envio": 5.5,
+     "total": 23.49,
+     "url": "https://www.ebay.fr/itm/147669325721?_skw=lego+76320&hash=item2261c71799%3Ag%3A-CQAAeSwDDxq7gW4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "BOITE SET LEGO MARVEL AVENGERS 76320 iron Man & War Machine vs. Hammer Drones"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 30.18,
+     "envio": 14.95,
+     "total": 45.13,
+     "url": "https://www.ebay.fr/itm/158062505610?_skw=lego+76320&hash=item24cd426e8a%3Ag%3AyncAAeSw%7E6FrFBEH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Gadget - Lego: 76320 - Super Heroes Marvel - Iron Man E War Machine Contro I Dro"
+    }
+   ],
+   "u": "/fr/set/76320-superheroes-iron-man-y-maquina-de-guerra-vs-drones-de-hammer/",
+   "n": "Iron Man & War Machine vs. Hammer Drones"
+  },
+  {
+   "id": "76315",
+   "set": "76315",
+   "nombre": "Superhéroes - Laboratorio de Iron Man: Sala de Armaduras -",
+   "img": "https://media.game.es/COVERV2/3D_L/240/240174.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 52.99,
+     "envio": 6.5,
+     "total": 59.49,
+     "url": "https://www.ebay.fr/itm/147689585179?_skw=lego+76315&hash=item2262fc3a1b%3Ag%3AT0UAAeSwjIBrAEkW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "BOITE LEGO MARVEL AVENGERS 76315 Le laboratoire d’Iron Man la salle des armures"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 57.0,
+     "envio": 5.0,
+     "total": 62.0,
+     "url": "https://www.ebay.fr/itm/336920052392?_skw=lego+76315&hash=item4e720002a8%3Ag%3Afh0AAeSwyv9rCepa&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel 76315 Le laboratoire d’Iron Man : la salle des armures - Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.0,
+     "envio": 9.9,
+     "total": 68.9,
+     "url": "https://www.ebay.fr/itm/960058357211?_skw=lego+76315&hash=itemdf87eff5db%3Ag%3ANZQAAeSw8UdpxGIr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "lego neuf 76315 Marvel Iron Man Laboratory Hall Of Armour New"
+    }
+   ],
+   "u": "/fr/set/76315-superheroes-laboratorio-de-iron-man-sala-de-armaduras/",
+   "n": "Iron Man's Laboratory: Hall of Armor"
+  },
+  {
+   "id": "76339",
+   "set": "76339",
+   "nombre": "Superhéroes - Los 4 Fantásticos: H.E.R.B.I.E. -",
+   "img": "https://media.game.es/COVERV2/3D_L/261/261137.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 72.98,
+     "envio": 0.0,
+     "total": 72.98,
+     "url": "https://www.ebay.fr/itm/336796606808?_skw=lego+76339&hash=item4e6aa46158%3Ag%3A1ecAAeSwDRVq%7Eeex&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "76339 LEGO® MARVEL SUPER HEROES The Fantastic Four H.E.R.B.I.E., kit de"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 80.39,
+     "envio": 0.0,
+     "total": 80.39,
+     "url": "https://www.ebay.fr/itm/880155049908?_skw=lego+76339&hash=itemcced543fb4%3Ag%3ASQQAAeSwfPZrCH8i&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO SUPER HÉROS 76339 V29"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 77.27,
+     "envio": 13.95,
+     "total": 91.22,
+     "url": "https://www.ebay.fr/itm/366784232127?_skw=lego+76339&hash=item55660b3abf%3Ag%3AhV0AAeSwGEZqmDHB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "construction Lego les quatre fantastiques h.e.r.b.i.e. 76339"
+    }
+   ],
+   "u": "/fr/set/76339-superheroes-los-4-fantasticos-h-e-r-b-i-e/",
+   "n": "The Fantastic Four H.E.R.B.I.E."
+  },
+  {
+   "id": "76347",
+   "set": "76347",
+   "nombre": "Superhéroes - Quinjet de Avengers: Doomsday -",
+   "img": "https://media.game.es/COVERV2/3D_L/263/263813.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 50.0,
+     "envio": 4.5,
+     "total": 54.5,
+     "url": "https://www.ebay.fr/itm/840128383920?_skw=lego+76347&hash=itemc39b8dcbb0%3Ag%3ABUkAAeSwV7Vq-Hn%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO MARVEL 76347 - Avengers Doomsday Le Quinjet"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 60.0,
+     "envio": 0.0,
+     "total": 60.0,
+     "url": "https://www.ebay.fr/itm/137989357215?_skw=lego+76347&hash=item2020ce7e9f%3Ag%3ALgAAAeSwqeNrFS33&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel 76347 Avengers Quinjet 433 pièces 4 Figurines Neuf Scellé"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 64.98,
+     "envio": 0.0,
+     "total": 64.98,
+     "url": "https://www.ebay.fr/itm/336831391337?_skw=lego+76347&hash=item4e6cb72669%3Ag%3A4NEAAeSwQVtq2iYx&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "76347 LEGO® MARVEL SUPER HEROES Avengers: Doomsday Quinjet, kit de collection"
+    }
+   ],
+   "u": "/fr/set/76347-superheroes-quinjet-de-avengers-doomsday/",
+   "n": "Avengers: Doomsday Quinjet"
+  },
+  {
+   "id": "76322",
+   "set": "76322",
+   "nombre": "Superhéroes - Thor de Vengadores: Endgame vs. Chitauri -",
+   "img": "https://media.game.es/COVERV2/3D_L/244/244787.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 47.5,
+     "envio": 5.0,
+     "total": 52.5,
+     "url": "https://www.ebay.fr/itm/336326369302?_skw=lego+76322&hash=item4e4e9d2016%3Ag%3Am%7EwAAeSw6fpqyQzP&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO  Marvel 76322 - Avengers : Endgame Thor Contre Chitauri"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.0,
+     "envio": 4.5,
+     "total": 53.5,
+     "url": "https://www.ebay.fr/itm/177651712165?_skw=lego+76322&hash=item295cde00a5%3Ag%3ARQMAAeSwS31pNIpq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego MARVEL 76322 AVENGERS : Endgame Thor contre Chitauri /8+"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 64.24,
+     "envio": 0.0,
+     "total": 64.24,
+     "url": "https://www.ebay.fr/itm/336886611228?_skw=lego+76322&hash=item4e7001bd1c%3Ag%3ASlIAAeSwX3Fq8DdR&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Marvel 76322 Avengers Endgame Thor vs. Chitauri 373 pcs 8+ Boîte"
+    }
+   ],
+   "u": "/fr/set/76322-superheroes-thor-de-vengadores-endgame-vs-chitauri/",
+   "n": "Avengers: Endgame Thor vs. Chitauri"
   },
   {
    "id": "42169",
@@ -9804,33 +9876,6 @@
    "img": "https://cdn.juguetilandia.com/images/articulos/1999974129g00.jpg",
    "ofertas": [
     {
-     "tienda": "ebay",
-     "precio": 37.09,
-     "envio": 3.58,
-     "total": 40.67,
-     "url": "https://www.ebay.fr/itm/407161459073?_skw=lego+42173&hash=item5eccb6d181%3Ag%3AHoAAAeSwIwJqKutt&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42173 -Hypercar Koenigsegg Jesko Absolut Grise - Voiture de Sport"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 37.1,
-     "envio": 3.58,
-     "total": 40.68,
-     "url": "https://www.ebay.fr/itm/820369155848?_skw=lego+42173&hash=itembf01cfe708%3Ag%3AVy0AAeSwitdq%7EaCB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic Koenigsegg Jesko Absolute Set 42173 NEW BOXED SEALED"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 48.54,
-     "envio": 3.99,
-     "total": 52.53,
-     "url": "https://www.ebay.fr/itm/407251422491?_skw=lego+42173&hash=item5ed2138d1b%3Ag%3AgQEAAeSwRI5qKCKe&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO technic réff : 42173 - voiture Koenigsegg Jesko Absolut - boîte non ouverte"
-    },
-    {
      "tienda": "juguetilandia",
      "precio": 49.85,
      "envio": 9.99,
@@ -9842,7 +9887,7 @@
    ],
    "nombre_pais": "Acheter Lego Technic Hypercar Koenigsegg Jesko Absolut Grey 42173",
    "u": "/fr/set/42173-hipercoche-koenigsegg-jesko-absolut-gris/",
-   "n": "Koenigsegg Jesko Absolut Grey Hypercar"
+   "n": "Koenigsegg Jesko Absolut Grey"
   },
   {
    "id": "42171",
@@ -9912,9 +9957,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-112278.htm",
      "stock": true,
      "titulo": null
@@ -10063,43 +10108,6 @@
    "nombre_pais": "Acheter Lego Centre de table de Noël",
    "u": "/fr/set/n-lego-centro-de-mesa-navide-o-centro-de-mesa-navideno/",
    "n": "Acheter Lego Centre de table de Noël"
-  },
-  {
-   "id": "60481",
-   "set": "60481",
-   "nombre": "City - Vehículos: Furgoneta de Policía -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1Mjc1fGltYWdlL2pwZWd8YURrNUwyZzNPQzh5T0RReE9EazNPVEV6TlRVeE9BfGQ3YjE5ZTFiYzIyOWIyNzEzMGU1YjEwOGZiMWUwODM4YWM0MDUzOWM1NjE5ZGI3MWUyYmJjOWE1ZTk4OGM1Nzg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 3.99,
-     "envio": 2.9,
-     "total": 6.89,
-     "url": "https://www.ebay.fr/itm/800902733600?_skw=lego+60481&hash=itemba7985df20%3Ag%3AR7YAAeSw6l9q9G2P&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lot x12 LEGO 60481 Pente 2x1x2 Bleu foncé (Dark Blue)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 4.99,
-     "envio": 2.9,
-     "total": 7.89,
-     "url": "https://www.ebay.fr/itm/800960561930?_skw=lego+60481&hash=itemba7cf8430a%3Ag%3A2RMAAeSwQa5rBYg1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lot x20 LEGO 60481 Pente 2x1x2 Gris foncé (Dark Bluish Gray)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 7.49,
-     "envio": 3.1,
-     "total": 10.59,
-     "url": "https://www.ebay.fr/itm/267146434536?_skw=lego+60481&hash=item3e332b17e8%3Ag%3ANRMAAOSw7Ulno2Dv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nW3vNeGF62EJLTH2OLBMzO7ovJg%2FS0H2qFI79vauQWO2HWdF6yjDb5vgiKogdkazkF5JOK9apTXqWsXTjYGz%2BzBSWvl4WshIx2g6abxrwk7OjpIoWf%2B2HXjvbG2MFcyZKAtZhOUmMFcel%2B%2BMrre%2Fl19s9B%2FcEtza4oqgd6evIl8%2FaxaiSHTcEbwyxFONQoQAEc0QAYAkJJpevwmejWSe%2BIFQaZ33SaQGZCfBZ1Q31A%2FcsjIaQuOPd1KBvwKxUU8YYauu4fYquVmyYvyCssPD%2B0UyEJjPJXUcXG0MYI4oHRPw%3D%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 60481 - 50x Brique toit / Slope 65 2x1x2 - Beige / Tan - 4626200 NEUF"
-    }
-   ],
-   "u": "/fr/set/60481-vehiculos-furgoneta-de-policia/",
-   "n": "Police Truck"
   },
   {
    "id": "n:lego city ambulancia de emergencias",
@@ -10440,43 +10448,6 @@
    "nombre_pais": "Acheter Lego Duplo Jardin et fleurs créatives",
    "u": "/fr/set/n-lego-duplo-jard-n-y-flores-creativas-duplo-jardin-y-flores-creativas/",
    "n": "Acheter Lego Duplo Jardin et fleurs créatives"
-  },
-  {
-   "id": "41448",
-   "set": "41448",
-   "nombre": "FRIENDS 41448: Cine de Heartlake City",
-   "img": "https://img3.slatic.net/g/fb/kf/Eee18c1cb9b744f5096f7392c55c5073eo.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 42.99,
-     "envio": 0.0,
-     "total": 42.99,
-     "url": "https://www.ebay.fr/itm/267759046758?_skw=lego+41448&hash=item3e57aed066%3Ag%3At1YAAOSw7OBn8vJu&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "♣ LEGO FRIENDS 41448 - LE CINEMA DE HEARTLAKE CITY - NEUF NEW ♣"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.99,
-     "envio": 0.0,
-     "total": 46.99,
-     "url": "https://www.ebay.fr/itm/116560517077?_skw=lego+41448&hash=item1b238c57d5%3Ag%3A0rcAAOSwIohn%7ERnJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Friends 41448 Le cinéma de Heartlake City- NEUF Scellée"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 42.29,
-     "envio": 5.95,
-     "total": 48.24,
-     "url": "https://www.ebay.fr/itm/127998141957?_skw=lego+41448&hash=item1dcd48a605%3Ag%3A00UAAeSwwaRowZJk&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Friends 41448 Le cinéma de Heartlake City - Boîte Neuve Scellée"
-    }
-   ],
-   "u": "/fr/set/41448-cine-de-heartlake-city/",
-   "n": "Heartlake City Movie Theatre"
   },
   {
    "id": "2026",
@@ -11006,9 +10977,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.85,
+     "precio": 53.99,
      "envio": 9.99,
-     "total": 68.84,
+     "total": 63.98,
      "url": "https://www.juguetilandia.fr/produit/x-130152.htm",
      "stock": true,
      "titulo": null
@@ -11486,9 +11457,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-132927.htm",
      "stock": true,
      "titulo": null
@@ -11839,26 +11810,6 @@
    "n": "Acheter Lego Camionnette citrouille"
   },
   {
-   "id": "n:lego city ambulancia a rea de emergencia",
-   "set": null,
-   "nombre": "City Ambulancia Aérea de Emergencia",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999982171g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.fr/produit/x-131460.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Ambulance aérienne d'urgence Lego City",
-   "u": "/fr/set/n-lego-city-ambulancia-a-rea-de-emergencia-ambulancia-aerea-de-emergen/",
-   "n": "Acheter Ambulance aérienne d'urgence Lego City"
-  },
-  {
    "id": "60403",
    "set": "60403",
    "nombre": "City Ambulancia de Emergencias y Chico con Snowboard",
@@ -11866,9 +11817,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -12066,9 +12017,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-135110.htm",
      "stock": true,
      "titulo": null
@@ -12206,9 +12157,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-129784.htm",
      "stock": true,
      "titulo": null
@@ -13419,9 +13370,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 35.99,
+     "precio": 39.89,
      "envio": 9.99,
-     "total": 45.98,
+     "total": 49.88,
      "url": "https://www.juguetilandia.fr/produit/x-135068.htm",
      "stock": true,
      "titulo": null
@@ -13959,9 +13910,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-128516.htm",
      "stock": true,
      "titulo": null
@@ -14519,9 +14470,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-132441.htm",
      "stock": true,
      "titulo": null
@@ -15577,9 +15528,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.fr/produit/x-135183.htm",
      "stock": true,
      "titulo": null
@@ -15797,9 +15748,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 28.39,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 38.38,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-135168.htm",
      "stock": true,
      "titulo": null
@@ -16830,26 +16781,6 @@
    "n": "Acheter Lego Looney Tunes Piolín Cariñoso"
   },
   {
-   "id": "n:lego marvel avengers armadura rob tica de iron man vs ultr n",
-   "set": null,
-   "nombre": "Marvel Avengers Armadura Robótica de Iron Man vs. Ultrón",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980234g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 13.69,
-     "envio": 9.99,
-     "total": 23.68,
-     "url": "https://www.juguetilandia.fr/produit/x-129791.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Armure robotique Lego Marvel Avengers Iron Man vs. Ultron",
-   "u": "/fr/set/n-lego-marvel-avengers-armadura-rob-tica-de-iron-man-vs-ultr-n-avenger/",
-   "n": "Acheter Armure robotique Lego Marvel Avengers Iron Man vs. Ultron"
-  },
-  {
    "id": "n:lego marvel avengers doomsday quinjet de avengers doomsday",
    "set": null,
    "nombre": "Marvel Avengers Doomsday Quinjet de Avengers: Doomsday",
@@ -17075,9 +17006,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 85.85,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 95.84,
+     "total": 90.98,
      "url": "https://www.juguetilandia.fr/produit/x-136390.htm",
      "stock": true,
      "titulo": null
@@ -17086,26 +17017,6 @@
    "nombre_pais": "Acheter Lego Marvel Spider-Man Brand New Day Spider-Man contre Hulk un affrontement épique",
    "u": "/fr/set/n-lego-marvel-spiderman-brand-new-day-spiderman-spider-man-vs-hulk-cho/",
    "n": "Acheter Lego Marvel Spider-Man Brand New Day Spider-Man contre Hulk un affrontement épique"
-  },
-  {
-   "id": "n:lego marvel spiderman vs coche brutal de venom",
-   "set": null,
-   "nombre": "Marvel Spiderman vs Coche Brutal de Venom",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980236g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 28.89,
-     "envio": 9.99,
-     "total": 38.88,
-     "url": "https://www.juguetilandia.fr/produit/x-129804.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Marvel Spider-Man vs Venom Brutal Car",
-   "u": "/fr/set/n-lego-marvel-spiderman-vs-coche-brutal-de-venom-spiderman-vs-coche-br/",
-   "n": "Acheter Lego Marvel Spider-Man vs Venom Brutal Car"
   },
   {
    "id": "n:lego marvel spiderman vs moto del motorista fantasma",
@@ -17433,9 +17344,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 14.85,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 24.84,
+     "total": 23.48,
      "url": "https://www.juguetilandia.fr/produit/x-135118.htm",
      "stock": true,
      "titulo": null
@@ -17593,9 +17504,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 48.85,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 58.84,
      "url": "https://www.juguetilandia.fr/produit/x-129890.htm",
      "stock": true,
      "titulo": null
@@ -17884,26 +17795,6 @@
    "nombre_pais": "Acheter Lego Ninjago Dragon Guardian",
    "u": "/fr/set/n-lego-ninjago-drag-n-guardian-dragon-guardian/",
    "n": "Acheter Lego Ninjago Dragon Guardian"
-  },
-  {
-   "id": "n:lego ninjago drag n verde del bosque de lloyd",
-   "set": null,
-   "nombre": "Ninjago Dragón Verde del Bosque de Lloyd",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980260g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.fr/produit/x-129948.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Dragon vert Lego Ninjago de Lloyd's Forest",
-   "u": "/fr/set/n-lego-ninjago-drag-n-verde-del-bosque-de-lloyd-dragon-verde-del-bosqu/",
-   "n": "Acheter Dragon vert Lego Ninjago de Lloyd's Forest"
   },
   {
    "id": "n:lego ninjago drag n de la vida",
@@ -18206,26 +18097,6 @@
    "n": "Acheter Lego One Piece Duel contre le capitaine Smoker"
   },
   {
-   "id": "n:lego one piece restaurante flotante baratie",
-   "set": null,
-   "nombre": "One Piece Restaurante Flotante Baratie",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983210g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 269.99,
-     "envio": 0.0,
-     "total": 269.99,
-     "url": "https://www.juguetilandia.fr/produit/x-133075.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego One Piece Restaurant flottant Baratie",
-   "u": "/fr/set/n-lego-one-piece-restaurante-flotante-baratie-restaurante-flotante-bar/",
-   "n": "Acheter Lego One Piece Restaurant flottant Baratie"
-  },
-  {
    "id": "n:lego pastel de fiesta de cumplea os",
    "set": null,
    "nombre": "Pastel de Fiesta de Cumpleaños",
@@ -18373,9 +18244,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.4,
+     "precio": 35.99,
      "envio": 9.99,
-     "total": 46.39,
+     "total": 45.98,
      "url": "https://www.juguetilandia.fr/produit/x-135141.htm",
      "stock": true,
      "titulo": null
@@ -18864,26 +18735,6 @@
    "nombre_pais": "Acheter Lego Speed Champions McLaren W1",
    "u": "/fr/set/n-lego-speed-champions-mclaren-w1-speed-champions-mclaren-w1/",
    "n": "Acheter Lego Speed Champions McLaren W1"
-  },
-  {
-   "id": "76917",
-   "set": "76917",
-   "nombre": "Speed Champions Nissan Skyline GT-R de 2 Fast 2 Furious",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999969015g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 24.99,
-     "envio": 9.99,
-     "total": 34.98,
-     "url": "https://www.juguetilandia.fr/produit/x-122300.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Speed Champions Nissan Skyline GT-R de 2 Fast 2 Furious 76917",
-   "u": "/fr/set/76917-speed-champions-nissan-skyline-gt-r-de-2-fast-2-furious/",
-   "n": "2 Fast 2 Furious Nissan Skyline GT-R (R34)"
   },
   {
    "id": "n:lego speed champions superdeportivo porsche 911 gt3 rs",
@@ -19692,9 +19543,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 15.85,
+     "precio": 15.89,
      "envio": 9.99,
-     "total": 25.84,
+     "total": 25.88,
      "url": "https://www.juguetilandia.fr/produit/x-125116.htm",
      "stock": true,
      "titulo": null
@@ -19723,26 +19574,6 @@
    "nombre_pais": "Acheter Lego Technic Bulldozer lourd 42163",
    "u": "/fr/set/42163-buldocer-pesado/",
    "n": "Heavy-Duty Bulldozer"
-  },
-  {
-   "id": "42175",
-   "set": "42175",
-   "nombre": "Technic Camión FMX y Excavadora Eléctrica EC230 Volvo",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999974131g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 179.99,
-     "envio": 0.0,
-     "total": 179.99,
-     "url": "https://www.juguetilandia.fr/produit/x-128336.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Technic FMX Truck and Electric Excavator EC230 Volvo 42175",
-   "u": "/fr/set/42175-camion-fmx-y-excavadora-electrica-ec230-volvo/",
-   "n": "Volvo FMX Truck & EC230 Electric Excavator"
   },
   {
    "id": "n:lego technic cargadora con ruedas volvo l120 electric",
@@ -20112,9 +19943,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.49,
+     "precio": 25.19,
      "envio": 9.99,
-     "total": 36.48,
+     "total": 35.18,
      "url": "https://www.juguetilandia.fr/produit/x-129855.htm",
      "stock": true,
      "titulo": null
