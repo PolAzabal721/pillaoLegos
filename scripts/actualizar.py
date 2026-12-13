@@ -41,6 +41,16 @@ def pedir(url, datos=None, cab=None, tiempo=600):
         return r.read()
 
 
+
+def pedir_compartido(nombre, carpeta, tiempo=60):
+    """Archivo que deja Pillao Juegos: primero en img.pillaojuegos.com/compartido (Cloudflare, sigue funcionando con el repo privado),
+    y si falla, la copia del repositorio de GitHub (solo mientras sea público)."""
+    try:
+        return pedir("https://img.pillaojuegos.com/compartido/" + nombre, tiempo=tiempo)
+    except Exception as e:
+        print(f"{nombre}: falla img.pillaojuegos.com ({e}); pruebo GitHub")
+        return pedir(f"https://raw.githubusercontent.com/PolAzabal721/GameCheaper/main/{carpeta}/{nombre}", tiempo=tiempo)
+
 def descomprimir(b):
     if b[:2] == b"PK":
         z = zipfile.ZipFile(io.BytesIO(b)); return z.read(z.namelist()[0])
@@ -67,7 +77,7 @@ def descargar():
     # MediaMarkt (Tradedoubler): lo baja Pillao Juegos y deja los LEGO y las cartas en data/mediamarkt-otros.json
     # (Tradedoubler solo deja bajar el feed unas pocas veces al día; así no se pisan las tres webs)
     try:
-        d = json.loads(pedir("https://raw.githubusercontent.com/PolAzabal721/GameCheaper/main/data/mediamarkt-otros.json", tiempo=120))
+        d = json.loads(pedir_compartido("mediamarkt-otros.json", "data", tiempo=120))
     except Exception as e:
         print("MediaMarkt (copia de Pillao Juegos) falla, sigo sin ella:", e); d = {}
     for p in d.get("productos", []):
@@ -198,7 +208,7 @@ def procesar(filas):
 def cupones():
     """Cupones de Admitad de las tiendas de Bloques (Miravia): los baja cada día el workflow «Cupones de las tiendas» de Pillao Juegos."""
     try:
-        todos = json.loads(pedir("https://raw.githubusercontent.com/PolAzabal721/GameCheaper/main/config/cupones-auto.json", tiempo=60))
+        todos = json.loads(pedir_compartido("cupones-auto.json", "config", tiempo=60))
     except Exception as e:
         print("Cupones: no se pudieron leer:", e); return []
     hoy, out = datetime.now(timezone.utc).date().isoformat(), []
