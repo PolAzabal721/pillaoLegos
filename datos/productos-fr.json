@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T13:08:09+00:00",
+ "actualizado": "2026-12-14T15:13:18+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -1058,53 +1058,6 @@
    "n": "Plum Blossom"
   },
   {
-   "id": "10698",
-   "set": "10698",
-   "nombre": "Caja grande de ladrillos creativos lego classic",
-   "img": "https://cdn.juguetilandia.com/images/articulos/7922g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 43.99,
-     "envio": 0.0,
-     "total": 43.99,
-     "url": "https://www.ebay.fr/itm/336854473730?_skw=lego+10698&hash=item4e6e175c02%3Ag%3A0OIAAeSw7Zdq19OK&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Boîte De Briques Créatives Deluxe 10698"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 43.99,
-     "envio": 3.99,
-     "total": 47.98,
-     "url": "https://www.ebay.fr/itm/138000425564?_skw=lego+10698&hash=item202177625c%3Ag%3ApFIAAeSw2J5rG-3p&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Boîte de briques créatives deluxe 10698 Neuf Original Marque"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 47.99,
-     "envio": 0.0,
-     "total": 47.99,
-     "url": "https://www.ebay.fr/itm/336935318538?_skw=lego+10698&hash=item4e72e8f40a%3Ag%3AbfcAAeSwI1FrGTD4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic 10698 Boîte Briques Créatives Jeu Construction Enfant Fille Garçon"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 49.99,
-     "envio": 9.99,
-     "total": 59.98,
-     "url": "https://www.juguetilandia.fr/produit/x-56789.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Classic Boîte de Briques Créatives Deluxe",
-   "u": "/fr/set/10698-caja-grande-de-ladrillos-creativos/",
-   "n": "Large Creative Brick Box"
-  },
-  {
    "id": "60415",
    "set": "60415",
    "nombre": "City Coche de Policía y Potente Deportivo 60415 Lego city LEGO",
@@ -1815,43 +1768,6 @@
    "n": "McLaren F1 Team MCL38"
   },
   {
-   "id": "77255",
-   "set": "77255",
-   "nombre": "SPEED CHAMPIONS 77255: Rayo McQueen",
-   "img": "https://media.game.es/COVERV2/3D_L/253/253198.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 21.5,
-     "envio": 2.0,
-     "total": 23.5,
-     "url": "https://www.ebay.fr/itm/800131514873?_skw=lego+77255&hash=itemba4b8e01f9%3Ag%3ADp8AAeSwHGxqI91d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions Disney Pixar Cars – Flash McQueen 77255 – Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 20.38,
-     "envio": 3.5,
-     "total": 23.88,
-     "url": "https://www.ebay.fr/itm/168892715728?_skw=lego+77255&hash=item2752ca52d0%3Ag%3AgUoAAeSwyIJq5SNY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Speed Champions 77255 - Flash McQueen - Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.0,
-     "envio": 3.58,
-     "total": 25.58,
-     "url": "https://www.ebay.fr/itm/880035092224?_skw=lego+77255&hash=itemcce62dd700%3Ag%3A%7ETYAAeSwwhJq153l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions 77255 Disney/Pixar Cars Lightning McQueen 270 pcs 9+"
-    }
-   ],
-   "u": "/fr/set/77255-rayo-mcqueen/",
-   "n": "Lightning McQueen"
-  },
-  {
    "id": "77256",
    "set": "77256",
    "nombre": "SPEED CHAMPIONS 77256: Máquina del Tiempo de Regreso al Futuro",
@@ -2213,43 +2129,6 @@
    "nombre_pais": "Acheter Lego Technic Voiture de course Ford GT40 MKII 1966",
    "u": "/fr/set/1966-coche-de-carreras-ford-gt40-mkii-de/",
    "n": "Car Repair Shop"
-  },
-  {
-   "id": "42212",
-   "set": "42212",
-   "nombre": "Technic Ferrari FXX K - Maqueta de Coche de Carreras de Juguete con Motor V12, Diferencial y Pistones Móviles - Regalo para Niños y Niñas de 10+ Años",
-   "img": "https://media.game.es/COVERV2/3D_L/244/244768.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 47.5,
-     "envio": 2.78,
-     "total": 50.28,
-     "url": "https://www.ebay.fr/itm/318516004344?_skw=lego+42212&hash=item4a290885f8%3Ag%3AvEUAAeSwunVqQU64&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42212 : Ferrari FXX K"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 51.99,
-     "envio": 0.0,
-     "total": 51.99,
-     "url": "https://www.ebay.fr/itm/138000831417?_skw=lego+42212&hash=item20217d93b9%3Ag%3AWjkAAeSwFhprHCEn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42212 Ferrari FXX K Jeu de construction Voiture Maquette Supercar"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 57.9,
-     "envio": 5.0,
-     "total": 62.9,
-     "url": "https://www.ebay.fr/itm/336438319951?_skw=lego+42212&hash=item4e55495b4f%3Ag%3A%7EXAAAeSwVjJpk4d8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42212 : Ferrari FXX K"
-    }
-   ],
-   "u": "/fr/set/42212-ferrari-fxx-k-maqueta-de-coche-de-carreras-de-juguete-con-motor/",
-   "n": "Ferrari FXX K"
   },
   {
    "id": "42172",
@@ -4690,6 +4569,43 @@
    "n": "Medieval Dragon"
   },
   {
+   "id": "10698",
+   "set": "10698",
+   "nombre": "Caja grande de ladrillos creativos lego classic",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMjMwfGltYWdlL2pwZWd8YURRMUwyZ3paaTh5T1RFek5ETTJNalUzTkRnM09BfDQ0ZjRlMWIzM2IwYWZiNzcwYjhlZTI0NjUwMDcwN2EzNThiZWM0NTFmOGFlMzA5MjZiYWM1OGUyZGE2NGM5N2Q",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 43.99,
+     "envio": 0.0,
+     "total": 43.99,
+     "url": "https://www.ebay.fr/itm/336854473730?_skw=lego+10698&hash=item4e6e175c02%3Ag%3A0OIAAeSw7Zdq19OK&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Boîte De Briques Créatives Deluxe 10698"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 43.99,
+     "envio": 3.99,
+     "total": 47.98,
+     "url": "https://www.ebay.fr/itm/138000425564?_skw=lego+10698&hash=item202177625c%3Ag%3ApFIAAeSw2J5rG-3p&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Boîte de briques créatives deluxe 10698 Neuf Original Marque"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.99,
+     "envio": 0.0,
+     "total": 47.99,
+     "url": "https://www.ebay.fr/itm/336935318538?_skw=lego+10698&hash=item4e72e8f40a%3Ag%3AbfcAAeSwI1FrGTD4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic 10698 Boîte Briques Créatives Jeu Construction Enfant Fille Garçon"
+    }
+   ],
+   "u": "/fr/set/10698-caja-grande-de-ladrillos-creativos/",
+   "n": "Large Creative Brick Box"
+  },
+  {
    "id": "60454",
    "set": "60454",
    "nombre": "City Autocaravana Aventurera de Vacaciones 60454 Lego",
@@ -6299,7 +6215,7 @@
    "id": "77076",
    "set": "77076",
    "nombre": "Fortnite - Restaurante Hamburrrguesa -",
-   "img": "https://media.game.es/COVERV2/3D_L/250/250453.png",
+   "img": "https://media.game.es/COVERV2/3D_L/242/242964.png",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -7333,6 +7249,43 @@
    ],
    "u": "/fr/set/77248-coche-de-carreras-bwt-alpine-f1-team-a524/",
    "n": "BWT Alpine F1 Team A524"
+  },
+  {
+   "id": "77255",
+   "set": "77255",
+   "nombre": "SPEED CHAMPIONS 77255: Rayo McQueen",
+   "img": "https://media.game.es/COVERV2/3D_L/253/253198.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 21.5,
+     "envio": 2.0,
+     "total": 23.5,
+     "url": "https://www.ebay.fr/itm/800131514873?_skw=lego+77255&hash=itemba4b8e01f9%3Ag%3ADp8AAeSwHGxqI91d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions Disney Pixar Cars – Flash McQueen 77255 – Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 20.38,
+     "envio": 3.5,
+     "total": 23.88,
+     "url": "https://www.ebay.fr/itm/168892715728?_skw=lego+77255&hash=item2752ca52d0%3Ag%3AgUoAAeSwyIJq5SNY&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Speed Champions 77255 - Flash McQueen - Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.0,
+     "envio": 3.58,
+     "total": 25.58,
+     "url": "https://www.ebay.fr/itm/880035092224?_skw=lego+77255&hash=itemcce62dd700%3Ag%3A%7ETYAAeSwwhJq153l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77255 Disney/Pixar Cars Lightning McQueen 270 pcs 9+"
+    }
+   ],
+   "u": "/fr/set/77255-rayo-mcqueen/",
+   "n": "Lightning McQueen"
   },
   {
    "id": "77005",
@@ -9031,6 +8984,43 @@
    ],
    "u": "/fr/set/42206-coche-oracle-red-bull-racing-rb20-f1/",
    "n": "Oracle Red Bull Racing RB20 F1 Car"
+  },
+  {
+   "id": "42212",
+   "set": "42212",
+   "nombre": "Technic Ferrari FXX K - Maqueta de Coche de Carreras de Juguete con Motor V12, Diferencial y Pistones Móviles - Regalo para Niños y Niñas de 10+ Años",
+   "img": "https://media.game.es/COVERV2/3D_L/244/244768.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 47.5,
+     "envio": 2.78,
+     "total": 50.28,
+     "url": "https://www.ebay.fr/itm/318516004344?_skw=lego+42212&hash=item4a290885f8%3Ag%3AvEUAAeSwunVqQU64&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42212 : Ferrari FXX K"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 51.99,
+     "envio": 0.0,
+     "total": 51.99,
+     "url": "https://www.ebay.fr/itm/138000831417?_skw=lego+42212&hash=item20217d93b9%3Ag%3AWjkAAeSwFhprHCEn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42212 Ferrari FXX K Jeu de construction Voiture Maquette Supercar"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 57.9,
+     "envio": 5.0,
+     "total": 62.9,
+     "url": "https://www.ebay.fr/itm/336438319951?_skw=lego+42212&hash=item4e55495b4f%3Ag%3A%7EXAAAeSwVjJpk4d8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42212 : Ferrari FXX K"
+    }
+   ],
+   "u": "/fr/set/42212-ferrari-fxx-k-maqueta-de-coche-de-carreras-de-juguete-con-motor/",
+   "n": "Ferrari FXX K"
   },
   {
    "id": "42219",
@@ -15316,9 +15306,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 71.99,
+     "precio": 74.89,
      "envio": 9.99,
-     "total": 81.98,
+     "total": 84.88,
      "url": "https://www.juguetilandia.fr/produit/x-136264.htm",
      "stock": true,
      "titulo": null
@@ -15773,9 +15763,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 18.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 28.84,
      "url": "https://www.juguetilandia.fr/produit/x-129805.htm",
      "stock": true,
      "titulo": null
@@ -17752,9 +17742,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 39.89,
+     "precio": 35.99,
      "envio": 9.99,
-     "total": 49.88,
+     "total": 45.98,
      "url": "https://www.juguetilandia.fr/produit/x-129812.htm",
      "stock": true,
      "titulo": null
@@ -18512,9 +18502,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 97.89,
-     "envio": 0.0,
-     "total": 97.89,
+     "precio": 89.99,
+     "envio": 9.99,
+     "total": 99.98,
      "url": "https://www.juguetilandia.fr/produit/x-132916.htm",
      "stock": true,
      "titulo": null
