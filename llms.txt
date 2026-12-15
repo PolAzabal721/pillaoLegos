@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1792 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1446 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -16,20 +16,20 @@ Datos útiles:
 
 ## Temas
 
-- [Star Wars](https://pillaobloques.com/tema/star-wars/): 135 productos
-- [City](https://pillaobloques.com/tema/city/): 109 productos
-- [Technic](https://pillaobloques.com/tema/technic/): 96 productos
-- [Disney](https://pillaobloques.com/tema/disney/): 84 productos
-- [Marvel](https://pillaobloques.com/tema/marvel/): 77 productos
-- [Friends](https://pillaobloques.com/tema/friends/): 72 productos
-- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 62 productos
-- [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 46 productos
-- [Icons](https://pillaobloques.com/tema/icons/): 40 productos
-- [Ninjago](https://pillaobloques.com/tema/ninjago/): 40 productos
-- [Super Mario](https://pillaobloques.com/tema/super-mario/): 27 productos
-- [Animal Crossing](https://pillaobloques.com/tema/animal-crossing/): 19 productos
-- [Pokémon](https://pillaobloques.com/tema/pokemon/): 12 productos
-- [One Piece](https://pillaobloques.com/tema/one-piece/): 9 productos
+- [Star Wars](https://pillaobloques.com/tema/star-wars/): 90 productos
+- [City](https://pillaobloques.com/tema/city/): 80 productos
+- [Technic](https://pillaobloques.com/tema/technic/): 72 productos
+- [Marvel](https://pillaobloques.com/tema/marvel/): 64 productos
+- [Disney](https://pillaobloques.com/tema/disney/): 51 productos
+- [Friends](https://pillaobloques.com/tema/friends/): 51 productos
+- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 49 productos
+- [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 43 productos
+- [Ninjago](https://pillaobloques.com/tema/ninjago/): 31 productos
+- [Icons](https://pillaobloques.com/tema/icons/): 27 productos
+- [Super Mario](https://pillaobloques.com/tema/super-mario/): 24 productos
+- [Pokémon](https://pillaobloques.com/tema/pokemon/): 11 productos
+- [Animal Crossing](https://pillaobloques.com/tema/animal-crossing/): 11 productos
+- [One Piece](https://pillaobloques.com/tema/one-piece/): 8 productos
 
 ## Tiendas comparadas
 
@@ -44,46 +44,46 @@ Datos útiles:
 
 ## Productos más comparados
 
-- [10328 · Botanical Collection Ramo de Rosas](https://pillaobloques.com/set/10328-botanical-collection-ramo-de-rosas/): desde 29.85 €
-- [75451 · Batalla contra el Droide Centinela en el Palacio Hutt](https://pillaobloques.com/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/): desde 39.95 €
-- [43249 · Stitch - Juego de Construcción 730 Piezas](https://pillaobloques.com/set/43249-stitch-juego-de-construccion-730-piezas/): desde 52.47 €
-- [75375 · Halcón Milenario](https://pillaobloques.com/set/75375-halcon-milenario/): desde 63.72 €
-- [75379 · R2-D2 para Construir, Droide con Accesorios y Placa de Información, Ideal para Exponer y Revivir Aventuras Galácticas](https://pillaobloques.com/set/75379-r2-d2-para-construir-droide-con-accesorios-y-placa-de-informacio/): desde 85.45 €
-- [75398 · C-3PO™](https://pillaobloques.com/set/75398-c-3po/): desde 110.00 €
-- [11026 · Classic Base Blanca](https://pillaobloques.com/set/11026-classic-base-blanca/): desde 8.99 €
-- [75436 · Moto Speeder del Mandaloriano](https://pillaobloques.com/set/75436-moto-speeder-del-mandaloriano/): desde 9.99 €
-- [42225 · Moto Amarilla Vehículo con Motor de 3 Pistones](https://pillaobloques.com/set/42225-moto-amarilla-vehiculo-con-motor-de-3-pistones/): desde 9.99 €
-- [11024 · Classic Base Gris](https://pillaobloques.com/set/11024-classic-base-gris/): desde 11.09 €
-- [75443 · Hogar de Grogu](https://pillaobloques.com/set/75443-hogar-de-grogu/): desde 12.95 €
-- [40460 · Rosas (contiene 2 flores rojas, hojas verdes y tallos de longitud ajustable)](https://pillaobloques.com/set/40460-rosas-contiene-2-flores-rojas-hojas-verdes-y-tallos-de-longitud/): desde 13.49 €
-- [40524 · Girasoles](https://pillaobloques.com/set/40524-girasoles/): desde 13.85 €
-- [75372 · Pack de Combate Soldado Clon y Droide](https://pillaobloques.com/set/75372-pack-de-combate-soldado-clon-y-droide/): desde 15.89 €
-- [77256 · Máquina del Tiempo de Regreso al Futuro](https://pillaobloques.com/set/77256-maquina-del-tiempo-de-regreso-al-futuro/): desde 15.98 €
-- [60415 · Coche de Policía y Potente Deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 17.99 €
-- [31147 · Creator 3 en 1 Cámara Retro](https://pillaobloques.com/set/31147-creator-3-en-1-camara-retro/): desde 17.99 €
-- [76461 · Duendecillo de Cornualles](https://pillaobloques.com/set/76461-duendecillo-de-cornualles/): desde 18.44 €
-- [75437 · Speeder de Cobb Vanth](https://pillaobloques.com/set/75437-speeder-de-cobb-vanth/): desde 18.48 €
-- [75449 · Pack de Combate: Asedio de Mandalore](https://pillaobloques.com/set/75449-pack-de-combate-asedio-de-mandalore/): desde 19.99 €
-- [77119 · Sonic the Hedgehog™ Tornado-1 de Tails – Avión de Juguete](https://pillaobloques.com/set/77119-sonic-the-hedgehog-tornado-1-de-tails-avion-de-juguete/): desde 22.21 €
 - [75444 · Ataque del AT-RT](https://pillaobloques.com/set/75444-ataque-del-at-rt/): desde 23.72 €
-- [76331 · Batmovil de Batman y Superman](https://pillaobloques.com/set/76331-batmovil-de-batman-y-superman/): desde 24.95 €
-- [10369 · Botanical Collection Flor de Ciruelo](https://pillaobloques.com/set/10369-botanical-collection-flor-de-ciruelo/): desde 26.99 €
-- [77242 · Coche de Carreras Ferrari SF-24 F1®](https://pillaobloques.com/set/77242-coche-de-carreras-ferrari-sf-24-f1/): desde 26.99 €
-- [77244 · Coche de Carreras Mercedes-AMG F1® W15](https://pillaobloques.com/set/77244-coche-de-carreras-mercedes-amg-f1-w15/): desde 26.99 €
-- [77251 · Coche de Carreras McLaren F1® Team MCL38](https://pillaobloques.com/set/77251-coche-de-carreras-mclaren-f1-team-mcl38/): desde 26.99 €
-- [11507 · Botanicals y Editions Ramo de Flores de Olivia Rodrigo con Rosas](https://pillaobloques.com/set/11507-botanicals-y-editions-ramo-de-flores-de-olivia-rodrigo-con-rosas/): desde 27.06 €
-- [10329 · Plantas Diminutas y Macetas de Terracota](https://pillaobloques.com/set/10329-plantas-diminutas-y-macetas-de-terracota/): desde 27.59 €
-- [77253 · Coche Hiperdeportivo Bugatti](https://pillaobloques.com/set/77253-coche-hiperdeportivo-bugatti/): desde 27.99 €
-- [10343 · Botanical Miniorquídea, Orquídea Flor y Planta Artificial para Decoración del Hogar y Salón, Maqueta para Construir para Adultos, Regalo para Esposas, Mujeres, Madres, Colección Botánica](https://pillaobloques.com/set/10343-botanical-miniorquidea-orquidea-flor-y-planta-artificial-para-de/): desde 28.49 €
-- [21582 · Minecraft® Jinete de Gallina – Set de Construcción – Decoración](https://pillaobloques.com/set/21582-minecraft-jinete-de-gallina-set-de-construccion-decoracion/): desde 28.49 €
-- [10313 · Wildflower Bouquet](https://pillaobloques.com/set/10313-wildflower-bouquet/): desde 29.15 €
-- [75438 · Busto de Yoda - Maqueta con Espada Láser Verde](https://pillaobloques.com/set/75438-busto-de-yoda-maqueta-con-espada-laser-verde/): desde 29.61 €
-- [11501 · Botanicals Ramo de Tulipanes - Kit de Maquetas para Adultos de Flores Artificiales - Centro de Mesa Decorativo para Salón con 14 Tulipanes en 5 Colores](https://pillaobloques.com/set/11501-botanicals-ramo-de-tulipanes-kit-de-maquetas-para-adultos-de-flo/): desde 29.82 €
-- [11509 · Cactus en Flor](https://pillaobloques.com/set/11509-cactus-en-flor/): desde 29.99 €
-- [76332 · Batmovil de The Batman](https://pillaobloques.com/set/76332-batmovil-de-the-batman/): desde 29.99 €
-- [11502 · Botanicals Ramo de Girasoles Adorno Floral Decoración para Salón u Oficina con 6 Girasoles y Eucalipto para Adultos a partir de 18 Años](https://pillaobloques.com/set/11502-botanicals-ramo-de-girasoles-adorno-floral-decoracion-para-salon/): desde 31.02 €
-- [76469 · 2en1 Dobby el Elfo Libre de Juguete](https://pillaobloques.com/set/76469-2en1-dobby-el-elfo-libre-de-juguete/): desde 33.24 €
-- [10421 · Duplo Camión del Alfabeto](https://pillaobloques.com/set/10421-duplo-camion-del-alfabeto/): desde 33.47 €
+- [10328 · Botanicals - Ramo de Rosas](https://pillaobloques.com/set/10328-botanicals-ramo-de-rosas/): desde 29.79 €
+- [75451 · Batalla contra el Droide Centinela en el Palacio Hutt](https://pillaobloques.com/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/): desde 39.95 €
+- [43249 · Classic - Stitch](https://pillaobloques.com/set/43249-classic-stitch/): desde 57.95 €
+- [75375 · Halcón Milenario](https://pillaobloques.com/set/75375-halcon-milenario/): desde 63.72 €
+- [75379 · R2-D2](https://pillaobloques.com/set/75379-r2-d2/): desde 83.07 €
+- [75398 · Star Wars - C-3PO](https://pillaobloques.com/set/75398-star-wars-c-3po/): desde 110.00 €
+- [72152 · Pikachu y Poke Ball](https://pillaobloques.com/set/72152-pikachu-y-poke-ball/): desde 116.01 €
+- [76442 · Castillo de Hogwarts: Clase de Encantamientos](https://pillaobloques.com/set/76442-castillo-de-hogwarts-clase-de-encantamientos/): desde 8.90 €
+- [11026 · Classic - Base blanca](https://pillaobloques.com/set/11026-classic-base-blanca/): desde 8.99 €
+- [11023 · Classic - Base verde](https://pillaobloques.com/set/11023-classic-base-verde/): desde 8.99 €
+- [75436 · Moto Speeder del Mandaloriano y Grogu](https://pillaobloques.com/set/75436-moto-speeder-del-mandaloriano-y-grogu/): desde 9.99 €
+- [11024 · Classic - Base gris](https://pillaobloques.com/set/11024-classic-base-gris/): desde 11.09 €
+- [76336 · Coche de Spider-Man vs. Lobezno Venomizado](https://pillaobloques.com/set/76336-coche-de-spider-man-vs-lobezno-venomizado/): desde 11.95 €
+- [75443 · Hogar de Grogu](https://pillaobloques.com/set/75443-hogar-de-grogu/): desde 12.95 €
+- [40524 · Botanicals - Girasoles](https://pillaobloques.com/set/40524-botanicals-girasoles/): desde 13.49 €
+- [75372 · Clone Trooper and Battle Droid](https://pillaobloques.com/set/75372-clone-trooper-and-battle-droid/): desde 13.89 €
+- [40460 · Botanicals - Rosas](https://pillaobloques.com/set/40460-botanicals-rosas/): desde 14.85 €
+- [77079 · Fortnite - Tomatoide](https://pillaobloques.com/set/77079-fortnite-tomatoide/): desde 14.99 €
+- [77256 · Speed Champions - Máquina del Tiempo de Regreso al Futuro](https://pillaobloques.com/set/77256-speed-champions-maquina-del-tiempo-de-regreso-al-futuro/): desde 15.98 €
+- [60415 · Coche de policía y potente deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 17.99 €
+- [31146 · Creator - Camión plataforma con helicóptero](https://pillaobloques.com/set/31146-creator-camion-plataforma-con-helicoptero/): desde 17.99 €
+- [10954 · Duplo My First - Tren de los números: aprende a contar](https://pillaobloques.com/set/10954-duplo-my-first-tren-de-los-numeros-aprende-a-contar/): desde 17.99 €
+- [76461 · Duendecillo de Cornualles](https://pillaobloques.com/set/76461-duendecillo-de-cornualles/): desde 18.41 €
+- [75437 · Speeder de Cobb Vanth](https://pillaobloques.com/set/75437-speeder-de-cobb-vanth/): desde 18.48 €
+- [31147 · Creator 3 en 1 - Cámara Retro](https://pillaobloques.com/set/31147-creator-3-en-1-camara-retro/): desde 18.85 €
+- [77058 · El acogedor hogar de Tere](https://pillaobloques.com/set/77058-el-acogedor-hogar-de-tere/): desde 19.99 €
+- [76459 · Hagrid y Harry: Huida de Privet Drive](https://pillaobloques.com/set/76459-hagrid-y-harry-huida-de-privet-drive/): desde 19.99 €
+- [75449 · Pack de Combate: Asedio de Mandalore](https://pillaobloques.com/set/75449-pack-de-combate-asedio-de-mandalore/): desde 19.99 €
+- [76320 · Superhéroes - Iron Man y Máquina de Guerra vs. Drones de Hammer](https://pillaobloques.com/set/76320-superheroes-iron-man-y-maquina-de-guerra-vs-drones-de-hammer/): desde 19.99 €
+- [77119 · Sonic - Tornado-1 de Tails](https://pillaobloques.com/set/77119-sonic-tornado-1-de-tails/): desde 22.17 €
+- [77244 · Speed Champions - Coche de carreras Mercedes-AMG F1 W15](https://pillaobloques.com/set/77244-speed-champions-coche-de-carreras-mercedes-amg-f1-w15/): desde 22.32 €
+- [77249 · Speed Champions - Coche de carreras Williams Racing FW46 F1](https://pillaobloques.com/set/77249-speed-champions-coche-de-carreras-williams-racing-fw46-f1/): desde 23.79 €
+- [21269 · Lla expedición a la Mina del Armadillo](https://pillaobloques.com/set/21269-lla-expedicion-a-la-mina-del-armadillo/): desde 23.81 €
+- [77245 · Speed Champions - Coche de carreras Aston Martin Aramco F1 AMR24](https://pillaobloques.com/set/77245-speed-champions-coche-de-carreras-aston-martin-aramco-f1-amr24/): desde 24.00 €
+- [76331 · Superhéroes - Batmóvil de Batman v Superman](https://pillaobloques.com/set/76331-superheroes-batmovil-de-batman-v-superman/): desde 24.95 €
+- [21592 · Minecraft - Ataque del Jinete Avícola en el Desierto](https://pillaobloques.com/set/21592-minecraft-ataque-del-jinete-avicola-en-el-desierto/): desde 24.99 €
+- [43288 · Classic - Maceta de Sally](https://pillaobloques.com/set/43288-classic-maceta-de-sally/): desde 26.39 €
+- [10369 · Botanicals - Flor de Ciruelo](https://pillaobloques.com/set/10369-botanicals-flor-de-ciruelo/): desde 26.99 €
+- [77242 · Speed Champions - Coche de carreras Ferrari SF-24 F1](https://pillaobloques.com/set/77242-speed-champions-coche-de-carreras-ferrari-sf-24-f1/): desde 26.99 €
 
 ## Optional
 
