@@ -535,7 +535,7 @@
    "tipo": "pegatinas",
    "set": "41051",
    "nombre": "LEGO Pegatina para Set 41051",
-   "precio": 2.16,
+   "precio": 1.97,
    "url": "https://www.toypro.com/es/product/16529/pegatina-para-set-41051",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/17/33574.webp",
    "tienda": "toypro"
@@ -623,6 +623,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "70131",
+   "nombre": "LEGO Pegatina para Set 70131",
+   "precio": 3.87,
+   "url": "https://www.toypro.com/es/product/18040/pegatina-para-set-70131",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/19/37168.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "76015",
    "nombre": "LEGO Pegatina para Set 76015",
    "precio": 1.84,
@@ -706,7 +715,7 @@
    "tipo": "pegatinas",
    "set": "76036",
    "nombre": "LEGO Pegatina para Set 76036",
-   "precio": 2.31,
+   "precio": 2.43,
    "url": "https://www.toypro.com/es/product/19459/pegatina-para-set-76036",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/20/41051.webp",
    "tienda": "toypro"
@@ -1003,7 +1012,7 @@
    "tipo": "pegatinas",
    "set": "70604",
    "nombre": "LEGO Pegatina para el Set 70604 (Versión internacional)",
-   "precio": 2.66,
+   "precio": 3.16,
    "url": "https://www.toypro.com/es/product/22920/pegatina-para-el-set-70604-version-internacional",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/23/50007.webp",
    "tienda": "toypro"
@@ -1618,15 +1627,6 @@
    "precio": 6.13,
    "url": "https://www.toypro.com/es/product/29376/pegatina-para-set-60182",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/30/66976.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "60180",
-   "nombre": "LEGO Pegatina para Set 60180",
-   "precio": 2.54,
-   "url": "https://www.toypro.com/es/product/29386/pegatina-para-set-60180",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/30/67006.webp",
    "tienda": "toypro"
   },
   {
@@ -4286,6 +4286,15 @@
   },
   {
    "tipo": "pegatinas",
+   "set": "75968",
+   "nombre": "LEGO Pegatina para Set 75968",
+   "precio": 1.0,
+   "url": "https://www.toypro.com/es/product/40758/pegatina-para-set-75968",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/41/94207.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
    "set": "76159",
    "nombre": "LEGO Pegatina para Set 76159",
    "precio": 2.64,
@@ -4381,6 +4390,15 @@
    "precio": 3.87,
    "url": "https://www.toypro.com/es/product/41094/pegatina-para-set-71719",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/42/94866.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
+   "set": "71722",
+   "nombre": "LEGO Pegatina para Set 71722",
+   "precio": 0.69,
+   "url": "https://www.toypro.com/es/product/41096/pegatina-para-set-71722",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/42/94868.webp",
    "tienda": "toypro"
   },
   {
@@ -4622,7 +4640,7 @@
    "set": "71383",
    "nombre": "LEGO Placa 4 x 4 x 2/3 Esquinas Redondeadas con Dibujo de Balsa con Código de Escáner de Super Mario (Pegatina) - Set 71383",
    "precio": 1.8,
-   "url": "https://www.toypro.com/es/product/42520/placa-4-x-4-x-2-3-esquinas-redondeadas-con-dibujo-de-balsa-con-codigo-de-escaner-de-super-mario-pegatina-set-71383/marron-rojizo",
+   "url": "https://www.toypro.com/es/product/42520/placa-4-x-4-x-2-3-esquinas-redondeadas-con-dibujo-de-balsa-con-codigo-de-escaner-de-super-mario-pegatina-set-71383",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/43/100707.webp",
    "tienda": "toypro"
   },
@@ -4739,7 +4757,7 @@
    "set": "71362",
    "nombre": "LEGO Baldosa 2 x 2 con Ranura con Código Escáner Super Mario Patrón de Monedas (Pegatina) - Set 71362",
    "precio": 1.86,
-   "url": "https://www.toypro.com/es/product/43018/baldosa-2-x-2-con-ranura-con-codigo-escaner-super-mario-patron-de-monedas-pegatina-set-71362/naranja-oscuro",
+   "url": "https://www.toypro.com/es/product/43018/baldosa-2-x-2-con-ranura-con-codigo-escaner-super-mario-patron-de-monedas-pegatina-set-71362",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/44/103547.webp",
    "tienda": "toypro"
   },
@@ -4865,7 +4883,7 @@
    "set": "71374",
    "nombre": "LEGO Baldosa 2 x 2 con Ranura con Código de Escáner de Super Mario Patrón de Televisión (TV) (Pegatina) - Set 71374",
    "precio": 4.22,
-   "url": "https://www.toypro.com/es/product/43546/baldosa-2-x-2-con-ranura-con-codigo-de-escaner-de-super-mario-patron-de-television-tv-pegatina-set-71374/gris-azulado-oscuro",
+   "url": "https://www.toypro.com/es/product/43546/baldosa-2-x-2-con-ranura-con-codigo-de-escaner-de-super-mario-patron-de-television-tv-pegatina-set-71374",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/44/104878.webp",
    "tienda": "toypro"
   },
@@ -4937,7 +4955,7 @@
    "set": "71380",
    "nombre": "LEGO Baldosa 2 x 2 con Ranura con Código de Personalización del Escáner de Super Mario Bloque de Tiempo, Engranaje y Flechas Curvadas, Patrón de Esquinas Cuadradas (Pegatina) - Set 71380",
    "precio": 3.25,
-   "url": "https://www.toypro.com/es/product/43720/baldosa-2-x-2-con-ranura-con-codigo-de-personalizacion-del-escaner-de-super-mario-bloque-de-tiempo-engranaje-y-flechas-curvadas-patron-de-esquinas-cuadradas-pegatina-set-71380/azure-medio",
+   "url": "https://www.toypro.com/es/product/43720/baldosa-2-x-2-con-ranura-con-codigo-de-personalizacion-del-escaner-de-super-mario-bloque-de-tiempo-engranaje-y-flechas-curvadas-patron-de-esquinas-cuadradas-pegatina-set-71380",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/44/105379.webp",
    "tienda": "toypro"
   },
@@ -5573,11 +5591,11 @@
   },
   {
    "tipo": "pegatinas",
-   "set": "71765",
-   "nombre": "LEGO Pegatina para Set 71765",
-   "precio": 1.86,
-   "url": "https://www.toypro.com/es/product/45928/pegatina-para-set-71765",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/46/112002.webp",
+   "set": "60317",
+   "nombre": "LEGO Pegatina para Set 60317",
+   "precio": 2.93,
+   "url": "https://www.toypro.com/es/product/45844/pegatina-para-set-60317",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/46/111855.webp",
    "tienda": "toypro"
   },
   {
@@ -5648,7 +5666,7 @@
    "set": "71390",
    "nombre": "LEGO Placa 4 x 4 x 2/3 Esquinas Redondeadas con Dibujo de Pincho con Código de Escáner de Super Mario (Pegatina) - Set 71390",
    "precio": 0.55,
-   "url": "https://www.toypro.com/es/product/46206/placa-4-x-4-x-2-3-esquinas-redondeadas-con-dibujo-de-pincho-con-codigo-de-escaner-de-super-mario-pegatina-set-71390/negro",
+   "url": "https://www.toypro.com/es/product/46206/placa-4-x-4-x-2-3-esquinas-redondeadas-con-dibujo-de-pincho-con-codigo-de-escaner-de-super-mario-pegatina-set-71390",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/47/112456.webp",
    "tienda": "toypro"
   },
@@ -5657,7 +5675,7 @@
    "set": "71390",
    "nombre": "LEGO Placa 4 x 4 x 2/3 Esquinas Redondeadas con Código Escáner Super Mario Patrón Plataformas Giratorias (Pegatina) - Set 71390",
    "precio": 1.23,
-   "url": "https://www.toypro.com/es/product/46209/placa-4-x-4-x-2-3-esquinas-redondeadas-con-codigo-escaner-super-mario-patron-plataformas-giratorias-pegatina-set-71390/turron-medio",
+   "url": "https://www.toypro.com/es/product/46209/placa-4-x-4-x-2-3-esquinas-redondeadas-con-codigo-escaner-super-mario-patron-plataformas-giratorias-pegatina-set-71390",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/47/112460.webp",
    "tienda": "toypro"
   },
@@ -5693,7 +5711,7 @@
    "set": "71401",
    "nombre": "LEGO Placa 4 x 4 x 2/3 Esquinas Redondeadas con Código Escáner Super Mario 2 Flechas Patrón (Pegatina) - Set 71401",
    "precio": 1.19,
-   "url": "https://www.toypro.com/es/product/46335/placa-4-x-4-x-2-3-esquinas-redondeadas-con-codigo-escaner-super-mario-2-flechas-patron-pegatina-set-71401/gris-azulado-claro",
+   "url": "https://www.toypro.com/es/product/46335/placa-4-x-4-x-2-3-esquinas-redondeadas-con-codigo-escaner-super-mario-2-flechas-patron-pegatina-set-71401",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/47/112678.webp",
    "tienda": "toypro"
   },
@@ -6395,7 +6413,7 @@
    "set": "71409",
    "nombre": "LEGO Placa 4 x 4 x 2/3 Esquinas Redondeadas con Código Escáner Super Mario 2 Flechas Patrón (Pegatina) - Set 71409",
    "precio": 1.89,
-   "url": "https://www.toypro.com/es/product/48961/placa-4-x-4-x-2-3-esquinas-redondeadas-con-codigo-escaner-super-mario-2-flechas-patron-pegatina-set-71409/naranja-claro-brillante",
+   "url": "https://www.toypro.com/es/product/48961/placa-4-x-4-x-2-3-esquinas-redondeadas-con-codigo-escaner-super-mario-2-flechas-patron-pegatina-set-71409",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/49/119110.webp",
    "tienda": "toypro"
   },
@@ -8537,7 +8555,7 @@
    "set": "71435",
    "nombre": "LEGO Placa, 4 x 4 modificada con esquinas redondeadas y 4 pies con el dibujo del Trono del Código del Escáner de Super Mario (Pegatina) - Set 71435",
    "precio": 0.55,
-   "url": "https://www.toypro.com/es/product/58470/placa-4-x-4-modificada-con-esquinas-redondeadas-y-4-pies-con-el-dibujo-del-trono-del-codigo-del-escaner-de-super-mario-pegatina-set-71435/rojo",
+   "url": "https://www.toypro.com/es/product/58470/placa-4-x-4-modificada-con-esquinas-redondeadas-y-4-pies-con-el-dibujo-del-trono-del-codigo-del-escaner-de-super-mario-pegatina-set-71435",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/156916.webp",
    "tienda": "toypro"
   },
@@ -8564,7 +8582,7 @@
    "set": "71401",
    "nombre": "LEGO Placa 4 x 4 x 2/3 Esquinas Redondeadas con Código Escáner Super Mario 2 Flechas Patrón (Pegatina) - Set 71401",
    "precio": 0.5,
-   "url": "https://www.toypro.com/es/product/58509/plate-4-x-4-x-2-3-rounded-corners-with-super-mario-scanner-code-2-arrows-pattern-sticker-set-71401/turron-medio",
+   "url": "https://www.toypro.com/es/product/58509/plate-4-x-4-x-2-3-rounded-corners-with-super-mario-scanner-code-2-arrows-pattern-sticker-set-71401",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/157061.webp",
    "tienda": "toypro"
   },
@@ -8573,7 +8591,7 @@
    "set": "71437",
    "nombre": "LEGO Placa de 4 x 4 con esquinas redondeadas y 4 pies con el diseño del carrito de mano con el código de escáner de Super Mario (pegatina) - Set 71437",
    "precio": 0.44,
-   "url": "https://www.toypro.com/es/product/58517/placa-de-4-x-4-con-esquinas-redondeadas-y-4-pies-con-el-diseo-del-carrito-de-mano-con-el-codigo-de-escaner-de-super-mario-pegatina-set-71437/negro",
+   "url": "https://www.toypro.com/es/product/58517/placa-de-4-x-4-con-esquinas-redondeadas-y-4-pies-con-el-diseo-del-carrito-de-mano-con-el-codigo-de-escaner-de-super-mario-pegatina-set-71437",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/157053.webp",
    "tienda": "toypro"
   },
@@ -10237,7 +10255,7 @@
    "tipo": "pegatinas",
    "set": "76346",
    "nombre": "LEGO Pegatina para el set 76346",
-   "precio": 6.54,
+   "precio": 6.18,
    "url": "https://www.toypro.com/es/product/65070/pegatina-para-el-set-76346",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/66/172653.webp",
    "tienda": "toypro"
@@ -10382,7 +10400,7 @@
    "set": "72043",
    "nombre": "LEGO Baldosa de 2 x 2 con el patrón de Thwomp del código de escáner de Super Mario (pegatina) - Set 72043",
    "precio": 0.88,
-   "url": "https://www.toypro.com/es/product/65440/baldosa-de-2-x-2-con-el-patron-de-thwomp-del-codigo-de-escaner-de-super-mario-pegatina-set-72043/gris-azulado-claro",
+   "url": "https://www.toypro.com/es/product/65440/baldosa-de-2-x-2-con-el-patron-de-thwomp-del-codigo-de-escaner-de-super-mario-pegatina-set-72043",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/66/173574.webp",
    "tienda": "toypro"
   },
