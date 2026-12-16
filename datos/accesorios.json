@@ -623,15 +623,6 @@
   },
   {
    "tipo": "pegatinas",
-   "set": "70131",
-   "nombre": "LEGO Pegatina para Set 70131",
-   "precio": 3.87,
-   "url": "https://www.toypro.com/es/product/18040/pegatina-para-set-70131",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/19/37168.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
    "set": "76015",
    "nombre": "LEGO Pegatina para Set 76015",
    "precio": 1.84,
@@ -4295,15 +4286,6 @@
   },
   {
    "tipo": "pegatinas",
-   "set": "75968",
-   "nombre": "LEGO Pegatina para Set 75968",
-   "precio": 1.0,
-   "url": "https://www.toypro.com/es/product/40758/pegatina-para-set-75968",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/41/94207.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
    "set": "76159",
    "nombre": "LEGO Pegatina para Set 76159",
    "precio": 2.64,
@@ -4399,15 +4381,6 @@
    "precio": 3.87,
    "url": "https://www.toypro.com/es/product/41094/pegatina-para-set-71719",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/42/94866.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "71722",
-   "nombre": "LEGO Pegatina para Set 71722",
-   "precio": 0.69,
-   "url": "https://www.toypro.com/es/product/41096/pegatina-para-set-71722",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/42/94868.webp",
    "tienda": "toypro"
   },
   {
@@ -5596,15 +5569,6 @@
    "precio": 1.43,
    "url": "https://www.toypro.com/es/product/45830/pegatina-para-set-60343",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/46/111822.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "60317",
-   "nombre": "LEGO Pegatina para Set 60317",
-   "precio": 2.93,
-   "url": "https://www.toypro.com/es/product/45844/pegatina-para-set-60317",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/46/111855.webp",
    "tienda": "toypro"
   },
   {
@@ -7825,7 +7789,7 @@
    "tipo": "pegatinas",
    "set": "42168",
    "nombre": "LEGO Pegatina para Set 42168",
-   "precio": 1.94,
+   "precio": 1.73,
    "url": "https://www.toypro.com/es/product/55320/pegatina-para-set-42168",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/56/135417.webp",
    "tienda": "toypro"
@@ -8617,7 +8581,7 @@
    "tipo": "pegatinas",
    "set": "10330",
    "nombre": "LEGO Pegatina para Set 10330",
-   "precio": 7.18,
+   "precio": 4.31,
    "url": "https://www.toypro.com/es/product/58555/pegatina-para-set-10330",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/157108.webp",
    "tienda": "toypro"
@@ -8692,15 +8656,6 @@
    "precio": 3.15,
    "url": "https://www.toypro.com/es/product/58769/pegatina-para-set-76453",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/157533.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "76442",
-   "nombre": "LEGO Pegatina para Set 76442",
-   "precio": 1.58,
-   "url": "https://www.toypro.com/es/product/58782/pegatina-para-set-76442",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/59/157697.webp",
    "tienda": "toypro"
   },
   {
@@ -9196,15 +9151,6 @@
    "precio": 2.76,
    "url": "https://www.toypro.com/es/product/60226/pegatina-para-set-76433",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/61/161608.webp",
-   "tienda": "toypro"
-  },
-  {
-   "tipo": "pegatinas",
-   "set": "76446",
-   "nombre": "LEGO Pegatina para Set 76446",
-   "precio": 1.99,
-   "url": "https://www.toypro.com/es/product/60267/pegatina-para-set-76446",
-   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/61/161831.webp",
    "tienda": "toypro"
   },
   {
@@ -10606,7 +10552,7 @@
    "tipo": "pegatinas",
    "set": "77261",
    "nombre": "LEGO Hoja de pegatinas para el set 77261 - (10118462/6614347)",
-   "precio": 4.63,
+   "precio": 3.52,
    "url": "https://www.toypro.com/es/product/65910/hoja-de-pegatinas-para-el-set-77261-10118462-6614347",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/66/174080.webp",
    "tienda": "toypro"
@@ -10909,6 +10855,24 @@
    "tienda": "toypro"
   },
   {
+   "tipo": "pegatinas",
+   "set": "42697",
+   "nombre": "LEGO Hoja de pegatinas para el set 42697, hoja 2 - (10117813/6609893)",
+   "precio": 2.04,
+   "url": "https://www.toypro.com/es/product/67179/hoja-de-pegatinas-para-el-set-42697-hoja-2-10117813-6609893",
+   "img": "https://cdn.toypro.com/showProductImageLego/2/6609893",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "pegatinas",
+   "set": "42697",
+   "nombre": "LEGO Hoja de pegatinas para el set 42697, hoja 1 - (10117812/6609892)",
+   "precio": 2.11,
+   "url": "https://www.toypro.com/es/product/67180/hoja-de-pegatinas-para-el-set-42697-hoja-1-10117812-6609892",
+   "img": "https://cdn.toypro.com/showProductImageLego/2/6609892",
+   "tienda": "toypro"
+  },
+  {
    "tipo": "luces",
    "set": "10243",
    "nombre": "Kit de iluminación para LEGO® 10243 Restaurante Parisino",
@@ -11167,6 +11131,15 @@
    "precio": 44.0,
    "url": "https://www.toypro.com/es/product/51149/kit-de-iluminacion-para-lego-75315-crucero-ligero-imperial-con-mando-a-distancia",
    "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/52/125661.webp",
+   "tienda": "toypro"
+  },
+  {
+   "tipo": "luces",
+   "set": "75351",
+   "nombre": "Kit de iluminación para el Casco de la Princesa Leia™ (Boushh™) LEGO® 75351",
+   "precio": 24.0,
+   "url": "https://www.toypro.com/es/product/51150/kit-de-iluminacion-para-el-casco-de-la-princesa-leia-boushh-lego-75351",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/52/125667.webp",
    "tienda": "toypro"
   },
   {
