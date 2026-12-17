@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1764 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1757 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -18,14 +18,14 @@ Datos útiles:
 
 - [Star Wars](https://pillaobloques.com/tema/star-wars/): 132 productos
 - [City](https://pillaobloques.com/tema/city/): 113 productos
-- [Technic](https://pillaobloques.com/tema/technic/): 94 productos
-- [Disney](https://pillaobloques.com/tema/disney/): 78 productos
-- [Marvel](https://pillaobloques.com/tema/marvel/): 73 productos
-- [Friends](https://pillaobloques.com/tema/friends/): 70 productos
+- [Technic](https://pillaobloques.com/tema/technic/): 93 productos
+- [Disney](https://pillaobloques.com/tema/disney/): 77 productos
+- [Marvel](https://pillaobloques.com/tema/marvel/): 72 productos
+- [Friends](https://pillaobloques.com/tema/friends/): 69 productos
 - [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 60 productos
-- [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 47 productos
-- [Ninjago](https://pillaobloques.com/tema/ninjago/): 40 productos
+- [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 48 productos
 - [Icons](https://pillaobloques.com/tema/icons/): 39 productos
+- [Ninjago](https://pillaobloques.com/tema/ninjago/): 39 productos
 - [Super Mario](https://pillaobloques.com/tema/super-mario/): 28 productos
 - [Animal Crossing](https://pillaobloques.com/tema/animal-crossing/): 19 productos
 - [Pokémon](https://pillaobloques.com/tema/pokemon/): 12 productos
@@ -55,7 +55,7 @@ Datos útiles:
 - [11024 · Classic Base Gris](https://pillaobloques.com/set/11024-classic-base-gris/): desde 11.09 €
 - [75443 · Hogar de Grogu](https://pillaobloques.com/set/75443-hogar-de-grogu/): desde 12.95 €
 - [40460 · Rosas (contiene 2 flores rojas, hojas verdes y tallos de longitud ajustable)](https://pillaobloques.com/set/40460-rosas-contiene-2-flores-rojas-hojas-verdes-y-tallos-de-longitud/): desde 13.49 €
-- [40524 · Girasoles](https://pillaobloques.com/set/40524-girasoles/): desde 13.49 €
+- [40524 · Girasoles](https://pillaobloques.com/set/40524-girasoles/): desde 13.89 €
 - [75372 · Pack de Combate Soldado Clon y Droide](https://pillaobloques.com/set/75372-pack-de-combate-soldado-clon-y-droide/): desde 13.89 €
 - [77256 · Speed Champions Máquina del Tiempo de Regreso al Futuro](https://pillaobloques.com/set/77256-speed-champions-maquina-del-tiempo-de-regreso-al-futuro/): desde 15.98 €
 - [60415 · Coche de Policía y Potente Deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 17.99 €
