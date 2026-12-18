@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T23:12:51+00:00",
+ "actualizado": "2026-12-18T06:13:11+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -94,9 +94,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 13.89,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.88,
+     "total": 23.48,
      "url": "https://www.juguetilandia.de/produkt/x-124537.htm",
      "stock": true,
      "titulo": null
@@ -349,6 +349,15 @@
    "ofertas": [
     {
      "tienda": "ebay",
+     "precio": 15.0,
+     "envio": 5.79,
+     "total": 20.79,
+     "url": "https://www.ebay.de/itm/407385963518?_skw=lego+75451&hash=item5eda187bfe%3Ag%3AdC0AAeSwOsNrBbgw&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars aus Set 75451 Wächterdroiden am Huttenpalast ohne Figuren NEU"
+    },
+    {
+     "tienda": "ebay",
      "precio": 23.5,
      "envio": 6.19,
      "total": 29.69,
@@ -364,15 +373,6 @@
      "url": "https://www.ebay.de/itm/307334323609?_skw=lego+75451&hash=item478e8d9d99%3Ag%3A%7EuMAAeSw43trH65P&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
      "stock": true,
      "titulo": "LEGO® Star Wars™ 75451 Showdown mit dem Wächterdroiden am Huttenpalast"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 36.09,
-     "envio": 0.0,
-     "total": 36.09,
-     "url": "https://www.ebay.de/itm/117532710562?_skw=lego+75451&hash=item1b5d7ed6a2%3Ag%3AVa8AAeSwphlrAIhP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars™ 75451 Showdown mit dem Wächterdroiden am Huttenpalast Bausatz"
     }
    ],
    "u": "/de/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/",
@@ -1371,9 +1371,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 13.85,
+     "precio": 13.89,
      "envio": 9.99,
-     "total": 23.84,
+     "total": 23.88,
      "url": "https://www.juguetilandia.de/produkt/x-124538.htm",
      "stock": true,
      "titulo": null
@@ -3926,43 +3926,6 @@
    "n": "Police Prisoner Transport Van"
   },
   {
-   "id": "60486",
-   "set": "60486",
-   "nombre": "60486 Supercoche Electrónico Lego City",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1Mjc1fGltYWdlL2pwZWd8YURnekwyaGlNeTh5T0Rjek5Ua3lNekF5TnprNU9BfGZkZDM2NDZkYmVlODFhMzFlMzJkY2RiMzEwMjJjNTllN2I5NDYxYTIxYzg2ZTAyYjE5YWM5MTUxZDgyYzVlZWE",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 4.99,
-     "envio": 5.6,
-     "total": 10.59,
-     "url": "https://www.ebay.de/itm/940158882722?_skw=lego+60486&hash=itemdae5d613a2%3Ag%3AmioAAeSwKr5rGrfl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Elektro-Supersportwagen (60486), LEGO City (109 St)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 8.95,
-     "envio": 3.0,
-     "total": 11.95,
-     "url": "https://www.ebay.de/itm/168215713574?_skw=lego+60486&hash=item272a701726%3Ag%3AZj8AAeSwdUVpraQx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego City - 60486 - Elektro Supersportwagen - NEU & OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.63,
-     "envio": 1.99,
-     "total": 12.62,
-     "url": "https://www.ebay.de/itm/236684711028?_skw=lego+60486&hash=item371b821474%3Ag%3ASRAAAeSwRqBqiE2q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® City 60486 Elektro Supersportwagen Auto"
-    }
-   ],
-   "u": "/de/set/60486-supercoche-electronico/",
-   "n": "EV Supercar"
-  },
-  {
    "id": "60500",
    "set": "60500",
    "nombre": "60500 Camión LEGO Lego City Construye tu camión Lego",
@@ -5051,43 +5014,6 @@
    "n": "Creative Suitcase"
   },
   {
-   "id": "10696",
-   "set": "10696",
-   "nombre": "Classic Caja de ladrillos creativos mediana",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MzI1fGltYWdlL2pwZWd8YURaaEwyZzBZeTg0T0RFM016UXlNVGcxTlRBeXxlYjQ4ODc3YmNkMDIxOWM3MmMzNDMxYmYwNTBjMWZkY2E5ZTZiZGFjNzZjYTY5MWYzYjViY2Q2OGNlNGFhOTIz",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 14.99,
-     "envio": 4.99,
-     "total": 19.98,
-     "url": "https://www.ebay.de/itm/364283094845?_skw=lego+10696&hash=item54d0f6e73d%3Ag%3AbVkAAOSwbL1mo3mv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Classic - 10696 / 10698 / 11023 / 11024 / 11025 / 11026 zur Auswahl + NEU"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 13.99,
-     "envio": 6.9,
-     "total": 20.89,
-     "url": "https://www.ebay.de/itm/145731209730?_skw=lego+10696&hash=item21ee41ca02%3Ag%3A7coAAeSwamJp4zoy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO STEINEBOX 10696 BAUPLATTEN BLAU GRÜN WEISS GRAU 11024 11023 11026 10714 NEU"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 19.99,
-     "envio": 5.9,
-     "total": 25.89,
-     "url": "https://www.ebay.de/itm/366848944438?_skw=lego+10696&hash=item5569e6a936%3Ag%3AmGQAAeSwXVJrDSDV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Bausteine Box (10696) 484 St NEU & OVP absolute Neuware."
-    }
-   ],
-   "u": "/de/set/10696-classic-caja-de-ladrillos-creativos-mediana/",
-   "n": "Medium Creative Brick Box"
-  },
-  {
    "id": "42632",
    "set": "42632",
    "nombre": "Clínica Veterinaria Animales de Granja - Lego Friends",
@@ -5206,9 +5132,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-125106.htm",
      "stock": true,
      "titulo": null
@@ -6001,53 +5927,6 @@
    "n": "Daily Routines: Bath Time"
   },
   {
-   "id": "10954",
-   "set": "10954",
-   "nombre": "Duplo My First - Tren de los números: aprende a contar -",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999957814g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 16.99,
-     "envio": 0.0,
-     "total": 16.99,
-     "url": "https://www.ebay.de/itm/257772762626?_skw=lego+10954&hash=item3c04743602%3Ag%3A2VUAAeSwIFpqu3bs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DUPLO Zahlenzug Zählen Lernen Spielzeugzug Kinder 1 Jahr 10954 10 Steine"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 17.04,
-     "envio": 0.0,
-     "total": 17.04,
-     "url": "https://www.ebay.de/itm/387716792818?_skw=lego+10954&hash=item5a45b8c1f2%3Ag%3AkFcAAOSwbVtnWWqc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10954 DUPLO Zahlenzug Zählen lernen Spielzeug für Kinder ab 1,5 Jahren"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 11.99,
-     "envio": 5.6,
-     "total": 17.59,
-     "url": "https://www.ebay.de/itm/940158922221?_skw=lego+10954&hash=itemdae5d6aded%3Ag%3A0JcAAOSwPrxmpcrU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Konstruktionsspielsteine Zahlenzug – Zählen lernen (10954), LEGO® DUPLO®"
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.de/produkt/x-113524.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Duplo Zahlenzug: Lerne zahlen 10954",
-   "u": "/de/set/10954-duplo-my-first-tren-de-los-numeros-aprende-a-contar/",
-   "n": "Number Train - Learn To Count"
-  },
-  {
    "id": "21370",
    "set": "21370",
    "nombre": "E.T. El Extraterrestre",
@@ -6436,43 +6315,6 @@
    ],
    "u": "/de/set/77078-fortnite-lider-del-equipo-meca/",
    "n": "Mecha Team Leader"
-  },
-  {
-   "id": "77076",
-   "set": "77076",
-   "nombre": "Fortnite - Restaurante Hamburrrguesa -",
-   "img": "https://media.game.es/COVERV2/3D_L/242/242964.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 40.49,
-     "envio": 2.99,
-     "total": 43.48,
-     "url": "https://www.ebay.de/itm/257469024572?_skw=lego+77076&hash=item3bf259893c%3Ag%3AIhoAAeSwWi9p6JfP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77076 Durrr Burger Restaurant Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 41.84,
-     "envio": 1.99,
-     "total": 43.83,
-     "url": "https://www.ebay.de/itm/168511323072?_skw=lego+77076&hash=item273c0ebbc0%3Ag%3AkCwAAeSwTnJqR8L%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77076 Durrr Burger Restaurant Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 44.99,
-     "envio": 0.0,
-     "total": 44.99,
-     "url": "https://www.ebay.de/itm/147713941733?_skw=lego+77076&hash=item22646fe0e5%3Ag%3AN60AAeSw1ixrEs4j&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite 77076 Durrr Burger Restaurant Klemmbausteine Bausatz"
-    }
-   ],
-   "u": "/de/set/77076-fortnite-restaurante-hamburrrguesa/",
-   "n": "Durrr Burger Restaurant"
   },
   {
    "id": "77079",
@@ -8474,9 +8316,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 52.49,
+     "precio": 49.89,
      "envio": 9.99,
-     "total": 62.48,
+     "total": 59.88,
      "url": "https://www.juguetilandia.de/produkt/x-129773.htm",
      "stock": true,
      "titulo": null
@@ -8695,9 +8537,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 26.24,
+     "precio": 26.14,
      "envio": 9.99,
-     "total": 36.23,
+     "total": 36.13,
      "url": "https://www.juguetilandia.de/produkt/x-121289.htm",
      "stock": true,
      "titulo": null
@@ -8966,43 +8808,6 @@
    ],
    "u": "/de/set/76330-superheroes-logotipo-de-batman/",
    "n": "Batman Logo"
-  },
-  {
-   "id": "76339",
-   "set": "76339",
-   "nombre": "Superhéroes - Los 4 Fantásticos: H.E.R.B.I.E. -",
-   "img": "https://media.game.es/COVERV2/3D_L/261/261137.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 42.9,
-     "envio": 0.0,
-     "total": 42.9,
-     "url": "https://www.ebay.de/itm/327462972129?_skw=lego+76339&hash=item4c3e506ae1%3Ag%3AiRoAAeSwszVrE2cs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Marvel Super Heroes™ 76339 The Fantastic Four H.E.R.B.I.E."
-    },
-    {
-     "tienda": "ebay",
-     "precio": 45.89,
-     "envio": 0.0,
-     "total": 45.89,
-     "url": "https://www.ebay.de/itm/128254704102?_skw=lego+76339&hash=item1ddc9379e6%3Ag%3AQh4AAeSwFytrIpkq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Super Heroes 76339 The Fantastic Four H.E.R.B.I.E. Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 45.89,
-     "envio": 0.0,
-     "total": 45.89,
-     "url": "https://www.ebay.de/itm/128210225398?_skw=lego+76339&hash=item1dd9ecc8f6%3Ag%3A1ngAAeSw-5ZrAtZi&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Super Heroes 76339 The Fantastic Four H.E.R.B.I.E. Klemmbausteine Bausatz"
-    }
-   ],
-   "u": "/de/set/76339-superheroes-los-4-fantasticos-h-e-r-b-i-e/",
-   "n": "The Fantastic Four H.E.R.B.I.E."
   },
   {
    "id": "42141",
@@ -10421,6 +10226,43 @@
    "n": "Polaroid OneStep SX-70 Camera"
   },
   {
+   "id": "60486",
+   "set": "60486",
+   "nombre": "60486 Supercoche Electrónico Lego City",
+   "img": "https://img3.slatic.net/g/fb/kf/E3ffb73d5b4944ed0939cfe1da3dc7374Z.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 4.99,
+     "envio": 5.6,
+     "total": 10.59,
+     "url": "https://www.ebay.de/itm/940158882722?_skw=lego+60486&hash=itemdae5d613a2%3Ag%3AmioAAeSwKr5rGrfl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Elektro-Supersportwagen (60486), LEGO City (109 St)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 8.95,
+     "envio": 3.0,
+     "total": 11.95,
+     "url": "https://www.ebay.de/itm/168215713574?_skw=lego+60486&hash=item272a701726%3Ag%3AZj8AAeSwdUVpraQx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego City - 60486 - Elektro Supersportwagen - NEU & OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.63,
+     "envio": 1.99,
+     "total": 12.62,
+     "url": "https://www.ebay.de/itm/236684711028?_skw=lego+60486&hash=item371b821474%3Ag%3ASRAAAeSwRqBqiE2q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® City 60486 Elektro Supersportwagen Auto"
+    }
+   ],
+   "u": "/de/set/60486-supercoche-electronico/",
+   "n": "EV Supercar"
+  },
+  {
    "id": "n:lego adornos de mu ecos de nieve",
    "set": null,
    "nombre": "Adornos de Muñecos de Nieve",
@@ -10568,9 +10410,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 130.89,
+     "precio": 125.99,
      "envio": 0.0,
-     "total": 130.89,
+     "total": 125.99,
      "url": "https://www.juguetilandia.de/produkt/x-136249.htm",
      "stock": true,
      "titulo": null
@@ -10779,26 +10621,6 @@
    "nombre_pais": "Bluey Schule mit Rusty und Bluey",
    "u": "/de/set/n-lego-bluey-escuela-con-rusty-y-bluey-bluey-escuela-con-rusty-y-bluey/",
    "n": "Bluey Schule mit Rusty und Bluey"
-  },
-  {
-   "id": "n:lego bluey excursi n familiar a la playa de bluey",
-   "set": null,
-   "nombre": "Bluey Excursión Familiar a la Playa de Bluey",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1599981985g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 26.99,
-     "envio": 9.99,
-     "total": 36.98,
-     "url": "https://www.juguetilandia.de/produkt/x-132927.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Bluey Familienausflug an den Strand mit Bluey",
-   "u": "/de/set/n-lego-bluey-excursi-n-familiar-a-la-playa-de-bluey-bluey-excursion-fa/",
-   "n": "Bluey Familienausflug an den Strand mit Bluey"
   },
   {
    "id": "n:lego bluey familia de bluey para construir",
@@ -11128,9 +10950,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -11939,6 +11761,43 @@
    "nombre_pais": "Classic Blaues Basis 11025",
    "u": "/de/set/11025-classic-base-color-azul/",
    "n": "Blue Baseplate"
+  },
+  {
+   "id": "10696",
+   "set": "10696",
+   "nombre": "Classic Caja de ladrillos creativos mediana",
+   "img": "https://img3.slatic.net/g/fb/kf/Eb8701fbc574a460da152f4e21a7f443a0.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 14.99,
+     "envio": 4.99,
+     "total": 19.98,
+     "url": "https://www.ebay.de/itm/364283094845?_skw=lego+10696&hash=item54d0f6e73d%3Ag%3AbVkAAOSwbL1mo3mv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Classic - 10696 / 10698 / 11023 / 11024 / 11025 / 11026 zur Auswahl + NEU"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 13.99,
+     "envio": 6.9,
+     "total": 20.89,
+     "url": "https://www.ebay.de/itm/145731209730?_skw=lego+10696&hash=item21ee41ca02%3Ag%3A7coAAeSwamJp4zoy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO STEINEBOX 10696 BAUPLATTEN BLAU GRÜN WEISS GRAU 11024 11023 11026 10714 NEU"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 19.99,
+     "envio": 5.9,
+     "total": 25.89,
+     "url": "https://www.ebay.de/itm/366848944438?_skw=lego+10696&hash=item5569e6a936%3Ag%3AmGQAAeSwXVJrDSDV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Bausteine Box (10696) 484 St NEU & OVP absolute Neuware."
+    }
+   ],
+   "u": "/de/set/10696-classic-caja-de-ladrillos-creativos-mediana/",
+   "n": "Medium Creative Brick Box"
   },
   {
    "id": "n:lego classic dinosaurios creativos",
@@ -13028,9 +12887,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 19.89,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 29.88,
      "url": "https://www.juguetilandia.de/produkt/x-128516.htm",
      "stock": true,
      "titulo": null
@@ -13068,9 +12927,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.31,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.3,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-129912.htm",
      "stock": true,
      "titulo": null
@@ -13228,9 +13087,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 28.86,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 38.85,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-131520.htm",
      "stock": true,
      "titulo": null
@@ -13499,6 +13358,53 @@
    "nombre_pais": "Duplo Tierzug 10412",
    "u": "/de/set/10412-duplo-tren-de-los-animales/",
    "n": "Animal Train"
+  },
+  {
+   "id": "10954",
+   "set": "10954",
+   "nombre": "Duplo Tren de los Números: Aprende a Contar",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999957814g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 16.99,
+     "envio": 0.0,
+     "total": 16.99,
+     "url": "https://www.ebay.de/itm/257772762626?_skw=lego+10954&hash=item3c04743602%3Ag%3A2VUAAeSwIFpqu3bs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DUPLO Zahlenzug Zählen Lernen Spielzeugzug Kinder 1 Jahr 10954 10 Steine"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.04,
+     "envio": 0.0,
+     "total": 17.04,
+     "url": "https://www.ebay.de/itm/387716792818?_skw=lego+10954&hash=item5a45b8c1f2%3Ag%3AkFcAAOSwbVtnWWqc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10954 DUPLO Zahlenzug Zählen lernen Spielzeug für Kinder ab 1,5 Jahren"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 11.99,
+     "envio": 5.6,
+     "total": 17.59,
+     "url": "https://www.ebay.de/itm/940158922221?_skw=lego+10954&hash=itemdae5d6aded%3Ag%3A0JcAAOSwPrxmpcrU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Konstruktionsspielsteine Zahlenzug – Zählen lernen (10954), LEGO® DUPLO®"
+    },
+    {
+     "tienda": "juguetilandia",
+     "precio": 17.99,
+     "envio": 9.99,
+     "total": 27.98,
+     "url": "https://www.juguetilandia.de/produkt/x-113524.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Duplo Zahlenzug: Lerne zahlen 10954",
+   "u": "/de/set/10954-duplo-tren-de-los-numeros-aprende-a-contar/",
+   "n": "Number Train - Learn To Count"
   },
   {
    "id": "n:lego duplo veh culos de construcci n 3 en 1",
@@ -13879,6 +13785,43 @@
    "nombre_pais": "Fortnite Teamleiter Mecha",
    "u": "/de/set/n-lego-fortnite-l-der-de-equipo-meca-fortnite-lider-de-equipo-meca/",
    "n": "Fortnite Teamleiter Mecha"
+  },
+  {
+   "id": "77076",
+   "set": "77076",
+   "nombre": "Fortnite Restaurante Hamburrrguesa",
+   "img": "https://media.game.es/COVERV2/3D_L/242/242964.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 40.49,
+     "envio": 2.99,
+     "total": 43.48,
+     "url": "https://www.ebay.de/itm/257469024572?_skw=lego+77076&hash=item3bf259893c%3Ag%3AIhoAAeSwWi9p6JfP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Fortnite 77076 Durrr Burger Restaurant Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 41.84,
+     "envio": 1.99,
+     "total": 43.83,
+     "url": "https://www.ebay.de/itm/168511323072?_skw=lego+77076&hash=item273c0ebbc0%3Ag%3AkCwAAeSwTnJqR8L%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Fortnite 77076 Durrr Burger Restaurant Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 44.99,
+     "envio": 0.0,
+     "total": 44.99,
+     "url": "https://www.ebay.de/itm/147713941733?_skw=lego+77076&hash=item22646fe0e5%3Ag%3AN60AAeSw1ixrEs4j&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Fortnite 77076 Durrr Burger Restaurant Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/77076-fortnite-restaurante-hamburrrguesa/",
+   "n": "Durrr Burger Restaurant"
   },
   {
    "id": "n:lego fortnite restaurante hamburrrguesa",
@@ -14508,9 +14451,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 28.39,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 38.38,
      "url": "https://www.juguetilandia.de/produkt/x-135168.htm",
      "stock": true,
      "titulo": null
@@ -14699,26 +14642,6 @@
    "nombre_pais": "Harry Potter Kornukopia Kobold",
    "u": "/de/set/n-lego-harry-potter-duendecillo-de-cornualles-duendecillo-de-cornualle/",
    "n": "Harry Potter Kornukopia Kobold"
-  },
-  {
-   "id": "n:lego harry potter escudo de casa de hogwarts",
-   "set": null,
-   "nombre": "Harry Potter Escudo de Casa de Hogwarts",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986221g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.de/produkt/x-136257.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Harry Potter Hogwarts-Wappen",
-   "u": "/de/set/n-lego-harry-potter-escudo-de-casa-de-hogwarts-escudo-de-casa-de-hogwa/",
-   "n": "Harry Potter Hogwarts-Wappen"
   },
   {
    "id": "n:lego harry potter ford anglia volador encantado",
@@ -15505,9 +15428,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.49,
+     "precio": 13.69,
      "envio": 9.99,
-     "total": 23.48,
+     "total": 23.68,
      "url": "https://www.juguetilandia.de/produkt/x-129792.htm",
      "stock": true,
      "titulo": null
@@ -15705,9 +15628,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-135142.htm",
      "stock": true,
      "titulo": null
@@ -15805,9 +15728,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.49,
+     "precio": 58.85,
      "envio": 9.99,
-     "total": 68.48,
+     "total": 68.84,
      "url": "https://www.juguetilandia.de/produkt/x-135115.htm",
      "stock": true,
      "titulo": null
@@ -15925,9 +15848,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 54.53,
+     "precio": 53.99,
      "envio": 9.99,
-     "total": 64.52,
+     "total": 63.98,
      "url": "https://www.juguetilandia.de/produkt/x-135120.htm",
      "stock": true,
      "titulo": null
@@ -15976,26 +15899,6 @@
    "nombre_pais": "Ninjago Jay’s Mecha-Drache Kampf",
    "u": "/de/set/n-lego-ninjago-combate-del-meca-drag-n-de-jay-combate-del-meca-dragon/",
    "n": "Ninjago Jay’s Mecha-Drache Kampf"
-  },
-  {
-   "id": "n:lego ninjago dragons rising bounty terrestre 3 en 1",
-   "set": null,
-   "nombre": "Ninjago Dragons Rising Bounty Terrestre 3 en 1",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986271g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 116.99,
-     "envio": 0.0,
-     "total": 116.99,
-     "url": "https://www.juguetilandia.de/produkt/x-136410.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "NINJAGO Dragons Rising 3-in-1 Land-Bounty",
-   "u": "/de/set/n-lego-ninjago-dragons-rising-bounty-terrestre-3-en-1-dragons-rising-b/",
-   "n": "NINJAGO Dragons Rising 3-in-1 Land-Bounty"
   },
   {
    "id": "n:lego ninjago dragons rising meca drag n transformable de wyldfyre 2 en 1",
@@ -16405,9 +16308,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 107.99,
+     "precio": 109.8,
      "envio": 0.0,
-     "total": 107.99,
+     "total": 109.8,
      "url": "https://www.juguetilandia.de/produkt/x-137460.htm",
      "stock": true,
      "titulo": null
@@ -16505,9 +16408,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.39,
+     "precio": 25.19,
      "envio": 9.99,
-     "total": 39.38,
+     "total": 35.18,
      "url": "https://www.juguetilandia.de/produkt/x-135897.htm",
      "stock": true,
      "titulo": null
@@ -16636,26 +16539,6 @@
    "nombre_pais": "Speed Champions Formel 1 Rennwagen MoneyGram Haas F1 Team VF-24",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-moneygram-haas-f1-t/",
    "n": "Speed Champions Formel 1 Rennwagen MoneyGram Haas F1 Team VF-24"
-  },
-  {
-   "id": "n:lego speed champions f rmula 1 coche de carreras oracle red bull racing rb20 f1",
-   "set": null,
-   "nombre": "Speed Champions Fórmula 1 Coche de Carreras Oracle Red Bull Racing RB20 F1",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980246g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 24.29,
-     "envio": 9.99,
-     "total": 34.28,
-     "url": "https://www.juguetilandia.de/produkt/x-129801.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Speed Champions Formel 1 Rennwagen Oracle Red Bull Racing RB20 F1",
-   "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-oracle-red-bull-rac/",
-   "n": "Speed Champions Formel 1 Rennwagen Oracle Red Bull Racing RB20 F1"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras visa cash app rb vcarb 01 f1",
@@ -17265,9 +17148,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 48.39,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 58.38,
+     "total": 54.98,
      "url": "https://www.juguetilandia.de/produkt/x-129772.htm",
      "stock": true,
      "titulo": null
@@ -17356,6 +17239,43 @@
    "nombre_pais": "Star Wars The Razor Crest",
    "u": "/de/set/n-lego-star-wars-the-razor-crest-the-razor-crest/",
    "n": "Star Wars The Razor Crest"
+  },
+  {
+   "id": "76339",
+   "set": "76339",
+   "nombre": "Super Heroes Marvel: Los 4 Fantásticos: H.E.R.B.I.E.",
+   "img": "https://media.game.es/COVERV2/3D_L/261/261137.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 42.9,
+     "envio": 0.0,
+     "total": 42.9,
+     "url": "https://www.ebay.de/itm/327462972129?_skw=lego+76339&hash=item4c3e506ae1%3Ag%3AiRoAAeSwszVrE2cs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Marvel Super Heroes™ 76339 The Fantastic Four H.E.R.B.I.E."
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.89,
+     "envio": 0.0,
+     "total": 45.89,
+     "url": "https://www.ebay.de/itm/128254704102?_skw=lego+76339&hash=item1ddc9379e6%3Ag%3AQh4AAeSwFytrIpkq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Heroes 76339 The Fantastic Four H.E.R.B.I.E. Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.89,
+     "envio": 0.0,
+     "total": 45.89,
+     "url": "https://www.ebay.de/itm/128210225398?_skw=lego+76339&hash=item1dd9ecc8f6%3Ag%3A1ngAAeSw-5ZrAtZi&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Heroes 76339 The Fantastic Four H.E.R.B.I.E. Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/76339-los-4-fantasticos-h-e-r-b-i-e/",
+   "n": "The Fantastic Four H.E.R.B.I.E."
   },
   {
    "id": "76157",
@@ -17925,9 +17845,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 25.19,
+     "precio": 25.89,
      "envio": 9.99,
-     "total": 35.18,
+     "total": 35.88,
      "url": "https://www.juguetilandia.de/produkt/x-129855.htm",
      "stock": true,
      "titulo": null
@@ -18085,9 +18005,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 179.89,
+     "precio": 161.99,
      "envio": 0.0,
-     "total": 179.89,
+     "total": 161.99,
      "url": "https://www.juguetilandia.de/produkt/x-132966.htm",
      "stock": true,
      "titulo": null
@@ -18205,9 +18125,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 68.4,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 78.39,
      "url": "https://www.juguetilandia.de/produkt/x-133269.htm",
      "stock": true,
      "titulo": null
