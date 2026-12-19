@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:12:15+00:00",
+ "actualizado": "2026-12-19T18:09:00+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -1455,9 +1455,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 13.85,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.84,
+     "total": 23.48,
      "url": "https://www.juguetilandia.de/produkt/x-124538.htm",
      "stock": true,
      "titulo": null
@@ -4720,9 +4720,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 27.85,
+     "precio": 29.89,
      "envio": 9.99,
-     "total": 37.84,
+     "total": 39.88,
      "url": "https://www.juguetilandia.de/produkt/x-128494.htm",
      "stock": true,
      "titulo": null
@@ -7205,43 +7205,6 @@
    ],
    "u": "/de/set/60442-piloto-formula-1-mclaren/",
    "n": "F1 Driver with McLaren Race Car"
-  },
-  {
-   "id": "72151",
-   "set": "72151",
-   "nombre": "Pokemon Eevee",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDEzNTU1fGltYWdlL2pwZWd8YURBekwyZzVZeTh5T1RVME1qSTBNVE13TkRZd05nfGJlZmU5MTNjMWViNDNiNjJlZDA5ODMzNzlhNzRmMjAxOTY1YmE4ZTA4YzUxNmViZmM1MDNlZjMzZmY3N2NiYWE",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 32.99,
-     "envio": 4.99,
-     "total": 37.98,
-     "url": "https://www.ebay.de/itm/317964149156?_skw=lego+72151&hash=item4a0823e1a4%3Ag%3AfjAAAeSw1YZrBVXW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Acryl Case passend für Lego Pokemon 72151 Evoli Set"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 43.69,
-     "envio": 0.0,
-     "total": 43.69,
-     "url": "https://www.ebay.de/itm/117547367191?_skw=lego+72151&hash=item1b5e5e7b17%3Ag%3A2ZEAAeSw8dVrEFLV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Pokémon 72151 Evoli Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 32.9,
-     "envio": 12.0,
-     "total": 44.9,
-     "url": "https://www.ebay.de/itm/407435162288?_skw=lego+72151&hash=item5edd0732b0%3Ag%3AUDoAAeSwk-9rITZZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Pokémon Evoli 72151 Neuf"
-    }
-   ],
-   "u": "/de/set/72151-eevee/",
-   "n": "Eevee"
   },
   {
    "id": "72150",
@@ -10041,9 +10004,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.49,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.48,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-131417.htm",
      "stock": true,
      "titulo": null
@@ -10332,6 +10295,43 @@
    "nombre_pais": "Ninjago Dragons Rising Rennwagen mit Aufziehmotor von Lloyd",
    "u": "/de/set/n-lego-ninjago-dragons-rising-coche-de-carreras-con-motor-de-carga-man/",
    "n": "Ninjago Dragons Rising Rennwagen mit Aufziehmotor von Lloyd"
+  },
+  {
+   "id": "72151",
+   "set": "72151",
+   "nombre": "Pokemon Eevee",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/267722-specific_photo1.jpg?20260522123744",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 32.99,
+     "envio": 4.99,
+     "total": 37.98,
+     "url": "https://www.ebay.de/itm/317964149156?_skw=lego+72151&hash=item4a0823e1a4%3Ag%3AfjAAAeSw1YZrBVXW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Acryl Case passend für Lego Pokemon 72151 Evoli Set"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 43.69,
+     "envio": 0.0,
+     "total": 43.69,
+     "url": "https://www.ebay.de/itm/117547367191?_skw=lego+72151&hash=item1b5e5e7b17%3Ag%3A2ZEAAeSw8dVrEFLV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Pokémon 72151 Evoli Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 32.9,
+     "envio": 12.0,
+     "total": 44.9,
+     "url": "https://www.ebay.de/itm/407435162288?_skw=lego+72151&hash=item5edd0732b0%3Ag%3AUDoAAeSwk-9rITZZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Pokémon Evoli 72151 Neuf"
+    }
+   ],
+   "u": "/de/set/72151-eevee/",
+   "n": "Eevee"
   },
   {
    "id": "n:lego star wars batalla contra el droide centinela en el pacio hutt",
@@ -10714,6 +10714,26 @@
    "n": "Architecture New York City: The Big Apple"
   },
   {
+   "id": "n:lego architecture fontana di trevi",
+   "set": null,
+   "nombre": "Architecture Fontana di Trevi",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980146g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 143.99,
+     "envio": 0.0,
+     "total": 143.99,
+     "url": "https://www.juguetilandia.de/produkt/x-129847.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Architecture Fontana di Trevi",
+   "u": "/de/set/n-lego-architecture-fontana-di-trevi-architecture-fontana-di-trevi/",
+   "n": "Architecture Fontana di Trevi"
+  },
+  {
    "id": "n:lego architecture par s ciudad del amor",
    "set": null,
    "nombre": "Architecture París: Ciudad del Amor",
@@ -11094,6 +11114,26 @@
    "n": "Botanicals Gänseblümchen"
   },
   {
+   "id": "n:lego botanicals plantas bailarinas",
+   "set": null,
+   "nombre": "Botanicals Plantas Bailarinas",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986404g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 19.99,
+     "envio": 9.99,
+     "total": 29.98,
+     "url": "https://www.juguetilandia.de/produkt/x-135809.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Botanicals Tanzende Pflanzen",
+   "u": "/de/set/n-lego-botanicals-plantas-bailarinas-botanicals-plantas-bailarinas/",
+   "n": "Botanicals Tanzende Pflanzen"
+  },
+  {
    "id": "n:lego botanicals plantas felices",
    "set": null,
    "nombre": "Botanicals Plantas Felices",
@@ -11221,9 +11261,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.de/produkt/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -11581,9 +11621,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.89,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.88,
      "url": "https://www.juguetilandia.de/produkt/x-135143.htm",
      "stock": true,
      "titulo": null
@@ -11901,9 +11941,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 66.21,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 76.2,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-136394.htm",
      "stock": true,
      "titulo": null
@@ -12252,6 +12292,26 @@
    "nombre_pais": "Creator 3-in-1: Verspielte Katze",
    "u": "/de/set/n-lego-creator-3-en-1-gato-juguet-n-creator-3-en-1-gato-jugueton/",
    "n": "Creator 3-in-1: Verspielte Katze"
+  },
+  {
+   "id": "n:lego creator 3 en 1 lindo conejito",
+   "set": null,
+   "nombre": "Creator 3 en 1 Lindo Conejito",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980157g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 18.85,
+     "envio": 9.99,
+     "total": 28.84,
+     "url": "https://www.juguetilandia.de/produkt/x-129870.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Creator 3-in-1: Niedliches Kaninchen",
+   "u": "/de/set/n-lego-creator-3-en-1-lindo-conejito-creator-3-en-1-lindo-conejito/",
+   "n": "Creator 3-in-1: Niedliches Kaninchen"
   },
   {
    "id": "n:lego creator 3 en 1 lindo h mster con flor",
@@ -13821,9 +13881,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 134.99,
+     "precio": 135.92,
      "envio": 0.0,
-     "total": 134.99,
+     "total": 135.92,
      "url": "https://www.juguetilandia.de/produkt/x-129848.htm",
      "stock": true,
      "titulo": null
@@ -14061,9 +14121,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 18.7,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 28.69,
      "url": "https://www.juguetilandia.de/produkt/x-129984.htm",
      "stock": true,
      "titulo": null
@@ -14281,9 +14341,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.85,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.84,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-135165.htm",
      "stock": true,
      "titulo": null
@@ -14401,9 +14461,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-135166.htm",
      "stock": true,
      "titulo": null
@@ -14421,9 +14481,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.49,
+     "precio": 14.89,
      "envio": 9.99,
-     "total": 23.48,
+     "total": 24.88,
      "url": "https://www.juguetilandia.de/produkt/x-136416.htm",
      "stock": true,
      "titulo": null
@@ -15034,6 +15094,26 @@
    "n": "Ideas Mineralien-Kollektion"
   },
   {
+   "id": "n:lego ideas disney pixar luxo jr",
+   "set": null,
+   "nombre": "Ideas Disney Pixar Luxo Jr",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999982075g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 69.99,
+     "envio": 9.99,
+     "total": 79.98,
+     "url": "https://www.juguetilandia.de/produkt/x-131470.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Ideas Disney Pixar Luxo Jr",
+   "u": "/de/set/n-lego-ideas-disney-pixar-luxo-jr-ideas-disney-pixar-luxo-jr/",
+   "n": "Ideas Disney Pixar Luxo Jr"
+  },
+  {
    "id": "n:lego ideas e t the extra terrestrial",
    "set": null,
    "nombre": "Ideas E.T. The Extra-Terrestrial",
@@ -15101,9 +15181,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.88,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.87,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-137516.htm",
      "stock": true,
      "titulo": null
@@ -15361,9 +15441,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.7,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 59.69,
+     "total": 54.98,
      "url": "https://www.juguetilandia.de/produkt/x-129793.htm",
      "stock": true,
      "titulo": null
@@ -15461,9 +15541,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 18.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 28.84,
      "url": "https://www.juguetilandia.de/produkt/x-129805.htm",
      "stock": true,
      "titulo": null
@@ -15721,9 +15801,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.85,
+     "precio": 51.85,
      "envio": 9.99,
-     "total": 59.84,
+     "total": 61.84,
      "url": "https://www.juguetilandia.de/produkt/x-132154.htm",
      "stock": true,
      "titulo": null
@@ -15901,9 +15981,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-136409.htm",
      "stock": true,
      "titulo": null
@@ -16572,26 +16652,6 @@
    "nombre_pais": "Speed Champions Formel 1 Rennwagen Williams Racing FW46 F1",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-williams-racing-fw4/",
    "n": "Speed Champions Formel 1 Rennwagen Williams Racing FW46 F1"
-  },
-  {
-   "id": "n:lego speed champions hiperdeportivo bugatti centodieci",
-   "set": null,
-   "nombre": "Speed Champions Hiperdeportivo Bugatti Centodieci",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983236g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 24.29,
-     "envio": 9.99,
-     "total": 34.28,
-     "url": "https://www.juguetilandia.de/produkt/x-132961.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Speed Champions Bugatti Centodieci Supersportwagen",
-   "u": "/de/set/n-lego-speed-champions-hiperdeportivo-bugatti-centodieci-speed-champio/",
-   "n": "Speed Champions Bugatti Centodieci Supersportwagen"
   },
   {
    "id": "n:lego speed champions jaguar proyect 7 y land rover defender",
@@ -17781,9 +17841,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.49,
+     "precio": 25.19,
      "envio": 9.99,
-     "total": 36.48,
+     "total": 35.18,
      "url": "https://www.juguetilandia.de/produkt/x-129855.htm",
      "stock": true,
      "titulo": null

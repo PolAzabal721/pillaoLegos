@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1729 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1732 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -19,7 +19,7 @@ Datos útiles:
 - [Star Wars](https://pillaobloques.com/tema/star-wars/): 133 productos
 - [City](https://pillaobloques.com/tema/city/): 113 productos
 - [Technic](https://pillaobloques.com/tema/technic/): 91 productos
-- [Disney](https://pillaobloques.com/tema/disney/): 75 productos
+- [Disney](https://pillaobloques.com/tema/disney/): 76 productos
 - [Marvel](https://pillaobloques.com/tema/marvel/): 71 productos
 - [Friends](https://pillaobloques.com/tema/friends/): 67 productos
 - [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 56 productos
@@ -46,7 +46,7 @@ Datos útiles:
 
 - [75451 · Batalla contra el Droide Centinela en el Palacio Hutt](https://pillaobloques.com/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/): desde 30.43 €
 - [10328 · Botanical Ramo de Rosas Rojas Icons](https://pillaobloques.com/set/10328-botanical-ramo-de-rosas-rojas-icons/): desde 47.72 €
-- [75375 · Halcon Milenario](https://pillaobloques.com/set/75375-halcon-milenario/): desde 59.38 €
+- [75375 · Halcon Milenario](https://pillaobloques.com/set/75375-halcon-milenario/): desde 68.53 €
 - [75379 · R2-D2 para Construir, Droide con Accesorios y Placa de Información, Ideal para Exponer y Revivir Aventuras Galácticas](https://pillaobloques.com/set/75379-r2-d2-para-construir-droide-con-accesorios-y-placa-de-informacio/): desde 79.90 €
 - [75398 · C-3PO™](https://pillaobloques.com/set/75398-c-3po/): desde 100.00 €
 - [11026 · Classic Base Blanca](https://pillaobloques.com/set/11026-classic-base-blanca/): desde 8.99 €
