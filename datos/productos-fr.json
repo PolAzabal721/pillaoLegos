@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T13:29:44+00:00",
+ "actualizado": "2026-12-20T18:25:11+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -1167,6 +1167,53 @@
    "nombre_pais": "Acheter Lego Classic Base Gris 11024",
    "u": "/fr/set/11024-classic-base-gris/",
    "n": "Gray Baseplate"
+  },
+  {
+   "id": "10696",
+   "set": "10696",
+   "nombre": "Classic Caja de ladrillos creativos mediana",
+   "img": "https://cdn.juguetilandia.com/images/articulos/7914g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 21.49,
+     "envio": 3.9,
+     "total": 25.39,
+     "url": "https://www.ebay.fr/itm/880108979869?_skw=lego+10696&hash=itemccea95469d%3Ag%3ACHEAAeSwSgtquHND&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic 10696 La boîte de briques créatives Idées incluses 4-99 ans"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 21.99,
+     "envio": 3.49,
+     "total": 25.48,
+     "url": "https://www.ebay.fr/itm/267087587859?_skw=lego+10696&hash=item3e2fa92a13%3Ag%3AavsAAOSwVb9nUbqF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Classic 10696 - Medium Creative Brick - SANS la BOITE / NO BOX - NEUF"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "url": "https://www.ebay.fr/itm/920254953984?_skw=lego+10696&hash=itemd643783a00%3Ag%3AS4IAAeSwlTNrIC5p&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Boîte Briques Créatives 10696 - 484 Pièces Enfant 4 Ans+"
+    },
+    {
+     "tienda": "juguetilandia",
+     "precio": 29.99,
+     "envio": 9.99,
+     "total": 39.98,
+     "url": "https://www.juguetilandia.fr/produit/x-56223.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Classic Boîte de Briques Créatives",
+   "u": "/fr/set/10696-classic-caja-de-ladrillos-creativos-mediana/",
+   "n": "Medium Creative Brick Box"
   },
   {
    "id": "76336",
@@ -4053,9 +4100,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 15.74,
+     "precio": 14.59,
      "envio": 9.99,
-     "total": 25.73,
+     "total": 24.58,
      "url": "https://www.juguetilandia.fr/produit/x-123723.htm",
      "stock": true,
      "titulo": null
@@ -4678,43 +4725,6 @@
    "n": "Double-Decker Sightseeing Bus "
   },
   {
-   "id": "10698",
-   "set": "10698",
-   "nombre": "Caja grande de ladrillos creativos lego classic",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMjMwfGltYWdlL2pwZWd8YURRMUwyZ3paaTh5T1RFek5ETTJNalUzTkRnM09BfDQ0ZjRlMWIzM2IwYWZiNzcwYjhlZTI0NjUwMDcwN2EzNThiZWM0NTFmOGFlMzA5MjZiYWM1OGUyZGE2NGM5N2Q",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 43.99,
-     "envio": 0.0,
-     "total": 43.99,
-     "url": "https://www.ebay.fr/itm/336854473730?_skw=lego+10698&hash=item4e6e175c02%3Ag%3A0OIAAeSw7Zdq19OK&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Boîte De Briques Créatives Deluxe 10698"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 47.99,
-     "envio": 0.0,
-     "total": 47.99,
-     "url": "https://www.ebay.fr/itm/336935318538?_skw=lego+10698&hash=item4e72e8f40a%3Ag%3AbfcAAeSwI1FrGTD4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic 10698 Boîte Briques Créatives Jeu Construction Enfant Fille Garçon"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.99,
-     "envio": 6.28,
-     "total": 56.27,
-     "url": "https://www.ebay.fr/itm/800970925613?_skw=lego+10698&hash=itemba7d96662d%3Ag%3A7wMAAeSw8k1rCLEL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic 10698 Large Creative Brick Box 790 pièces 4-99 ans Boîte"
-    }
-   ],
-   "u": "/fr/set/10698-caja-grande-de-ladrillos-creativos/",
-   "n": "Large Creative Brick Box"
-  },
-  {
    "id": "60454",
    "set": "60454",
    "nombre": "City Autocaravana Aventurera de Vacaciones 60454 Lego",
@@ -5014,43 +5024,6 @@
    "n": "Creative Suitcase"
   },
   {
-   "id": "10696",
-   "set": "10696",
-   "nombre": "Classic Caja de ladrillos creativos mediana",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MzI1fGltYWdlL2pwZWd8YURaaEwyZzBZeTg0T0RFM016UXlNVGcxTlRBeXxlYjQ4ODc3YmNkMDIxOWM3MmMzNDMxYmYwNTBjMWZkY2E5ZTZiZGFjNzZjYTY5MWYzYjViY2Q2OGNlNGFhOTIz",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 21.49,
-     "envio": 3.9,
-     "total": 25.39,
-     "url": "https://www.ebay.fr/itm/880108979869?_skw=lego+10696&hash=itemccea95469d%3Ag%3ACHEAAeSwSgtquHND&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic 10696 La boîte de briques créatives Idées incluses 4-99 ans"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 21.99,
-     "envio": 3.49,
-     "total": 25.48,
-     "url": "https://www.ebay.fr/itm/267087587859?_skw=lego+10696&hash=item3e2fa92a13%3Ag%3AavsAAOSwVb9nUbqF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Classic 10696 - Medium Creative Brick - SANS la BOITE / NO BOX - NEUF"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.99,
-     "envio": 0.0,
-     "total": 26.99,
-     "url": "https://www.ebay.fr/itm/920254953984?_skw=lego+10696&hash=itemd643783a00%3Ag%3AS4IAAeSwlTNrIC5p&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic Boîte Briques Créatives 10696 - 484 Pièces Enfant 4 Ans+"
-    }
-   ],
-   "u": "/fr/set/10696-classic-caja-de-ladrillos-creativos-mediana/",
-   "n": "Medium Creative Brick Box"
-  },
-  {
    "id": "42632",
    "set": "42632",
    "nombre": "Clínica Veterinaria Animales de Granja - Lego Friends",
@@ -5113,15 +5086,6 @@
      "titulo": "LEGO Creator 3 en 1 31146 Camion plateau avec hélicoptère Boîte 7+"
     },
     {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.fr/produit/x-125106.htm",
-     "stock": true,
-     "titulo": null
-    },
-    {
      "tienda": "ebay",
      "precio": 20.42,
      "envio": 8.0,
@@ -5129,6 +5093,15 @@
      "url": "https://www.ebay.fr/itm/405827619573?_skw=lego+31146&hash=item5e7d360af5%3Ag%3AdnoAAOSwwcNoE81g&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
      "stock": true,
      "titulo": "LEGO CREATOR 31146 CAMION SEMI REMORQUE AVEC HELICOPTERE NEUF"
+    },
+    {
+     "tienda": "juguetilandia",
+     "precio": 19.85,
+     "envio": 9.99,
+     "total": 29.84,
+     "url": "https://www.juguetilandia.fr/produit/x-125106.htm",
+     "stock": true,
+     "titulo": null
     },
     {
      "tienda": "ebay",
@@ -9091,6 +9064,43 @@
    "n": "Acheter Bouquet de fleurs fantaisie Lego Botanicals en rose"
   },
   {
+   "id": "10698",
+   "set": "10698",
+   "nombre": "Caja grande de ladrillos creativos lego classic",
+   "img": "https://img3.slatic.net/g/fb/kf/E78922084736640229d37a7e49609689bu.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 43.99,
+     "envio": 0.0,
+     "total": 43.99,
+     "url": "https://www.ebay.fr/itm/336854473730?_skw=lego+10698&hash=item4e6e175c02%3Ag%3A0OIAAeSw7Zdq19OK&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic Boîte De Briques Créatives Deluxe 10698"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.99,
+     "envio": 0.0,
+     "total": 47.99,
+     "url": "https://www.ebay.fr/itm/336935318538?_skw=lego+10698&hash=item4e72e8f40a%3Ag%3AbfcAAeSwI1FrGTD4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic 10698 Boîte Briques Créatives Jeu Construction Enfant Fille Garçon"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.99,
+     "envio": 6.28,
+     "total": 56.27,
+     "url": "https://www.ebay.fr/itm/800970925613?_skw=lego+10698&hash=itemba7d96662d%3Ag%3A7wMAAeSw8k1rCLEL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic 10698 Large Creative Brick Box 790 pièces 4-99 ans Boîte"
+    }
+   ],
+   "u": "/fr/set/10698-caja-grande-de-ladrillos-creativos/",
+   "n": "Large Creative Brick Box"
+  },
+  {
    "id": "n:lego centro de mesa navide o",
    "set": null,
    "nombre": "Centro de Mesa Navideño",
@@ -9098,9 +9108,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 35.99,
+     "precio": 38.64,
      "envio": 9.99,
-     "total": 45.98,
+     "total": 48.63,
      "url": "https://www.juguetilandia.fr/produit/x-133261.htm",
      "stock": true,
      "titulo": null
@@ -9578,9 +9588,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 179.99,
+     "precio": 186.24,
      "envio": 0.0,
-     "total": 179.99,
+     "total": 186.24,
      "url": "https://www.juguetilandia.fr/produit/x-133076.htm",
      "stock": true,
      "titulo": null
@@ -9598,9 +9608,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 31.49,
+     "precio": 36.74,
      "envio": 9.99,
-     "total": 41.48,
+     "total": 46.73,
      "url": "https://www.juguetilandia.fr/produit/x-127688.htm",
      "stock": true,
      "titulo": null
@@ -9618,9 +9628,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.89,
+     "precio": 52.49,
      "envio": 9.99,
-     "total": 59.88,
+     "total": 62.48,
      "url": "https://www.juguetilandia.fr/produit/x-129773.htm",
      "stock": true,
      "titulo": null
@@ -9718,9 +9728,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 53.99,
+     "precio": 55.89,
      "envio": 9.99,
-     "total": 63.98,
+     "total": 65.88,
      "url": "https://www.juguetilandia.fr/produit/x-130152.htm",
      "stock": true,
      "titulo": null
@@ -9749,26 +9759,6 @@
    "nombre_pais": "Acheter Lego Technic Monster Jam Sparkle Smash avec moteur de chargement manuel",
    "u": "/fr/set/n-lego-technic-monster-jam-sparkle-smash-con-motor-de-carga-manual-mon/",
    "n": "Acheter Lego Technic Monster Jam Sparkle Smash avec moteur de chargement manuel"
-  },
-  {
-   "id": "n:lego technic moto ducati panigale v4 s",
-   "set": null,
-   "nombre": "Technic Moto Ducati Panigale V4 S",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980189g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 179.99,
-     "envio": 0.0,
-     "total": 179.99,
-     "url": "https://www.juguetilandia.fr/produit/x-129849.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Moto Lego Technic Ducati Panigale V4 S",
-   "u": "/fr/set/n-lego-technic-moto-ducati-panigale-v4-s-moto-ducati-panigale-v4-s/",
-   "n": "Acheter Moto Lego Technic Ducati Panigale V4 S"
   },
   {
    "id": "n:lego adornos de mu ecos de nieve",
@@ -10458,9 +10448,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.fr/produit/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -10658,9 +10648,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-135110.htm",
      "stock": true,
      "titulo": null
@@ -10849,26 +10839,6 @@
    "nombre_pais": "Acheter Lego City Hélicoptère des garde-côtes",
    "u": "/fr/set/n-lego-city-helic-ptero-de-guardacostas-helicoptero-de-guardacostas/",
    "n": "Acheter Lego City Hélicoptère des garde-côtes"
-  },
-  {
-   "id": "60411",
-   "set": "60411",
-   "nombre": "City Helicóptero de Rescate de Bomberos",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999974064g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 9.99,
-     "envio": 9.99,
-     "total": 19.98,
-     "url": "https://www.juguetilandia.fr/produit/x-125067.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego City Hélicoptère de sauvetage 60411",
-   "u": "/fr/set/60411-helicoptero-de-rescate-de-bomberos/",
-   "n": "Fire Rescue Helicopter"
   },
   {
    "id": "n:lego city hormigonera",
@@ -11472,9 +11442,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 24.89,
      "envio": 9.99,
-     "total": 32.48,
+     "total": 34.88,
      "url": "https://www.juguetilandia.fr/produit/x-135148.htm",
      "stock": true,
      "titulo": null
@@ -12504,26 +12474,6 @@
    "n": "Acheter Base de construction verte Lego Duplo"
   },
   {
-   "id": "n:lego duplo bluey casa familiar de bluey con juego de memoria",
-   "set": null,
-   "nombre": "Duplo Bluey Casa Familiar de Bluey con Juego de Memoria",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999981980g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 62.99,
-     "envio": 9.99,
-     "total": 72.98,
-     "url": "https://www.juguetilandia.fr/produit/x-132923.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Duplo Bluey Maison familiale de Bluey avec jeu de mémoire",
-   "u": "/fr/set/n-lego-duplo-bluey-casa-familiar-de-bluey-con-juego-de-memoria-duplo-b/",
-   "n": "Acheter Lego Duplo Bluey Maison familiale de Bluey avec jeu de mémoire"
-  },
-  {
    "id": "n:lego duplo bluey excursi n a la helader a con bluey",
    "set": null,
    "nombre": "Duplo Bluey Excursión a la Heladería con Bluey",
@@ -13149,9 +13099,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 147.45,
+     "precio": 135.92,
      "envio": 0.0,
-     "total": 147.45,
+     "total": 135.92,
      "url": "https://www.juguetilandia.fr/produit/x-129848.htm",
      "stock": true,
      "titulo": null
@@ -13589,9 +13539,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 49.85,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 59.84,
      "url": "https://www.juguetilandia.fr/produit/x-135162.htm",
      "stock": true,
      "titulo": null
@@ -13889,9 +13839,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.89,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 39.88,
+     "total": 39.84,
      "url": "https://www.juguetilandia.fr/produit/x-136278.htm",
      "stock": true,
      "titulo": null
@@ -14719,26 +14669,6 @@
    "nombre_pais": "Acheter Lego Marvel Iron Man et ses super amis Ultron contre Iron Man",
    "u": "/fr/set/n-lego-marvel-iron-man-and-his-awesome-friends-ultr-n-vs-iron-man-iron/",
    "n": "Acheter Lego Marvel Iron Man et ses super amis Ultron contre Iron Man"
-  },
-  {
-   "id": "n:lego marvel iron man y m quina de guerra vs drones de hammer",
-   "set": null,
-   "nombre": "Marvel Iron Man y Máquina de Guerra vs Drones de Hammer",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983212g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.fr/produit/x-132739.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Marvel Iron Man et War Machine contre les drones de Hammer",
-   "u": "/fr/set/n-lego-marvel-iron-man-y-m-quina-de-guerra-vs-drones-de-hammer-iron-ma/",
-   "n": "Acheter Lego Marvel Iron Man et War Machine contre les drones de Hammer"
   },
   {
    "id": "n:lego marvel multiverso ar cnido miles morales vs mancha",
@@ -16108,9 +16038,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 78.29,
+     "precio": 71.99,
      "envio": 9.99,
-     "total": 88.28,
+     "total": 81.98,
      "url": "https://www.juguetilandia.fr/produit/x-131442.htm",
      "stock": true,
      "titulo": null
@@ -16148,9 +16078,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.65,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.64,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-129787.htm",
      "stock": true,
      "titulo": null
@@ -16368,9 +16298,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.49,
+     "precio": 13.9,
      "envio": 9.99,
-     "total": 23.48,
+     "total": 23.89,
      "url": "https://www.juguetilandia.fr/produit/x-131953.htm",
      "stock": true,
      "titulo": null
