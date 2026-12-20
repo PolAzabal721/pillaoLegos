@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:33:21+00:00",
+ "actualizado": "2026-12-20T05:55:51+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -1062,9 +1062,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 9.99,
-     "total": 27.98,
+     "total": 29.84,
      "url": "https://www.juguetilandia.de/produkt/x-125071.htm",
      "stock": true,
      "titulo": null
@@ -1455,9 +1455,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 13.49,
+     "precio": 14.14,
      "envio": 9.99,
-     "total": 23.48,
+     "total": 24.13,
      "url": "https://www.juguetilandia.de/produkt/x-124538.htm",
      "stock": true,
      "titulo": null
@@ -4108,9 +4108,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 14.59,
+     "precio": 15.74,
      "envio": 9.99,
-     "total": 24.58,
+     "total": 25.73,
      "url": "https://www.juguetilandia.de/produkt/x-123723.htm",
      "stock": true,
      "titulo": null
@@ -4740,9 +4740,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 29.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-128494.htm",
      "stock": true,
      "titulo": null
@@ -6654,43 +6654,6 @@
    "n": "Nature Glamping Cabin"
   },
   {
-   "id": "21361",
-   "set": "21361",
-   "nombre": "Gremlins Gizmo",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDEyOTg0fGltYWdlL2pwZWd8YURFeUwyZzJPQzh5T0RReE9EazFOakF3TVRNeE1BfDNjYmZmM2Y5YzI0NGU0ZTY0ZGYzYTBjMGZkYjk4NzE5ZjA0Njc0OWNkNTZhYjNiOTg5NGY3YWY3NGM0ZTRjOTY",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 89.0,
-     "envio": 0.0,
-     "total": 89.0,
-     "url": "https://www.ebay.de/itm/336244601976?_skw=lego+21361&hash=item4e49bd7478%3Ag%3A9b4AAeSwQFNo9427&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Ideas 21361 Gremlins™: Gizmo EXKLUSIV!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 89.9,
-     "envio": 25.0,
-     "total": 114.9,
-     "url": "https://www.ebay.de/itm/960299980147?_skw=lego+21361&hash=itemdf9656d573%3Ag%3AclYAAeSwxVxqyAHP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 21361 Gremlins Gizmo movie cult anni 80 alieni mostri  ideas *B"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 109.99,
-     "envio": 7.99,
-     "total": 117.98,
-     "url": "https://www.ebay.de/itm/336938437078?_skw=lego+21361&hash=item4e731889d6%3Ag%3A1VcAAeSwt5ZrHAOF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® 21361 Gremlins™: Gizmo NEW"
-    }
-   ],
-   "u": "/de/set/21361-gremlins-gizmo/",
-   "n": "Gremlins: Gizmo"
-  },
-  {
    "id": "76475",
    "set": "76475",
    "nombre": "Harry Potter - Bosque Prohibido: Expecto Patronum -",
@@ -6903,9 +6866,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 48.24,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 58.23,
      "url": "https://www.juguetilandia.de/produkt/x-129830.htm",
      "stock": true,
      "titulo": null
@@ -7028,43 +6991,6 @@
    ],
    "u": "/de/set/10358-transformers-soundwave/",
    "n": "Transformers: Soundwave"
-  },
-  {
-   "id": "21368",
-   "set": "21368",
-   "nombre": "Ideas Peanuts: La Caseta de Snoopy LEGO",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0MzQ5fGltYWdlL2pwZWd8YURneEwyaGxNQzh5T1RVME1qSTRORFV5TlRVNU9BfGE5MWQyYzI5Zjk2YjlkZTg3MmMwNjE0ZWYzYjY1ZGIzZWRlNGRkNGFjOTA5YzUwNjZlZGY0OTYzNmFiZDRhY2U",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 66.4,
-     "envio": 5.55,
-     "total": 71.95,
-     "url": "https://www.ebay.de/itm/327182914573?_skw=lego+21368&hash=item4c2d9f140d%3Ag%3As80AAeSwO91qGEhQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Ideas: 21368 Peanuts: Snoopys Hundehütte ! NEU & OVP ! AKTION !"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 71.99,
-     "envio": 3.0,
-     "total": 74.99,
-     "url": "https://www.ebay.de/itm/128160627287?_skw=lego+21368&hash=item1dd6f7fa57%3Ag%3APFIAAeSwPhxq4cBa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21368 Peanuts: Snoopys Hundehütte"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 74.99,
-     "envio": 5.9,
-     "total": 80.89,
-     "url": "https://www.ebay.de/itm/227645170698?_skw=lego+21368&hash=item3500b5a40a%3Ag%3AgYQAAeSw0j5rEaNr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Ideas 21368 Peanuts: Snoopys Hundehütte"
-    }
-   ],
-   "u": "/de/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
-   "n": "Peanuts: Snoopy's Doghouse"
   },
   {
    "id": "n:lego marvel iron man and his awesome friends loki vs equipo iron man",
@@ -8623,9 +8549,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 47.69,
+     "precio": 49.85,
      "envio": 9.99,
-     "total": 57.68,
+     "total": 59.84,
      "url": "https://www.juguetilandia.de/produkt/x-124533.htm",
      "stock": true,
      "titulo": null
@@ -9386,9 +9312,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 53.99,
+     "precio": 55.89,
      "envio": 9.99,
-     "total": 63.98,
+     "total": 65.88,
      "url": "https://www.juguetilandia.de/produkt/x-130152.htm",
      "stock": true,
      "titulo": null
@@ -10547,9 +10473,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 39.84,
      "url": "https://www.juguetilandia.de/produkt/x-136269.htm",
      "stock": true,
      "titulo": null
@@ -10598,26 +10524,6 @@
    "nombre_pais": "Bluey Schule mit Rusty und Bluey",
    "u": "/de/set/n-lego-bluey-escuela-con-rusty-y-bluey-bluey-escuela-con-rusty-y-bluey/",
    "n": "Bluey Schule mit Rusty und Bluey"
-  },
-  {
-   "id": "n:lego bluey excursi n familiar a la playa de bluey",
-   "set": null,
-   "nombre": "Bluey Excursión Familiar a la Playa de Bluey",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1599981985g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 26.99,
-     "envio": 9.99,
-     "total": 36.98,
-     "url": "https://www.juguetilandia.de/produkt/x-132927.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Bluey Familienausflug an den Strand mit Bluey",
-   "u": "/de/set/n-lego-bluey-excursi-n-familiar-a-la-playa-de-bluey-bluey-excursion-fa/",
-   "n": "Bluey Familienausflug an den Strand mit Bluey"
   },
   {
    "id": "n:lego bluey familia de bluey para construir",
@@ -10947,9 +10853,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -11187,9 +11093,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-136391.htm",
      "stock": true,
      "titulo": null
@@ -11687,9 +11593,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 68.56,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 78.55,
      "url": "https://www.juguetilandia.de/produkt/x-136394.htm",
      "stock": true,
      "titulo": null
@@ -11767,9 +11673,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 31.49,
+     "precio": 33.85,
      "envio": 9.99,
-     "total": 41.48,
+     "total": 43.84,
      "url": "https://www.juguetilandia.de/produkt/x-129844.htm",
      "stock": true,
      "titulo": null
@@ -12047,9 +11953,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.85,
+     "precio": 19.89,
      "envio": 9.99,
-     "total": 28.84,
+     "total": 29.88,
      "url": "https://www.juguetilandia.de/produkt/x-129870.htm",
      "stock": true,
      "titulo": null
@@ -12627,9 +12533,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 63.39,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 73.38,
      "url": "https://www.juguetilandia.de/produkt/x-132953.htm",
      "stock": true,
      "titulo": null
@@ -13227,9 +13133,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.42,
+     "precio": 35.99,
      "envio": 9.99,
-     "total": 46.41,
+     "total": 45.98,
      "url": "https://www.juguetilandia.de/produkt/x-131451.htm",
      "stock": true,
      "titulo": null
@@ -13407,9 +13313,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 23.64,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 33.63,
+     "total": 32.48,
      "url": "https://www.juguetilandia.de/produkt/x-135091.htm",
      "stock": true,
      "titulo": null
@@ -13947,9 +13853,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.7,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.69,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-129984.htm",
      "stock": true,
      "titulo": null
@@ -14187,9 +14093,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 24.85,
      "envio": 9.99,
-     "total": 32.48,
+     "total": 34.84,
      "url": "https://www.juguetilandia.de/produkt/x-135165.htm",
      "stock": true,
      "titulo": null
@@ -14480,6 +14386,43 @@
    "n": "Halloween Scheune"
   },
   {
+   "id": "21361",
+   "set": "21361",
+   "nombre": "Gremlins Gizmo",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283804-specific_photo1.jpg?20261114193513",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 89.0,
+     "envio": 0.0,
+     "total": 89.0,
+     "url": "https://www.ebay.de/itm/336244601976?_skw=lego+21361&hash=item4e49bd7478%3Ag%3A9b4AAeSwQFNo9427&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Ideas 21361 Gremlins™: Gizmo EXKLUSIV!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 89.9,
+     "envio": 25.0,
+     "total": 114.9,
+     "url": "https://www.ebay.de/itm/960299980147?_skw=lego+21361&hash=itemdf9656d573%3Ag%3AclYAAeSwxVxqyAHP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 21361 Gremlins Gizmo movie cult anni 80 alieni mostri  ideas *B"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.99,
+     "envio": 7.99,
+     "total": 117.98,
+     "url": "https://www.ebay.de/itm/336938437078?_skw=lego+21361&hash=item4e731889d6%3Ag%3A1VcAAeSwt5ZrHAOF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® 21361 Gremlins™: Gizmo NEW"
+    }
+   ],
+   "u": "/de/set/21361-gremlins-gizmo/",
+   "n": "Gremlins: Gizmo"
+  },
+  {
    "id": "n:lego harry potter bosque prohibido expecto patronum",
    "set": null,
    "nombre": "Harry Potter Bosque Prohibido: Expecto Patronum",
@@ -14487,9 +14430,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.88,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.87,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-136278.htm",
      "stock": true,
      "titulo": null
@@ -15040,6 +14983,43 @@
    "n": "Ideas Schwimmende Seeotter"
   },
   {
+   "id": "21368",
+   "set": "21368",
+   "nombre": "Ideas Peanuts: La Caseta de Snoopy LEGO",
+   "img": "https://img3.slatic.net/g/fb/kf/E8f09c4a6b00a4d6aaff5a0e94fc1664f8.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 66.4,
+     "envio": 5.55,
+     "total": 71.95,
+     "url": "https://www.ebay.de/itm/327182914573?_skw=lego+21368&hash=item4c2d9f140d%3Ag%3As80AAeSwO91qGEhQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Ideas: 21368 Peanuts: Snoopys Hundehütte ! NEU & OVP ! AKTION !"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 71.99,
+     "envio": 3.0,
+     "total": 74.99,
+     "url": "https://www.ebay.de/itm/128160627287?_skw=lego+21368&hash=item1dd6f7fa57%3Ag%3APFIAAeSwPhxq4cBa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21368 Peanuts: Snoopys Hundehütte"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 74.99,
+     "envio": 5.9,
+     "total": 80.89,
+     "url": "https://www.ebay.de/itm/227645170698?_skw=lego+21368&hash=item3500b5a40a%3Ag%3AgYQAAeSw0j5rEaNr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Ideas 21368 Peanuts: Snoopys Hundehütte"
+    }
+   ],
+   "u": "/de/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
+   "n": "Peanuts: Snoopy's Doghouse"
+  },
+  {
    "id": "n:lego jurassic world cami n de transporte del t rex joven",
    "set": null,
    "nombre": "Jurassic World Camión de Transporte del T. Rex Joven",
@@ -15047,9 +15027,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.88,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.87,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-137516.htm",
      "stock": true,
      "titulo": null
@@ -15327,9 +15307,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.7,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 59.69,
+     "total": 54.98,
      "url": "https://www.juguetilandia.de/produkt/x-129793.htm",
      "stock": true,
      "titulo": null
@@ -15347,9 +15327,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.69,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.68,
+     "total": 23.48,
      "url": "https://www.juguetilandia.de/produkt/x-129792.htm",
      "stock": true,
      "titulo": null
@@ -15667,9 +15647,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 51.85,
+     "precio": 49.85,
      "envio": 9.99,
-     "total": 61.84,
+     "total": 59.84,
      "url": "https://www.juguetilandia.de/produkt/x-132154.htm",
      "stock": true,
      "titulo": null
@@ -15847,9 +15827,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 27.89,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 37.88,
      "url": "https://www.juguetilandia.de/produkt/x-136409.htm",
      "stock": true,
      "titulo": null
@@ -16224,9 +16204,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 109.13,
+     "precio": 107.99,
      "envio": 0.0,
-     "total": 109.13,
+     "total": 107.99,
      "url": "https://www.juguetilandia.de/produkt/x-137460.htm",
      "stock": true,
      "titulo": null
@@ -16495,26 +16475,6 @@
    "nombre_pais": "Speed Champions Formel 1 Rennwagen MoneyGram Haas F1 Team VF-24",
    "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-moneygram-haas-f1-t/",
    "n": "Speed Champions Formel 1 Rennwagen MoneyGram Haas F1 Team VF-24"
-  },
-  {
-   "id": "n:lego speed champions f rmula 1 coche de carreras oracle red bull racing rb20 f1",
-   "set": null,
-   "nombre": "Speed Champions Fórmula 1 Coche de Carreras Oracle Red Bull Racing RB20 F1",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980246g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 24.29,
-     "envio": 9.99,
-     "total": 34.28,
-     "url": "https://www.juguetilandia.de/produkt/x-129801.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Speed Champions Formel 1 Rennwagen Oracle Red Bull Racing RB20 F1",
-   "u": "/de/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-oracle-red-bull-rac/",
-   "n": "Speed Champions Formel 1 Rennwagen Oracle Red Bull Racing RB20 F1"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras visa cash app rb vcarb 01 f1",
@@ -16804,9 +16764,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 64.99,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 74.98,
      "url": "https://www.juguetilandia.de/produkt/x-131438.htm",
      "stock": true,
      "titulo": null
@@ -16844,9 +16804,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.74,
+     "precio": 31.49,
      "envio": 9.99,
-     "total": 46.73,
+     "total": 41.48,
      "url": "https://www.juguetilandia.de/produkt/x-127688.htm",
      "stock": true,
      "titulo": null
@@ -17044,9 +17004,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.9,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.89,
+     "total": 23.48,
      "url": "https://www.juguetilandia.de/produkt/x-131953.htm",
      "stock": true,
      "titulo": null
@@ -17941,9 +17901,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.49,
+     "precio": 59.89,
      "envio": 9.99,
-     "total": 68.48,
+     "total": 69.88,
      "url": "https://www.juguetilandia.de/produkt/x-135347.htm",
      "stock": true,
      "titulo": null
@@ -17981,9 +17941,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.85,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 99.84,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-137617.htm",
      "stock": true,
      "titulo": null
@@ -18001,9 +17961,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 46.9,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 56.89,
      "url": "https://www.juguetilandia.de/produkt/x-129857.htm",
      "stock": true,
      "titulo": null
@@ -18081,9 +18041,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 68.4,
+     "precio": 69.89,
      "envio": 9.99,
-     "total": 78.39,
+     "total": 79.88,
      "url": "https://www.juguetilandia.de/produkt/x-133269.htm",
      "stock": true,
      "titulo": null

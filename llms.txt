@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1731 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1729 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -23,7 +23,7 @@ Datos útiles:
 - [Marvel](https://pillaobloques.com/tema/marvel/): 70 productos
 - [Friends](https://pillaobloques.com/tema/friends/): 67 productos
 - [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 56 productos
-- [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 50 productos
+- [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 49 productos
 - [Ninjago](https://pillaobloques.com/tema/ninjago/): 38 productos
 - [Icons](https://pillaobloques.com/tema/icons/): 37 productos
 - [Super Mario](https://pillaobloques.com/tema/super-mario/): 28 productos
@@ -58,9 +58,9 @@ Datos útiles:
 - [40524 · Girasoles](https://pillaobloques.com/set/40524-girasoles/): desde 13.49 €
 - [75372 · Pack de Combate Soldado Clon y Droide](https://pillaobloques.com/set/75372-pack-de-combate-soldado-clon-y-droide/): desde 13.89 €
 - [77256 · Speed Champions Máquina del Tiempo de Regreso al Futuro](https://pillaobloques.com/set/77256-speed-champions-maquina-del-tiempo-de-regreso-al-futuro/): desde 15.98 €
-- [60415 · Coche de Policía y Potente Deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 17.99 €
 - [31147 · Creator 3 en 1 Cámara Retro](https://pillaobloques.com/set/31147-creator-3-en-1-camara-retro/): desde 17.99 €
 - [75437 · Speeder de Cobb Vanth](https://pillaobloques.com/set/75437-speeder-de-cobb-vanth/): desde 18.48 €
+- [60415 · Coche de Policía y Potente Deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 18.95 €
 - [75449 · Pack de Combate Asedio de Mandaloriano](https://pillaobloques.com/set/75449-pack-de-combate-asedio-de-mandaloriano/): desde 19.99 €
 - [21585 · Minecraft La Granja de Gallinas](https://pillaobloques.com/set/21585-minecraft-la-granja-de-gallinas/): desde 19.99 €
 - [77119 · Sonic the Hedgehog™ Tornado-1 de Tails – Avión de Juguete](https://pillaobloques.com/set/77119-sonic-the-hedgehog-tornado-1-de-tails-avion-de-juguete/): desde 22.20 €

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:33:21+00:00",
+ "actualizado": "2026-12-20T05:55:51+00:00",
  "pais": "nl",
  "tiendas": {
   "ebay": {
@@ -6004,43 +6004,6 @@
    "n": "Nature Glamping Cabin"
   },
   {
-   "id": "21361",
-   "set": "21361",
-   "nombre": "Gremlins Gizmo",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDEyOTg0fGltYWdlL2pwZWd8YURFeUwyZzJPQzh5T0RReE9EazFOakF3TVRNeE1BfDNjYmZmM2Y5YzI0NGU0ZTY0ZGYzYTBjMGZkYjk4NzE5ZjA0Njc0OWNkNTZhYjNiOTg5NGY3YWY3NGM0ZTRjOTY",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 89.0,
-     "envio": 15.0,
-     "total": 104.0,
-     "url": "https://www.ebay.nl/itm/336244601976?_skw=lego+21361&hash=item4e49bd7478%3Ag%3A9b4AAeSwQFNo9427&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Ideas 21361 Gremlins™: Gizmo EXKLUSIV!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 89.9,
-     "envio": 25.0,
-     "total": 114.9,
-     "url": "https://www.ebay.nl/itm/960299980147?_skw=lego+21361&hash=itemdf9656d573%3Ag%3AclYAAeSwxVxqyAHP&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 21361 Gremlins Gizmo movie cult anni 80 alieni mostri  ideas *B"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 109.99,
-     "envio": 7.99,
-     "total": 117.98,
-     "url": "https://www.ebay.nl/itm/336938437078?_skw=lego+21361&hash=item4e731889d6%3Ag%3A1VcAAeSwt5ZrHAOF&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® 21361 Gremlins™: Gizmo NEW"
-    }
-   ],
-   "u": "/nl/set/21361-gremlins-gizmo/",
-   "n": "Gremlins: Gizmo"
-  },
-  {
    "id": "76475",
    "set": "76475",
    "nombre": "Harry Potter - Bosque Prohibido: Expecto Patronum -",
@@ -6298,43 +6261,6 @@
    ],
    "u": "/nl/set/10358-transformers-soundwave/",
    "n": "Transformers: Soundwave"
-  },
-  {
-   "id": "21368",
-   "set": "21368",
-   "nombre": "Ideas Peanuts: La Caseta de Snoopy LEGO",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0MzQ5fGltYWdlL2pwZWd8YURneEwyaGxNQzh5T1RVME1qSTRORFV5TlRVNU9BfGE5MWQyYzI5Zjk2YjlkZTg3MmMwNjE0ZWYzYjY1ZGIzZWRlNGRkNGFjOTA5YzUwNjZlZGY0OTYzNmFiZDRhY2U",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 79.99,
-     "envio": 7.99,
-     "total": 87.98,
-     "url": "https://www.ebay.nl/itm/336937539912?_skw=lego+21368&hash=item4e730ad948%3Ag%3A4soAAeSwcxdrJk5O&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® 21368 Peanuts: Snoopy’s Doghouse NEW"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 65.2,
-     "envio": 23.05,
-     "total": 88.25,
-     "url": "https://www.ebay.nl/itm/960316634781?_skw=lego+21368&hash=itemdf9754f69d%3Ag%3AhEIAAeSwxAVrIa2W&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas Peanuts Snoopy’s Doghouse 21368 Snoopy Woodstock New sealed BOX TATTY"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 79.9,
-     "envio": 15.0,
-     "total": 94.9,
-     "url": "https://www.ebay.nl/itm/206307452346?_skw=lego+21368&hash=item3008e1e5ba%3Ag%3ATMwAAeSwIqVqGZ11&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21368 PEANUTS LA CUCCIA DI SNOOPY"
-    }
-   ],
-   "u": "/nl/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
-   "n": "Peanuts: Snoopy's Doghouse"
   },
   {
    "id": "21592",
@@ -9065,6 +8991,80 @@
    ],
    "u": "/nl/set/67023-rivals-jeff-the-land-shark-juguete-de-construccion-coleccionable/",
    "n": "Marvel Rivals: Jeff the Land Shark"
+  },
+  {
+   "id": "21361",
+   "set": "21361",
+   "nombre": "Gremlins Gizmo",
+   "img": "https://images.todoconsolas.com/specific_photos/1600/283804-specific_photo1.jpg?20261114193513",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 89.0,
+     "envio": 15.0,
+     "total": 104.0,
+     "url": "https://www.ebay.nl/itm/336244601976?_skw=lego+21361&hash=item4e49bd7478%3Ag%3A9b4AAeSwQFNo9427&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Ideas 21361 Gremlins™: Gizmo EXKLUSIV!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 89.9,
+     "envio": 25.0,
+     "total": 114.9,
+     "url": "https://www.ebay.nl/itm/960299980147?_skw=lego+21361&hash=itemdf9656d573%3Ag%3AclYAAeSwxVxqyAHP&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 21361 Gremlins Gizmo movie cult anni 80 alieni mostri  ideas *B"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.99,
+     "envio": 7.99,
+     "total": 117.98,
+     "url": "https://www.ebay.nl/itm/336938437078?_skw=lego+21361&hash=item4e731889d6%3Ag%3A1VcAAeSwt5ZrHAOF&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® 21361 Gremlins™: Gizmo NEW"
+    }
+   ],
+   "u": "/nl/set/21361-gremlins-gizmo/",
+   "n": "Gremlins: Gizmo"
+  },
+  {
+   "id": "21368",
+   "set": "21368",
+   "nombre": "Ideas Peanuts: La Caseta de Snoopy LEGO",
+   "img": "https://img3.slatic.net/g/fb/kf/E8f09c4a6b00a4d6aaff5a0e94fc1664f8.jpg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 79.99,
+     "envio": 7.99,
+     "total": 87.98,
+     "url": "https://www.ebay.nl/itm/336937539912?_skw=lego+21368&hash=item4e730ad948%3Ag%3A4soAAeSwcxdrJk5O&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® 21368 Peanuts: Snoopy’s Doghouse NEW"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 65.2,
+     "envio": 23.05,
+     "total": 88.25,
+     "url": "https://www.ebay.nl/itm/960316634781?_skw=lego+21368&hash=itemdf9754f69d%3Ag%3AhEIAAeSwxAVrIa2W&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas Peanuts Snoopy’s Doghouse 21368 Snoopy Woodstock New sealed BOX TATTY"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 79.9,
+     "envio": 15.0,
+     "total": 94.9,
+     "url": "https://www.ebay.nl/itm/206307452346?_skw=lego+21368&hash=item3008e1e5ba%3Ag%3ATMwAAeSwIqVqGZ11&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21368 PEANUTS LA CUCCIA DI SNOOPY"
+    }
+   ],
+   "u": "/nl/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
+   "n": "Peanuts: Snoopy's Doghouse"
   },
   {
    "id": "72151",

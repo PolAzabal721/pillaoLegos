@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:33:21+00:00",
+ "actualizado": "2026-12-20T05:55:51+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -1944,9 +1944,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.85,
      "envio": 0.0,
-     "total": 17.99,
+     "total": 19.85,
      "url": "https://www.juguetilandia.com/producto/lego-city-coche-de-policia-y-potente-deportivo-60415-125071.htm",
      "stock": true,
      "titulo": null
@@ -2604,9 +2604,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.49,
+     "precio": 14.14,
      "envio": 0.0,
-     "total": 13.49,
+     "total": 14.14,
      "url": "https://www.juguetilandia.com/producto/lego-botanical-collection-narcisos-40747-124538.htm",
      "stock": true,
      "titulo": null
@@ -7522,9 +7522,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 14.59,
+     "precio": 15.74,
      "envio": 0.0,
-     "total": 14.59,
+     "total": 15.74,
      "url": "https://www.juguetilandia.com/producto/lego-dreamzzz-izzie-y-el-conejo-bunchu-71453-123723.htm",
      "stock": true,
      "titulo": null
@@ -8598,9 +8598,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.89,
+     "precio": 26.99,
      "envio": 0.0,
-     "total": 29.89,
+     "total": 26.99,
      "url": "https://www.juguetilandia.com/producto/lego-city-autobus-turistico-rojo-de-dos-plantas-60407-128494.htm",
      "stock": true,
      "titulo": null
@@ -11567,71 +11567,6 @@
    "n": "Cabaña de Glamping en la Naturaleza"
   },
   {
-   "id": "21361",
-   "set": "21361",
-   "nombre": "Gremlins Gizmo",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDEyOTg0fGltYWdlL2pwZWd8YURFeUwyZzJPQzh5T0RReE9EazFOakF3TVRNeE1BfDNjYmZmM2Y5YzI0NGU0ZTY0ZGYzYTBjMGZkYjk4NzE5ZjA0Njc0OWNkNTZhYjNiOTg5NGY3YWY3NGM0ZTRjOTY",
-   "ofertas": [
-    {
-     "tienda": "todoconsolas",
-     "precio": 99.95,
-     "envio": 0.0,
-     "total": 99.95,
-     "url": "https://www.awin1.com/pclick.php?p=46842994357&a=3149016&m=106903&clickref=bloques",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "toysrus",
-     "precio": 114.99,
-     "envio": 0.0,
-     "total": 114.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100474)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ideas-Gremlins%3A-Gizmo-21361%2Fp%2FK1100474%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 99.95,
-     "envio": 19.95,
-     "total": 119.9,
-     "url": "https://www.ebay.es/itm/178467842857?_skw=lego+21361&hash=item298d832b29%3Ag%3A5XkAAeSwUTtpCjiH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Acryl Vitrine für Lego 21361 Gremlins Gizmo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 109.8,
-     "envio": 12.0,
-     "total": 121.8,
-     "url": "https://www.ebay.es/itm/257898360689?_skw=lego+21361&hash=item3c0bf0af71%3Ag%3A6qUAAeSwmDdrIDDM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas Gizmo Gremlins - Neuf scellé - 21361"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 89.9,
-     "envio": 35.0,
-     "total": 124.9,
-     "url": "https://www.ebay.es/itm/960299980147?_skw=lego+21361&hash=itemdf9656d573%3Ag%3AclYAAeSwxVxqyAHP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 21361 Gremlins Gizmo movie cult anni 80 alieni mostri ideas *B"
-    },
-    {
-     "tienda": "lego",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21361"
-    }
-   ],
-   "u": "/set/21361-gremlins-gizmo/",
-   "n": "Gremlins Gizmo"
-  },
-  {
    "id": "76475",
    "set": "76475",
    "nombre": "Harry Potter - Bosque Prohibido: Expecto Patronum -",
@@ -11998,9 +11933,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 48.24,
      "envio": 0.0,
-     "total": 44.99,
+     "total": 48.24,
      "url": "https://www.juguetilandia.com/producto/lego-harry-potter-aventura-en-el-autobus-noctambulo-129830.htm",
      "stock": true,
      "titulo": null
@@ -12204,71 +12139,6 @@
    "img_orig": "https://media.game.es/COVERV2/3D_L/248/248572.png",
    "u": "/set/10358-transformers-soundwave/",
    "n": "Transformers: Soundwave"
-  },
-  {
-   "id": "21368",
-   "set": "21368",
-   "nombre": "Ideas Peanuts: La Caseta de Snoopy LEGO",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0MzQ5fGltYWdlL2pwZWd8YURneEwyaGxNQzh5T1RVME1qSTRORFV5TlRVNU9BfGE5MWQyYzI5Zjk2YjlkZTg3MmMwNjE0ZWYzYjY1ZGIzZWRlNGRkNGFjOTA5YzUwNjZlZGY0OTYzNmFiZDRhY2U",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104498)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Ideas-Peanuts%3A-La-Caseta-de-Snoopy-21368%2Fp%2FK1104498%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 89.3,
-     "envio": 0.0,
-     "total": 89.3,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374834723546406-s6188145979643174.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 61.99,
-     "envio": 14.47,
-     "total": 76.46,
-     "url": "https://www.ebay.es/itm/287796919237?_skw=lego+21368&hash=item4302087bc5%3Ag%3A5NIAAeSwPQZrHtu2&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas Peanuts Snoopy 21368 Set 1457 Teile, ab 18+, Snoopy & Woodstock"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 65.2,
-     "envio": 21.73,
-     "total": 86.93,
-     "url": "https://www.ebay.es/itm/960316634781?_skw=lego+21368&hash=itemdf9754f69d%3Ag%3AhEIAAeSwxAVrIa2W&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas Peanuts Snoopy’s Doghouse 21368 Snoopy Woodstock New sealed BOX TATTY"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 79.99,
-     "envio": 14.9,
-     "total": 94.89,
-     "url": "https://www.ebay.es/itm/327480391604?_skw=lego+21368&hash=item4c3f5a37b4%3Ag%3A2K0AAeSwPk9rCaSS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Icons 21368 - Peanuts: Cabaña para perros Snoopys"
-    },
-    {
-     "tienda": "lego",
-     "precio": 79.99,
-     "envio": 0.0,
-     "total": 79.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21368"
-    }
-   ],
-   "u": "/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
-   "n": "Ideas Peanuts: La Caseta de Snoopy"
   },
   {
    "id": "n:lego marvel iron man and his awesome friends loki vs equipo iron man",
@@ -14888,9 +14758,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 47.69,
+     "precio": 49.85,
      "envio": 0.0,
-     "total": 47.69,
+     "total": 49.85,
      "url": "https://www.juguetilandia.com/producto/lego-star-wars-young-jedi-adventures-the-crimson-firehawk-75384-124533.htm",
      "stock": true,
      "titulo": null
@@ -16153,9 +16023,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 53.99,
+     "precio": 55.89,
      "envio": 0.0,
-     "total": 53.99,
+     "total": 55.89,
      "url": "https://www.juguetilandia.com/producto/lego-technic-asphalt-legeds-unite-chevrolet-corvette-stingray-130152.htm",
      "stock": true,
      "titulo": null
@@ -18464,6 +18334,71 @@
    "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999968857g00.jpg",
    "u": "/set/31134-creator-3-en-1-lanzadera-espacial/",
    "n": "Creator 3 en 1 Lanzadera Espacial"
+  },
+  {
+   "id": "10469",
+   "set": "10469",
+   "nombre": "® 10469 DUPLO Bluey Pizzeras con Muffin y Bluey - Juego Educativo",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MTM4fGltYWdlL2pwZWd8YUdVeEwyaGxNQzh6TURFNE1EYzRNRGN6TmpVME1nfGJlYzc3OTAwZGY3NzA1MTU0YmM3YTA5OTg0NWI3OTU5N2Y4OWI2YmQ2YzBlZTQzMWQ0OTRkY2QwOTkyZjlkNjg",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 37.99,
+     "envio": 0.0,
+     "total": 37.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374651092172960-s6187571853435040.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "toysrus",
+     "precio": 39.99,
+     "envio": 3.99,
+     "total": 43.98,
+     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105202)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-DUPLO-Bluey-Pizzeras-con-Muffin-y-Bluey-10469%2Fp%2FK1105202%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 36.18,
+     "envio": 15.5,
+     "total": 51.68,
+     "url": "https://www.ebay.es/itm/366825132086?_skw=lego+10469&hash=item55687b5036%3Ag%3AcGkAAeSwIIRrAGLs&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Duplo Bluey 10469 Hermanas Pizza con Muffin y Bluey 10469"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 37.2,
+     "envio": 15.0,
+     "total": 52.2,
+     "url": "https://www.ebay.es/itm/206356553738?_skw=lego+10469&hash=item300bcf200a%3Ag%3A2DkAAeSwtVlrEWAq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10469 Duplo Bluey Pizza con Muffins y Bluey"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 40.9,
+     "envio": 12.0,
+     "total": 52.9,
+     "url": "https://www.ebay.es/itm/860241153349?_skw=lego+10469&hash=itemc84a5e4d45%3Ag%3Aj4wAAeSwAz9rI7nh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DUPLO Bluey Pizzeria mit Muffin und Bluey (10469), ab 2 Jahren, 44 Teile"
+    },
+    {
+     "tienda": "lego",
+     "precio": 39.99,
+     "envio": 0.0,
+     "total": 39.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10469"
+    }
+   ],
+   "u": "/set/10469-duplo-bluey-pizzeras-con-muffin-y-bluey-juego-educativo/",
+   "n": "DUPLO Bluey Pizzeras con Muffin y Bluey - Juego Educativo"
   },
   {
    "id": "11373",
@@ -24587,9 +24522,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.85,
      "envio": 0.0,
-     "total": 26.99,
+     "total": 29.85,
      "url": "https://www.juguetilandia.com/producto/lego-bebe-elefante-en-el-cielo-136269.htm",
      "stock": true,
      "titulo": null
@@ -24804,25 +24739,6 @@
    ],
    "u": "/set/n-lego-bluey-escuela-con-rusty-y-bluey-bluey-escuela-con-rusty-y-bluey/",
    "n": "Bluey Escuela con Rusty y Bluey"
-  },
-  {
-   "id": "n:lego bluey excursi n familiar a la playa de bluey",
-   "set": null,
-   "nombre": "Bluey Excursión Familiar a la Playa de Bluey",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1599981985g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 26.99,
-     "envio": 0.0,
-     "total": 26.99,
-     "url": "https://www.juguetilandia.com/producto/lego-bluey-excursion-familiar-a-la-playa-de-bluey-132927.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "u": "/set/n-lego-bluey-excursi-n-familiar-a-la-playa-de-bluey-bluey-excursion-fa/",
-   "n": "Bluey Excursión Familiar a la Playa de Bluey"
   },
   {
    "id": "n:lego bluey familia de bluey para construir",
@@ -27250,9 +27166,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 0.0,
-     "total": 19.85,
+     "total": 17.99,
      "url": "https://www.juguetilandia.com/producto/lego-city-ambulancia-de-emergencias-y-chico-con-snowboard-60403-125062.htm",
      "stock": true,
      "titulo": null
@@ -27639,9 +27555,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.89,
+     "precio": 26.99,
      "envio": 0.0,
-     "total": 27.89,
+     "total": 26.99,
      "url": "https://www.juguetilandia.com/producto/lego-city-cargadora-retroexcavadora-amarilla-136391.htm",
      "stock": true,
      "titulo": null
@@ -28411,9 +28327,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 68.56,
      "envio": 0.0,
-     "total": 62.99,
+     "total": 68.56,
      "url": "https://www.juguetilandia.com/producto/lego-city-tranvia-clasico-de-la-costa-136394.htm",
      "stock": true,
      "titulo": null
@@ -28634,9 +28550,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 31.49,
+     "precio": 33.85,
      "envio": 0.0,
-     "total": 31.49,
+     "total": 33.85,
      "url": "https://www.juguetilandia.com/producto/lego-classic-dinosaurios-creativos-129844.htm",
      "stock": true,
      "titulo": null
@@ -29488,9 +29404,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.85,
+     "precio": 19.89,
      "envio": 0.0,
-     "total": 18.85,
+     "total": 19.89,
      "url": "https://www.juguetilandia.com/producto/lego-creator-3-en-1-lindo-conejito-129870.htm",
      "stock": true,
      "titulo": null
@@ -31972,9 +31888,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 63.39,
      "envio": 0.0,
-     "total": 62.99,
+     "total": 63.39,
      "url": "https://www.juguetilandia.com/producto/lego-disney-wall-e-y-eve-132953.htm",
      "stock": true,
      "titulo": null
@@ -33113,9 +33029,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.42,
+     "precio": 35.99,
      "envio": 0.0,
-     "total": 36.42,
+     "total": 35.99,
      "url": "https://www.juguetilandia.com/producto/lego-duplo-juego-del-castillo-de-hopsy-131451.htm",
      "stock": true,
      "titulo": null
@@ -33618,9 +33534,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 23.64,
+     "precio": 22.49,
      "envio": 0.0,
-     "total": 23.64,
+     "total": 22.49,
      "url": "https://www.juguetilandia.com/producto/lego-duplo-vehiculos-de-construccion-3-en-1-135091.htm",
      "stock": true,
      "titulo": null
@@ -34148,62 +34064,6 @@
    ],
    "u": "/set/n-lego-editions-scuderia-ferrari-hp-casco-de-lewis-hamilton-editions-s/",
    "n": "Editions Scuderia Ferrari HP: Casco de Lewis Hamilton"
-  },
-  {
-   "id": "43020",
-   "set": "43020",
-   "nombre": "Editions Sports - Trofeo Oficial de la Copa Mundial de la FIFA -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MDc1fGltYWdlL2pwZWd8YURJMkwyaGlZeTh5T0RNd01EZ3pOekF5TnpnM01BfDljMDkyOGI4NGExZWRmNTExYjhmYzQyZTg1ZGViNWUxNzRmOTI3MDhjZjMyNmViODBiZTE1MzI2MGJmZmM3N2Y",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 179.99,
-     "envio": 0.0,
-     "total": 179.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1101745)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Editions-Sports-Trofeo-Oficial-de-la-Copa-Mundial-de-la-FIFA-43020%2Fp%2FK1101745%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 60.84,
-     "envio": 40.67,
-     "total": 101.51,
-     "url": "https://www.ebay.es/itm/900058981164?_skw=lego+43020&hash=itemd18fb2232c%3Ag%3AoawAAeSwO2lqftID&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiInWgCB460xtKOvu8%2FqH7VnB%2FpYpBFNSHZkUCoFJ6hmmHhqpbesPgg5i%2Ft0x2OjpBWTDJFO1OlKe2EGzDhFWyKUaLE9uozIIyKLYfLm%2BvsPnezXKwP33wdwLXLHhfp3f7gr%2F9DFAvdYKxcrf2Vt132LSptaTZUnBd1B5EgeLApGKVx%2FJP0bgB7KOJdLV3Cr0AD6limCTK3yczR9NKz8JC2zvBrH21Lc8ReOr0M62%2FBp7JdukQqYlGdahw%2FHwzkpFNbLHWpRqytPkewDYo5SHUlVXSjjVi3EUukJFkRaf6ie4w%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Acryl Vitrine für Lego 43020 FIFA World Cup Vitrinen Box+Background Build"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 109.95,
-     "envio": 19.95,
-     "total": 129.9,
-     "url": "https://www.ebay.es/itm/178467844147?_skw=lego+43020&hash=item298d833033%3Ag%3AY7sAAeSwdU1pw7hM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Acryl Vitrine für Lego 43020 Pokal der FIFA Fußball-Weltmeisterschaft"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 149.0,
-     "envio": 7.87,
-     "total": 156.87,
-     "url": "https://www.ebay.es/itm/307050201879?_skw=lego+43020&hash=item477d9e4317%3Ag%3ATPIAAeSwbf1qTmtL&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® FIFA Fußball-Weltmeisterschaft™ Pokal 43020 Offizielles 3D-Modell ⚽️ Neu"
-    },
-    {
-     "tienda": "lego",
-     "precio": 179.99,
-     "envio": 0.0,
-     "total": 179.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43020"
-    }
-   ],
-   "u": "/set/43020-editions-sports-trofeo-oficial-de-la-copa-mundial-de-la-fifa/",
-   "n": "Editions Sports - Trofeo Oficial de la Copa Mundial de la FIFA"
   },
   {
    "id": "n:lego editions vini jr fen menos del f tbol",
@@ -35485,9 +35345,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 18.7,
+     "precio": 17.99,
      "envio": 0.0,
-     "total": 18.7,
+     "total": 17.99,
      "url": "https://www.juguetilandia.com/producto/lego-friends-camion-de-los-helados-de-heartlake-city-129984.htm",
      "stock": true,
      "titulo": null
@@ -35898,9 +35758,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 24.85,
      "envio": 0.0,
-     "total": 22.49,
+     "total": 24.85,
      "url": "https://www.juguetilandia.com/producto/lego-friends-hotel-de-conejitos-de-heartlake-city-135165.htm",
      "stock": true,
      "titulo": null
@@ -36310,6 +36170,63 @@
    "n": "Granero de Halloween"
   },
   {
+   "id": "21361",
+   "set": "21361",
+   "nombre": "Gremlins Gizmo",
+   "img": "https://pillaobloques.com/img/m/da7efbd83fd236d3.webp",
+   "ofertas": [
+    {
+     "tienda": "todoconsolas",
+     "precio": 99.95,
+     "envio": 0.0,
+     "total": 99.95,
+     "url": "https://www.awin1.com/pclick.php?p=46842994357&a=3149016&m=106903&clickref=bloques",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 99.95,
+     "envio": 19.95,
+     "total": 119.9,
+     "url": "https://www.ebay.es/itm/178467842857?_skw=lego+21361&hash=item298d832b29%3Ag%3A5XkAAeSwUTtpCjiH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Acryl Vitrine für Lego 21361 Gremlins Gizmo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.8,
+     "envio": 12.0,
+     "total": 121.8,
+     "url": "https://www.ebay.es/itm/257898360689?_skw=lego+21361&hash=item3c0bf0af71%3Ag%3A6qUAAeSwmDdrIDDM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas Gizmo Gremlins - Neuf scellé - 21361"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 89.9,
+     "envio": 35.0,
+     "total": 124.9,
+     "url": "https://www.ebay.es/itm/960299980147?_skw=lego+21361&hash=itemdf9656d573%3Ag%3AclYAAeSwxVxqyAHP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 21361 Gremlins Gizmo movie cult anni 80 alieni mostri ideas *B"
+    },
+    {
+     "tienda": "lego",
+     "precio": 99.99,
+     "envio": 0.0,
+     "total": 99.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21361"
+    }
+   ],
+   "img_orig": "https://images.todoconsolas.com/specific_photos/1600/283804-specific_photo1.jpg?20261114193513",
+   "u": "/set/21361-gremlins-gizmo/",
+   "n": "Gremlins Gizmo"
+  },
+  {
    "id": "76403",
    "set": "76403",
    "nombre": "HARRY POTTER 76403: The Ministry of Magic",
@@ -36703,9 +36620,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.88,
+     "precio": 26.99,
      "envio": 0.0,
-     "total": 29.88,
+     "total": 26.99,
      "url": "https://www.juguetilandia.com/producto/lego-harry-potter-bosque-prohibido-expecto-patronum-136278.htm",
      "stock": true,
      "titulo": null
@@ -38481,6 +38398,63 @@
    "n": "Ideas Nutrias Marinas a Flote"
   },
   {
+   "id": "21368",
+   "set": "21368",
+   "nombre": "Ideas Peanuts: La Caseta de Snoopy LEGO",
+   "img": "https://pillaobloques.com/img/m/947c5fb073bd3d75.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 89.3,
+     "envio": 0.0,
+     "total": 89.3,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374834723546406-s6188145979643174.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 61.99,
+     "envio": 14.47,
+     "total": 76.46,
+     "url": "https://www.ebay.es/itm/287796919237?_skw=lego+21368&hash=item4302087bc5%3Ag%3A5NIAAeSwPQZrHtu2&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas Peanuts Snoopy 21368 Set 1457 Teile, ab 18+, Snoopy & Woodstock"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 65.2,
+     "envio": 21.73,
+     "total": 86.93,
+     "url": "https://www.ebay.es/itm/960316634781?_skw=lego+21368&hash=itemdf9754f69d%3Ag%3AhEIAAeSwxAVrIa2W&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas Peanuts Snoopy’s Doghouse 21368 Snoopy Woodstock New sealed BOX TATTY"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 79.99,
+     "envio": 14.9,
+     "total": 94.89,
+     "url": "https://www.ebay.es/itm/327480391604?_skw=lego+21368&hash=item4c3f5a37b4%3Ag%3A2K0AAeSwPk9rCaSS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Icons 21368 - Peanuts: Cabaña para perros Snoopys"
+    },
+    {
+     "tienda": "lego",
+     "precio": 79.99,
+     "envio": 0.0,
+     "total": 79.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21368"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/E8f09c4a6b00a4d6aaff5a0e94fc1664f8.jpg",
+   "u": "/set/21368-ideas-peanuts-la-caseta-de-snoopy/",
+   "n": "Ideas Peanuts: La Caseta de Snoopy"
+  },
+  {
    "id": "100066",
    "set": "100066",
    "nombre": "Indiana Jones II",
@@ -38548,9 +38522,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.88,
+     "precio": 26.99,
      "envio": 0.0,
-     "total": 29.88,
+     "total": 26.99,
      "url": "https://www.juguetilandia.com/producto/lego-jurassic-world-camion-de-transporte-del-t-rex-joven-137516.htm",
      "stock": true,
      "titulo": null
@@ -39654,9 +39628,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.7,
+     "precio": 44.99,
      "envio": 0.0,
-     "total": 49.7,
+     "total": 44.99,
      "url": "https://www.juguetilandia.com/producto/lego-marvel-multiverso-aracnido-miles-morales-vs-mancha-129793.htm",
      "stock": true,
      "titulo": null
@@ -39731,9 +39705,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.69,
+     "precio": 13.49,
      "envio": 0.0,
-     "total": 13.69,
+     "total": 13.49,
      "url": "https://www.juguetilandia.com/producto/lego-marvel-spiderman-armadura-robotica-de-spiderman-vs-el-anti-venom-129792.htm",
      "stock": true,
      "titulo": null
@@ -40894,9 +40868,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 51.85,
+     "precio": 49.85,
      "envio": 0.0,
-     "total": 51.85,
+     "total": 49.85,
      "url": "https://www.juguetilandia.com/producto/lego-minecraft-la-mina-del-pico-132154.htm",
      "stock": true,
      "titulo": null
@@ -41846,9 +41820,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 27.89,
      "envio": 0.0,
-     "total": 26.99,
+     "total": 27.89,
      "url": "https://www.juguetilandia.com/producto/lego-ninjago-dragons-rising-vehiculos-combinables-de-kai-y-cole-136409.htm",
      "stock": true,
      "titulo": null
@@ -43758,9 +43732,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 109.13,
+     "precio": 107.99,
      "envio": 0.0,
-     "total": 109.13,
+     "total": 107.99,
      "url": "https://www.juguetilandia.com/producto/lego-shrek-asno-y-gato-con-botas-137460.htm",
      "stock": true,
      "titulo": null
@@ -44379,26 +44353,6 @@
    "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999980253g00.jpg",
    "u": "/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-moneygram-haas-f1-t/",
    "n": "Speed Champions Fórmula 1 Coche de Carreras MoneyGram Haas F1 Team VF-24"
-  },
-  {
-   "id": "n:lego speed champions f rmula 1 coche de carreras oracle red bull racing rb20 f1",
-   "set": null,
-   "nombre": "Speed Champions Fórmula 1 Coche de Carreras Oracle Red Bull Racing RB20 F1",
-   "img": "https://pillaobloques.com/img/m/5ac47d2204f036b9.webp",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 24.29,
-     "envio": 0.0,
-     "total": 24.29,
-     "url": "https://www.juguetilandia.com/producto/lego-speed-champions-formula-1-coche-de-carreras-oracle-red-bull-racing-rb20-f1-129801.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999980246g00.jpg",
-   "u": "/set/n-lego-speed-champions-f-rmula-1-coche-de-carreras-oracle-red-bull-rac/",
-   "n": "Speed Champions Fórmula 1 Coche de Carreras Oracle Red Bull Racing RB20 F1"
   },
   {
    "id": "n:lego speed champions f rmula 1 coche de carreras visa cash app rb vcarb 01 f1",
@@ -45356,9 +45310,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 64.99,
      "envio": 0.0,
-     "total": 62.99,
+     "total": 64.99,
      "url": "https://www.juguetilandia.com/producto/lego-star-wars-caza-estelar-rebelde-ala-u-131438.htm",
      "stock": true,
      "titulo": null
@@ -45415,9 +45369,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.74,
+     "precio": 31.49,
      "envio": 0.0,
-     "total": 36.74,
+     "total": 31.49,
      "url": "https://www.juguetilandia.com/producto/lego-star-wars-caza-estelar-del-jedi-bob-75388-127688.htm",
      "stock": true,
      "titulo": null
@@ -46211,9 +46165,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.9,
+     "precio": 13.49,
      "envio": 0.0,
-     "total": 13.9,
+     "total": 13.49,
      "url": "https://www.juguetilandia.com/producto/lego-star-wars-microfighter-caza-estelar-jedi-de-plo-koon-131953.htm",
      "stock": true,
      "titulo": null
@@ -48003,62 +47957,6 @@
    "n": "Fast and Furious Toyota Supra MK4"
   },
   {
-   "id": "42173",
-   "set": "42173",
-   "nombre": "Technic - Hipercoche Koenigsegg Jesko Absolut Gris -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1NDA1fGltYWdlL2pwZWd8YUdKaEwyaG1PQzh5T0RnME5UVTVNelE1TXpVek5BfDA2ZWIyZjg2Njc5Zjc4YzQ0N2QwZTQzOWYxYmYwZDE0NzljZDA2NThiZTFmN2QzOWM4NzczZDEyMTk0YzE2Y2E",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 52.99,
-     "envio": 0.0,
-     "total": 52.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1063976)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Hipercoche-Koenigsegg-Jesko-Absolut-Gris-42173%2Fp%2FK1063976%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 60.0,
-     "envio": 3.5,
-     "total": 63.5,
-     "url": "https://www.ebay.es/itm/227649436605?_skw=lego+42173&hash=item3500f6bbbd%3Ag%3AUDUAAeSwhR5rFWSl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic Hypercar Koenigsegg Jesko Absolut gris 42173 / Colección NOEL"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 59.0,
-     "envio": 10.0,
-     "total": 69.0,
-     "url": "https://www.ebay.es/itm/336926019184?_skw=lego+42173&hash=item4e725b0e70%3Ag%3AzHUAAeSwtF1rEA0d&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42173 Koenigsegg Jesko Absolut Hypercar"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.9,
-     "envio": 21.9,
-     "total": 71.8,
-     "url": "https://www.ebay.es/itm/197361810409?_skw=lego+42173&hash=item2df3ae3be9%3Ag%3A7uIAAOSwjcFoNc5y&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42173 Set Koenigsegg Jesko Absolut Supersportwagen en gris"
-    },
-    {
-     "tienda": "lego",
-     "precio": 52.99,
-     "envio": 0.0,
-     "total": 52.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42173"
-    }
-   ],
-   "u": "/set/42173-hipercoche-koenigsegg-jesko-absolut-gris/",
-   "n": "Hipercoche Koenigsegg Jesko Absolut Gris"
-  },
-  {
    "id": "42211",
    "set": "42211",
    "nombre": "Technic - Vehículo Espacial Lunar Outpost: Róver Lunar -",
@@ -49282,9 +49180,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.49,
+     "precio": 59.89,
      "envio": 0.0,
-     "total": 58.49,
+     "total": 59.89,
      "url": "https://www.juguetilandia.com/producto/lego-technic-suv-jeep-wrangler-rubicon-135347.htm",
      "stock": true,
      "titulo": null
@@ -49341,9 +49239,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.85,
+     "precio": 80.99,
      "envio": 0.0,
-     "total": 89.85,
+     "total": 80.99,
      "url": "https://www.juguetilandia.com/producto/lego-technic-taller-de-tuning-coche-ford-mustang-gt-137617.htm",
      "stock": true,
      "titulo": null
@@ -49361,9 +49259,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 46.9,
      "envio": 0.0,
-     "total": 44.99,
+     "total": 46.9,
      "url": "https://www.juguetilandia.com/producto/lego-technic-volquete-basculante-129857.htm",
      "stock": true,
      "titulo": null
@@ -49501,26 +49399,6 @@
    "n": "Vengadores"
   },
   {
-   "id": "121767",
-   "set": "121767",
-   "nombre": "Vengadores",
-   "img": "https://pillaobloques.com/img/m/b21f6f13b068e025.webp",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 14.95,
-     "envio": 0.0,
-     "total": 14.95,
-     "url": "https://www.game.es/lego-vengadores-seminuevo-ps3/121767",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/121/121767.png",
-   "u": "/set/121767-vengadores/",
-   "n": "Vengadores"
-  },
-  {
    "id": "121783",
    "set": "121783",
    "nombre": "Vengadores",
@@ -49558,6 +49436,26 @@
    ],
    "img_orig": "https://media.game.es/COVERV2/3D_L/121/121784.png",
    "u": "/set/121784-vengadores/",
+   "n": "Vengadores"
+  },
+  {
+   "id": "121767",
+   "set": "121767",
+   "nombre": "Vengadores",
+   "img": "https://pillaobloques.com/img/m/b21f6f13b068e025.webp",
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 14.95,
+     "envio": 0.0,
+     "total": 14.95,
+     "url": "https://www.game.es/lego-vengadores-seminuevo-ps3/121767",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/121/121767.png",
+   "u": "/set/121767-vengadores/",
    "n": "Vengadores"
   },
   {
@@ -49892,9 +49790,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 68.4,
+     "precio": 69.89,
      "envio": 0.0,
-     "total": 68.4,
+     "total": 69.89,
      "url": "https://www.juguetilandia.com/producto/lego-wicked-glinda-y-elphaba-visitan-munchkinland-133269.htm",
      "stock": true,
      "titulo": null
@@ -50946,63 +50844,6 @@
    "n": "Tilting dump truck"
   },
   {
-   "id": "10469",
-   "set": "10469",
-   "nombre": "® 10469 DUPLO Bluey Pizzeras con Muffin y Bluey - Juego Educativo",
-   "img": "https://pillaobloques.com/img/m/a9da16a8fd48ca04.webp",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 37.99,
-     "envio": 0.0,
-     "total": 37.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374651092172960-s6187571853435040.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 36.18,
-     "envio": 15.5,
-     "total": 51.68,
-     "url": "https://www.ebay.es/itm/366825132086?_skw=lego+10469&hash=item55687b5036%3Ag%3AcGkAAeSwIIRrAGLs&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Duplo Bluey 10469 Hermanas Pizza con Muffin y Bluey 10469"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 37.2,
-     "envio": 15.0,
-     "total": 52.2,
-     "url": "https://www.ebay.es/itm/206356553738?_skw=lego+10469&hash=item300bcf200a%3Ag%3A2DkAAeSwtVlrEWAq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10469 Duplo Bluey Pizza con Muffins y Bluey"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 40.9,
-     "envio": 12.0,
-     "total": 52.9,
-     "url": "https://www.ebay.es/itm/860241153349?_skw=lego+10469&hash=itemc84a5e4d45%3Ag%3Aj4wAAeSwAz9rI7nh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DUPLO Bluey Pizzeria mit Muffin und Bluey (10469), ab 2 Jahren, 44 Teile"
-    },
-    {
-     "tienda": "lego",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10469"
-    }
-   ],
-   "img_orig": "https://img3.slatic.net/g/fb/kf/Efe8c9c2af5314fde855b3754df8b5c06O.jpg",
-   "u": "/set/10469-duplo-bluey-pizzeras-con-muffin-y-bluey-juego-educativo/",
-   "n": "DUPLO Bluey Pizzeras con Muffin y Bluey - Juego Educativo"
-  },
-  {
    "id": "11505",
    "set": "11505",
    "nombre": "® 11505 Botanicals Setas del Bosque – Kit de Construcción para Decoración",
@@ -51819,6 +51660,100 @@
    "img_orig": "https://img3.slatic.net/g/fb/kf/E039dd16aad134b40b29222d9006067adf.jpg",
    "u": "/set/n-lego-technic-coche-mclaren-mcl39-f1-maquetas-de-coche-para-adultos-c/",
    "n": "Coche McLaren MCL39 F1 - Maquetas de Coche para Adultos"
+  },
+  {
+   "id": "43020",
+   "set": "43020",
+   "nombre": "Editions Sports - Trofeo Oficial de la Copa Mundial de la FIFA -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MDc1fGltYWdlL2pwZWd8YURJMkwyaGlZeTh5T0RNd01EZ3pOekF5TnpnM01BfDljMDkyOGI4NGExZWRmNTExYjhmYzQyZTg1ZGViNWUxNzRmOTI3MDhjZjMyNmViODBiZTE1MzI2MGJmZmM3N2Y",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 60.84,
+     "envio": 40.67,
+     "total": 101.51,
+     "url": "https://www.ebay.es/itm/900058981164?_skw=lego+43020&hash=itemd18fb2232c%3Ag%3AoawAAeSwO2lqftID&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiInWgCB460xtKOvu8%2FqH7VnB%2FpYpBFNSHZkUCoFJ6hmmHhqpbesPgg5i%2Ft0x2OjpBWTDJFO1OlKe2EGzDhFWyKUaLE9uozIIyKLYfLm%2BvsPnezXKwP33wdwLXLHhfp3f7gr%2F9DFAvdYKxcrf2Vt132LSptaTZUnBd1B5EgeLApGKVx%2FJP0bgB7KOJdLV3Cr0AD6limCTK3yczR9NKz8JC2zvBrH21Lc8ReOr0M62%2FBp7JdukQqYlGdahw%2FHwzkpFNbLHWpRqytPkewDYo5SHUlVXSjjVi3EUukJFkRaf6ie4w%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Acryl Vitrine für Lego 43020 FIFA World Cup Vitrinen Box+Background Build"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 109.95,
+     "envio": 19.95,
+     "total": 129.9,
+     "url": "https://www.ebay.es/itm/178467844147?_skw=lego+43020&hash=item298d833033%3Ag%3AY7sAAeSwdU1pw7hM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Acryl Vitrine für Lego 43020 Pokal der FIFA Fußball-Weltmeisterschaft"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 149.0,
+     "envio": 7.87,
+     "total": 156.87,
+     "url": "https://www.ebay.es/itm/307050201879?_skw=lego+43020&hash=item477d9e4317%3Ag%3ATPIAAeSwbf1qTmtL&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® FIFA Fußball-Weltmeisterschaft™ Pokal 43020 Offizielles 3D-Modell ⚽️ Neu"
+    },
+    {
+     "tienda": "lego",
+     "precio": 179.99,
+     "envio": 0.0,
+     "total": 179.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43020"
+    }
+   ],
+   "u": "/set/43020-editions-sports-trofeo-oficial-de-la-copa-mundial-de-la-fifa/",
+   "n": "Editions Sports - Trofeo Oficial de la Copa Mundial de la FIFA"
+  },
+  {
+   "id": "42173",
+   "set": "42173",
+   "nombre": "Technic - Hipercoche Koenigsegg Jesko Absolut Gris -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1NDA1fGltYWdlL2pwZWd8YUdKaEwyaG1PQzh5T0RnME5UVTVNelE1TXpVek5BfDA2ZWIyZjg2Njc5Zjc4YzQ0N2QwZTQzOWYxYmYwZDE0NzljZDA2NThiZTFmN2QzOWM4NzczZDEyMTk0YzE2Y2E",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 60.0,
+     "envio": 3.5,
+     "total": 63.5,
+     "url": "https://www.ebay.es/itm/227649436605?_skw=lego+42173&hash=item3500f6bbbd%3Ag%3AUDUAAeSwhR5rFWSl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic Hypercar Koenigsegg Jesko Absolut gris 42173 / Colección NOEL"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.0,
+     "envio": 10.0,
+     "total": 69.0,
+     "url": "https://www.ebay.es/itm/336926019184?_skw=lego+42173&hash=item4e725b0e70%3Ag%3AzHUAAeSwtF1rEA0d&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42173 Koenigsegg Jesko Absolut Hypercar"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.9,
+     "envio": 21.9,
+     "total": 71.8,
+     "url": "https://www.ebay.es/itm/197361810409?_skw=lego+42173&hash=item2df3ae3be9%3Ag%3A7uIAAOSwjcFoNc5y&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42173 Set Koenigsegg Jesko Absolut Supersportwagen en gris"
+    },
+    {
+     "tienda": "lego",
+     "precio": 52.99,
+     "envio": 0.0,
+     "total": 52.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42173"
+    }
+   ],
+   "u": "/set/42173-hipercoche-koenigsegg-jesko-absolut-gris/",
+   "n": "Hipercoche Koenigsegg Jesko Absolut Gris"
   },
   {
    "id": "10345",
