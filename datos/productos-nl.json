@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:23:43+00:00",
+ "actualizado": "2026-12-22T01:33:38+00:00",
  "pais": "nl",
  "tiendas": {
   "ebay": {
@@ -1080,43 +1080,6 @@
    ],
    "u": "/nl/set/11024-classic-base-gris/",
    "n": "Gray Baseplate"
-  },
-  {
-   "id": "10696",
-   "set": "10696",
-   "nombre": "Classic Caja de ladrillos creativos mediana",
-   "img": "https://cdn.juguetilandia.com/images/articulos/7914g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 15.0,
-     "envio": 12.99,
-     "total": 27.99,
-     "url": "https://www.ebay.nl/itm/860250153381?_skw=lego+10696&hash=itemc84ae7a1a5%3Ag%3A4GYAAeSwe0FrKA-d&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Classic Box  Bausteine Box (10696) NEU"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.99,
-     "envio": 5.6,
-     "total": 34.59,
-     "url": "https://www.ebay.nl/itm/820351110985?_skw=lego+10696&hash=itembf00bc8f49%3Ag%3AUwwAAeSwVfBq9yW-&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO CLASSIC-BOX (10696)NEU &OVP!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 33.99,
-     "envio": 8.42,
-     "total": 42.41,
-     "url": "https://www.ebay.nl/itm/292197618421?_skw=lego+10696&hash=item440855d2f5%3Ag%3AsvEAAOSw8DFlfp9a&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Classic 10696 - Mittelgroße Bausteine-Box"
-    }
-   ],
-   "u": "/nl/set/10696-classic-caja-de-ladrillos-creativos-mediana/",
-   "n": "Medium Creative Brick Box"
   },
   {
    "id": "31147",
@@ -4671,6 +4634,43 @@
    "n": "Creative Suitcase"
   },
   {
+   "id": "10696",
+   "set": "10696",
+   "nombre": "Classic Caja de ladrillos creativos mediana",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4MzI1fGltYWdlL2pwZWd8YURaaEwyZzBZeTg0T0RFM016UXlNVGcxTlRBeXxlYjQ4ODc3YmNkMDIxOWM3MmMzNDMxYmYwNTBjMWZkY2E5ZTZiZGFjNzZjYTY5MWYzYjViY2Q2OGNlNGFhOTIz",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 15.0,
+     "envio": 12.99,
+     "total": 27.99,
+     "url": "https://www.ebay.nl/itm/860250153381?_skw=lego+10696&hash=itemc84ae7a1a5%3Ag%3A4GYAAeSwe0FrKA-d&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Classic Box  Bausteine Box (10696) NEU"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.99,
+     "envio": 5.6,
+     "total": 34.59,
+     "url": "https://www.ebay.nl/itm/820351110985?_skw=lego+10696&hash=itembf00bc8f49%3Ag%3AUwwAAeSwVfBq9yW-&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO CLASSIC-BOX (10696)NEU &OVP!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 33.99,
+     "envio": 8.42,
+     "total": 42.41,
+     "url": "https://www.ebay.nl/itm/292197618421?_skw=lego+10696&hash=item440855d2f5%3Ag%3AsvEAAOSw8DFlfp9a&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Classic 10696 - Mittelgroße Bausteine-Box"
+    }
+   ],
+   "u": "/nl/set/10696-classic-caja-de-ladrillos-creativos-mediana/",
+   "n": "Medium Creative Brick Box"
+  },
+  {
    "id": "42632",
    "set": "42632",
    "nombre": "Clínica Veterinaria Animales de Granja - Lego Friends",
@@ -6817,43 +6817,6 @@
    "n": "Audi Revolut F1 Team R26 Race Car"
   },
   {
-   "id": "77245",
-   "set": "77245",
-   "nombre": "Speed Champions - Coche de carreras Aston Martin Aramco F1 AMR24 -",
-   "img": "https://media.game.es/COVERV2/3D_L/238/238973.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 20.47,
-     "envio": 11.95,
-     "total": 32.42,
-     "url": "https://www.ebay.nl/itm/407369877810?_skw=lego+77245&hash=item5ed9230932%3Ag%3AgCYAAeSw2JtqcHM7&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Speed Champions (77245) Aston Martin Aramco F1 Team AMR24 - nuovo sigillato"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 25.9,
-     "envio": 7.9,
-     "total": 33.8,
-     "url": "https://www.ebay.nl/itm/860128299942?_skw=lego+77245&hash=itemc843a44ba6%3Ag%3A2DIAAeSwCq9q8fLX&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions 77245 Aston Martin Aramco F1 AMR24"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 20.0,
-     "envio": 14.0,
-     "total": 34.0,
-     "url": "https://www.ebay.nl/itm/307325021591?_skw=lego+77245&hash=item478dffad97%3Ag%3Axn0AAeSwzkRqiFnF&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "OFFERTA Speed Champions  Auto da corsa Aston Martin Aramco F1 AMR24 - lego 77245"
-    }
-   ],
-   "u": "/nl/set/77245-speed-champions-coche-de-carreras-aston-martin-aramco-f1-amr24/",
-   "n": "Aston Martin Aramco F1 AMR24"
-  },
-  {
    "id": "77249",
    "set": "77249",
    "nombre": "Speed Champions - Coche de carreras Williams Racing FW46 F1 -",
@@ -7592,43 +7555,6 @@
    ],
    "u": "/nl/set/72050-mario-kart-luigi-y-mach-8/",
    "n": "Mario Kart – Luigi & Mach 8"
-  },
-  {
-   "id": "76343",
-   "set": "76343",
-   "nombre": "Superhéroes - Batalla Legendaria: Hulkbuster vs. Hulk -",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251577.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 24.99,
-     "envio": 15.49,
-     "total": 40.48,
-     "url": "https://www.ebay.nl/itm/960276654127?_skw=lego+76343&hash=itemdf94f2e82f%3Ag%3A8XgAAeSwJLZrFAbm&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Super Heroes 76343 Duell der Giganten: Hulkbuster vs. Hulk | ohne Figuren"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.3,
-     "envio": 23.26,
-     "total": 51.56,
-     "url": "https://www.ebay.nl/itm/377746562812?_skw=lego+76343&hash=item57f3731efc%3Ag%3AWIUAAeSw3Ghq2pgz&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO MARVEL ANGRY HULK FIGURE 76343 NEW ONLY"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.99,
-     "envio": 7.99,
-     "total": 57.98,
-     "url": "https://www.ebay.nl/itm/336938436795?_skw=lego+76343&hash=item4e731888bb%3Ag%3AEdsAAeSwzAdrHAN6&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® 76343 Epic Battle: Hulkbuster vs. The Hulk NEW"
-    }
-   ],
-   "u": "/nl/set/76343-superheroes-batalla-legendaria-hulkbuster-vs-hulk/",
-   "n": "Epic Battle: Hulkbuster vs. The Hulk"
   },
   {
    "id": "76332",
@@ -9184,6 +9110,80 @@
    ],
    "u": "/nl/set/76482-harry-potter-sala-comun-de-gryffindor-juguete-de-construccion-de/",
    "n": "Gryffindor Common Room"
+  },
+  {
+   "id": "77245",
+   "set": "77245",
+   "nombre": "Speed Champions - Coche de carreras Aston Martin Aramco F1 AMR24 -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5NTQzfGltYWdlL2pwZWd8YURoakwyZ3daaTh4TmpZMk1ERTROamsxTlRnd05nfDEyMTA4MTcyNjE4NWYxYTkzMTBhYjgwNDE5NTQzZGMwZDkwODVhNjZhZTNhNTExNmViN2Q4ZjcyYTAwMmViNjU",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 20.47,
+     "envio": 11.95,
+     "total": 32.42,
+     "url": "https://www.ebay.nl/itm/407369877810?_skw=lego+77245&hash=item5ed9230932%3Ag%3AgCYAAeSw2JtqcHM7&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Speed Champions (77245) Aston Martin Aramco F1 Team AMR24 - nuovo sigillato"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.9,
+     "envio": 7.9,
+     "total": 33.8,
+     "url": "https://www.ebay.nl/itm/860128299942?_skw=lego+77245&hash=itemc843a44ba6%3Ag%3A2DIAAeSwCq9q8fLX&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77245 Aston Martin Aramco F1 AMR24"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 20.0,
+     "envio": 14.0,
+     "total": 34.0,
+     "url": "https://www.ebay.nl/itm/307325021591?_skw=lego+77245&hash=item478dffad97%3Ag%3Axn0AAeSwzkRqiFnF&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "OFFERTA Speed Champions  Auto da corsa Aston Martin Aramco F1 AMR24 - lego 77245"
+    }
+   ],
+   "u": "/nl/set/77245-speed-champions-coche-de-carreras-aston-martin-aramco-f1-amr24/",
+   "n": "Aston Martin Aramco F1 AMR24"
+  },
+  {
+   "id": "76343",
+   "set": "76343",
+   "nombre": "Superhéroes - Batalla Legendaria: Hulkbuster vs. Hulk -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3Nzc1fGltYWdlL2pwZWd8YUdJNUwyaGlNUzh5T0RReU1EQXpPVEV4TkRjNE1nfGNiZjE2NzllYzJhNDlkN2VkZDM1NDI1NjU1NTI4NmQyMTFjYWQzNWQ4YTIyMjg5YjkxMzE2MzlhNTgxYmZhNDQ",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 24.99,
+     "envio": 15.49,
+     "total": 40.48,
+     "url": "https://www.ebay.nl/itm/960276654127?_skw=lego+76343&hash=itemdf94f2e82f%3Ag%3A8XgAAeSwJLZrFAbm&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Super Heroes 76343 Duell der Giganten: Hulkbuster vs. Hulk | ohne Figuren"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.3,
+     "envio": 23.26,
+     "total": 51.56,
+     "url": "https://www.ebay.nl/itm/377746562812?_skw=lego+76343&hash=item57f3731efc%3Ag%3AWIUAAeSw3Ghq2pgz&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO MARVEL ANGRY HULK FIGURE 76343 NEW ONLY"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.99,
+     "envio": 7.99,
+     "total": 57.98,
+     "url": "https://www.ebay.nl/itm/336938436795?_skw=lego+76343&hash=item4e731888bb%3Ag%3AEdsAAeSwzAdrHAN6&mkevt=1&mkcid=1&mkrid=1346-53482-19255-0&campid=5339264499&customid=bloquesnl&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® 76343 Epic Battle: Hulkbuster vs. The Hulk NEW"
+    }
+   ],
+   "u": "/nl/set/76343-superheroes-batalla-legendaria-hulkbuster-vs-hulk/",
+   "n": "Epic Battle: Hulkbuster vs. The Hulk"
   }
  ],
  "cupones": []

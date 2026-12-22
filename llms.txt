@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1703 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1693 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -18,18 +18,18 @@ Datos útiles:
 
 - [Star Wars](https://pillaobloques.com/tema/star-wars/): 128 productos
 - [City](https://pillaobloques.com/tema/city/): 111 productos
-- [Technic](https://pillaobloques.com/tema/technic/): 87 productos
+- [Technic](https://pillaobloques.com/tema/technic/): 85 productos
 - [Disney](https://pillaobloques.com/tema/disney/): 75 productos
-- [Marvel](https://pillaobloques.com/tema/marvel/): 67 productos
-- [Friends](https://pillaobloques.com/tema/friends/): 67 productos
-- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 55 productos
+- [Marvel](https://pillaobloques.com/tema/marvel/): 66 productos
+- [Friends](https://pillaobloques.com/tema/friends/): 65 productos
+- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 54 productos
 - [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 48 productos
 - [Icons](https://pillaobloques.com/tema/icons/): 37 productos
 - [Ninjago](https://pillaobloques.com/tema/ninjago/): 37 productos
-- [Super Mario](https://pillaobloques.com/tema/super-mario/): 27 productos
+- [Super Mario](https://pillaobloques.com/tema/super-mario/): 26 productos
 - [Animal Crossing](https://pillaobloques.com/tema/animal-crossing/): 19 productos
 - [Pokémon](https://pillaobloques.com/tema/pokemon/): 12 productos
-- [One Piece](https://pillaobloques.com/tema/one-piece/): 8 productos
+- [One Piece](https://pillaobloques.com/tema/one-piece/): 9 productos
 
 ## Tiendas comparadas
 
@@ -69,7 +69,6 @@ Datos útiles:
 - [75444 · Ataque del AT-RT](https://pillaobloques.com/set/75444-ataque-del-at-rt/): desde 25.95 €
 - [77244 · Coche de Carreras Mercedes-AMG F1® W15](https://pillaobloques.com/set/77244-coche-de-carreras-mercedes-amg-f1-w15/): desde 25.99 €
 - [10369 · Botanicals Flor de Ciruelo](https://pillaobloques.com/set/10369-botanicals-flor-de-ciruelo/): desde 26.99 €
-- [10696 · Classic Caja de ladrillos creativos mediana](https://pillaobloques.com/set/10696-classic-caja-de-ladrillos-creativos-mediana/): desde 26.99 €
 - [77242 · Coche de Carreras Ferrari SF-24 F1®](https://pillaobloques.com/set/77242-coche-de-carreras-ferrari-sf-24-f1/): desde 26.99 €
 - [11507 · Botanicals y Editions Ramo de Flores de Olivia Rodrigo con Rosas](https://pillaobloques.com/set/11507-botanicals-y-editions-ramo-de-flores-de-olivia-rodrigo-con-rosas/): desde 27.04 €
 - [76461 · Duendecillo de Cornualles](https://pillaobloques.com/set/76461-duendecillo-de-cornualles/): desde 27.38 €
@@ -84,6 +83,7 @@ Datos útiles:
 - [11502 · Botanicals Ramo de Girasoles Adorno Floral Decoración para Salón u Oficina con 6 Girasoles y Eucalipto para Adultos a partir de 18 Años](https://pillaobloques.com/set/11502-botanicals-ramo-de-girasoles-adorno-floral-decoracion-para-salon/): desde 34.21 €
 - [76349 · Spider-Man: Persecución del Furgón Penitenciario de Juguete](https://pillaobloques.com/set/76349-spider-man-persecucion-del-furgon-penitenciario-de-juguete/): desde 34.99 €
 - [10313 · Wildflower Bouquet](https://pillaobloques.com/set/10313-wildflower-bouquet/): desde 39.20 €
+- [21588 · Minecraft El Zorro](https://pillaobloques.com/set/21588-minecraft-el-zorro/): desde 40.01 €
 
 ## Optional
 
