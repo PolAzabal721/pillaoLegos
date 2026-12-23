@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T00:41:49+00:00",
+ "actualizado": "2026-12-23T07:03:58+00:00",
  "pais": "fr",
  "tiendas": {
   "ebay": {
@@ -1446,9 +1446,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 14.85,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 24.84,
+     "total": 23.48,
      "url": "https://www.juguetilandia.fr/produit/x-124538.htm",
      "stock": true,
      "titulo": null
@@ -2825,43 +2825,6 @@
    "n": "Dodge Viper GTS-R"
   },
   {
-   "id": "42235",
-   "set": "42235",
-   "nombre": "® 42235 Technic Coche Ferrari 488 PISTA de Juguete con Motor V8",
-   "img": "https://media.game.es/COVERV2/3D_L/260/260558.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 60.0,
-     "envio": 0.0,
-     "total": 60.0,
-     "url": "https://www.ebay.fr/itm/327508172921?_skw=lego+42235&hash=item4c41022079%3Ag%3ABJoAAeSw6w5rIB3R&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic Voiture Ferrari 488 PISTA 42235 / Collection NOEL"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 69.4,
-     "envio": 0.0,
-     "total": 69.4,
-     "url": "https://www.ebay.fr/itm/117566887675?_skw=lego+42235&hash=item1b5f8856fb%3Ag%3AfLYAAeSwPQZrHblU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42235 : Voiture Ferrari 488 PISTA Neuf  scellée"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 64.9,
-     "envio": 4.6,
-     "total": 69.5,
-     "url": "https://www.ebay.fr/itm/198828970407?_skw=lego+42235&hash=item2e4b2151a7%3Ag%3Am0oAAeSwyv9rCZMJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Ref.42235 LA FERRARI 488 PISTA - Lego technic"
-    }
-   ],
-   "u": "/fr/set/42235-coche-ferrari-488-pista-de-juguete-con-motor-v8/",
-   "n": "Ferrari 488 Pista"
-  },
-  {
    "id": "42236",
    "set": "42236",
    "nombre": "® 42236 Technic Taller de Tuning: Coche Ford Mustang GT de Juguete",
@@ -4170,6 +4133,66 @@
    "n": "Bouquet of Pink Roses"
   },
   {
+   "id": "n:lego botanicals miniorqu dea",
+   "set": null,
+   "nombre": "Botanicals Miniorquídea",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980099g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 29.99,
+     "envio": 9.99,
+     "total": 39.98,
+     "url": "https://www.juguetilandia.fr/produit/x-129826.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Mini orchidée Lego Botanicals",
+   "u": "/fr/set/n-lego-botanicals-miniorqu-dea-botanicals-miniorquidea/",
+   "n": "Acheter Mini orchidée Lego Botanicals"
+  },
+  {
+   "id": "n:lego botanicals ramillete rayos de sol",
+   "set": null,
+   "nombre": "Botanicals Ramillete Rayos de Sol",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999982183g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 26.99,
+     "envio": 9.99,
+     "total": 36.98,
+     "url": "https://www.juguetilandia.fr/produit/x-131420.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Bouquet de soleil Lego Botanicals",
+   "u": "/fr/set/n-lego-botanicals-ramillete-rayos-de-sol-botanicals-ramillete-rayos-de/",
+   "n": "Acheter Bouquet de soleil Lego Botanicals"
+  },
+  {
+   "id": "n:lego botanicals ramo de flores fantas a en rosa",
+   "set": null,
+   "nombre": "Botanicals Ramo de Flores Fantasía en Rosa",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980098g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 59.99,
+     "envio": 9.99,
+     "total": 69.98,
+     "url": "https://www.juguetilandia.fr/produit/x-129763.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Bouquet de fleurs fantaisie Lego Botanicals en rose",
+   "u": "/fr/set/n-lego-botanicals-ramo-de-flores-fantas-a-en-rosa-botanicals-ramo-de-f/",
+   "n": "Acheter Bouquet de fleurs fantaisie Lego Botanicals en rose"
+  },
+  {
    "id": "60407",
    "set": "60407",
    "nombre": "CITY 60407: Autobús Turístico Rojo de Dos Plantas",
@@ -4195,9 +4218,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 27.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-128494.htm",
      "stock": true,
      "titulo": null
@@ -4215,6 +4238,46 @@
    "nombre_pais": "Acheter Lego City Bus touristique rouge à deux étages 60407",
    "u": "/fr/set/60407-autobus-turistico-rojo-de-dos-plantas/",
    "n": "Double-Decker Sightseeing Bus "
+  },
+  {
+   "id": "n:lego centro de mesa navide o",
+   "set": null,
+   "nombre": "Centro de Mesa Navideño",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999983200g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 35.99,
+     "envio": 9.99,
+     "total": 45.98,
+     "url": "https://www.juguetilandia.fr/produit/x-133261.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Centre de table de Noël",
+   "u": "/fr/set/n-lego-centro-de-mesa-navide-o-centro-de-mesa-navideno/",
+   "n": "Acheter Lego Centre de table de Noël"
+  },
+  {
+   "id": "n:lego city ambulancia de emergencias",
+   "set": null,
+   "nombre": "City Ambulancia de Emergencias",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980276g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 17.99,
+     "envio": 9.99,
+     "total": 27.98,
+     "url": "https://www.juguetilandia.fr/produit/x-129932.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Ambulance d'urgence Lego City",
+   "u": "/fr/set/n-lego-city-ambulancia-de-emergencias-ambulancia-de-emergencias/",
+   "n": "Acheter Ambulance d'urgence Lego City"
   },
   {
    "id": "60454",
@@ -4348,6 +4411,26 @@
    "n": "Fire Rescue Boat"
   },
   {
+   "id": "n:lego city formula 1 parada en boxes de f1 y equipo de mec nicos con coche ferrari",
+   "set": null,
+   "nombre": "City Formula 1 Parada en Boxes de F1 y Equipo de Mecánicos con Coche Ferrari",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980289g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 26.99,
+     "envio": 9.99,
+     "total": 36.98,
+     "url": "https://www.juguetilandia.fr/produit/x-130151.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego City Formula 1 F1 Pit Stop et équipe de mécaniciens avec voiture Ferrari",
+   "u": "/fr/set/n-lego-city-formula-1-parada-en-boxes-de-f1-y-equipo-de-mec-nicos-con/",
+   "n": "Acheter Lego City Formula 1 F1 Pit Stop et équipe de mécaniciens avec voiture Ferrari"
+  },
+  {
    "id": "60400",
    "set": "60400",
    "nombre": "City Karts y Pilotos de Carreras 60400 Lego city LEGO",
@@ -4413,6 +4496,26 @@
    "nombre_pais": "Acheter Lego City Stuntz Double Curl Stunt Track 60339",
    "u": "/fr/set/60339-stuntz-pista-acrobatica-con-doble-rizo/",
    "n": "Double Loop Stunt Arena"
+  },
+  {
+   "id": "n:lego city taxi amarillo",
+   "set": null,
+   "nombre": "City Taxi Amarillo",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986117g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 13.49,
+     "envio": 9.99,
+     "total": 23.48,
+     "url": "https://www.juguetilandia.fr/produit/x-135108.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego City Taxi Jaune",
+   "u": "/fr/set/n-lego-city-taxi-amarillo-taxi-amarillo/",
+   "n": "Acheter Lego City Taxi Jaune"
   },
   {
    "id": "60205",
@@ -4895,6 +4998,26 @@
    "n": "King Magnifico's Castle"
   },
   {
+   "id": "n:lego disney 101 d lmatas lucky y penny cachorros de 101 d lmatas",
+   "set": null,
+   "nombre": "Disney 101 Dálmatas Lucky y Penny: Cachorros de 101 Dálmatas",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999982164g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 22.49,
+     "envio": 9.99,
+     "total": 32.48,
+     "url": "https://www.juguetilandia.fr/produit/x-131417.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Disney 101 Dalmatiens Lucky et Penny : Les chiots des 101 Dalmatiens",
+   "u": "/fr/set/n-lego-disney-101-d-lmatas-lucky-y-penny-cachorros-de-101-d-lmatas-101/",
+   "n": "Acheter Lego Disney 101 Dalmatiens Lucky et Penny : Les chiots des 101 Dalmatiens"
+  },
+  {
    "id": "43288",
    "set": "43288",
    "nombre": "Disney Classic - Maceta de Sally -",
@@ -5082,6 +5205,46 @@
    "nombre_pais": "Acheter Lego Duplo Alphabet Truck 10421",
    "u": "/fr/set/10421-duplo-camion-del-alfabeto/",
    "n": "Alphabet Truck"
+  },
+  {
+   "id": "n:lego duplo gran tren comunitario interactivo",
+   "set": null,
+   "nombre": "Duplo Gran Tren Comunitario Interactivo",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999973776g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 139.99,
+     "envio": 0.0,
+     "total": 139.99,
+     "url": "https://www.juguetilandia.fr/produit/x-129895.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Duplo Grand Train Communautaire Interactif",
+   "u": "/fr/set/n-lego-duplo-gran-tren-comunitario-interactivo-duplo-gran-tren-comunit/",
+   "n": "Acheter Lego Duplo Grand Train Communautaire Interactif"
+  },
+  {
+   "id": "n:lego duplo jard n y flores creativas",
+   "set": null,
+   "nombre": "Duplo Jardín y Flores Creativas",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980121g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 17.99,
+     "envio": 9.99,
+     "total": 27.98,
+     "url": "https://www.juguetilandia.fr/produit/x-129907.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Duplo Jardin et fleurs créatives",
+   "u": "/fr/set/n-lego-duplo-jard-n-y-flores-creativas-duplo-jardin-y-flores-creativas/",
+   "n": "Acheter Lego Duplo Jardin et fleurs créatives"
   },
   {
    "id": "10477",
@@ -5430,43 +5593,6 @@
    "n": "Forbidden Forest: Expecto Patronum"
   },
   {
-   "id": "76460",
-   "set": "76460",
-   "nombre": "Harry Potter - Castillo de Hogwarts: Ceremonia del Sombrero Seleccionador -",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251558.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 13.47,
-     "envio": 4.5,
-     "total": 17.97,
-     "url": "https://www.ebay.fr/itm/407435507054?_skw=lego+76460&hash=item5edd0c756e%3Ag%3Ag1sAAeSw0lVrIWM0&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Hogwarts Castle : Sorting Hat Ceremony 76460"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 17.0,
-     "envio": 3.0,
-     "total": 20.0,
-     "url": "https://www.ebay.fr/itm/336920055583?_skw=lego+76460&hash=item4e72000f1f%3Ag%3AnEMAAeSwkONrCesz&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Harry Potter 76460 Poudlard : la cérémonie du Choixpeau magique - Neuf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 23.89,
-     "envio": 4.0,
-     "total": 27.89,
-     "url": "https://www.ebay.fr/itm/147670889965?_skw=lego+76460&hash=item2261def5ed%3Ag%3ANGQAAeSw-b5q74l3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 76460 Harry Potter Le château de Poudlard:la cérémonie du Choixpeau magique"
-    }
-   ],
-   "u": "/fr/set/76460-castillo-de-hogwarts-ceremonia-del-sombrero-seleccionador/",
-   "n": "Hogwarts Castle: Sorting Hat Ceremony"
-  },
-  {
    "id": "76469",
    "set": "76469",
    "nombre": "Harry Potter - Dobby el Elfo Libre -",
@@ -5578,6 +5704,46 @@
    "n": "Philosopher's Stone - Collectors' Edition"
   },
   {
+   "id": "n:lego harry potter castillo de hogwarts clase de herbolog a",
+   "set": null,
+   "nombre": "Harry Potter Castillo de Hogwarts™: Clase de Herbología",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999982119g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 44.99,
+     "envio": 9.99,
+     "total": 54.98,
+     "url": "https://www.juguetilandia.fr/produit/x-131434.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Harry Potter Château de Poudlard : Classe d'Herboristerie",
+   "u": "/fr/set/n-lego-harry-potter-castillo-de-hogwarts-clase-de-herbolog-a-castillo/",
+   "n": "Acheter Lego Harry Potter Château de Poudlard : Classe d'Herboristerie"
+  },
+  {
+   "id": "n:lego horizon adventures aloy y varl vs cangrejo y dientes serrados",
+   "set": null,
+   "nombre": "Horizon Adventures Aloy y Varl vs. Cangrejo y Dientes Serrados",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980222g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 40.49,
+     "envio": 9.99,
+     "total": 50.48,
+     "url": "https://www.juguetilandia.fr/produit/x-129831.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Horizon Adventures Aloy & Varl vs. Crab & Serrated Teeth",
+   "u": "/fr/set/n-lego-horizon-adventures-aloy-y-varl-vs-cangrejo-y-dientes-serrados-h/",
+   "n": "Acheter Lego Horizon Adventures Aloy & Varl vs. Crab & Serrated Teeth"
+  },
+  {
    "id": "10363",
    "set": "10363",
    "nombre": "ICONS 10363: Máquina Voladora de Leonardo da Vinci",
@@ -5650,6 +5816,26 @@
    ],
    "u": "/fr/set/10358-transformers-soundwave/",
    "n": "Transformers: Soundwave"
+  },
+  {
+   "id": "n:lego marvel iron man and his awesome friends loki vs equipo iron man",
+   "set": null,
+   "nombre": "Marvel Iron Man and His Awesome Friends Loki vs Equipo Iron Man",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986441g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 44.99,
+     "envio": 9.99,
+     "total": 54.98,
+     "url": "https://www.juguetilandia.fr/produit/x-136244.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Marvel Iron Man et ses super amis Loki contre l'équipe d'Iron Man",
+   "u": "/fr/set/n-lego-marvel-iron-man-and-his-awesome-friends-loki-vs-equipo-iron-man/",
+   "n": "Acheter Lego Marvel Iron Man et ses super amis Loki contre l'équipe d'Iron Man"
   },
   {
    "id": "21592",
@@ -5781,6 +5967,26 @@
    "nombre_pais": "Acheter Lego Movie 2 La boîte à construire de la Reine aux mille visages 70825",
    "u": "/fr/set/70825-movie-2-construye-lo-que-sea-de-la-reina-watevra/",
    "n": "Queen Watevra's Build Whatever Box!"
+  },
+  {
+   "id": "n:lego ninjago dragons rising coche de carreras con motor de carga manual de lloyd",
+   "set": null,
+   "nombre": "Ninjago Dragons Rising Coche de Carreras con Motor de Carga Manual de Lloyd",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980259g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 22.49,
+     "envio": 9.99,
+     "total": 32.48,
+     "url": "https://www.juguetilandia.fr/produit/x-129884.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Voiture de course Lego Ninjago Dragons Rising avec moteur de charge Lloyd's Manual",
+   "u": "/fr/set/n-lego-ninjago-dragons-rising-coche-de-carreras-con-motor-de-carga-man/",
+   "n": "Acheter Voiture de course Lego Ninjago Dragons Rising avec moteur de charge Lloyd's Manual"
   },
   {
    "id": "75644",
@@ -6708,6 +6914,146 @@
    "n": "Darth Vader Bust"
   },
   {
+   "id": "n:lego star wars batalla contra el droide centinela en el pacio hutt",
+   "set": null,
+   "nombre": "Star Wars Batalla Contra el Droide Centinela en el Pacio Hutt",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986346g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 44.99,
+     "envio": 9.99,
+     "total": 54.98,
+     "url": "https://www.juguetilandia.fr/produit/x-137499.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Bataille contre le droïde sentinelle dans le palais Hutt",
+   "u": "/fr/set/n-lego-star-wars-batalla-contra-el-droide-centinela-en-el-pacio-hutt-b/",
+   "n": "Acheter Lego Star Wars Bataille contre le droïde sentinelle dans le palais Hutt"
+  },
+  {
+   "id": "n:lego star wars caminante at st",
+   "set": null,
+   "nombre": "Star Wars Caminante AT-ST™",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999983241g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 179.99,
+     "envio": 0.0,
+     "total": 179.99,
+     "url": "https://www.juguetilandia.fr/produit/x-133076.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars AT-ST Walker",
+   "u": "/fr/set/n-lego-star-wars-caminante-at-st-caminante-at-st/",
+   "n": "Acheter Lego Star Wars AT-ST Walker"
+  },
+  {
+   "id": "n:lego star wars crucero estelar hogar uno",
+   "set": null,
+   "nombre": "Star Wars Crucero Estelar Hogar Uno",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980232g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 52.39,
+     "envio": 9.99,
+     "total": 62.38,
+     "url": "https://www.juguetilandia.fr/produit/x-129773.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Star Cruiser Homeworld One",
+   "u": "/fr/set/n-lego-star-wars-crucero-estelar-hogar-uno-crucero-estelar-hogar-uno/",
+   "n": "Acheter Lego Star Wars Star Cruiser Homeworld One"
+  },
+  {
+   "id": "n:lego star wars droide astromec nico chopper c1 10p",
+   "set": null,
+   "nombre": "Star Wars Droide Astromecánico Chopper (C1-10P)™",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999982161g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 98.99,
+     "envio": 0.0,
+     "total": 98.99,
+     "url": "https://www.juguetilandia.fr/produit/x-131439.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Chopper droïde astromécano C1-10P",
+   "u": "/fr/set/n-lego-star-wars-droide-astromec-nico-chopper-c1-10p-droide-astromecan/",
+   "n": "Acheter Lego Star Wars Chopper droïde astromécano C1-10P"
+  },
+  {
+   "id": "n:lego star wars droide de seguridad k 2so",
+   "set": null,
+   "nombre": "Star Wars Droide de Seguridad K-2SO™",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999983244g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 80.99,
+     "envio": 9.99,
+     "total": 90.98,
+     "url": "https://www.juguetilandia.fr/produit/x-132909.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Droïde de sécurité K-2SO",
+   "u": "/fr/set/n-lego-star-wars-droide-de-seguridad-k-2so-droide-de-seguridad-k-2so/",
+   "n": "Acheter Lego Star Wars Droïde de sécurité K-2SO"
+  },
+  {
+   "id": "n:lego star wars juggernaut de la rep blica",
+   "set": null,
+   "nombre": "Star Wars Juggernaut de la República",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999983239g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 134.99,
+     "envio": 0.0,
+     "total": 134.99,
+     "url": "https://www.juguetilandia.fr/produit/x-133077.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Juggernaut de la République",
+   "u": "/fr/set/n-lego-star-wars-juggernaut-de-la-rep-blica-juggernaut-de-la-republica/",
+   "n": "Acheter Lego Star Wars Juggernaut de la République"
+  },
+  {
+   "id": "n:lego star wars rebuild the galaxy speeder de nieve force burner",
+   "set": null,
+   "nombre": "Star Wars Rebuild The Galaxy Speeder de Nieve Force Burner",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999983240g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 44.99,
+     "envio": 9.99,
+     "total": 54.98,
+     "url": "https://www.juguetilandia.fr/produit/x-132908.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Reconstruire la galaxie Speeder de Nieve Force Burner",
+   "u": "/fr/set/n-lego-star-wars-rebuild-the-galaxy-speeder-de-nieve-force-burner-rebu/",
+   "n": "Acheter Lego Star Wars Reconstruire la galaxie Speeder de Nieve Force Burner"
+  },
+  {
    "id": "75384",
    "set": "75384",
    "nombre": "Star Wars Young Jedi Adventures The Crimson Firehawk",
@@ -7222,6 +7568,46 @@
    "n": "Mercedes-AMG F1 W14 E Performance"
   },
   {
+   "id": "n:lego technic asphalt legeds unite chevrolet corvette stingray",
+   "set": null,
+   "nombre": "Technic Asphalt Legeds Unite Chevrolet Corvette Stingray",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980192g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 53.99,
+     "envio": 9.99,
+     "total": 63.98,
+     "url": "https://www.juguetilandia.fr/produit/x-130152.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Technic Asphalt Legeds Unite Chevrolet Corvette Stingray",
+   "u": "/fr/set/n-lego-technic-asphalt-legeds-unite-chevrolet-corvette-stingray-asphal/",
+   "n": "Acheter Lego Technic Asphalt Legeds Unite Chevrolet Corvette Stingray"
+  },
+  {
+   "id": "n:lego technic monster jam sparkle smash con motor de carga manual",
+   "set": null,
+   "nombre": "Technic Monster Jam Sparkle Smash con Motor de Carga Manual",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986151g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 26.99,
+     "envio": 9.99,
+     "total": 36.98,
+     "url": "https://www.juguetilandia.fr/produit/x-135126.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Technic Monster Jam Sparkle Smash avec moteur de chargement manuel",
+   "u": "/fr/set/n-lego-technic-monster-jam-sparkle-smash-con-motor-de-carga-manual-mon/",
+   "n": "Acheter Lego Technic Monster Jam Sparkle Smash avec moteur de chargement manuel"
+  },
+  {
    "id": "42225",
    "set": "42225",
    "nombre": "Technic Moto Amarilla Vehículo con Motor de 3 Pistones 42225 Lego",
@@ -7277,43 +7663,6 @@
    "nombre_pais": "Acheter Lego Technic Apollo Lunar Exploration Vehicle Nasa Apollo 42182",
    "u": "/fr/set/42182-vehiculo-de-exploracion-lunar-nasa-apollo/",
    "n": "NASA Apollo Lunar Roving Vehicle - LRV"
-  },
-  {
-   "id": "76787",
-   "set": "76787",
-   "nombre": "Wednesday - Mochila de Miércoles -",
-   "img": "https://media.game.es/COVERV2/3D_L/263/263807.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 47.5,
-     "envio": 2.78,
-     "total": 50.28,
-     "url": "https://www.ebay.fr/itm/820470958171?_skw=lego+76787&hash=itembf07e1485b%3Ag%3AfNYAAeSwGUlrHS-d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "lego 76787 wednesday"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 54.41,
-     "envio": 0.0,
-     "total": 54.41,
-     "url": "https://www.ebay.fr/itm/880177166445?_skw=lego+76787&hash=itemcceea5b86d%3Ag%3AByAAAeSwBotrEo0l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "Zestaw klocków LEGO Wednesday Plecak Wednesday 401 element (76787)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 57.44,
-     "envio": 0.0,
-     "total": 57.44,
-     "url": "https://www.ebay.fr/itm/840183945608?_skw=lego+76787&hash=itemc39edd9988%3Ag%3AoKAAAeSwauVrD4dm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Wednesday: Wednesday Backpack 76787"
-    }
-   ],
-   "u": "/fr/set/76787-wednesday-mochila-de-miercoles/",
-   "n": "Wednesday Backpack"
   },
   {
    "id": "11392",
@@ -7797,6 +8146,43 @@
    ],
    "u": "/fr/set/42231-coche-dodge-charger-r-t-de-fast-and-furious-kit-de-maquetas/",
    "n": "Dodge Charger R/T"
+  },
+  {
+   "id": "42235",
+   "set": "42235",
+   "nombre": "® 42235 Technic Coche Ferrari 488 PISTA de Juguete con Motor V8",
+   "img": "https://media.game.es/COVERV2/3D_L/260/260558.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 60.0,
+     "envio": 0.0,
+     "total": 60.0,
+     "url": "https://www.ebay.fr/itm/327508172921?_skw=lego+42235&hash=item4c41022079%3Ag%3ABJoAAeSw6w5rIB3R&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic Voiture Ferrari 488 PISTA 42235 / Collection NOEL"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 69.4,
+     "envio": 0.0,
+     "total": 69.4,
+     "url": "https://www.ebay.fr/itm/117566887675?_skw=lego+42235&hash=item1b5f8856fb%3Ag%3AfLYAAeSwPQZrHblU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42235 : Voiture Ferrari 488 PISTA Neuf  scellée"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 64.9,
+     "envio": 4.6,
+     "total": 69.5,
+     "url": "https://www.ebay.fr/itm/198828970407?_skw=lego+42235&hash=item2e4b2151a7%3Ag%3Am0oAAeSwyv9rCZMJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Ref.42235 LA FERRARI 488 PISTA - Lego technic"
+    }
+   ],
+   "u": "/fr/set/42235-coche-ferrari-488-pista-de-juguete-con-motor-v8/",
+   "n": "Ferrari 488 Pista"
   },
   {
    "id": "42239",
@@ -8798,740 +9184,6 @@
    "n": "Cute Hamster with a Flower"
   },
   {
-   "id": "21034",
-   "set": "21034",
-   "nombre": "Aquitectura Londres",
-   "img": "https://cdn.juguetilandia.com/images/articulos/11138362g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 35.99,
-     "envio": 9.99,
-     "total": 45.98,
-     "url": "https://www.juguetilandia.fr/produit/x-89828.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Architecture Londres 21034",
-   "u": "/fr/set/21034-aquitectura-londres/",
-   "n": "London"
-  },
-  {
-   "id": "n:lego botanicals miniorqu dea",
-   "set": null,
-   "nombre": "Botanicals Miniorquídea",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980099g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 29.99,
-     "envio": 9.99,
-     "total": 39.98,
-     "url": "https://www.juguetilandia.fr/produit/x-129826.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Mini orchidée Lego Botanicals",
-   "u": "/fr/set/n-lego-botanicals-miniorqu-dea-botanicals-miniorquidea/",
-   "n": "Acheter Mini orchidée Lego Botanicals"
-  },
-  {
-   "id": "n:lego botanicals ramillete rayos de sol",
-   "set": null,
-   "nombre": "Botanicals Ramillete Rayos de Sol",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999982183g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 26.99,
-     "envio": 9.99,
-     "total": 36.98,
-     "url": "https://www.juguetilandia.fr/produit/x-131420.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Bouquet de soleil Lego Botanicals",
-   "u": "/fr/set/n-lego-botanicals-ramillete-rayos-de-sol-botanicals-ramillete-rayos-de/",
-   "n": "Acheter Bouquet de soleil Lego Botanicals"
-  },
-  {
-   "id": "n:lego botanicals ramo de flores fantas a en rosa",
-   "set": null,
-   "nombre": "Botanicals Ramo de Flores Fantasía en Rosa",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980098g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 59.99,
-     "envio": 9.99,
-     "total": 69.98,
-     "url": "https://www.juguetilandia.fr/produit/x-129763.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Bouquet de fleurs fantaisie Lego Botanicals en rose",
-   "u": "/fr/set/n-lego-botanicals-ramo-de-flores-fantas-a-en-rosa-botanicals-ramo-de-f/",
-   "n": "Acheter Bouquet de fleurs fantaisie Lego Botanicals en rose"
-  },
-  {
-   "id": "n:lego centro de mesa navide o",
-   "set": null,
-   "nombre": "Centro de Mesa Navideño",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983200g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 35.99,
-     "envio": 9.99,
-     "total": 45.98,
-     "url": "https://www.juguetilandia.fr/produit/x-133261.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Centre de table de Noël",
-   "u": "/fr/set/n-lego-centro-de-mesa-navide-o-centro-de-mesa-navideno/",
-   "n": "Acheter Lego Centre de table de Noël"
-  },
-  {
-   "id": "n:lego city ambulancia de emergencias",
-   "set": null,
-   "nombre": "City Ambulancia de Emergencias",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980276g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.fr/produit/x-129932.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Ambulance d'urgence Lego City",
-   "u": "/fr/set/n-lego-city-ambulancia-de-emergencias-ambulancia-de-emergencias/",
-   "n": "Acheter Ambulance d'urgence Lego City"
-  },
-  {
-   "id": "60367",
-   "set": "60367",
-   "nombre": "City Avión de Pasajeros",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999969106g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
-     "url": "https://www.juguetilandia.fr/produit/x-123464.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego City Passenger Airplane 60367",
-   "u": "/fr/set/60367-avion-de-pasajeros/",
-   "n": "Passenger Airplane"
-  },
-  {
-   "id": "n:lego city formula 1 parada en boxes de f1 y equipo de mec nicos con coche ferrari",
-   "set": null,
-   "nombre": "City Formula 1 Parada en Boxes de F1 y Equipo de Mecánicos con Coche Ferrari",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980289g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 26.99,
-     "envio": 9.99,
-     "total": 36.98,
-     "url": "https://www.juguetilandia.fr/produit/x-130151.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego City Formula 1 F1 Pit Stop et équipe de mécaniciens avec voiture Ferrari",
-   "u": "/fr/set/n-lego-city-formula-1-parada-en-boxes-de-f1-y-equipo-de-mec-nicos-con/",
-   "n": "Acheter Lego City Formula 1 F1 Pit Stop et équipe de mécaniciens avec voiture Ferrari"
-  },
-  {
-   "id": "60361",
-   "set": "60361",
-   "nombre": "City Stuntz Desafío Acrobático Rizo Extremo",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999969057g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 53.99,
-     "envio": 9.99,
-     "total": 63.98,
-     "url": "https://www.juguetilandia.fr/produit/x-120724.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego City Stuntz Extreme Curl Stunt Challenge 60361",
-   "u": "/fr/set/60361-stuntz-desafio-acrobatico-rizo-extremo/",
-   "n": "Ultimate Stunt Riders Challenge"
-  },
-  {
-   "id": "n:lego city taxi amarillo",
-   "set": null,
-   "nombre": "City Taxi Amarillo",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986117g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 13.49,
-     "envio": 9.99,
-     "total": 23.48,
-     "url": "https://www.juguetilandia.fr/produit/x-135108.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego City Taxi Jaune",
-   "u": "/fr/set/n-lego-city-taxi-amarillo-taxi-amarillo/",
-   "n": "Acheter Lego City Taxi Jaune"
-  },
-  {
-   "id": "10280",
-   "set": "10280",
-   "nombre": "Creator Expert Botanicals Ramo de Flores",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999958048g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 53.99,
-     "envio": 9.99,
-     "total": 63.98,
-     "url": "https://www.juguetilandia.fr/produit/x-112076.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Creator Expert Bouquet de fleurs 10280",
-   "u": "/fr/set/10280-creator-expert-botanicals-ramo-de-flores/",
-   "n": "Flower Bouquet"
-  },
-  {
-   "id": "n:lego disney 101 d lmatas lucky y penny cachorros de 101 d lmatas",
-   "set": null,
-   "nombre": "Disney 101 Dálmatas Lucky y Penny: Cachorros de 101 Dálmatas",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999982164g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 22.49,
-     "envio": 9.99,
-     "total": 32.48,
-     "url": "https://www.juguetilandia.fr/produit/x-131417.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Disney 101 Dalmatiens Lucky et Penny : Les chiots des 101 Dalmatiens",
-   "u": "/fr/set/n-lego-disney-101-d-lmatas-lucky-y-penny-cachorros-de-101-d-lmatas-101/",
-   "n": "Acheter Lego Disney 101 Dalmatiens Lucky et Penny : Les chiots des 101 Dalmatiens"
-  },
-  {
-   "id": "n:lego duplo gran tren comunitario interactivo",
-   "set": null,
-   "nombre": "Duplo Gran Tren Comunitario Interactivo",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999973776g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 139.99,
-     "envio": 0.0,
-     "total": 139.99,
-     "url": "https://www.juguetilandia.fr/produit/x-129895.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Duplo Grand Train Communautaire Interactif",
-   "u": "/fr/set/n-lego-duplo-gran-tren-comunitario-interactivo-duplo-gran-tren-comunit/",
-   "n": "Acheter Lego Duplo Grand Train Communautaire Interactif"
-  },
-  {
-   "id": "n:lego duplo jard n y flores creativas",
-   "set": null,
-   "nombre": "Duplo Jardín y Flores Creativas",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980121g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.fr/produit/x-129907.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Duplo Jardin et fleurs créatives",
-   "u": "/fr/set/n-lego-duplo-jard-n-y-flores-creativas-duplo-jardin-y-flores-creativas/",
-   "n": "Acheter Lego Duplo Jardin et fleurs créatives"
-  },
-  {
-   "id": "10954",
-   "set": "10954",
-   "nombre": "Duplo Tren de los Números: Aprende a Contar",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999957814g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 17.99,
-     "envio": 9.99,
-     "total": 27.98,
-     "url": "https://www.juguetilandia.fr/produit/x-113524.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Duplo Number Train : Apprendre à compter 10954",
-   "u": "/fr/set/10954-duplo-tren-de-los-numeros-aprende-a-contar/",
-   "n": "Number Train - Learn To Count"
-  },
-  {
-   "id": "2026",
-   "set": "2026",
-   "nombre": "Friends Calendario de Adviento",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986093g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 24.29,
-     "envio": 9.99,
-     "total": 34.28,
-     "url": "https://www.juguetilandia.fr/produit/x-137802.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Friends Calendrier de l'Avent 2026",
-   "u": "/fr/set/2026-calendario-de-adviento/",
-   "n": "Acheter Lego Friends Calendrier de l'Avent"
-  },
-  {
-   "id": "42626",
-   "set": "42626",
-   "nombre": "Friends Campamento de Aventura: Deportes Acuáticos",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999973819g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 55.99,
-     "envio": 9.99,
-     "total": 65.98,
-     "url": "https://www.juguetilandia.fr/produit/x-128507.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Camp d'aventure Lego Friends : sports aquatiques 42626",
-   "u": "/fr/set/42626-campamento-de-aventura-deportes-acuaticos/",
-   "n": "Adventure Camp Water Sports"
-  },
-  {
-   "id": "42625",
-   "set": "42625",
-   "nombre": "Friends Puesto de Batidos de la Playa",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999973818g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 15.99,
-     "envio": 9.99,
-     "total": 25.98,
-     "url": "https://www.juguetilandia.fr/produit/x-126014.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Friends Beach Shake Stand 42625",
-   "u": "/fr/set/42625-puesto-de-batidos-de-la-playa/",
-   "n": "Beach Smoothie Stand"
-  },
-  {
-   "id": "n:lego harry potter castillo de hogwarts clase de herbolog a",
-   "set": null,
-   "nombre": "Harry Potter Castillo de Hogwarts™: Clase de Herbología",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999982119g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 48.9,
-     "envio": 9.99,
-     "total": 58.89,
-     "url": "https://www.juguetilandia.fr/produit/x-131434.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Harry Potter Château de Poudlard : Classe d'Herboristerie",
-   "u": "/fr/set/n-lego-harry-potter-castillo-de-hogwarts-clase-de-herbolog-a-castillo/",
-   "n": "Acheter Lego Harry Potter Château de Poudlard : Classe d'Herboristerie"
-  },
-  {
-   "id": "n:lego horizon adventures aloy y varl vs cangrejo y dientes serrados",
-   "set": null,
-   "nombre": "Horizon Adventures Aloy y Varl vs. Cangrejo y Dientes Serrados",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980222g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 40.49,
-     "envio": 9.99,
-     "total": 50.48,
-     "url": "https://www.juguetilandia.fr/produit/x-129831.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Horizon Adventures Aloy & Varl vs. Crab & Serrated Teeth",
-   "u": "/fr/set/n-lego-horizon-adventures-aloy-y-varl-vs-cangrejo-y-dientes-serrados-h/",
-   "n": "Acheter Lego Horizon Adventures Aloy & Varl vs. Crab & Serrated Teeth"
-  },
-  {
-   "id": "10788",
-   "set": "10788",
-   "nombre": "La Casa de Muñecas de Gabby",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999968770g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 71.99,
-     "envio": 9.99,
-     "total": 81.98,
-     "url": "https://www.juguetilandia.fr/produit/x-123658.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Maison de poupée Lego Gabby 10788",
-   "u": "/fr/set/10788-la-casa-de-munecas-de-gabby/",
-   "n": "Gabby's Dollhouse"
-  },
-  {
-   "id": "n:lego marvel iron man and his awesome friends loki vs equipo iron man",
-   "set": null,
-   "nombre": "Marvel Iron Man and His Awesome Friends Loki vs Equipo Iron Man",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986441g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.fr/produit/x-136244.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Marvel Iron Man et ses super amis Loki contre l'équipe d'Iron Man",
-   "u": "/fr/set/n-lego-marvel-iron-man-and-his-awesome-friends-loki-vs-equipo-iron-man/",
-   "n": "Acheter Lego Marvel Iron Man et ses super amis Loki contre l'équipe d'Iron Man"
-  },
-  {
-   "id": "21593",
-   "set": "21593",
-   "nombre": "Minecraft - Aventura de la Primera Noche -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3Mjk5fGltYWdlL2pwZWd8YURJeUwyaGxZaTh6TURVMU9UTXdPREl4T0RNNU9BfDNlZjgwOWNmYzA2NTU0MWZmZGU1MzY2ZjIwOTczZjllMzY4NmE4ZDZmNjdlYTBkNzlmYzU1NWNhNGRiMTAxMTE",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 32.0,
-     "envio": 13.95,
-     "total": 45.95,
-     "url": "https://www.ebay.fr/itm/366791406812?_skw=lego+21593&hash=item556678b4dc%3Ag%3A7lYAAeSwBu1q8ij3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "construction LEGO aventure de la première nuit 21593"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 32.88,
-     "envio": 13.95,
-     "total": 46.83,
-     "url": "https://www.ebay.fr/itm/366798549250?_skw=lego+21593&hash=item5566e5b102%3Ag%3AXXoAAeSw77hqMt8S&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "construction LEGO aventure de la première nuit 21593"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 30.33,
-     "envio": 19.99,
-     "total": 50.32,
-     "url": "https://www.ebay.fr/itm/398277159472?_skw=lego+21593&hash=item5cbb2b2a30%3Ag%3ADH8AAeSwEe9qfELG&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21593 First Night Adventure LEGO"
-    }
-   ],
-   "u": "/fr/set/21593-minecraft-aventura-de-la-primera-noche/",
-   "n": "First Night Adventure"
-  },
-  {
-   "id": "n:lego ninjago dragons rising coche de carreras con motor de carga manual de lloyd",
-   "set": null,
-   "nombre": "Ninjago Dragons Rising Coche de Carreras con Motor de Carga Manual de Lloyd",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980259g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 22.49,
-     "envio": 9.99,
-     "total": 32.48,
-     "url": "https://www.juguetilandia.fr/produit/x-129884.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Voiture de course Lego Ninjago Dragons Rising avec moteur de charge Lloyd's Manual",
-   "u": "/fr/set/n-lego-ninjago-dragons-rising-coche-de-carreras-con-motor-de-carga-man/",
-   "n": "Acheter Voiture de course Lego Ninjago Dragons Rising avec moteur de charge Lloyd's Manual"
-  },
-  {
-   "id": "n:lego star wars batalla contra el droide centinela en el pacio hutt",
-   "set": null,
-   "nombre": "Star Wars Batalla Contra el Droide Centinela en el Pacio Hutt",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986346g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.fr/produit/x-137499.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Bataille contre le droïde sentinelle dans le palais Hutt",
-   "u": "/fr/set/n-lego-star-wars-batalla-contra-el-droide-centinela-en-el-pacio-hutt-b/",
-   "n": "Acheter Lego Star Wars Bataille contre le droïde sentinelle dans le palais Hutt"
-  },
-  {
-   "id": "n:lego star wars caminante at st",
-   "set": null,
-   "nombre": "Star Wars Caminante AT-ST™",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983241g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 179.99,
-     "envio": 0.0,
-     "total": 179.99,
-     "url": "https://www.juguetilandia.fr/produit/x-133076.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars AT-ST Walker",
-   "u": "/fr/set/n-lego-star-wars-caminante-at-st-caminante-at-st/",
-   "n": "Acheter Lego Star Wars AT-ST Walker"
-  },
-  {
-   "id": "75388",
-   "set": "75388",
-   "nombre": "Star Wars Caza Estelar del Jedi Bob",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999974033g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 31.49,
-     "envio": 9.99,
-     "total": 41.48,
-     "url": "https://www.juguetilandia.fr/produit/x-127688.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Jedi Starfighter Bob 75388",
-   "u": "/fr/set/75388-caza-estelar-del-jedi-bob/",
-   "n": "Jedi Bob's Starfighter"
-  },
-  {
-   "id": "n:lego star wars crucero estelar hogar uno",
-   "set": null,
-   "nombre": "Star Wars Crucero Estelar Hogar Uno",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980232g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 49.89,
-     "envio": 9.99,
-     "total": 59.88,
-     "url": "https://www.juguetilandia.fr/produit/x-129773.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Star Cruiser Homeworld One",
-   "u": "/fr/set/n-lego-star-wars-crucero-estelar-hogar-uno-crucero-estelar-hogar-uno/",
-   "n": "Acheter Lego Star Wars Star Cruiser Homeworld One"
-  },
-  {
-   "id": "n:lego star wars droide astromec nico chopper c1 10p",
-   "set": null,
-   "nombre": "Star Wars Droide Astromecánico Chopper (C1-10P)™",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999982161g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 98.99,
-     "envio": 0.0,
-     "total": 98.99,
-     "url": "https://www.juguetilandia.fr/produit/x-131439.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Chopper droïde astromécano C1-10P",
-   "u": "/fr/set/n-lego-star-wars-droide-astromec-nico-chopper-c1-10p-droide-astromecan/",
-   "n": "Acheter Lego Star Wars Chopper droïde astromécano C1-10P"
-  },
-  {
-   "id": "n:lego star wars droide de seguridad k 2so",
-   "set": null,
-   "nombre": "Star Wars Droide de Seguridad K-2SO™",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983244g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 80.99,
-     "envio": 9.99,
-     "total": 90.98,
-     "url": "https://www.juguetilandia.fr/produit/x-132909.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Droïde de sécurité K-2SO",
-   "u": "/fr/set/n-lego-star-wars-droide-de-seguridad-k-2so-droide-de-seguridad-k-2so/",
-   "n": "Acheter Lego Star Wars Droïde de sécurité K-2SO"
-  },
-  {
-   "id": "n:lego star wars juggernaut de la rep blica",
-   "set": null,
-   "nombre": "Star Wars Juggernaut de la República",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983239g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 134.99,
-     "envio": 0.0,
-     "total": 134.99,
-     "url": "https://www.juguetilandia.fr/produit/x-133077.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Juggernaut de la République",
-   "u": "/fr/set/n-lego-star-wars-juggernaut-de-la-rep-blica-juggernaut-de-la-republica/",
-   "n": "Acheter Lego Star Wars Juggernaut de la République"
-  },
-  {
-   "id": "n:lego star wars rebuild the galaxy speeder de nieve force burner",
-   "set": null,
-   "nombre": "Star Wars Rebuild The Galaxy Speeder de Nieve Force Burner",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999983240g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 44.99,
-     "envio": 9.99,
-     "total": 54.98,
-     "url": "https://www.juguetilandia.fr/produit/x-132908.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Star Wars Reconstruire la galaxie Speeder de Nieve Force Burner",
-   "u": "/fr/set/n-lego-star-wars-rebuild-the-galaxy-speeder-de-nieve-force-burner-rebu/",
-   "n": "Acheter Lego Star Wars Reconstruire la galaxie Speeder de Nieve Force Burner"
-  },
-  {
-   "id": "76315",
-   "set": "76315",
-   "nombre": "Superhéroes - Laboratorio de Iron Man: Sala de Armaduras -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDI0ODY3fGltYWdlL2pwZWd8YUdRMkwyZzFZUzh4TnpNMk1qWTVNRFkzTURZeU1nfDM1YjAyMTE2ZDU4MWViZGExYzRhNWMxOGI3OTMwYmQzZmQ5ZGY1YmE0NzAyN2NkZDlhMTJmZWViZDMzNTMzMjQ",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 59.0,
-     "envio": 9.9,
-     "total": 68.9,
-     "url": "https://www.ebay.fr/itm/960058357211?_skw=lego+76315&hash=itemdf87eff5db%3Ag%3ANZQAAeSw8UdpxGIr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "lego neuf 76315 Marvel Iron Man Laboratory Hall Of Armour New"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 59.14,
-     "envio": 19.99,
-     "total": 79.13,
-     "url": "https://www.ebay.fr/itm/960338831897?_skw=lego+76315&hash=itemdf98a7aa19%3Ag%3AXOEAAeSwt2RrKg-o&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "5702017817880 Blocks Super Heroes 76315 Iron Mans Laboratory: Hall of Armor LEGO"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 59.14,
-     "envio": 19.99,
-     "total": 79.13,
-     "url": "https://www.ebay.fr/itm/960333021570?_skw=lego+76315&hash=itemdf984f0182%3Ag%3AZNAAAeSwq2prJ8DW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
-     "stock": true,
-     "titulo": "5702017817880 Blocks Super Heroes 76315 Iron Mans Laboratory: Hall of Armor LEGO"
-    }
-   ],
-   "u": "/fr/set/76315-superheroes-laboratorio-de-iron-man-sala-de-armaduras/",
-   "n": "Iron Man's Laboratory: Hall of Armor"
-  },
-  {
-   "id": "n:lego technic asphalt legeds unite chevrolet corvette stingray",
-   "set": null,
-   "nombre": "Technic Asphalt Legeds Unite Chevrolet Corvette Stingray",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999980192g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 53.99,
-     "envio": 9.99,
-     "total": 63.98,
-     "url": "https://www.juguetilandia.fr/produit/x-130152.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Technic Asphalt Legeds Unite Chevrolet Corvette Stingray",
-   "u": "/fr/set/n-lego-technic-asphalt-legeds-unite-chevrolet-corvette-stingray-asphal/",
-   "n": "Acheter Lego Technic Asphalt Legeds Unite Chevrolet Corvette Stingray"
-  },
-  {
-   "id": "n:lego technic monster jam sparkle smash con motor de carga manual",
-   "set": null,
-   "nombre": "Technic Monster Jam Sparkle Smash con Motor de Carga Manual",
-   "img": "https://cdn.juguetilandia.com/images/articulos/1999986151g00.jpg",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 26.99,
-     "envio": 9.99,
-     "total": 36.98,
-     "url": "https://www.juguetilandia.fr/produit/x-135126.htm",
-     "stock": true,
-     "titulo": null
-    }
-   ],
-   "nombre_pais": "Acheter Lego Technic Monster Jam Sparkle Smash avec moteur de chargement manuel",
-   "u": "/fr/set/n-lego-technic-monster-jam-sparkle-smash-con-motor-de-carga-manual-mon/",
-   "n": "Acheter Lego Technic Monster Jam Sparkle Smash avec moteur de chargement manuel"
-  },
-  {
    "id": "n:lego adornos de mu ecos de nieve",
    "set": null,
    "nombre": "Adornos de Muñecos de Nieve",
@@ -9650,6 +9302,26 @@
    "nombre_pais": "Acheter Lego Animal Crossing Une journée amusante avec Tendo et Nendo",
    "u": "/fr/set/n-lego-animal-crossing-un-d-a-divertido-con-tendo-y-nendo-un-dia-diver/",
    "n": "Acheter Lego Animal Crossing Une journée amusante avec Tendo et Nendo"
+  },
+  {
+   "id": "21034",
+   "set": "21034",
+   "nombre": "Aquitectura Londres",
+   "img": "https://cdn.juguetilandia.com/images/articulos/11138362g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 35.99,
+     "envio": 9.99,
+     "total": 45.98,
+     "url": "https://www.juguetilandia.fr/produit/x-89828.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Architecture Londres 21034",
+   "u": "/fr/set/21034-aquitectura-londres/",
+   "n": "London"
   },
   {
    "id": "n:lego architecture castillo de neuschwanstein",
@@ -9839,9 +9511,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.fr/produit/x-136269.htm",
      "stock": true,
      "titulo": null
@@ -10092,6 +9764,26 @@
    "n": "Acheter Lego Botanicals Branches de magnolia"
   },
   {
+   "id": "n:lego botanicals ramo de rosas rosadas",
+   "set": null,
+   "nombre": "Botanicals Ramo de Rosas Rosadas",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986399g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 53.99,
+     "envio": 9.99,
+     "total": 63.98,
+     "url": "https://www.juguetilandia.fr/produit/x-135044.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Bouquet de roses roses Lego Botanicals",
+   "u": "/fr/set/n-lego-botanicals-ramo-de-rosas-rosadas-botanicals-ramo-de-rosas-rosad/",
+   "n": "Acheter Bouquet de roses roses Lego Botanicals"
+  },
+  {
    "id": "n:lego botanicals ramo de tulipanes",
    "set": null,
    "nombre": "Botanicals Ramo de Tulipanes",
@@ -10159,9 +9851,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -10210,6 +9902,26 @@
    "nombre_pais": "Acheter Aventure Lego City dans un camping-car",
    "u": "/fr/set/n-lego-city-autocaravana-aventura-de-vacaciones-autocaravana-aventura/",
    "n": "Acheter Aventure Lego City dans un camping-car"
+  },
+  {
+   "id": "60367",
+   "set": "60367",
+   "nombre": "City Avión de Pasajeros",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999969106g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 89.99,
+     "envio": 9.99,
+     "total": 99.98,
+     "url": "https://www.juguetilandia.fr/produit/x-123464.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego City Passenger Airplane 60367",
+   "u": "/fr/set/60367-avion-de-pasajeros/",
+   "n": "Passenger Airplane"
   },
   {
    "id": "n:lego city avi n de pasajeros",
@@ -10359,9 +10071,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.56,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.55,
+     "total": 27.98,
      "url": "https://www.juguetilandia.fr/produit/x-135110.htm",
      "stock": true,
      "titulo": null
@@ -10379,9 +10091,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 27.89,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 37.88,
      "url": "https://www.juguetilandia.fr/produit/x-136391.htm",
      "stock": true,
      "titulo": null
@@ -10479,9 +10191,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 12.64,
+     "precio": 11.69,
      "envio": 9.99,
-     "total": 22.63,
+     "total": 21.68,
      "url": "https://www.juguetilandia.fr/produit/x-129781.htm",
      "stock": true,
      "titulo": null
@@ -10727,6 +10439,26 @@
    "n": "Rides Vehículos: Furgoneta de Policía"
   },
   {
+   "id": "60361",
+   "set": "60361",
+   "nombre": "City Stuntz Desafío Acrobático Rizo Extremo",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999969057g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 53.99,
+     "envio": 9.99,
+     "total": 63.98,
+     "url": "https://www.juguetilandia.fr/produit/x-120724.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego City Stuntz Extreme Curl Stunt Challenge 60361",
+   "u": "/fr/set/60361-stuntz-desafio-acrobatico-rizo-extremo/",
+   "n": "Ultimate Stunt Riders Challenge"
+  },
+  {
    "id": "n:lego city supercoche el ctrico",
    "set": null,
    "nombre": "City Supercoche Eléctrico",
@@ -10913,9 +10645,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 99.89,
+     "envio": 0.0,
+     "total": 99.89,
      "url": "https://www.juguetilandia.fr/produit/x-136312.htm",
      "stock": true,
      "titulo": null
@@ -11073,9 +10805,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.49,
+     "precio": 59.89,
      "envio": 9.99,
-     "total": 68.48,
+     "total": 69.88,
      "url": "https://www.juguetilandia.fr/produit/x-136314.htm",
      "stock": true,
      "titulo": null
@@ -11113,9 +10845,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.39,
+     "precio": 22.49,
      "envio": 9.99,
-     "total": 34.38,
+     "total": 32.48,
      "url": "https://www.juguetilandia.fr/produit/x-135148.htm",
      "stock": true,
      "titulo": null
@@ -11263,6 +10995,26 @@
    "nombre_pais": "Acheter Lego Creator 3 en 1 Téléphone rétro",
    "u": "/fr/set/n-lego-creator-3-en-1-tel-fono-retro-creator-3-en-1-telefono-retro/",
    "n": "Acheter Lego Creator 3 en 1 Téléphone rétro"
+  },
+  {
+   "id": "10280",
+   "set": "10280",
+   "nombre": "Creator Expert Botanicals Ramo de Flores",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999958048g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 53.99,
+     "envio": 9.99,
+     "total": 63.98,
+     "url": "https://www.juguetilandia.fr/produit/x-112076.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Creator Expert Bouquet de fleurs 10280",
+   "u": "/fr/set/10280-creator-expert-botanicals-ramo-de-flores/",
+   "n": "Flower Bouquet"
   },
   {
    "id": "n:lego creator pintura decorativa de arte floral",
@@ -11532,9 +11284,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 46.39,
+     "precio": 44.99,
      "envio": 9.99,
-     "total": 56.38,
+     "total": 54.98,
      "url": "https://www.juguetilandia.fr/produit/x-135303.htm",
      "stock": true,
      "titulo": null
@@ -12485,6 +12237,26 @@
    "n": "Acheter Lego Duplo Peppa Pig Tracteur et marché"
   },
   {
+   "id": "10954",
+   "set": "10954",
+   "nombre": "Duplo Tren de los Números: Aprende a Contar",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999957814g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 17.99,
+     "envio": 9.99,
+     "total": 27.98,
+     "url": "https://www.juguetilandia.fr/produit/x-113524.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Duplo Number Train : Apprendre à compter 10954",
+   "u": "/fr/set/10954-duplo-tren-de-los-numeros-aprende-a-contar/",
+   "n": "Number Train - Learn To Count"
+  },
+  {
    "id": "n:lego duplo veh culos de construcci n 3 en 1",
    "set": null,
    "nombre": "Duplo Vehículos de Construcción 3 en 1",
@@ -12963,6 +12735,26 @@
    "n": "Acheter Lego Friends Café Unicorn Dreams"
   },
   {
+   "id": "2026",
+   "set": "2026",
+   "nombre": "Friends Calendario de Adviento",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999986093g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 24.29,
+     "envio": 9.99,
+     "total": 34.28,
+     "url": "https://www.juguetilandia.fr/produit/x-137802.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Friends Calendrier de l'Avent 2026",
+   "u": "/fr/set/2026-calendario-de-adviento/",
+   "n": "Acheter Lego Friends Calendrier de l'Avent"
+  },
+  {
    "id": "n:lego friends cami n de los helados de heartlake city",
    "set": null,
    "nombre": "Friends Camión de los Helados de Heartlake City",
@@ -13001,6 +12793,26 @@
    "nombre_pais": "Acheter Camp d'aventure Lego Friends Tir à l'arc 42622",
    "u": "/fr/set/42622-campamento-de-aventura-area-de-tiro-con-arco/",
    "n": "Adventure Camp Archery Range"
+  },
+  {
+   "id": "42626",
+   "set": "42626",
+   "nombre": "Friends Campamento de Aventura: Deportes Acuáticos",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999973819g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 55.99,
+     "envio": 9.99,
+     "total": 65.98,
+     "url": "https://www.juguetilandia.fr/produit/x-128507.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Camp d'aventure Lego Friends : sports aquatiques 42626",
+   "u": "/fr/set/42626-campamento-de-aventura-deportes-acuaticos/",
+   "n": "Adventure Camp Water Sports"
   },
   {
    "id": "n:lego friends cl nica veterinaria de animales",
@@ -13323,6 +13135,26 @@
    "n": "Acheter Lego Friends Pizzeria mobile"
   },
   {
+   "id": "42625",
+   "set": "42625",
+   "nombre": "Friends Puesto de Batidos de la Playa",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999973818g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 15.99,
+     "envio": 9.99,
+     "total": 25.98,
+     "url": "https://www.juguetilandia.fr/produit/x-126014.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Friends Beach Shake Stand 42625",
+   "u": "/fr/set/42625-puesto-de-batidos-de-la-playa/",
+   "n": "Beach Smoothie Stand"
+  },
+  {
    "id": "n:lego friends puesto de helados y globos",
    "set": null,
    "nombre": "Friends Puesto de Helados y Globos",
@@ -13450,9 +13282,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.4,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 39.39,
      "url": "https://www.juguetilandia.fr/produit/x-136278.htm",
      "stock": true,
      "titulo": null
@@ -13461,6 +13293,43 @@
    "nombre_pais": "Acheter Lego Harry Potter La Forêt Interdite : Expecto Patronum",
    "u": "/fr/set/n-lego-harry-potter-bosque-prohibido-expecto-patronum-bosque-prohibido/",
    "n": "Acheter Lego Harry Potter La Forêt Interdite : Expecto Patronum"
+  },
+  {
+   "id": "76460",
+   "set": "76460",
+   "nombre": "Harry Potter Castillo de Hogwarts: Ceremonia del Sombrero Seleccionador",
+   "img": "https://media.game.es/COVERV2/3D_L/251/251558.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 13.47,
+     "envio": 4.5,
+     "total": 17.97,
+     "url": "https://www.ebay.fr/itm/407435507054?_skw=lego+76460&hash=item5edd0c756e%3Ag%3Ag1sAAeSw0lVrIWM0&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Hogwarts Castle : Sorting Hat Ceremony 76460"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.0,
+     "envio": 3.0,
+     "total": 20.0,
+     "url": "https://www.ebay.fr/itm/336920055583?_skw=lego+76460&hash=item4e72000f1f%3Ag%3AnEMAAeSwkONrCesz&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Harry Potter 76460 Poudlard : la cérémonie du Choixpeau magique - Neuf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 23.89,
+     "envio": 4.0,
+     "total": 27.89,
+     "url": "https://www.ebay.fr/itm/147670889965?_skw=lego+76460&hash=item2261def5ed%3Ag%3ANGQAAeSw-b5q74l3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 76460 Harry Potter Le château de Poudlard:la cérémonie du Choixpeau magique"
+    }
+   ],
+   "u": "/fr/set/76460-castillo-de-hogwarts-ceremonia-del-sombrero-seleccionador/",
+   "n": "Hogwarts Castle: Sorting Hat Ceremony"
   },
   {
    "id": "n:lego harry potter castillo de hogwarts ceremonia del sombrero seleccionador",
@@ -13950,9 +13819,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 39.84,
      "url": "https://www.juguetilandia.fr/produit/x-137516.htm",
      "stock": true,
      "titulo": null
@@ -13970,9 +13839,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 24.85,
      "envio": 9.99,
-     "total": 32.48,
+     "total": 34.84,
      "url": "https://www.juguetilandia.fr/produit/x-137515.htm",
      "stock": true,
      "titulo": null
@@ -13990,9 +13859,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 64.89,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 74.88,
+     "total": 72.98,
      "url": "https://www.juguetilandia.fr/produit/x-137517.htm",
      "stock": true,
      "titulo": null
@@ -14021,6 +13890,26 @@
    "nombre_pais": "Acheter Lego K-Pop Demon Hunters Derpy Tiger et Sussie Bird",
    "u": "/fr/set/n-lego-k-pop-demon-hunters-derpy-tiger-y-sussie-bird-k-pop-demon-hunte/",
    "n": "Acheter Lego K-Pop Demon Hunters Derpy Tiger et Sussie Bird"
+  },
+  {
+   "id": "10788",
+   "set": "10788",
+   "nombre": "La Casa de Muñecas de Gabby",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999968770g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 71.99,
+     "envio": 9.99,
+     "total": 81.98,
+     "url": "https://www.juguetilandia.fr/produit/x-123658.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Maison de poupée Lego Gabby 10788",
+   "u": "/fr/set/10788-la-casa-de-munecas-de-gabby/",
+   "n": "Gabby's Dollhouse"
   },
   {
    "id": "n:lego la casa de mu ecas de gabby amigos felinos para construir de gabby",
@@ -14201,6 +14090,43 @@
    "nombre_pais": "Acheter Lego Marvel La Saga de l'Infini - Hélicoptère du S.H.I.E.L.D.",
    "u": "/fr/set/n-lego-marvel-the-infinity-saga-helitransporte-de-s-h-i-e-l-d-the-infi/",
    "n": "Acheter Lego Marvel La Saga de l'Infini - Hélicoptère du S.H.I.E.L.D."
+  },
+  {
+   "id": "21593",
+   "set": "21593",
+   "nombre": "Minecraft - Aventura de la Primera Noche -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3Mjk5fGltYWdlL2pwZWd8YURJeUwyaGxZaTh6TURVMU9UTXdPREl4T0RNNU9BfDNlZjgwOWNmYzA2NTU0MWZmZGU1MzY2ZjIwOTczZjllMzY4NmE4ZDZmNjdlYTBkNzlmYzU1NWNhNGRiMTAxMTE",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 32.0,
+     "envio": 13.95,
+     "total": 45.95,
+     "url": "https://www.ebay.fr/itm/366791406812?_skw=lego+21593&hash=item556678b4dc%3Ag%3A7lYAAeSwBu1q8ij3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "construction LEGO aventure de la première nuit 21593"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 32.88,
+     "envio": 13.95,
+     "total": 46.83,
+     "url": "https://www.ebay.fr/itm/366798549250?_skw=lego+21593&hash=item5566e5b102%3Ag%3AXXoAAeSw77hqMt8S&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "construction LEGO aventure de la première nuit 21593"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 30.33,
+     "envio": 19.99,
+     "total": 50.32,
+     "url": "https://www.ebay.fr/itm/398277159472?_skw=lego+21593&hash=item5cbb2b2a30%3Ag%3ADH8AAeSwEe9qfELG&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21593 First Night Adventure LEGO"
+    }
+   ],
+   "u": "/fr/set/21593-minecraft-aventura-de-la-primera-noche/",
+   "n": "First Night Adventure"
   },
   {
    "id": "n:lego minecraft ataque del jinete av cola en el desierto",
@@ -14441,6 +14367,43 @@
    "nombre_pais": "Acheter Lego Minecraft Minibiomes",
    "u": "/fr/set/n-lego-minecraft-minibiomas-minecraft-minibiomas/",
    "n": "Acheter Lego Minecraft Minibiomes"
+  },
+  {
+   "id": "76787",
+   "set": "76787",
+   "nombre": "Miércoles Mochila de Miércoles",
+   "img": "https://media.game.es/COVERV2/3D_L/263/263807.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 47.5,
+     "envio": 2.78,
+     "total": 50.28,
+     "url": "https://www.ebay.fr/itm/820470958171?_skw=lego+76787&hash=itembf07e1485b%3Ag%3AfNYAAeSwGUlrHS-d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "lego 76787 wednesday"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 54.41,
+     "envio": 0.0,
+     "total": 54.41,
+     "url": "https://www.ebay.fr/itm/880177166445?_skw=lego+76787&hash=itemcceea5b86d%3Ag%3AByAAAeSwBotrEo0l&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "Zestaw klocków LEGO Wednesday Plecak Wednesday 401 element (76787)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 57.44,
+     "envio": 0.0,
+     "total": 57.44,
+     "url": "https://www.ebay.fr/itm/840183945608?_skw=lego+76787&hash=itemc39edd9988%3Ag%3AoKAAAeSwauVrD4dm&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Wednesday: Wednesday Backpack 76787"
+    }
+   ],
+   "u": "/fr/set/76787-miercoles-mochila-de-miercoles/",
+   "n": "Wednesday Backpack"
   },
   {
    "id": "n:lego ninjago coche transformable de jay",
@@ -15430,9 +15393,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.65,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 39.64,
      "url": "https://www.juguetilandia.fr/produit/x-129787.htm",
      "stock": true,
      "titulo": null
@@ -15450,9 +15413,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 64.99,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 74.98,
      "url": "https://www.juguetilandia.fr/produit/x-131438.htm",
      "stock": true,
      "titulo": null
@@ -15481,6 +15444,26 @@
    "nombre_pais": "Acheter Lego Star Wars Chasseur stellaire V-19 Torrent",
    "u": "/fr/set/n-lego-star-wars-caza-estelar-v-19-torrent-caza-estelar-v-19-torrent/",
    "n": "Acheter Lego Star Wars Chasseur stellaire V-19 Torrent"
+  },
+  {
+   "id": "75388",
+   "set": "75388",
+   "nombre": "Star Wars Caza Estelar del Jedi Bob",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999974033g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 33.86,
+     "envio": 9.99,
+     "total": 43.85,
+     "url": "https://www.juguetilandia.fr/produit/x-127688.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Acheter Lego Star Wars Jedi Starfighter Bob 75388",
+   "u": "/fr/set/75388-caza-estelar-del-jedi-bob/",
+   "n": "Jedi Bob's Starfighter"
   },
   {
    "id": "n:lego star wars crucero de ataque clase venator",
@@ -15610,9 +15593,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.89,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.88,
+     "total": 23.48,
      "url": "https://www.juguetilandia.fr/produit/x-131958.htm",
      "stock": true,
      "titulo": null
@@ -15650,9 +15633,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.49,
+     "precio": 13.9,
      "envio": 9.99,
-     "total": 23.48,
+     "total": 23.89,
      "url": "https://www.juguetilandia.fr/produit/x-131953.htm",
      "stock": true,
      "titulo": null
@@ -15942,6 +15925,43 @@
    "n": "Acheter Lego Super Mario MarioKart : Mario et Kart Standard"
   },
   {
+   "id": "76315",
+   "set": "76315",
+   "nombre": "Superhéroes - Laboratorio de Iron Man: Sala de Armaduras -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDI0ODY3fGltYWdlL2pwZWd8YUdRMkwyZzFZUzh4TnpNMk1qWTVNRFkzTURZeU1nfDM1YjAyMTE2ZDU4MWViZGExYzRhNWMxOGI3OTMwYmQzZmQ5ZGY1YmE0NzAyN2NkZDlhMTJmZWViZDMzNTMzMjQ",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 59.0,
+     "envio": 9.9,
+     "total": 68.9,
+     "url": "https://www.ebay.fr/itm/960058357211?_skw=lego+76315&hash=itemdf87eff5db%3Ag%3ANZQAAeSw8UdpxGIr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "lego neuf 76315 Marvel Iron Man Laboratory Hall Of Armour New"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.14,
+     "envio": 19.99,
+     "total": 79.13,
+     "url": "https://www.ebay.fr/itm/960338831897?_skw=lego+76315&hash=itemdf98a7aa19%3Ag%3AXOEAAeSwt2RrKg-o&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "5702017817880 Blocks Super Heroes 76315 Iron Mans Laboratory: Hall of Armor LEGO"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.14,
+     "envio": 19.99,
+     "total": 79.13,
+     "url": "https://www.ebay.fr/itm/960333021570?_skw=lego+76315&hash=itemdf984f0182%3Ag%3AZNAAAeSwq2prJ8DW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339264499&customid=bloquesfr&toolid=10049",
+     "stock": true,
+     "titulo": "5702017817880 Blocks Super Heroes 76315 Iron Mans Laboratory: Hall of Armor LEGO"
+    }
+   ],
+   "u": "/fr/set/76315-superheroes-laboratorio-de-iron-man-sala-de-armaduras/",
+   "n": "Iron Man's Laboratory: Hall of Armor"
+  },
+  {
    "id": "n:lego technic aston martin valkyrie",
    "set": null,
    "nombre": "Technic Aston Martin Valkyrie",
@@ -16009,9 +16029,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 90.3,
-     "envio": 0.0,
-     "total": 90.3,
+     "precio": 89.99,
+     "envio": 9.99,
+     "total": 99.98,
      "url": "https://www.juguetilandia.fr/produit/x-131970.htm",
      "stock": true,
      "titulo": null
@@ -16229,9 +16249,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 134.99,
+     "precio": 139.72,
      "envio": 0.0,
-     "total": 134.99,
+     "total": 139.72,
      "url": "https://www.juguetilandia.fr/produit/x-136261.htm",
      "stock": true,
      "titulo": null
@@ -16489,9 +16509,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 80.99,
+     "precio": 89.9,
      "envio": 9.99,
-     "total": 90.98,
+     "total": 99.89,
      "url": "https://www.juguetilandia.fr/produit/x-137617.htm",
      "stock": true,
      "titulo": null
@@ -16589,9 +16609,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 35.99,
+     "precio": 39.85,
      "envio": 9.99,
-     "total": 45.98,
+     "total": 49.84,
      "url": "https://www.juguetilandia.fr/produit/x-138084.htm",
      "stock": true,
      "titulo": null
