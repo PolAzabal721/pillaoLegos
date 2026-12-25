@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1706 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1707 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -20,10 +20,10 @@ Datos útiles:
 - [City](https://pillaobloques.com/tema/city/): 118 productos
 - [Technic](https://pillaobloques.com/tema/technic/): 85 productos
 - [Disney](https://pillaobloques.com/tema/disney/): 82 productos
+- [Friends](https://pillaobloques.com/tema/friends/): 67 productos
 - [Marvel](https://pillaobloques.com/tema/marvel/): 66 productos
-- [Friends](https://pillaobloques.com/tema/friends/): 66 productos
 - [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 51 productos
-- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 49 productos
+- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 50 productos
 - [Icons](https://pillaobloques.com/tema/icons/): 36 productos
 - [Ninjago](https://pillaobloques.com/tema/ninjago/): 35 productos
 - [Super Mario](https://pillaobloques.com/tema/super-mario/): 26 productos
@@ -58,8 +58,8 @@ Datos útiles:
 - [40524 · Girasoles](https://pillaobloques.com/set/40524-girasoles/): desde 13.49 €
 - [77256 · Speed Champions Máquina del Tiempo de Regreso al Futuro](https://pillaobloques.com/set/77256-speed-champions-maquina-del-tiempo-de-regreso-al-futuro/): desde 15.98 €
 - [60415 · Coche de Policía y Potente Deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 17.99 €
+- [31147 · Creator 3 en 1 Cámara Retro](https://pillaobloques.com/set/31147-creator-3-en-1-camara-retro/): desde 17.99 €
 - [75437 · Speeder de Cobb Vanth](https://pillaobloques.com/set/75437-speeder-de-cobb-vanth/): desde 18.48 €
-- [31147 · Creator 3 en 1 Cámara Retro](https://pillaobloques.com/set/31147-creator-3-en-1-camara-retro/): desde 18.89 €
 - [21586 · El Jardin Pálido](https://pillaobloques.com/set/21586-el-jardin-palido/): desde 19.99 €
 - [75449 · Pack de Combate Asedio de Mandaloriano](https://pillaobloques.com/set/75449-pack-de-combate-asedio-de-mandaloriano/): desde 19.99 €
 - [21585 · Minecraft La Granja de Gallinas](https://pillaobloques.com/set/21585-minecraft-la-granja-de-gallinas/): desde 19.99 €
@@ -69,6 +69,7 @@ Datos útiles:
 - [77251 · Coche de Carreras McLaren F1® Team MCL38](https://pillaobloques.com/set/77251-coche-de-carreras-mclaren-f1-team-mcl38/): desde 24.98 €
 - [77238 · Speed Champions Lamborghini Revuelto y Huracán STO](https://pillaobloques.com/set/77238-speed-champions-lamborghini-revuelto-y-huracan-sto/): desde 25.95 €
 - [75444 · Ataque del AT-RT](https://pillaobloques.com/set/75444-ataque-del-at-rt/): desde 25.95 €
+- [10369 · Botanicals Flor de Ciruelo](https://pillaobloques.com/set/10369-botanicals-flor-de-ciruelo/): desde 26.99 €
 - [77242 · Coche de Carreras Ferrari SF-24 F1®](https://pillaobloques.com/set/77242-coche-de-carreras-ferrari-sf-24-f1/): desde 26.99 €
 - [11507 · Botanicals y Editions Ramo de Flores de Olivia Rodrigo con Rosas](https://pillaobloques.com/set/11507-botanicals-y-editions-ramo-de-flores-de-olivia-rodrigo-con-rosas/): desde 26.99 €
 - [76461 · Duendecillo de Cornualles](https://pillaobloques.com/set/76461-duendecillo-de-cornualles/): desde 27.38 €
@@ -78,7 +79,6 @@ Datos útiles:
 - [77255 · Rayo McQueen](https://pillaobloques.com/set/77255-rayo-mcqueen/): desde 27.99 €
 - [75438 · Busto de Yoda - Maqueta con Espada Láser Verde](https://pillaobloques.com/set/75438-busto-de-yoda-maqueta-con-espada-laser-verde/): desde 29.52 €
 - [11501 · Ramo de Tulipanes](https://pillaobloques.com/set/11501-ramo-de-tulipanes/): desde 29.73 €
-- [10369 · Botanicals Flor de Ciruelo](https://pillaobloques.com/set/10369-botanicals-flor-de-ciruelo/): desde 29.89 €
 - [10343 · Botanical Miniorquídea, Orquídea Flor y Planta Artificial para Decoración del Hogar y Salón, Maqueta para Construir para Adultos, Regalo para Esposas, Mujeres, Madres, Colección Botánica](https://pillaobloques.com/set/10343-botanical-miniorquidea-orquidea-flor-y-planta-artificial-para-de/): desde 29.99 €
 - [11509 · Cactus en Flor](https://pillaobloques.com/set/11509-cactus-en-flor/): desde 29.99 €
 - [21582 · Minecraft Jinete de Gallina con 344 piezas](https://pillaobloques.com/set/21582-minecraft-jinete-de-gallina-con-344-piezas/): desde 29.99 €

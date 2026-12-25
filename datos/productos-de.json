@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T00:03:20+00:00",
+ "actualizado": "2026-12-25T07:02:40+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -685,6 +685,80 @@
    "n": "McLaren F1 Team MCL39"
   },
   {
+   "id": "72037",
+   "set": "72037",
+   "nombre": "72037 Super Mario Mario Kart Mario y Kart Estándar, Regalo Coleccionable para Adultos",
+   "img": "https://media.game.es/COVERV2/3D_L/252/252475.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 113.99,
+     "envio": 0.0,
+     "total": 113.99,
+     "url": "https://www.ebay.de/itm/117571038930?_skw=lego+72037&hash=item1b5fc7aed2%3Ag%3ArzYAAeSwGvRrK%7E9Y&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Mario 72037 Mario Kart™ Mario & Standard-Kart Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 111.0,
+     "envio": 7.69,
+     "total": 118.69,
+     "url": "https://www.ebay.de/itm/880217893969?_skw=lego+72037&hash=itemccf1132c51%3Ag%3Ar0YAAeSwqLRrJTmO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Mario Kart 72037"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 119.99,
+     "envio": 0.0,
+     "total": 119.99,
+     "url": "https://www.ebay.de/itm/900186580464?_skw=lego+72037&hash=itemd1974d25f0%3Ag%3AF1AAAeSwmUVrKRre&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Mario 72037 Mario Kart™ Mario & Standard-Kart Klemmbausteine Bausatz"
+    }
+   ],
+   "u": "/de/set/72037-mario-kart-mario-y-kart-estandar-regalo-coleccionable-para-adult/",
+   "n": "Mario Kart - Mario & Standard Kart"
+  },
+  {
+   "id": "75402",
+   "set": "75402",
+   "nombre": "75402 Caza estelas AC-170 Lego Star wars",
+   "img": "https://media.game.es/COVERV2/3D_L/235/235958.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 34.99,
+     "envio": 6.99,
+     "total": 41.98,
+     "url": "https://www.ebay.de/itm/960302352296?_skw=lego+75402&hash=itemdf967b07a8%3Ag%3A3CkAAeSw1AxrHQOP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Star Wars 75402 ARC-170 Starfighter™ | ohne Figuren"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.0,
+     "envio": 6.19,
+     "total": 55.19,
+     "url": "https://www.ebay.de/itm/366687706666?_skw=lego+75402&hash=item55604a5e2a%3Ag%3AcycAAeSwjhxqtDdu&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Lego Star Wars 75402  NEU \"OVP\""
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.99,
+     "envio": 6.19,
+     "total": 56.18,
+     "url": "https://www.ebay.de/itm/357950506191?_skw=lego+75402&hash=item53578344cf%3Ag%3A%7EvQAAeSwnutpJwnr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Star Wars: Arc-170 Starfighter (75402)"
+    }
+   ],
+   "u": "/de/set/75402-caza-estelas-ac-170/",
+   "n": "ARC-170 Starfighter"
+  },
+  {
    "id": "75436",
    "set": "75436",
    "nombre": "75436 Moto Speeder del Mandaloriano Lego Star Wars",
@@ -907,43 +981,6 @@
    "n": "Lightning McQueen"
   },
   {
-   "id": "77049",
-   "set": "77049",
-   "nombre": "ANIMAL CROSSING 77049: La visita de Canela",
-   "img": "https://media.game.es/COVERV2/3D_L/226/226267.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 26.99,
-     "envio": 6.19,
-     "total": 33.18,
-     "url": "https://www.ebay.de/itm/267871583451?_skw=lego+77049&hash=item3e5e63fcdb%3Ag%3AzM4AAeSwfW9rHpuL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing 77049 Besuch von Melinda NEU OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.9,
-     "envio": 3.99,
-     "total": 33.89,
-     "url": "https://www.ebay.de/itm/126442893267?_skw=lego+77049&hash=item1d70956fd3%3Ag%3AcWUAAOSwu3JmJQow&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.0,
-     "envio": 6.19,
-     "total": 34.19,
-     "url": "https://www.ebay.de/itm/880027751824?_skw=lego+77049&hash=itemcce5bdd590%3Ag%3ApJEAAOSwXtJmpcq4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
-    }
-   ],
-   "u": "/de/set/77049-la-visita-de-canela/",
-   "n": "Isabelle's House Visit"
-  },
-  {
    "id": "31214",
    "set": "31214",
    "nombre": "ART 31214: LOVE",
@@ -1015,9 +1052,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 29.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-127665.htm",
      "stock": true,
      "titulo": null
@@ -1203,9 +1240,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 18.89,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 28.88,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-125107.htm",
      "stock": true,
      "titulo": null
@@ -1308,43 +1345,6 @@
    "nombre_pais": "Disney Junior Ariel Musicalbühne von Ariel 43235",
    "u": "/de/set/43235-junior-ariel-escenario-musical-de-ariel/",
    "n": "Ariel's Music Stage"
-  },
-  {
-   "id": "21370",
-   "set": "21370",
-   "nombre": "E.T. El Extraterrestre",
-   "img": "https://media.game.es/COVERV2/3D_L/262/262797.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 85.49,
-     "envio": 0.0,
-     "total": 85.49,
-     "url": "https://www.ebay.de/itm/117564237675?_skw=lego+21370&hash=item1b5f5fe76b%3Ag%3Al6gAAeSwvgJrIoPW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Ideas 21370 E.T. the Extra-Terrestrial Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 107.79,
-     "envio": 0.0,
-     "total": 107.79,
-     "url": "https://www.ebay.de/itm/327462971309?_skw=lego+21370&hash=item4c3e5067ad%3Ag%3AE3IAAeSw0gZrK70b&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Ideas 21370 E.T. the Extra-Terrestrial"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 107.87,
-     "envio": 0.0,
-     "total": 107.87,
-     "url": "https://www.ebay.de/itm/407426704868?_skw=lego+21370&hash=item5edc8625e4%3Ag%3A924AAeSwO8NrG-MG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "21370 LEGO® IDEAS E.T. the Extra-Terrestrial, Bauset für Erwachsene,"
-    }
-   ],
-   "u": "/de/set/21370-e-t-el-extraterrestre/",
-   "n": "E.T. the Extra-Terrestrial"
   },
   {
    "id": "43017",
@@ -4242,7 +4242,7 @@
    "id": "41707",
    "set": "41707",
    "nombre": "- Juego de construcción Friends 41707 Vehículo de Plantación de Árboles con vivero, camioneta articulada y accesorios de jardinería para niños 5+ años",
-   "img": "https://www.juguetilandia.com/images/articulos/1999962827g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999962827g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -4925,80 +4925,6 @@
    "n": "Cole's Mission Mech"
   },
   {
-   "id": "72037",
-   "set": "72037",
-   "nombre": "72037 Super Mario Mario Kart Mario y Kart Estándar, Regalo Coleccionable para Adultos",
-   "img": "https://media.game.es/COVERV2/3D_L/252/252475.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 113.99,
-     "envio": 0.0,
-     "total": 113.99,
-     "url": "https://www.ebay.de/itm/117571038930?_skw=lego+72037&hash=item1b5fc7aed2%3Ag%3ArzYAAeSwGvRrK%7E9Y&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Super Mario 72037 Mario Kart™ Mario & Standard-Kart Klemmbausteine Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 111.0,
-     "envio": 7.69,
-     "total": 118.69,
-     "url": "https://www.ebay.de/itm/880217893969?_skw=lego+72037&hash=itemccf1132c51%3Ag%3Ar0YAAeSwqLRrJTmO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Mario Kart 72037"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 119.99,
-     "envio": 0.0,
-     "total": 119.99,
-     "url": "https://www.ebay.de/itm/900186580464?_skw=lego+72037&hash=itemd1974d25f0%3Ag%3AF1AAAeSwmUVrKRre&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Super Mario 72037 Mario Kart™ Mario & Standard-Kart Klemmbausteine Bausatz"
-    }
-   ],
-   "u": "/de/set/72037-mario-kart-mario-y-kart-estandar-regalo-coleccionable-para-adult/",
-   "n": "Mario Kart - Mario & Standard Kart"
-  },
-  {
-   "id": "75402",
-   "set": "75402",
-   "nombre": "75402 Caza estelas AC-170 Lego Star wars",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235958.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 34.99,
-     "envio": 6.99,
-     "total": 41.98,
-     "url": "https://www.ebay.de/itm/960302352296?_skw=lego+75402&hash=itemdf967b07a8%3Ag%3A3CkAAeSw1AxrHQOP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Star Wars 75402 ARC-170 Starfighter™ | ohne Figuren"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.0,
-     "envio": 6.19,
-     "total": 55.19,
-     "url": "https://www.ebay.de/itm/366687706666?_skw=lego+75402&hash=item55604a5e2a%3Ag%3AcycAAeSwjhxqtDdu&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Lego Star Wars 75402  NEU \"OVP\""
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.99,
-     "envio": 6.19,
-     "total": 56.18,
-     "url": "https://www.ebay.de/itm/357950506191?_skw=lego+75402&hash=item53578344cf%3Ag%3A%7EvQAAeSwnutpJwnr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Star Wars: Arc-170 Starfighter (75402)"
-    }
-   ],
-   "u": "/de/set/75402-caza-estelas-ac-170/",
-   "n": "ARC-170 Starfighter"
-  },
-  {
    "id": "75405",
    "set": "75405",
    "nombre": "75405 Crucero Stelar Hogar uno Lego Star Wars",
@@ -5145,6 +5071,43 @@
    ],
    "u": "/de/set/77250-moneygram-hass-f1/",
    "n": "MoneyGram Haas F1 Team VF-24"
+  },
+  {
+   "id": "77049",
+   "set": "77049",
+   "nombre": "ANIMAL CROSSING 77049: La visita de Canela",
+   "img": "https://media.game.es/COVERV2/3D_L/226/226267.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 26.99,
+     "envio": 6.19,
+     "total": 33.18,
+     "url": "https://www.ebay.de/itm/267871583451?_skw=lego+77049&hash=item3e5e63fcdb%3Ag%3AzM4AAeSwfW9rHpuL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing 77049 Besuch von Melinda NEU OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 29.9,
+     "envio": 3.99,
+     "total": 33.89,
+     "url": "https://www.ebay.de/itm/126442893267?_skw=lego+77049&hash=item1d70956fd3%3Ag%3AcWUAAOSwu3JmJQow&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.0,
+     "envio": 6.19,
+     "total": 34.19,
+     "url": "https://www.ebay.de/itm/880027751824?_skw=lego+77049&hash=itemcce5bdd590%3Ag%3ApJEAAOSwXtJmpcq4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Animal Crossing: Besuch von Melinda (77049)"
+    }
+   ],
+   "u": "/de/set/77049-la-visita-de-canela/",
+   "n": "Isabelle's House Visit"
   },
   {
    "id": "77050",
@@ -5564,9 +5527,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 27.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-128494.htm",
      "stock": true,
      "titulo": null
@@ -5882,7 +5845,7 @@
    "id": "60339",
    "set": "60339",
    "nombre": "City Stuntz Pista Acrobática con Doble Rizo 60339 Lego city LEGO",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965909g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965909g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -6551,9 +6514,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 22.49,
+     "precio": 24.85,
      "envio": 9.99,
-     "total": 32.48,
+     "total": 34.84,
      "url": "https://www.juguetilandia.de/produkt/x-131417.htm",
      "stock": true,
      "titulo": null
@@ -6678,7 +6641,7 @@
    "id": "41955",
    "set": "41955",
    "nombre": "Dots Parche para Coser 41955 Juguetes LEGO",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965874g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965874g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -6967,6 +6930,43 @@
    "n": "3 in 1 My First Creative Cute Pets"
   },
   {
+   "id": "21370",
+   "set": "21370",
+   "nombre": "E.T. El Extraterrestre",
+   "img": "https://media.game.es/COVERV2/3D_L/262/262797.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 85.49,
+     "envio": 0.0,
+     "total": 85.49,
+     "url": "https://www.ebay.de/itm/117564237675?_skw=lego+21370&hash=item1b5f5fe76b%3Ag%3Al6gAAeSwvgJrIoPW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Ideas 21370 E.T. the Extra-Terrestrial Klemmbausteine Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 107.79,
+     "envio": 0.0,
+     "total": 107.79,
+     "url": "https://www.ebay.de/itm/327462971309?_skw=lego+21370&hash=item4c3e5067ad%3Ag%3AE3IAAeSw0gZrK70b&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Ideas 21370 E.T. the Extra-Terrestrial"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 107.87,
+     "envio": 0.0,
+     "total": 107.87,
+     "url": "https://www.ebay.de/itm/407426704868?_skw=lego+21370&hash=item5edc8625e4%3Ag%3A924AAeSwO8NrG-MG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "21370 LEGO® IDEAS E.T. the Extra-Terrestrial, Bauset für Erwachsene,"
+    }
+   ],
+   "u": "/de/set/21370-e-t-el-extraterrestre/",
+   "n": "E.T. the Extra-Terrestrial"
+  },
+  {
    "id": "43019",
    "set": "43019",
    "nombre": "Editions Balon de Futbol con Estadio Interactivo en Miniatura 43019 Lego Football",
@@ -7081,7 +7081,7 @@
    "id": "41716",
    "set": "41716",
    "nombre": "FRIENDS 41716: Aventura Marinera de Stephanie",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965678g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965678g00.jpg",
    "ofertas": [
     {
      "tienda": "ebay",
@@ -8697,43 +8697,6 @@
    "n": "McLaren W1"
   },
   {
-   "id": "77260",
-   "set": "77260",
-   "nombre": "Speed Champions - Toyota Supra MK4 de A Todo Gas -",
-   "img": "https://media.game.es/COVERV2/3D_L/259/259199.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 21.99,
-     "envio": 0.0,
-     "total": 21.99,
-     "url": "https://www.ebay.de/itm/227667710226?_skw=lego+77260&hash=item35020d9112%3Ag%3AwVsAAeSw3VlrJTkT&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions 77260 The Fast and The Furious Toyota Supra MK4 Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 21.99,
-     "envio": 0.0,
-     "total": 21.99,
-     "url": "https://www.ebay.de/itm/900182143049?_skw=lego+77260&hash=itemd197097049%3Ag%3A1CAAAeSwLnFrKThU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Speed Champions 77260 The Fast and The Furious Toyota Supra MK4 Bausatz"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.99,
-     "envio": 5.6,
-     "total": 22.59,
-     "url": "https://www.ebay.de/itm/940178239576?_skw=lego+77260&hash=itemdae6fd7058%3Ag%3ATecAAeSwmgZqTlJS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® The Fast and The Furious Toyota Supra MK4 (77260) (292 St)"
-    }
-   ],
-   "u": "/de/set/77260-speed-champions-toyota-supra-mk4-de-a-todo-gas/",
-   "n": "Fast & Furious Toyota Supra MK4"
-  },
-  {
    "id": "77239",
    "set": "77239",
    "nombre": "Speed Champions 77239 Superdeportivo 911 GT3 RS",
@@ -9510,9 +9473,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 26.14,
+     "precio": 26.24,
      "envio": 9.99,
-     "total": 36.13,
+     "total": 36.23,
      "url": "https://www.juguetilandia.de/produkt/x-121289.htm",
      "stock": true,
      "titulo": null
@@ -10105,9 +10068,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 55.89,
+     "precio": 53.99,
      "envio": 9.99,
-     "total": 65.88,
+     "total": 63.98,
      "url": "https://www.juguetilandia.de/produkt/x-130152.htm",
      "stock": true,
      "titulo": null
@@ -10522,9 +10485,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 29.85,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 39.84,
      "url": "https://www.juguetilandia.de/produkt/x-136269.htm",
      "stock": true,
      "titulo": null
@@ -10622,9 +10585,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 35.99,
+     "precio": 36.89,
      "envio": 9.99,
-     "total": 45.98,
+     "total": 46.88,
      "url": "https://www.juguetilandia.de/produkt/x-136247.htm",
      "stock": true,
      "titulo": null
@@ -10882,9 +10845,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.85,
+     "precio": 17.99,
      "envio": 9.99,
-     "total": 29.84,
+     "total": 27.98,
      "url": "https://www.juguetilandia.de/produkt/x-125062.htm",
      "stock": true,
      "titulo": null
@@ -11122,9 +11085,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-136391.htm",
      "stock": true,
      "titulo": null
@@ -11382,9 +11345,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 62.99,
+     "precio": 66.39,
      "envio": 9.99,
-     "total": 72.98,
+     "total": 76.38,
      "url": "https://www.juguetilandia.de/produkt/x-135113.htm",
      "stock": true,
      "titulo": null
@@ -11662,9 +11625,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 99.89,
+     "envio": 0.0,
+     "total": 99.89,
      "url": "https://www.juguetilandia.de/produkt/x-136312.htm",
      "stock": true,
      "titulo": null
@@ -11822,9 +11785,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 24.39,
+     "precio": 24.89,
      "envio": 9.99,
-     "total": 34.38,
+     "total": 34.88,
      "url": "https://www.juguetilandia.de/produkt/x-135148.htm",
      "stock": true,
      "titulo": null
@@ -12402,9 +12365,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 63.39,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 73.38,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-132953.htm",
      "stock": true,
      "titulo": null
@@ -12438,7 +12401,7 @@
    "id": "41958",
    "set": "41958",
    "nombre": "Dots Extra Edición 7 Deportes",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965876g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965876g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -12478,7 +12441,7 @@
    "id": "41954",
    "set": "41954",
    "nombre": "Dots Parche Adhesivo",
-   "img": "https://www.juguetilandia.com/images/articulos/1999965872g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999965872g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -12522,9 +12485,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 46.7,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 56.69,
      "url": "https://www.juguetilandia.de/produkt/x-131515.htm",
      "stock": true,
      "titulo": null
@@ -12602,9 +12565,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 94.89,
-     "envio": 0.0,
-     "total": 94.89,
+     "precio": 89.99,
+     "envio": 9.99,
+     "total": 99.98,
      "url": "https://www.juguetilandia.de/produkt/x-135151.htm",
      "stock": true,
      "titulo": null
@@ -12622,9 +12585,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 26.99,
+     "precio": 28.4,
      "envio": 9.99,
-     "total": 36.98,
+     "total": 38.39,
      "url": "https://www.juguetilandia.de/produkt/x-131518.htm",
      "stock": true,
      "titulo": null
@@ -12682,9 +12645,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 125.99,
+     "precio": 127.57,
      "envio": 0.0,
-     "total": 125.99,
+     "total": 127.57,
      "url": "https://www.juguetilandia.de/produkt/x-131514.htm",
      "stock": true,
      "titulo": null
@@ -13002,9 +12965,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 35.99,
+     "precio": 36.47,
      "envio": 9.99,
-     "total": 45.98,
+     "total": 46.46,
      "url": "https://www.juguetilandia.de/produkt/x-131451.htm",
      "stock": true,
      "titulo": null
@@ -13058,7 +13021,7 @@
    "id": "10977",
    "set": "10977",
    "nombre": "Duplo Mis Primeros Cachorritos y Gatito con Sonido",
-   "img": "https://www.juguetilandia.com/images/articulos/1999963315g00.jpg",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999963315g00.jpg",
    "ofertas": [
     {
      "tienda": "juguetilandia",
@@ -14062,9 +14025,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 36.89,
+     "precio": 35.99,
      "envio": 9.99,
-     "total": 46.88,
+     "total": 45.98,
      "url": "https://www.juguetilandia.de/produkt/x-136422.htm",
      "stock": true,
      "titulo": null
@@ -14122,9 +14085,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.85,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 39.84,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-136278.htm",
      "stock": true,
      "titulo": null
@@ -14802,9 +14765,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 13.69,
+     "precio": 13.49,
      "envio": 9.99,
-     "total": 23.68,
+     "total": 23.48,
      "url": "https://www.juguetilandia.de/produkt/x-129792.htm",
      "stock": true,
      "titulo": null
@@ -15042,9 +15005,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 64.89,
+     "precio": 64.87,
      "envio": 9.99,
-     "total": 74.88,
+     "total": 74.86,
      "url": "https://www.juguetilandia.de/produkt/x-135115.htm",
      "stock": true,
      "titulo": null
@@ -15855,6 +15818,43 @@
    "n": "Speed Champions Lamborghini Revuelto und Huracán STO"
   },
   {
+   "id": "77260",
+   "set": "77260",
+   "nombre": "Speed Champions Toyota Supra MK4 de A Todo Gas",
+   "img": "https://media.game.es/COVERV2/3D_L/259/259199.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 21.99,
+     "envio": 0.0,
+     "total": 21.99,
+     "url": "https://www.ebay.de/itm/227667710226?_skw=lego+77260&hash=item35020d9112%3Ag%3AwVsAAeSw3VlrJTkT&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77260 The Fast and The Furious Toyota Supra MK4 Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 21.99,
+     "envio": 0.0,
+     "total": 21.99,
+     "url": "https://www.ebay.de/itm/900182143049?_skw=lego+77260&hash=itemd197097049%3Ag%3A1CAAAeSwLnFrKThU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Speed Champions 77260 The Fast and The Furious Toyota Supra MK4 Bausatz"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.99,
+     "envio": 5.6,
+     "total": 22.59,
+     "url": "https://www.ebay.de/itm/940178239576?_skw=lego+77260&hash=itemdae6fd7058%3Ag%3ATecAAeSwmgZqTlJS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® The Fast and The Furious Toyota Supra MK4 (77260) (292 St)"
+    }
+   ],
+   "u": "/de/set/77260-speed-champions-toyota-supra-mk4-de-a-todo-gas/",
+   "n": "Fast & Furious Toyota Supra MK4"
+  },
+  {
    "id": "n:lego star wars at at",
    "set": null,
    "nombre": "Star Wars AT-AT",
@@ -16002,9 +16002,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 27.89,
+     "precio": 26.99,
      "envio": 9.99,
-     "total": 37.88,
+     "total": 36.98,
      "url": "https://www.juguetilandia.de/produkt/x-129787.htm",
      "stock": true,
      "titulo": null
@@ -16322,9 +16322,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 48.39,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 58.38,
      "url": "https://www.juguetilandia.de/produkt/x-129772.htm",
      "stock": true,
      "titulo": null
@@ -16802,9 +16802,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 61.85,
+     "precio": 58.49,
      "envio": 9.99,
-     "total": 71.84,
+     "total": 68.48,
      "url": "https://www.juguetilandia.de/produkt/x-137520.htm",
      "stock": true,
      "titulo": null
@@ -17042,9 +17042,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 58.49,
+     "precio": 59.89,
      "envio": 9.99,
-     "total": 68.48,
+     "total": 69.88,
      "url": "https://www.juguetilandia.de/produkt/x-135347.htm",
      "stock": true,
      "titulo": null
@@ -17182,9 +17182,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 68.4,
+     "precio": 62.99,
      "envio": 9.99,
-     "total": 78.39,
+     "total": 72.98,
      "url": "https://www.juguetilandia.de/produkt/x-133269.htm",
      "stock": true,
      "titulo": null
