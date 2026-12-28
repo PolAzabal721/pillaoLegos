@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T23:22:24+00:00",
+ "actualizado": "2026-12-28T07:40:14+00:00",
  "tiendas": {
   "todoconsolas": {
    "nombre": "Todo Consolas",
@@ -823,81 +823,6 @@
    "img_orig": "https://media.game.es/COVERV2/3D_L/253/253279.png",
    "u": "/set/11509-cactus-en-flor/",
    "n": "Cactus en Flor"
-  },
-  {
-   "id": "21586",
-   "set": "21586",
-   "nombre": "21586 El Jardin Pálido Lego Minecraft",
-   "img": "https://pillaobloques.com/img/m/e1f072ba7f14fffe.webp",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "url": "https://www.game.es/lego-minecraft-el-jardin-palido-21586/251563",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "toysrus",
-     "precio": 19.99,
-     "envio": 3.99,
-     "total": 23.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100560)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Minecraft-El-Jard%C3%ADn-P%C3%A1lido-21586%2Fp%2FK1100560%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 27.3,
-     "envio": 0.0,
-     "total": 27.3,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374574681487799-s6187326591719863.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 18.6,
-     "envio": 11.9,
-     "total": 30.5,
-     "url": "https://www.ebay.es/itm/860200680137?_skw=lego+21586&hash=itemc847f4bac9%3Ag%3AsV0AAeSw3pNq8fMJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Minecraft 21586 jardín soplado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.99,
-     "envio": 6.32,
-     "total": 31.31,
-     "url": "https://www.ebay.es/itm/206746168813?_skw=lego+21586&hash=item3023082ded%3Ag%3AiKMAAeSwzPNrErkS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "✅LEGO Minecraft 21586 Blasser Garden The Pale Garden 243 piezas embalaje original✅"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 17.66,
-     "envio": 15.0,
-     "total": 32.66,
-     "url": "https://www.ebay.es/itm/205996103756?_skw=lego+21586&hash=item2ff653184c%3Ag%3AwKQAAeSw23lqoo8z&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21586 Minecraft Giardino Pallido"
-    },
-    {
-     "tienda": "lego",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=21586"
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/251/251563.png",
-   "u": "/set/21586-el-jardin-palido/",
-   "n": "El Jardin Pálido"
   },
   {
    "id": "42226",
@@ -3991,71 +3916,6 @@
    "n": "Templo Jedi de Tenoo"
   },
   {
-   "id": "1966",
-   "set": "1966",
-   "nombre": "Technic - Coche de Carreras Ford GT40 MKII de 1966 -",
-   "img": "https://pillaobloques.com/img/m/59594187a739abd5.webp",
-   "ofertas": [
-    {
-     "tienda": "juguetilandia",
-     "precio": 67.49,
-     "envio": 0.0,
-     "total": 67.49,
-     "url": "https://www.juguetilandia.com/producto/lego-technic-coche-de-carreras-ford-gt40-mkii-de-1966-135124.htm",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 74.99,
-     "envio": 0.0,
-     "total": 74.99,
-     "url": "https://www.game.es/lego-coche-de-carreras-ford-gt40-mkii-de-1966-42223/251581",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "toysrus",
-     "precio": 76.99,
-     "envio": 0.0,
-     "total": 76.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100596)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Coche-de-Carreras-Ford-GT40-MKII-de-1966-42223%2Fp%2FK1100596%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 30.0,
-     "envio": 9.28,
-     "total": 39.28,
-     "url": "https://www.ebay.es/itm/960211804289?_skw=lego+1966&hash=itemdf91156081%3Ag%3Azh8AAeSwJitq%7Ea7o&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 421 piedras complementarias 2-1 blanco en embalaje original de 1966 - nuevo - objeto de colección"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.0,
-     "envio": 9.39,
-     "total": 48.39,
-     "url": "https://www.ebay.es/itm/960211900677?_skw=lego+1966&hash=itemdf9116d905%3Ag%3AB2cAAeSwFJpq%7EbVx&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 481-4, Slopes + Slopes Double 2x3 + 2x1 de 1966 en embalaje original nuevo (para coleccionistas)"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.99,
-     "envio": 20.0,
-     "total": 69.99,
-     "url": "https://www.ebay.es/itm/801014941369?_skw=lego+1966&hash=itemba803606b9%3Ag%3AgDkAAeSwZK1p43JU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "88620406 LEGO® 1966 Ford GT40 MKII coche de carreras (42223), LEGO Technic"
-    }
-   ],
-   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999986154g00.jpg",
-   "u": "/set/1966-coche-de-carreras-ford-gt40-mkii-de/",
-   "n": "Coche de Carreras Ford GT40 MKII de"
-  },
-  {
    "id": "42172",
    "set": "42172",
    "nombre": "Technic McLaren P1 42172 Lego technic LEGO",
@@ -6520,81 +6380,6 @@
    "n": "Hipercoche Bugatti Chiron Pur Sport - Maqueta de Coche de Carreras de Juguete con Motor W16, Dirección y Puertas que Se Abren para Niños de 9+ Años y Fans del Motor"
   },
   {
-   "id": "42229",
-   "set": "42229",
-   "nombre": "® 42229 Technic Coche Mitsubishi Eclipse de Fast and Furious - Maqueta de Coche",
-   "img": "https://pillaobloques.com/img/m/afe7ca9e2d82147f.webp",
-   "ofertas": [
-    {
-     "tienda": "miravia",
-     "precio": 64.99,
-     "envio": 0.0,
-     "total": 64.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374649416368756-s6187577575838324.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "toysrus",
-     "precio": 64.99,
-     "envio": 0.0,
-     "total": 64.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1104501)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Coche-Mitsubishi-Eclipse-de-Fast-and-Furious-42229%2Fp%2FK1104501%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "game",
-     "precio": 64.99,
-     "envio": 0.0,
-     "total": 64.99,
-     "url": "https://www.game.es/lego-mitsubishi-eclipse-de-fast-and-furious-42229/259204",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 47.0,
-     "envio": 6.59,
-     "total": 53.59,
-     "url": "https://www.ebay.es/itm/960333490690?_skw=lego+42229&hash=itemdf98562a02%3Ag%3Azg4AAeSwEk5rJWa-&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic • 42229 • Fast and Furious Mitsubishi Eclipse Auto"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.0,
-     "envio": 20.0,
-     "total": 66.0,
-     "url": "https://www.ebay.es/itm/237183289228?_skw=lego+42229&hash=item373939c78c%3Ag%3ARcsAAeSw3ntq-N3v&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic Fast & Furious Mitsubishi Eclipse 42229"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 59.95,
-     "envio": 6.75,
-     "total": 66.7,
-     "url": "https://www.ebay.es/itm/960277259177?_skw=lego+42229&hash=itemdf94fc23a9%3Ag%3AA0QAAeSwauFrFD0p&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42229 • Fast and Furious Mitsubishi Eclipse Auto • Modelismo"
-    },
-    {
-     "tienda": "lego",
-     "precio": 64.99,
-     "envio": 0.0,
-     "total": 64.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42229"
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/259/259204.png",
-   "u": "/set/42229-coche-mitsubishi-eclipse-de-fast-and-furious-maqueta-de-coche/",
-   "n": "Coche Mitsubishi Eclipse de Fast and Furious - Maqueta de Coche"
-  },
-  {
    "id": "42234",
    "set": "42234",
    "nombre": "® 42234 Technic Deportivo Dodge Viper GTS-R – Coche de Carreras de Juguete",
@@ -7941,6 +7726,72 @@
    "img_orig": "https://media.game.es/COVERV2/3D_L/251/251575.png",
    "u": "/set/21583-la-aventura-de-steve-en-la-taiga/",
    "n": "La Aventura de Steve en la Taiga"
+  },
+  {
+   "id": "21586",
+   "set": "21586",
+   "nombre": "21586 El Jardin Pálido Lego Minecraft",
+   "img": "https://pillaobloques.com/img/m/e1f072ba7f14fffe.webp",
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "url": "https://www.game.es/lego-minecraft-el-jardin-palido-21586/251563",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "miravia",
+     "precio": 27.3,
+     "envio": 0.0,
+     "total": 27.3,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374574681487799-s6187326591719863.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 18.6,
+     "envio": 11.9,
+     "total": 30.5,
+     "url": "https://www.ebay.es/itm/860200680137?_skw=lego+21586&hash=itemc847f4bac9%3Ag%3AsV0AAeSw3pNq8fMJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Minecraft 21586 jardín soplado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.99,
+     "envio": 6.32,
+     "total": 31.31,
+     "url": "https://www.ebay.es/itm/206746168813?_skw=lego+21586&hash=item3023082ded%3Ag%3AiKMAAeSwzPNrErkS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "✅LEGO Minecraft 21586 Blasser Garden The Pale Garden 243 piezas embalaje original✅"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.66,
+     "envio": 15.0,
+     "total": 32.66,
+     "url": "https://www.ebay.es/itm/205996103756?_skw=lego+21586&hash=item2ff653184c%3Ag%3AwKQAAeSw23lqoo8z&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21586 Minecraft Giardino Pallido"
+    },
+    {
+     "tienda": "lego",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=21586"
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/251/251563.png",
+   "u": "/set/21586-el-jardin-palido/",
+   "n": "El Jardin Pálido"
   },
   {
    "id": "21590",
@@ -9716,71 +9567,6 @@
    "n": "Autocaravana Aventurera de Vacaciones"
   },
   {
-   "id": "60492",
-   "set": "60492",
-   "nombre": "City Avión de Pasajeros LEGO",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MTU4fGltYWdlL2pwZWd8YURRd0wyZzBOQzh6TURFNE1UQXdOVGcxTWpjd01nfDU1NmM2YjM1MmM2NDI4ZjY5MzE0NzAxNGE3YjFmNzkyNDI3ZWJiNDVlZjM2Y2JiYWJkMjExYmIwODNlYzU5MjY",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 29.99,
-     "envio": 3.99,
-     "total": 33.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105292)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-City-Avi%C3%B3n-de-Pasajeros-60492%2Fp%2FK1105292%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 36.3,
-     "envio": 0.0,
-     "total": 36.3,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374830524088380-s6188145614405692.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.35,
-     "envio": 12.0,
-     "total": 40.35,
-     "url": "https://www.ebay.es/itm/860241156156?_skw=lego+60492&hash=itemc84a5e583c%3Ag%3AjYgAAeSw-H5rI7pP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO City 60492 Passagierflugzeug, Bauset ab 4 Jahren, 118 Teile"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 25.24,
-     "envio": 15.5,
-     "total": 40.74,
-     "url": "https://www.ebay.es/itm/366825132156?_skw=lego+60492&hash=item55687b507c%3Ag%3ANxkAAeSw69VrKdZy&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO City 60492 avión de pasajeros 60492"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 28.8,
-     "envio": 12.0,
-     "total": 40.8,
-     "url": "https://www.ebay.es/itm/236839513003?_skw=lego+60492&hash=item3724bc2bab%3Ag%3AxdEAAeSw9NpqFirJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego City 60492 jet de pasajeros"
-    },
-    {
-     "tienda": "lego",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=60492"
-    }
-   ],
-   "u": "/set/60492-avion-de-pasajeros/",
-   "n": "Avión de Pasajeros"
-  },
-  {
    "id": "60500",
    "set": "60500",
    "nombre": "City Camión LEGO -",
@@ -10164,71 +9950,6 @@
    "n": "Classic - Base verde"
   },
   {
-   "id": "10713",
-   "set": "10713",
-   "nombre": "Classic 10713 Maletín creativo, Juegos de construcción",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIwNzc0fGltYWdlL2pwZWd8YUdJeUwyaGhaUzg0T0RJM05EVXdOekl3TWpnMnw0ZmNhOWU1N2JlMDQwZTgyNjljM2I4YWYwYTYzNmI0NGVlN2Q5NWVlZGI3ZmFiZTYxOTBkMTYzMzBmYTRiYTI3",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 19.99,
-     "envio": 3.99,
-     "total": 23.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K54426)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Classic-Malet%C3%ADn-Creativo-10713%2Fp%2FK54426%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 26.99,
-     "envio": 0.0,
-     "total": 26.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1356244166507615-s2069368537328735.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://www.ebay.es/itm/128142365238?_skw=lego+10713&hash=item1dd5e15236%3Ag%3A5Q4AAeSwjpFq2TFe&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10713 Classic Creative Suitcase - Nuevo Precintado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 24.99,
-     "envio": 6.0,
-     "total": 30.99,
-     "url": "https://www.ebay.es/itm/325142034997?_skw=lego+10713&hash=item4bb3f9ba35%3Ag%3AhXoAAOSwBP1iVFGp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Original LEGO® Classic 10713 Ladrillos Creativos - 213 Piezas"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 17.3,
-     "envio": 15.0,
-     "total": 32.3,
-     "url": "https://www.ebay.es/itm/204275010922?_skw=lego+10713&hash=item2f8fbd4d6a%3Ag%3AkpEAAeSwc59qmAtC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10713 Classic Valigetta Creativa"
-    },
-    {
-     "tienda": "lego",
-     "precio": 19.99,
-     "envio": 0.0,
-     "total": 19.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10713"
-    }
-   ],
-   "u": "/set/10713-classic-maletin-creativo-juegos-de-construccion/",
-   "n": "Classic Maletín creativo, Juegos de construcción"
-  },
-  {
    "id": "42632",
    "set": "42632",
    "nombre": "Clínica Veterinaria Animales de Granja - Lego Friends",
@@ -10282,6 +10003,62 @@
    ],
    "u": "/set/42632-clinica-veterinaria-animales-de-granja/",
    "n": "Clínica Veterinaria Animales de Granja"
+  },
+  {
+   "id": "1966",
+   "set": "1966",
+   "nombre": "Coche de Carreras Ford GT40 MKII de 1966",
+   "img": "https://pillaobloques.com/img/m/59594187a739abd5.webp",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 67.49,
+     "envio": 0.0,
+     "total": 67.49,
+     "url": "https://www.juguetilandia.com/producto/lego-technic-coche-de-carreras-ford-gt40-mkii-de-1966-135124.htm",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "game",
+     "precio": 74.99,
+     "envio": 0.0,
+     "total": 74.99,
+     "url": "https://www.game.es/lego-coche-de-carreras-ford-gt40-mkii-de-1966-42223/251581",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 30.0,
+     "envio": 9.28,
+     "total": 39.28,
+     "url": "https://www.ebay.es/itm/960211804289?_skw=lego+1966&hash=itemdf91156081%3Ag%3Azh8AAeSwJitq%7Ea7o&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 421 piedras complementarias 2-1 blanco en embalaje original de 1966 - nuevo - objeto de colección"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.0,
+     "envio": 9.39,
+     "total": 48.39,
+     "url": "https://www.ebay.es/itm/960211900677?_skw=lego+1966&hash=itemdf9116d905%3Ag%3AB2cAAeSwFJpq%7EbVx&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 481-4, Slopes + Slopes Double 2x3 + 2x1 de 1966 en embalaje original nuevo (para coleccionistas)"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.99,
+     "envio": 20.0,
+     "total": 69.99,
+     "url": "https://www.ebay.es/itm/801014941369?_skw=lego+1966&hash=itemba803606b9%3Ag%3AgDkAAeSwZK1p43JU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "88620406 LEGO® 1966 Ford GT40 MKII coche de carreras (42223), LEGO Technic"
+    }
+   ],
+   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999986154g00.jpg",
+   "u": "/set/1966-coche-de-carreras-ford-gt40-mkii-de/",
+   "n": "Coche de Carreras Ford GT40 MKII de"
   },
   {
    "id": "76336",
@@ -10413,71 +10190,6 @@
    "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999973879g00.jpg",
    "u": "/set/31146-creator-camion-plataforma-con-helicoptero/",
    "n": "Creator - Camión plataforma con helicóptero"
-  },
-  {
-   "id": "31379",
-   "set": "31379",
-   "nombre": "Creator 3 en 1 Feroz Dinosaurio Lego 31379 Creator",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3OTU4fGltYWdlL2pwZWd8YURSaUwyZzFOUzh5T0RReE9UTTVOemswTXpNeU5nfGMzMDQ2YTQ2ODRhMWZiNzU0NzEwZWI5NDllMTgxM2JmMTEzZTg1ZjQzMzVhMjhhNmY0MzA5MzZkYTI3NWQxMTM",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 24.99,
-     "envio": 3.99,
-     "total": 28.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100533)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Creator-3-en-1-Feroz-Dinosaurio-31379%2Fp%2FK1100533%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 29.99,
-     "envio": 0.0,
-     "total": 29.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374534142080083-s6187253475886163.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.75,
-     "envio": 17.45,
-     "total": 34.2,
-     "url": "https://www.ebay.es/itm/188006586913?_skw=lego+31379&hash=item2bc610da21%3Ag%3AorgAAeSwHTZpe9TF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Creator 3 en 1 juguete de dinosaurio feroz 31379"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 22.9,
-     "envio": 11.9,
-     "total": 34.8,
-     "url": "https://www.ebay.es/itm/860200680005?_skw=lego+31379&hash=itemc847f4ba45%3Ag%3At1IAAeSw9ctq8fO9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Creator 31379 dinosaurio salvaje"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 23.0,
-     "envio": 12.0,
-     "total": 35.0,
-     "url": "https://www.ebay.es/itm/336918395660?_skw=lego+31379&hash=item4e71e6bb0c%3Ag%3AuPkAAeSwgf9rCHgh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Creator 31379 El dinosaurio feroz - Nuevo"
-    },
-    {
-     "tienda": "lego",
-     "precio": 24.99,
-     "envio": 0.0,
-     "total": 24.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=31379"
-    }
-   ],
-   "u": "/set/31379-creator-3-en-1-feroz-dinosaurio/",
-   "n": "Creator 3 en 1 Feroz Dinosaurio"
   },
   {
    "id": "31380",
@@ -10785,62 +10497,6 @@
    "n": "DREAMZzz - Establo de criaturas de los sueños"
   },
   {
-   "id": "43224",
-   "set": "43224",
-   "nombre": "Disney - Castillo del rey magnífico -",
-   "img": "https://pillaobloques.com/img/m/55a2e6ade5d32a3c.webp",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 53.99,
-     "envio": 0.0,
-     "total": 53.99,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1054533)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Disney-Castillo-del-rey-magn%C3%ADfico-43224%2Fp%2FK1054533%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "juguetilandia",
-     "precio": 85.49,
-     "envio": 0.0,
-     "total": 85.49,
-     "url": "https://www.juguetilandia.com/producto/lego-disney-wish-castillo-del-rey-magnifico-43224-123407.htm",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 40.15,
-     "envio": 12.66,
-     "total": 52.81,
-     "url": "https://www.ebay.es/itm/377749957763?_skw=lego+43224&hash=item57f3a6ec83%3Ag%3A2dwAAeSwzgFq5ftX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney Princess: König Magnificos Schloss Set 43224"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.9,
-     "envio": 15.0,
-     "total": 54.9,
-     "url": "https://www.ebay.es/itm/198065866213?_skw=lego+43224&hash=item2e1da545e5%3Ag%3ALxcAAeSw8UdpfI7V&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 43224 Disney Wish NUOVO scatola aperta sacchetti e istruzioni sigillati"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 35.0,
-     "envio": 20.49,
-     "total": 55.49,
-     "url": "https://www.ebay.es/itm/128234909611?_skw=lego+43224&hash=item1ddb656fab%3Ag%3AWUkAAeSwvXhrFAQ5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 43224 Disney Princess: Castillo Rey Magnífico en EMBALAJE ORIGINAL Nuevo Precintado"
-    }
-   ],
-   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999968782g00.jpg",
-   "u": "/set/43224-castillo-del-rey-magnifico/",
-   "n": "Castillo del rey magnífico"
-  },
-  {
    "id": "n:lego disney 101 d lmatas lucky y penny cachorros de 101 d lmatas",
    "set": null,
    "nombre": "Disney 101 Dálmatas Lucky y Penny: Cachorros de 101 Dálmatas",
@@ -10867,72 +10523,6 @@
    ],
    "u": "/set/n-lego-disney-101-d-lmatas-lucky-y-penny-cachorros-de-101-d-lmatas-101/",
    "n": "101 Dálmatas Lucky y Penny: Cachorros de 101 Dálmatas"
-  },
-  {
-   "id": "43288",
-   "set": "43288",
-   "nombre": "Disney Classic - Maceta de Sally -",
-   "img": "https://pillaobloques.com/img/m/f005de57992aae42.webp",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "url": "https://www.game.es/lego-disney-classic-maceta-de-sally-43288/253757",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "toysrus",
-     "precio": 49.99,
-     "envio": 3.99,
-     "total": 53.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1102067)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Disney-Classic-Maceta-de-Sally-43288%2Fp%2FK1102067%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 48.09,
-     "envio": 12.77,
-     "total": 60.86,
-     "url": "https://www.ebay.es/itm/257905601642?_skw=lego+43288&hash=item3c0c5f2c6a%3Ag%3A1eYAAeSwO3VrKpei&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney Sally's Flowerpot 43288 Building Set 346 Pieces | New & Sealed"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.49,
-     "envio": 15.0,
-     "total": 61.49,
-     "url": "https://www.ebay.es/itm/206093144235?_skw=lego+43288&hash=item2ffc1bd0ab%3Ag%3AuNUAAeSwWrNrIR0Y&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 43288 Disney Classic Jarrón de Flores de Sally"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 49.94,
-     "envio": 12.0,
-     "total": 61.94,
-     "url": "https://www.ebay.es/itm/860168458553?_skw=lego+43288&hash=itemc846091139%3Ag%3AMIgAAeSwOwRrA11u&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Disney Sallys Maceta 43288, Set de Construcción con Sally y Gato, 346 Piezas"
-    },
-    {
-     "tienda": "lego",
-     "precio": 49.99,
-     "envio": 0.0,
-     "total": 49.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=43288"
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/253/253757.png",
-   "u": "/set/43288-classic-maceta-de-sally/",
-   "n": "Classic - Maceta de Sally"
   },
   {
    "id": "43296",
@@ -11426,71 +11016,6 @@
    ],
    "u": "/set/n-lego-duplo-jard-n-y-flores-creativas-duplo-jardin-y-flores-creativas/",
    "n": "Duplo Jardín y Flores Creativas"
-  },
-  {
-   "id": "10477",
-   "set": "10477",
-   "nombre": "Duplo Simpáticas Mascotas Creativas “3 en 1” Lego",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MDI2fGltYWdlL2pwZWd8YURGaEwyZzBOaTh5T0RReE9URTNOekExTkRJek9BfGU1ZDRlNmU4MmVkMjEyYTgwNTYxZjk4OTRiNzM3YjUwYjlkODkwMTgzMjdjNWU5MWE2ZDg1MjBkZDg5NmIxY2U",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 9.99,
-     "envio": 3.99,
-     "total": 13.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100514)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-DUPLO-My-First-Simp%C3%A1ticas-Mascotas-Creativas-%E2%80%9C3-en-1%E2%80%9D-10477%2Fp%2FK1100514%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 17.4,
-     "envio": 0.0,
-     "total": 17.4,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374543764417766-s6187296040107238.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 8.9,
-     "envio": 7.9,
-     "total": 16.8,
-     "url": "https://www.ebay.es/itm/860173847337?_skw=lego+10477&hash=itemc8465b4b29%3Ag%3AdNAAAeSw6ttq8fO3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO DUPLO 10477 3 en 1 Animales Creativos"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 9.0,
-     "envio": 9.0,
-     "total": 18.0,
-     "url": "https://www.ebay.es/itm/336918391924?_skw=lego+10477&hash=item4e71e6ac74%3Ag%3A2ZsAAeSwFydrCHdm&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Duplo 10477 Animales Creativos Bonitos 3 en 1 - Nuevo"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 18.48,
-     "envio": 0.0,
-     "total": 18.48,
-     "url": "https://www.ebay.es/itm/206584377708?_skw=lego+10477&hash=item301963716c%3Ai%3A206584377708&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKv4QWALpLxI9WDZI2OXyY7k1zOFATkJa8gj5bGKwHNHDtX90eAzqj169Y52WRagtWaVXFPMf21GtSoJ2VPz6DEFMe468GGw8pre2XQh4ERmxLiR8kyZYR3pwYmDA8q3pY%2F1Qm784SoWDmbwcuQ3wro10enxGZjQv8klkAVzcALPYPYs%2BX7uMEu28NmTiiZcaxbP%2BqXAbBPBy3hYQIvvTMhwfQWFuSunMjw2zdAUswq1WkdwW1fqzFwterM2nAHB1ioMDORXcWADPOdVjN%2BHkTNjwo6RCySK3qLs%2F3xTZoT1w%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Juego de construcción animales creativos DUPLO 3EN1 10477"
-    },
-    {
-     "tienda": "lego",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=10477"
-    }
-   ],
-   "u": "/set/10477-duplo-simpaticas-mascotas-creativas-3-en-1/",
-   "n": "Duplo Simpáticas Mascotas Creativas “3 en 1”"
   },
   {
    "id": "21370",
@@ -17009,71 +16534,6 @@
    "n": "Asphalt Legeds Unite Chevrolet Corvette Stingray"
   },
   {
-   "id": "42218",
-   "set": "42218",
-   "nombre": "Technic Cosechadora con Ruedas John Deere 1470H -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMzg5fGltYWdlL2pwZWd8YURkakwyZzBZUzh5T0RnMU5ESXdNRFk1TmpnMk1nfDhiMTIzNjUzNzZkZWM1ZGYwZWMxYTI4YjZhYjA3MzU0NjUwYWVhNzdhYzkwODEwYTViMmRjZTY5YzdkOWE0ZmM",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 9.99,
-     "envio": 3.99,
-     "total": 13.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1100597)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Technic-Cosechadora-con-Ruedas-John-Deere-1470H-42218%2Fp%2FK1100597%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "miravia",
-     "precio": 14.99,
-     "envio": 0.0,
-     "total": 14.99,
-     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374534043920054-s6187253337728694.html",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 8.9,
-     "envio": 11.61,
-     "total": 20.51,
-     "url": "https://www.ebay.es/itm/168939299985?_skw=lego+42218&hash=item2755912491%3Ag%3Am3MAAeSwju5rJ%7E2q&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42218 John Deere 1470H Rad-Harvester 117 Teile ab 7 NEU OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 7.99,
-     "envio": 14.9,
-     "total": 22.89,
-     "url": "https://www.ebay.es/itm/206748504912?_skw=lego+42218&hash=item30232bd350%3Ag%3AqI8AAeSwEPprFBv2&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42218 John Deere 1470H cosechadora de ruedas NUEVA EN EMBALAJE ORIGINAL"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 11.5,
-     "envio": 13.84,
-     "total": 25.34,
-     "url": "https://www.ebay.es/itm/336841612541?_skw=lego+42218&hash=item4e6d531cfd%3Ag%3AgqgAAeSwiFpqzTq%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Technic 42218 John Deere Rad-Harvester, Wald Holz Bau Forst Maschine, 2 x"
-    },
-    {
-     "tienda": "lego",
-     "precio": 9.99,
-     "envio": 0.0,
-     "total": 9.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42218"
-    }
-   ],
-   "u": "/set/42218-cosechadora-con-ruedas-john-deere-1470h/",
-   "n": "Cosechadora con Ruedas John Deere 1470H"
-  },
-  {
    "id": "n:lego technic monster jam sparkle smash con motor de carga manual",
    "set": null,
    "nombre": "Technic Monster Jam Sparkle Smash con Motor de Carga Manual",
@@ -19102,6 +18562,72 @@
    ],
    "u": "/set/31386-creator-3en1-fauna-salvaje-leon-majestuoso-de-juguete/",
    "n": "Creator 3en1 Fauna Salvaje: León Majestuoso de Juguete"
+  },
+  {
+   "id": "42229",
+   "set": "42229",
+   "nombre": "® 42229 Technic Coche Mitsubishi Eclipse de Fast and Furious - Maqueta de Coche",
+   "img": "https://pillaobloques.com/img/m/afe7ca9e2d82147f.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 64.99,
+     "envio": 0.0,
+     "total": 64.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374649416368756-s6187577575838324.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "game",
+     "precio": 64.99,
+     "envio": 0.0,
+     "total": 64.99,
+     "url": "https://www.game.es/lego-mitsubishi-eclipse-de-fast-and-furious-42229/259204",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 47.0,
+     "envio": 6.59,
+     "total": 53.59,
+     "url": "https://www.ebay.es/itm/960333490690?_skw=lego+42229&hash=itemdf98562a02%3Ag%3Azg4AAeSwEk5rJWa-&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic • 42229 • Fast and Furious Mitsubishi Eclipse Auto"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.0,
+     "envio": 20.0,
+     "total": 66.0,
+     "url": "https://www.ebay.es/itm/237183289228?_skw=lego+42229&hash=item373939c78c%3Ag%3ARcsAAeSw3ntq-N3v&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic Fast & Furious Mitsubishi Eclipse 42229"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 59.95,
+     "envio": 6.75,
+     "total": 66.7,
+     "url": "https://www.ebay.es/itm/960277259177?_skw=lego+42229&hash=itemdf94fc23a9%3Ag%3AA0QAAeSwauFrFD0p&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42229 • Fast and Furious Mitsubishi Eclipse Auto • Modelismo"
+    },
+    {
+     "tienda": "lego",
+     "precio": 64.99,
+     "envio": 0.0,
+     "total": 64.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42229"
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/259/259204.png",
+   "u": "/set/42229-coche-mitsubishi-eclipse-de-fast-and-furious-maqueta-de-coche/",
+   "n": "Coche Mitsubishi Eclipse de Fast and Furious - Maqueta de Coche"
   },
   {
    "id": "42231",
@@ -26382,6 +25908,63 @@
    "n": "Avión de Pasajeros"
   },
   {
+   "id": "60492",
+   "set": "60492",
+   "nombre": "City Avión de Pasajeros LEGO",
+   "img": "https://pillaobloques.com/img/m/821a529258744514.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 36.3,
+     "envio": 0.0,
+     "total": 36.3,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374830524088380-s6188145614405692.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.35,
+     "envio": 12.0,
+     "total": 40.35,
+     "url": "https://www.ebay.es/itm/860241156156?_skw=lego+60492&hash=itemc84a5e583c%3Ag%3AjYgAAeSw-H5rI7pP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO City 60492 Passagierflugzeug, Bauset ab 4 Jahren, 118 Teile"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 25.24,
+     "envio": 15.5,
+     "total": 40.74,
+     "url": "https://www.ebay.es/itm/366825132156?_skw=lego+60492&hash=item55687b507c%3Ag%3ANxkAAeSw69VrKdZy&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO City 60492 avión de pasajeros 60492"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 28.8,
+     "envio": 12.0,
+     "total": 40.8,
+     "url": "https://www.ebay.es/itm/236839513003?_skw=lego+60492&hash=item3724bc2bab%3Ag%3AxdEAAeSw9NpqFirJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego City 60492 jet de pasajeros"
+    },
+    {
+     "tienda": "lego",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=60492"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/E1b3adddd73374c92a399d28e2d123769x.jpg",
+   "u": "/set/60492-avion-de-pasajeros/",
+   "n": "Avión de Pasajeros"
+  },
+  {
    "id": "n:lego city barco y helic ptero de rescate de guardacostas",
    "set": null,
    "nombre": "City Barco y Helicóptero de Rescate de Guardacostas",
@@ -26506,9 +26089,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.89,
      "envio": 0.0,
-     "total": 17.99,
+     "total": 19.89,
      "url": "https://www.juguetilandia.com/producto/lego-city-camion-de-patatas-fritas-135105.htm",
      "stock": true,
      "titulo": null
@@ -27436,6 +27019,63 @@
    "n": "Classic - Jardín de Flores Creativo con Animales"
   },
   {
+   "id": "10713",
+   "set": "10713",
+   "nombre": "Classic 10713 Maletín creativo, Juegos de construcción",
+   "img": "https://pillaobloques.com/img/m/9e5db6de1f21af49.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 26.99,
+     "envio": 0.0,
+     "total": 26.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1356244166507615-s2069368537328735.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "url": "https://www.ebay.es/itm/128142365238?_skw=lego+10713&hash=item1dd5e15236%3Ag%3A5Q4AAeSwjpFq2TFe&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10713 Classic Creative Suitcase - Nuevo Precintado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 24.99,
+     "envio": 6.0,
+     "total": 30.99,
+     "url": "https://www.ebay.es/itm/325142034997?_skw=lego+10713&hash=item4bb3f9ba35%3Ag%3AhXoAAOSwBP1iVFGp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Original LEGO® Classic 10713 Ladrillos Creativos - 213 Piezas"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.3,
+     "envio": 15.0,
+     "total": 32.3,
+     "url": "https://www.ebay.es/itm/204275010922?_skw=lego+10713&hash=item2f8fbd4d6a%3Ag%3AkpEAAeSwc59qmAtC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10713 Classic Valigetta Creativa"
+    },
+    {
+     "tienda": "lego",
+     "precio": 19.99,
+     "envio": 0.0,
+     "total": 19.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10713"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/E390775d790c84152bc92a3f6e9c045f75.jpg",
+   "u": "/set/10713-classic-maletin-creativo-juegos-de-construccion/",
+   "n": "Classic Maletín creativo, Juegos de construcción"
+  },
+  {
    "id": "n:lego classic amigos nutritivos creativos",
    "set": null,
    "nombre": "Classic Amigos Nutritivos Creativos",
@@ -28196,9 +27836,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 109.89,
+     "precio": 107.99,
      "envio": 0.0,
-     "total": 109.89,
+     "total": 107.99,
      "url": "https://www.juguetilandia.com/producto/lego-creator-3-en-1-castillo-medieval-de-los-caballeros-del-corcel-132965.htm",
      "stock": true,
      "titulo": null
@@ -28421,6 +28061,63 @@
    ],
    "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999985907g00.jpg",
    "u": "/set/n-lego-creator-3-en-1-feroz-dinosaurio-creator-3-en-1-feroz-dinosaurio/",
+   "n": "Creator 3 en 1 Feroz Dinosaurio"
+  },
+  {
+   "id": "31379",
+   "set": "31379",
+   "nombre": "Creator 3 en 1 Feroz Dinosaurio Lego 31379 Creator",
+   "img": "https://pillaobloques.com/img/m/d91ce5851c25adba.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 29.99,
+     "envio": 0.0,
+     "total": 29.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374534142080083-s6187253475886163.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.75,
+     "envio": 17.45,
+     "total": 34.2,
+     "url": "https://www.ebay.es/itm/188006586913?_skw=lego+31379&hash=item2bc610da21%3Ag%3AorgAAeSwHTZpe9TF&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 3 en 1 juguete de dinosaurio feroz 31379"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 22.9,
+     "envio": 11.9,
+     "total": 34.8,
+     "url": "https://www.ebay.es/itm/860200680005?_skw=lego+31379&hash=itemc847f4ba45%3Ag%3At1IAAeSw9ctq8fO9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 31379 dinosaurio salvaje"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 23.0,
+     "envio": 12.0,
+     "total": 35.0,
+     "url": "https://www.ebay.es/itm/336918395660?_skw=lego+31379&hash=item4e71e6bb0c%3Ag%3AuPkAAeSwgf9rCHgh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Creator 31379 El dinosaurio feroz - Nuevo"
+    },
+    {
+     "tienda": "lego",
+     "precio": 24.99,
+     "envio": 0.0,
+     "total": 24.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=31379"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/Ea156e2f5597e427b8c041ac84150cce98.jpg",
+   "u": "/set/31379-creator-3-en-1-feroz-dinosaurio/",
    "n": "Creator 3 en 1 Feroz Dinosaurio"
   },
   {
@@ -29983,6 +29680,63 @@
    "n": "Classic - Trajes de Maléfica y Cruella De Vil"
   },
   {
+   "id": "43288",
+   "set": "43288",
+   "nombre": "Disney Classic Maceta de Sally",
+   "img": "https://pillaobloques.com/img/m/f005de57992aae42.webp",
+   "ofertas": [
+    {
+     "tienda": "game",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "url": "https://www.game.es/lego-disney-classic-maceta-de-sally-43288/253757",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 48.09,
+     "envio": 12.77,
+     "total": 60.86,
+     "url": "https://www.ebay.es/itm/257905601642?_skw=lego+43288&hash=item3c0c5f2c6a%3Ag%3A1eYAAeSwO3VrKpei&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney Sally's Flowerpot 43288 Building Set 346 Pieces | New & Sealed"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.49,
+     "envio": 15.0,
+     "total": 61.49,
+     "url": "https://www.ebay.es/itm/206093144235?_skw=lego+43288&hash=item2ffc1bd0ab%3Ag%3AuNUAAeSwWrNrIR0Y&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43288 Disney Classic Jarrón de Flores de Sally"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 49.94,
+     "envio": 12.0,
+     "total": 61.94,
+     "url": "https://www.ebay.es/itm/860168458553?_skw=lego+43288&hash=itemc846091139%3Ag%3AMIgAAeSwOwRrA11u&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney Sallys Maceta 43288, Set de Construcción con Sally y Gato, 346 Piezas"
+    },
+    {
+     "tienda": "lego",
+     "precio": 49.99,
+     "envio": 0.0,
+     "total": 49.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=43288"
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/253/253757.png",
+   "u": "/set/43288-classic-maceta-de-sally/",
+   "n": "Classic Maceta de Sally"
+  },
+  {
    "id": "43300",
    "set": "43300",
    "nombre": "Disney Classic Winnie the Pooh",
@@ -31486,6 +31240,53 @@
    "n": "Winnie The Pooh"
   },
   {
+   "id": "43224",
+   "set": "43224",
+   "nombre": "Disney Wish Castillo del Rey Magnifico",
+   "img": "https://pillaobloques.com/img/m/55a2e6ade5d32a3c.webp",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 85.49,
+     "envio": 0.0,
+     "total": 85.49,
+     "url": "https://www.juguetilandia.com/producto/lego-disney-wish-castillo-del-rey-magnifico-43224-123407.htm",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 40.15,
+     "envio": 12.66,
+     "total": 52.81,
+     "url": "https://www.ebay.es/itm/377749957763?_skw=lego+43224&hash=item57f3a6ec83%3Ag%3A2dwAAeSwzgFq5ftX&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Disney Princess: König Magnificos Schloss Set 43224"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.9,
+     "envio": 15.0,
+     "total": 54.9,
+     "url": "https://www.ebay.es/itm/198065866213?_skw=lego+43224&hash=item2e1da545e5%3Ag%3ALxcAAeSw8UdpfI7V&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 43224 Disney Wish NUOVO scatola aperta sacchetti e istruzioni sigillati"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 35.0,
+     "envio": 20.49,
+     "total": 55.49,
+     "url": "https://www.ebay.es/itm/128234909611?_skw=lego+43224&hash=item1ddb656fab%3Ag%3AWUkAAeSwvXhrFAQ5&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43224 Disney Princess: Castillo Rey Magnífico en EMBALAJE ORIGINAL Nuevo Precintado"
+    }
+   ],
+   "img_orig": "https://cdn.juguetilandia.com/images/articulos/1999968782g00.jpg",
+   "u": "/set/43224-wish-castillo-del-rey-magnifico/",
+   "n": "Wish Castillo del Rey Magnifico"
+  },
+  {
    "id": "41916",
    "set": "41916",
    "nombre": "Dots - Dots extra: serie 2 -",
@@ -31694,9 +31495,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 17.99,
+     "precio": 19.8,
      "envio": 0.0,
-     "total": 17.99,
+     "total": 19.8,
      "url": "https://www.juguetilandia.com/producto/lego-dreamzzz-izzie-y-bunchurro-el-conejo-jugon-129923.htm",
      "stock": true,
      "titulo": null
@@ -32475,52 +32276,6 @@
    "n": "Duplo Moto de Policía Azul"
   },
   {
-   "id": "10413",
-   "set": "10413",
-   "nombre": "Duplo My First - Rutinas Diarias: Hora del Baño -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1NjkzfGltYWdlL2pwZWd8YUdNekwyaGxZUzh5T0RneE1qWXhPVEUxTXpRek9BfGY2OWI3MjdmNDQzM2EzZDIzMjY5ZDkzMDFkODdiN2M2MWU3ZDQ5YTk1OTQxODM4ZTE5ZjU5OGVhYjliYTk3Zjg",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 11.9,
-     "envio": 3.99,
-     "total": 15.89,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1059929)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Duplo-My-First-Rutinas-Diarias%3A-Hora-del-Ba%C3%B1o-10413%2Fp%2FK1059929%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 12.99,
-     "envio": 5.99,
-     "total": 18.98,
-     "url": "https://www.ebay.es/itm/128142365237?_skw=lego+10413&hash=item1dd5e15235%3Ag%3ASwoAAeSwTotq2TFf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 10413 Duplo Daily Routines: Bath Time - Nuevo Precintado"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 10.5,
-     "envio": 12.33,
-     "total": 22.83,
-     "url": "https://www.ebay.es/itm/306193000132?_skw=lego+10413&hash=item474a8666c4%3Ag%3AG3sAAOSwifxn3Yw0&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "\"\"\"LEGO® DUPLO 10413 - DAILY RUTINES BATH TIME - NUEVO / EMBALAJE ORIGINAL\"\"\""
-    },
-    {
-     "tienda": "ebay",
-     "precio": 9.43,
-     "envio": 17.19,
-     "total": 26.62,
-     "url": "https://www.ebay.es/itm/137998228107?_skw=lego+10413&hash=item202155da8b%3Ag%3ANfcAAeSwQJJrGrDO&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "Lego 10413 Duplo Daily Routines Bath Time 15pcs Ages 1½+ Boxed"
-    }
-   ],
-   "u": "/set/10413-duplo-my-first-rutinas-diarias-hora-del-bano/",
-   "n": "Duplo My First - Rutinas Diarias: Hora del Baño"
-  },
-  {
    "id": "n:lego duplo palacio submarino m gico de ariel",
    "set": null,
    "nombre": "Duplo Palacio Submarino Mágico de Ariel",
@@ -32617,6 +32372,63 @@
    "img_orig": "https://img3.slatic.net/g/fb/kf/E97e22e139d2f41d8a12420b807387764d.jpg",
    "u": "/set/n-lego-duplo-rutinas-diarias-comer-y-dormir-duplo-rutinas-diarias-come/",
    "n": "Duplo Rutinas Diarias: Comer y Dormir"
+  },
+  {
+   "id": "10477",
+   "set": "10477",
+   "nombre": "Duplo Simpáticas Mascotas Creativas “3 en 1” Lego",
+   "img": "https://pillaobloques.com/img/m/afe0d073ad949502.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 17.4,
+     "envio": 0.0,
+     "total": 17.4,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374543764417766-s6187296040107238.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 8.9,
+     "envio": 7.9,
+     "total": 16.8,
+     "url": "https://www.ebay.es/itm/860173847337?_skw=lego+10477&hash=itemc8465b4b29%3Ag%3AdNAAAeSw6ttq8fO3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO DUPLO 10477 3 en 1 Animales Creativos"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 9.0,
+     "envio": 9.0,
+     "total": 18.0,
+     "url": "https://www.ebay.es/itm/336918391924?_skw=lego+10477&hash=item4e71e6ac74%3Ag%3A2ZsAAeSwFydrCHdm&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Duplo 10477 Animales Creativos Bonitos 3 en 1 - Nuevo"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 18.48,
+     "envio": 0.0,
+     "total": 18.48,
+     "url": "https://www.ebay.es/itm/206584377708?_skw=lego+10477&hash=item301963716c%3Ai%3A206584377708&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKv4QWALpLxI9WDZI2OXyY7k1zOFATkJa8gj5bGKwHNHDtX90eAzqj169Y52WRagtWaVXFPMf21GtSoJ2VPz6DEFMe468GGw8pre2XQh4ERmxLiR8kyZYR3pwYmDA8q3pY%2F1Qm784SoWDmbwcuQ3wro10enxGZjQv8klkAVzcALPYPYs%2BX7uMEu28NmTiiZcaxbP%2BqXAbBPBy3hYQIvvTMhwfQWFuSunMjw2zdAUswq1WkdwW1fqzFwterM2nAHB1ioMDORXcWADPOdVjN%2BHkTNjwo6RCySK3qLs%2F3xTZoT1w%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Juego de construcción animales creativos DUPLO 3EN1 10477"
+    },
+    {
+     "tienda": "lego",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=10477"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/E4094af24d54a40deacc9edeafa755447u.jpg",
+   "u": "/set/10477-duplo-simpaticas-mascotas-creativas-3-en-1/",
+   "n": "Duplo Simpáticas Mascotas Creativas “3 en 1”"
   },
   {
    "id": "10428",
@@ -34584,62 +34396,6 @@
    "n": "Restaurante con Jardín"
   },
   {
-   "id": "42702",
-   "set": "42702",
-   "nombre": "Friends - Tazas Locas: Flores y Hadas -",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3NjcxfGltYWdlL2pwZWd8YURneEwyZzNZaTh6TURFNE1EWTJOakF4TlRjM05BfDEyYTdkZGI5NTQyMGRiZjZkYmFjNDExYThjZWNmNTVlNTU4NzhlZWNhOTljYmM5YmNjZDhkMzlmMDBiY2JiNTk",
-   "ofertas": [
-    {
-     "tienda": "toysrus",
-     "precio": 39.99,
-     "envio": 3.99,
-     "total": 43.98,
-     "url": "https://pdt.tradedoubler.com/click?a(3510749)p(211811)product(21529-K1105188)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Friends-Tazas-Locas%3A-Flores-y-Hadas-42702%2Fp%2FK1105188%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 36.05,
-     "envio": 14.03,
-     "total": 50.08,
-     "url": "https://www.ebay.es/itm/377564589817?_skw=lego+42702&hash=item57e89a6ef9%3Ag%3AohcAAeSwUlNrG%7EtA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Friends Spinning Flower Fairy Teacup Ride Set 42702 321 Pieces"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 35.47,
-     "envio": 15.5,
-     "total": 50.97,
-     "url": "https://www.ebay.es/itm/366825132116?_skw=lego+42702&hash=item55687b5054%3Ag%3A7-kAAeSwqIZrB5HM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Friends 42702 Carrusel Taza de Hadas Decoración Floral 42702"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 39.0,
-     "envio": 12.0,
-     "total": 51.0,
-     "url": "https://www.ebay.es/itm/236846599322?_skw=lego+42702&hash=item3725284c9a%3Ag%3Ae%7E8AAeSwmutqGrlI&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO FRIENDS 42702 GIOSTRA DELLE TAZZE DA Té FLOREALI"
-    },
-    {
-     "tienda": "lego",
-     "precio": 39.99,
-     "envio": 0.0,
-     "total": 39.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=42702"
-    }
-   ],
-   "u": "/set/42702-tazas-locas-flores-y-hadas/",
-   "n": "Tazas Locas: Flores y Hadas"
-  },
-  {
    "id": "42715",
    "set": "42715",
    "nombre": "Friends - Tienda de Chocolates y Golosinas de Heartlake City -",
@@ -35211,9 +34967,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 48.89,
      "envio": 0.0,
-     "total": 44.99,
+     "total": 48.89,
      "url": "https://www.juguetilandia.com/producto/lego-friends-heartlake-city-fashion-show-135162.htm",
      "stock": true,
      "titulo": null
@@ -40697,63 +40453,6 @@
    ],
    "u": "/set/75643-tony-tony-chopper/",
    "n": "Tony Tony Chopper"
-  },
-  {
-   "id": "75645",
-   "set": "75645",
-   "nombre": "One Piece Batalla en el Castillo de Drum",
-   "img": "https://pillaobloques.com/img/m/bd563c251a0879a6.webp",
-   "ofertas": [
-    {
-     "tienda": "game",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "url": "https://www.game.es/lego-one-piece-batalla-en-el-castillo-de-drum-75645/259716",
-     "stock": true,
-     "titulo": null
-    },
-    {
-     "tienda": "ebay",
-     "precio": 36.07,
-     "envio": 16.98,
-     "total": 53.05,
-     "url": "https://www.ebay.es/itm/168918429669?_skw=lego+75645&hash=item275452afe5%3Ag%3AbLkAAeSwaxRrDZh1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO King Wapol From One Piece Set 75645 Battle At Drum Castle"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 45.0,
-     "envio": 14.26,
-     "total": 59.26,
-     "url": "https://www.ebay.es/itm/237249504667?_skw=lego+75645&hash=item373d2c259b%3Ag%3AGIoAAeSwo05rIPVW&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO ONE PIECE 75645 Battle at Drum Castle 1038 Teile 9+ ,Ohne Figuren ."
-    },
-    {
-     "tienda": "ebay",
-     "precio": 70.0,
-     "envio": 3.5,
-     "total": 73.5,
-     "url": "https://www.ebay.es/itm/227669970489?_skw=lego+75645&hash=item3502300e39%3Ag%3A9gIAAeSwI6FrJ4il&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO One Piece Bataille au château de Drum 75645 / Construction jouet NEUF"
-    },
-    {
-     "tienda": "lego",
-     "precio": 99.99,
-     "envio": 0.0,
-     "total": 99.99,
-     "stock": true,
-     "titulo": null,
-     "oficial": true,
-     "url": "https://www.lego.com/es-es/search?q=75645"
-    }
-   ],
-   "img_orig": "https://media.game.es/COVERV2/3D_L/259/259716.png",
-   "u": "/set/75645-batalla-en-el-castillo-de-drum/",
-   "n": "Batalla en el Castillo de Drum"
   },
   {
    "id": "n:lego one piece dorry vs brogy gigantes de little garden",
@@ -46628,6 +46327,63 @@
    "n": "Cosechadora con Ruedas John Deere 1470H"
   },
   {
+   "id": "42218",
+   "set": "42218",
+   "nombre": "Technic Cosechadora con Ruedas John Deere 1470H -",
+   "img": "https://pillaobloques.com/img/m/65b8ad79ea253bd6.webp",
+   "ofertas": [
+    {
+     "tienda": "miravia",
+     "precio": 14.99,
+     "envio": 0.0,
+     "total": 14.99,
+     "url": "https://sgkaa.com/g/7xeenx9ms298a91a96c4903dd028f6/?f_id=26873&ulp=https%3A%2F%2Fwww.miravia.es%2Fp%2Fi1374534043920054-s6187253337728694.html",
+     "stock": true,
+     "titulo": null
+    },
+    {
+     "tienda": "ebay",
+     "precio": 8.9,
+     "envio": 11.61,
+     "total": 20.51,
+     "url": "https://www.ebay.es/itm/168939299985?_skw=lego+42218&hash=item2755912491%3Ag%3Am3MAAeSwju5rJ%7E2q&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42218 John Deere 1470H Rad-Harvester 117 Teile ab 7 NEU OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 7.99,
+     "envio": 14.9,
+     "total": 22.89,
+     "url": "https://www.ebay.es/itm/206748504912?_skw=lego+42218&hash=item30232bd350%3Ag%3AqI8AAeSwEPprFBv2&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42218 John Deere 1470H cosechadora de ruedas NUEVA EN EMBALAJE ORIGINAL"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 11.5,
+     "envio": 13.84,
+     "total": 25.34,
+     "url": "https://www.ebay.es/itm/336841612541?_skw=lego+42218&hash=item4e6d531cfd%3Ag%3AgqgAAeSwiFpqzTq%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Technic 42218 John Deere Rad-Harvester, Wald Holz Bau Forst Maschine, 2 x"
+    },
+    {
+     "tienda": "lego",
+     "precio": 9.99,
+     "envio": 0.0,
+     "total": 9.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42218"
+    }
+   ],
+   "img_orig": "https://img3.slatic.net/g/fb/kf/Ed610910ce859445bb46262c8d09d0c0cx.jpg",
+   "u": "/set/42218-cosechadora-con-ruedas-john-deere-1470h/",
+   "n": "Cosechadora con Ruedas John Deere 1470H"
+  },
+  {
    "id": "n:lego technic deportivo dodge viper gts r",
    "set": null,
    "nombre": "Technic Deportivo Dodge Viper GTS-R",
@@ -48774,6 +48530,138 @@
    "img_orig": "https://img3.slatic.net/g/fb/kf/E039dd16aad134b40b29222d9006067adf.jpg",
    "u": "/set/n-lego-technic-coche-mclaren-mcl39-f1-maquetas-de-coche-para-adultos-c/",
    "n": "Coche McLaren MCL39 F1 - Maquetas de Coche para Adultos"
+  },
+  {
+   "id": "10413",
+   "set": "10413",
+   "nombre": "Duplo My First - Rutinas Diarias: Hora del Baño -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1NjkzfGltYWdlL2pwZWd8YUdNekwyaGxZUzh5T0RneE1qWXhPVEUxTXpRek9BfGY2OWI3MjdmNDQzM2EzZDIzMjY5ZDkzMDFkODdiN2M2MWU3ZDQ5YTk1OTQxODM4ZTE5ZjU5OGVhYjliYTk3Zjg",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 12.99,
+     "envio": 5.99,
+     "total": 18.98,
+     "url": "https://www.ebay.es/itm/128142365237?_skw=lego+10413&hash=item1dd5e15235%3Ag%3ASwoAAeSwTotq2TFf&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 10413 Duplo Daily Routines: Bath Time - Nuevo Precintado"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 10.5,
+     "envio": 12.33,
+     "total": 22.83,
+     "url": "https://www.ebay.es/itm/306193000132?_skw=lego+10413&hash=item474a8666c4%3Ag%3AG3sAAOSwifxn3Yw0&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "\"\"\"LEGO® DUPLO 10413 - DAILY RUTINES BATH TIME - NUEVO / EMBALAJE ORIGINAL\"\"\""
+    },
+    {
+     "tienda": "ebay",
+     "precio": 9.43,
+     "envio": 17.19,
+     "total": 26.62,
+     "url": "https://www.ebay.es/itm/137998228107?_skw=lego+10413&hash=item202155da8b%3Ag%3ANfcAAeSwQJJrGrDO&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "Lego 10413 Duplo Daily Routines Bath Time 15pcs Ages 1½+ Boxed"
+    }
+   ],
+   "u": "/set/10413-duplo-my-first-rutinas-diarias-hora-del-bano/",
+   "n": "Duplo My First - Rutinas Diarias: Hora del Baño"
+  },
+  {
+   "id": "42702",
+   "set": "42702",
+   "nombre": "Friends - Tazas Locas: Flores y Hadas -",
+   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3NjcxfGltYWdlL2pwZWd8YURneEwyZzNZaTh6TURFNE1EWTJOakF4TlRjM05BfDEyYTdkZGI5NTQyMGRiZjZkYmFjNDExYThjZWNmNTVlNTU4NzhlZWNhOTljYmM5YmNjZDhkMzlmMDBiY2JiNTk",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 36.05,
+     "envio": 14.03,
+     "total": 50.08,
+     "url": "https://www.ebay.es/itm/377564589817?_skw=lego+42702&hash=item57e89a6ef9%3Ag%3AohcAAeSwUlNrG%7EtA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Friends Spinning Flower Fairy Teacup Ride Set 42702 321 Pieces"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 35.47,
+     "envio": 15.5,
+     "total": 50.97,
+     "url": "https://www.ebay.es/itm/366825132116?_skw=lego+42702&hash=item55687b5054%3Ag%3A7-kAAeSwqIZrB5HM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Friends 42702 Carrusel Taza de Hadas Decoración Floral 42702"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 39.0,
+     "envio": 12.0,
+     "total": 51.0,
+     "url": "https://www.ebay.es/itm/236846599322?_skw=lego+42702&hash=item3725284c9a%3Ag%3Ae%7E8AAeSwmutqGrlI&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO FRIENDS 42702 GIOSTRA DELLE TAZZE DA Té FLOREALI"
+    },
+    {
+     "tienda": "lego",
+     "precio": 39.99,
+     "envio": 0.0,
+     "total": 39.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=42702"
+    }
+   ],
+   "u": "/set/42702-tazas-locas-flores-y-hadas/",
+   "n": "Tazas Locas: Flores y Hadas"
+  },
+  {
+   "id": "75645",
+   "set": "75645",
+   "nombre": "One Piece Batalla en el Castillo de Drum",
+   "img": "https://pillaobloques.com/img/m/bd563c251a0879a6.webp",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 36.07,
+     "envio": 16.98,
+     "total": 53.05,
+     "url": "https://www.ebay.es/itm/168918429669?_skw=lego+75645&hash=item275452afe5%3Ag%3AbLkAAeSwaxRrDZh1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO King Wapol From One Piece Set 75645 Battle At Drum Castle"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 45.0,
+     "envio": 14.26,
+     "total": 59.26,
+     "url": "https://www.ebay.es/itm/237249504667?_skw=lego+75645&hash=item373d2c259b%3Ag%3AGIoAAeSwo05rIPVW&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO ONE PIECE 75645 Battle at Drum Castle 1038 Teile 9+ ,Ohne Figuren ."
+    },
+    {
+     "tienda": "ebay",
+     "precio": 70.0,
+     "envio": 3.5,
+     "total": 73.5,
+     "url": "https://www.ebay.es/itm/227669970489?_skw=lego+75645&hash=item3502300e39%3Ag%3A9gIAAeSwI6FrJ4il&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339264499&customid=bloques&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO One Piece Bataille au château de Drum 75645 / Construction jouet NEUF"
+    },
+    {
+     "tienda": "lego",
+     "precio": 99.99,
+     "envio": 0.0,
+     "total": 99.99,
+     "stock": true,
+     "titulo": null,
+     "oficial": true,
+     "url": "https://www.lego.com/es-es/search?q=75645"
+    }
+   ],
+   "img_orig": "https://media.game.es/COVERV2/3D_L/259/259716.png",
+   "u": "/set/75645-batalla-en-el-castillo-de-drum/",
+   "n": "Batalla en el Castillo de Drum"
   },
   {
    "id": "76446",

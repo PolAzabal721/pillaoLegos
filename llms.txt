@@ -18,8 +18,8 @@ Datos útiles:
 
 - [Star Wars](https://pillaobloques.com/tema/star-wars/): 128 productos
 - [City](https://pillaobloques.com/tema/city/): 110 productos
-- [Technic](https://pillaobloques.com/tema/technic/): 78 productos
 - [Disney](https://pillaobloques.com/tema/disney/): 78 productos
+- [Technic](https://pillaobloques.com/tema/technic/): 77 productos
 - [Friends](https://pillaobloques.com/tema/friends/): 63 productos
 - [Marvel](https://pillaobloques.com/tema/marvel/): 60 productos
 - [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 51 productos
@@ -60,7 +60,6 @@ Datos útiles:
 - [31147 · Creator 3 en 1 Cámara Retro](https://pillaobloques.com/set/31147-creator-3-en-1-camara-retro/): desde 17.99 €
 - [75437 · Speeder de Cobb Vanth](https://pillaobloques.com/set/75437-speeder-de-cobb-vanth/): desde 18.48 €
 - [77119 · Sonic the Hedgehog™ Tornado-1 de Tails – Avión de Juguete](https://pillaobloques.com/set/77119-sonic-the-hedgehog-tornado-1-de-tails-avion-de-juguete/): desde 19.73 €
-- [21586 · El Jardin Pálido](https://pillaobloques.com/set/21586-el-jardin-palido/): desde 19.99 €
 - [75449 · Pack de Combate Asedio de Mandaloriano](https://pillaobloques.com/set/75449-pack-de-combate-asedio-de-mandaloriano/): desde 19.99 €
 - [21585 · Minecraft La Granja de Gallinas](https://pillaobloques.com/set/21585-minecraft-la-granja-de-gallinas/): desde 19.99 €
 - [67004 · Batalla Legendaria: Spider-Man vs. Duende Verde - Juguete Construible 9+](https://pillaobloques.com/set/67004-batalla-legendaria-spider-man-vs-duende-verde-juguete-construibl/): desde 20.99 €
@@ -84,6 +83,7 @@ Datos útiles:
 - [42219 · Monster Jam Grave Digger Fuego y Hielo](https://pillaobloques.com/set/42219-monster-jam-grave-digger-fuego-y-hielo/): desde 29.99 €
 - [11516 · Botanicals Ramas de Cerezo en Flor - Decoración para el Salón - Set de Construcción](https://pillaobloques.com/set/11516-botanicals-ramas-de-cerezo-en-flor-decoracion-para-el-salon-set/): desde 29.99 €
 - [21603 · Minecraft La Expedición a la Cueva del Pozo de Mina - Set de Construcción para Niños](https://pillaobloques.com/set/21603-minecraft-la-expedicion-a-la-cueva-del-pozo-de-mina-set-de-const/): desde 29.99 €
+- [42246 · Monster Jam™ Classroom Crusher™ con Motor de Carga Manual - Juguete 7+](https://pillaobloques.com/set/42246-monster-jam-classroom-crusher-con-motor-de-carga-manual-juguete/): desde 29.99 €
 
 ## Optional
 
