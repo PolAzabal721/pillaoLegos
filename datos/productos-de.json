@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T20:52:58+00:00",
+ "actualizado": "2027-01-01T08:24:08+00:00",
  "pais": "de",
  "tiendas": {
   "ebay": {
@@ -47,9 +47,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-124891.htm",
      "stock": true,
      "titulo": null
@@ -94,9 +94,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 14.99,
+     "precio": 15.5,
      "envio": 9.99,
-     "total": 24.98,
+     "total": 25.49,
      "url": "https://www.juguetilandia.de/produkt/x-124536.htm",
      "stock": true,
      "titulo": null
@@ -141,9 +141,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 14.99,
+     "precio": 15.5,
      "envio": 9.99,
-     "total": 24.98,
+     "total": 25.49,
      "url": "https://www.juguetilandia.de/produkt/x-124537.htm",
      "stock": true,
      "titulo": null
@@ -188,9 +188,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 99.99,
+     "precio": 101.99,
      "envio": 0.0,
-     "total": 99.99,
+     "total": 101.99,
      "url": "https://www.juguetilandia.de/produkt/x-124802.htm",
      "stock": true,
      "titulo": null
@@ -235,9 +235,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-125974.htm",
      "stock": true,
      "titulo": null
@@ -394,6 +394,43 @@
    ],
    "u": "/de/set/11509-cactus-en-flor/",
    "n": "Flowering Cactus"
+  },
+  {
+   "id": "21586",
+   "set": "21586",
+   "nombre": "21586 El Jardin Pálido Lego Minecraft",
+   "img": "https://media.game.es/COVERV2/3D_L/251/251563.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 13.99,
+     "envio": 0.0,
+     "total": 13.99,
+     "url": "https://www.ebay.de/itm/820421210192?_skw=lego+21586&hash=itembf04ea3050%3Ag%3AZQwAAeSwukRrDqra&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Minecraft™ 21586 Blasser Garten NEU & OVP"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 16.0,
+     "envio": 0.0,
+     "total": 16.0,
+     "url": "https://www.ebay.de/itm/820535092721?_skw=lego+21586&hash=itembf0bb3e5f1%3Ag%3APn0AAeSwU7JrMkHz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Minecraft™ 21586 Blasser Garten *NEU & OVP*"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 17.99,
+     "envio": 3.0,
+     "total": 20.99,
+     "url": "https://www.ebay.de/itm/117491507411?_skw=lego+21586&hash=item1b5b0a20d3%3Ag%3ABE0AAeSwmZ5q4cFl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 21586 Blasser Garten"
+    }
+   ],
+   "u": "/de/set/21586-el-jardin-palido/",
+   "n": "The Pale Garden"
   },
   {
    "id": "42226",
@@ -726,9 +763,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-127665.htm",
      "stock": true,
      "titulo": null
@@ -914,9 +951,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-120507.htm",
      "stock": true,
      "titulo": null
@@ -1250,9 +1287,9 @@
     },
     {
      "tienda": "juguetilandia",
-     "precio": 49.99,
+     "precio": 50.99,
      "envio": 9.99,
-     "total": 59.98,
+     "total": 60.98,
      "url": "https://www.juguetilandia.de/produkt/x-127663.htm",
      "stock": true,
      "titulo": null
@@ -2071,6 +2108,43 @@
    "n": "Dune: Shai-Hulud - Sandworm of Arrakis"
   },
   {
+   "id": "11394",
+   "set": "11394",
+   "nombre": "[PREVENTA] LEGO® 11394 Icons Cachorro de Bulldog Francés - Set de Construcción y Decoración 18+",
+   "img": "https://media.game.es/COVERV2/3D_L/269/269455.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 114.39,
+     "envio": 5.5,
+     "total": 119.89,
+     "url": "https://www.ebay.de/itm/198887430339?_skw=lego+11394&hash=item2e4e9d58c3%3Ag%3A5xgAAeSwEf5rK8uv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Icons 11394 Junge Französische Bulldogge NEU VVK"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 115.4,
+     "envio": 5.55,
+     "total": 120.95,
+     "url": "https://www.ebay.de/itm/327532492768?_skw=lego+11394&hash=item4c427537e0%3Ag%3A1uQAAeSwWMBrMpiP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® ICONS: 11394 Junge Französische Bulldogge ! NEU & OVP !"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 124.77,
+     "envio": 4.9,
+     "total": 129.67,
+     "url": "https://www.ebay.de/itm/860218258531?_skw=lego+11394&hash=itemc84900f463%3Ag%3Aw1wAAeSw8XZrGmdU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Junge Französische Bulldogge LEGO Icons 11394 N01/27 VVK"
+    }
+   ],
+   "u": "/de/set/11394-cachorro-de-bulldog-frances-set-de-construccion-y-decoracion-18/",
+   "n": "French Bulldog Puppy"
+  },
+  {
    "id": "11515",
    "set": "11515",
    "nombre": "[PREVENTA] LEGO® 11515 Botanicals Ramo de Peonías - Flores Rosadas de Adorno - Decoración para Adultos",
@@ -2254,6 +2328,43 @@
    ],
    "u": "/de/set/42246-monster-jam-classroom-crusher-con-motor-de-carga-manual-juguete/",
    "n": "Monster Jam Classroom Crusher"
+  },
+  {
+   "id": "43324",
+   "set": "43324",
+   "nombre": "[PREVENTA] LEGO® 43324 Disney La Dama y el Vagabundo - Set de Construcción Coleccionable para Fans Adultos",
+   "img": "https://media.game.es/COVERV2/3D_L/269/269453.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 74.77,
+     "envio": 4.9,
+     "total": 79.67,
+     "url": "https://www.ebay.de/itm/137995766601?_skw=lego+43324&hash=item2021304b49%3Ag%3AivsAAeSw-RZrGxFd&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "Susi und Strolch LEGO Disney Classic 43324 N01/27 VVK"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 79.95,
+     "envio": 0.0,
+     "total": 79.95,
+     "url": "https://www.ebay.de/itm/206751225947?_skw=lego+43324&hash=item302355585b%3Ag%3AHbEAAeSwwTtrFczG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Disney Classic 43324 Susi und Strolch Vorbestellung"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 81.59,
+     "envio": 0.0,
+     "total": 81.59,
+     "url": "https://www.ebay.de/itm/377780418806?_skw=lego+43324&hash=item57f577b8f6%3Ag%3AV%7E4AAeSwt1drNrys&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 43324 Disney Susi und Strolch"
+    }
+   ],
+   "u": "/de/set/43324-la-dama-y-el-vagabundo-set-de-construccion-coleccionable-para-fa/",
+   "n": "Lady and the Tramp"
   },
   {
    "id": "43340",
@@ -2513,6 +2624,43 @@
    ],
    "u": "/de/set/72058-super-mario-mario-kart-carrera-caotica-de-bowser-juguete-de-cons/",
    "n": "Bowser's Rumbling Race"
+  },
+  {
+   "id": "72060",
+   "set": "72060",
+   "nombre": "[PREVENTA] LEGO® 72060 Super Mario™: Mario de Fuego en el Castillo de Bowser - Juguetes para Mayores de 8 Años",
+   "img": "https://media.game.es/COVERV2/3D_L/269/269484.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 39.5,
+     "envio": 6.19,
+     "total": 45.69,
+     "url": "https://www.ebay.de/itm/168956529675?_skw=lego+72060&hash=item2756980c0b%3Ag%3AgHgAAeSweYBrNC3C&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO 72060 I Super Mario I Feuer-Mario & Bowsers Festung I ohne Figuren!"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 46.45,
+     "envio": 12.62,
+     "total": 59.07,
+     "url": "https://www.ebay.de/itm/377761492927?_skw=lego+72060&hash=item57f456efbf%3Ag%3AuhkAAeSw2TxrLTge&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Super Mario - Peach - 72060 Vorverkauf"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 87.99,
+     "envio": 5.5,
+     "total": 93.49,
+     "url": "https://www.ebay.de/itm/206786823047?_skw=lego+72060&hash=item3025748387%3Ag%3AtlwAAeSwkHlrK8EY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Super Mario™ 72060 Feuer-Mario & Bowsers Festung NEU VVK"
+    }
+   ],
+   "u": "/de/set/72060-super-mario-mario-de-fuego-en-el-castillo-de-bowser-juguetes-par/",
+   "n": "Fire Mario & Bowser's Castle"
   },
   {
    "id": "72061",
@@ -3512,43 +3660,6 @@
    ],
    "u": "/de/set/21583-la-aventura-de-steve-en-la-taiga/",
    "n": "Steve's Taiga Adventure"
-  },
-  {
-   "id": "21586",
-   "set": "21586",
-   "nombre": "21586 El Jardin Pálido Lego Minecraft",
-   "img": "https://media.game.es/COVERV2/3D_L/251/251563.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 13.99,
-     "envio": 0.0,
-     "total": 13.99,
-     "url": "https://www.ebay.de/itm/820421210192?_skw=lego+21586&hash=itembf04ea3050%3Ag%3AZQwAAeSwukRrDqra&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Minecraft™ 21586 Blasser Garten NEU & OVP"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 16.0,
-     "envio": 0.0,
-     "total": 16.0,
-     "url": "https://www.ebay.de/itm/820535092721?_skw=lego+21586&hash=itembf0bb3e5f1%3Ag%3APn0AAeSwU7JrMkHz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Minecraft™ 21586 Blasser Garten *NEU & OVP*"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 17.99,
-     "envio": 3.0,
-     "total": 20.99,
-     "url": "https://www.ebay.de/itm/117491507411?_skw=lego+21586&hash=item1b5b0a20d3%3Ag%3ABE0AAeSwmZ5q4cFl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 21586 Blasser Garten"
-    }
-   ],
-   "u": "/de/set/21586-el-jardin-palido/",
-   "n": "The Pale Garden"
   },
   {
    "id": "21590",
@@ -5240,43 +5351,6 @@
    ],
    "u": "/de/set/43027-editions-football-vini-jr-fenomenos-del-futbol/",
    "n": " Vini Jr. – Football Highlights"
-  },
-  {
-   "id": "77071",
-   "set": "77071",
-   "nombre": "FORTNITE 77071: Llama de suministros",
-   "img": "https://media.game.es/COVERV2/3D_L/235/235935.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 19.0,
-     "envio": 12.49,
-     "total": 31.49,
-     "url": "https://www.ebay.de/itm/137752421841?_skw=lego+77071&hash=item2012af25d1%3Ag%3ANlkAAeSwmX1qnBum&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Fortnite  77071  Boîte Neuve Scellée"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 26.99,
-     "envio": 6.19,
-     "total": 33.18,
-     "url": "https://www.ebay.de/itm/157680555527?_skw=lego+77071&hash=item24b67e5607%3Ag%3ABS8AAeSw3NlpUCmr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Fortnite 77071 - Vorratslama von **NEU & OVP** "
-    },
-    {
-     "tienda": "ebay",
-     "precio": 27.0,
-     "envio": 6.19,
-     "total": 33.19,
-     "url": "https://www.ebay.de/itm/287220376806?_skw=lego+77071&hash=item42dfab24e6%3Ag%3AVrEAAeSwyc1pvaU8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "77071 Lego® Fortnite Vorratslama"
-    }
-   ],
-   "u": "/de/set/77071-llama-de-suministros/",
-   "n": "Supply Llama"
   },
   {
    "id": "40647",
@@ -8154,43 +8228,6 @@
    "n": "3 in 1 Wild Animals with Babies"
   },
   {
-   "id": "11394",
-   "set": "11394",
-   "nombre": "[PREVENTA] LEGO® 11394 Icons Cachorro de Bulldog Francés - Set de Construcción y Decoración 18+",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE2MTY1fGltYWdlL2pwZWd8YURsbUwyaGlaUzh6TVRjd01qZzNPRFk0TXpFMk5nfGZiMjhiZjY1YzgwYzliYjkyZWM4MzBhMDYxYTcyODdiOTlkZTU3NjY1N2I1OTM2MzRlZTk2NGQwOWMxMzUzZTg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 114.39,
-     "envio": 5.5,
-     "total": 119.89,
-     "url": "https://www.ebay.de/itm/198887430339?_skw=lego+11394&hash=item2e4e9d58c3%3Ag%3A5xgAAeSwEf5rK8uv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Icons 11394 Junge Französische Bulldogge NEU VVK"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 115.4,
-     "envio": 5.55,
-     "total": 120.95,
-     "url": "https://www.ebay.de/itm/327532492768?_skw=lego+11394&hash=item4c427537e0%3Ag%3A1uQAAeSwWMBrMpiP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® ICONS: 11394 Junge Französische Bulldogge ! NEU & OVP !"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 124.77,
-     "envio": 4.9,
-     "total": 129.67,
-     "url": "https://www.ebay.de/itm/860218258531?_skw=lego+11394&hash=itemc84900f463%3Ag%3Aw1wAAeSw8XZrGmdU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Junge Französische Bulldogge LEGO Icons 11394 N01/27 VVK"
-    }
-   ],
-   "u": "/de/set/11394-cachorro-de-bulldog-frances-set-de-construccion-y-decoracion-18/",
-   "n": "French Bulldog Puppy"
-  },
-  {
    "id": "31222",
    "set": "31222",
    "nombre": "[PREVENTA] LEGO® 31222 Art Vincent van Gogh - Almendro en flor - Set de construcción arte floral para adultos",
@@ -8374,43 +8411,6 @@
    ],
    "u": "/de/set/43314-diversion-en-el-castillo-magico-de-las-mascotas-juguete-para-con/",
    "n": "Cats and Dogs Magical Castle Fun"
-  },
-  {
-   "id": "43324",
-   "set": "43324",
-   "nombre": "[PREVENTA] LEGO® 43324 Disney La Dama y el Vagabundo - Set de Construcción Coleccionable para Fans Adultos",
-   "img": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE2MDIyfGltYWdlL2pwZWd8YUdGaUwyaGpZeTh6TVRjd01qY3lOVFk0T1RNM05BfDk2Mjc0NjczNjkxZGIzZDk2MWM4YjdjNTUzMmM0MTAwNzU4M2Y1ZjhiYmU4YWJjNjdiZTg3MjA1N2RiYmI5NTg",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 74.77,
-     "envio": 4.9,
-     "total": 79.67,
-     "url": "https://www.ebay.de/itm/137995766601?_skw=lego+43324&hash=item2021304b49%3Ag%3AivsAAeSw-RZrGxFd&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "Susi und Strolch LEGO Disney Classic 43324 N01/27 VVK"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 79.95,
-     "envio": 0.0,
-     "total": 79.95,
-     "url": "https://www.ebay.de/itm/206751225947?_skw=lego+43324&hash=item302355585b%3Ag%3AHbEAAeSwwTtrFczG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Disney Classic 43324 Susi und Strolch Vorbestellung"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 81.59,
-     "envio": 0.0,
-     "total": 81.59,
-     "url": "https://www.ebay.de/itm/377780418806?_skw=lego+43324&hash=item57f577b8f6%3Ag%3AV%7E4AAeSwt1drNrys&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 43324 Disney Susi und Strolch"
-    }
-   ],
-   "u": "/de/set/43324-la-dama-y-el-vagabundo-set-de-construccion-coleccionable-para-fa/",
-   "n": "Lady and the Tramp"
   },
   {
    "id": "60517",
@@ -8633,43 +8633,6 @@
    ],
    "u": "/de/set/60541-camion-de-desfile-de-bomberos-policia-y-construccion-de-vehiculo/",
    "n": "Fire, Police & Construction Parade Truck"
-  },
-  {
-   "id": "72060",
-   "set": "72060",
-   "nombre": "[PREVENTA] LEGO® 72060 Super Mario™: Mario de Fuego en el Castillo de Bowser - Juguetes para Mayores de 8 Años",
-   "img": "https://media.game.es/COVERV2/3D_L/269/269484.png",
-   "ofertas": [
-    {
-     "tienda": "ebay",
-     "precio": 39.5,
-     "envio": 6.19,
-     "total": 45.69,
-     "url": "https://www.ebay.de/itm/168956529675?_skw=lego+72060&hash=item2756980c0b%3Ag%3AgHgAAeSweYBrNC3C&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO 72060 I Super Mario I Feuer-Mario & Bowsers Festung I ohne Figuren!"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 46.45,
-     "envio": 12.62,
-     "total": 59.07,
-     "url": "https://www.ebay.de/itm/377761492927?_skw=lego+72060&hash=item57f456efbf%3Ag%3AuhkAAeSw2TxrLTge&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO Super Mario - Peach - 72060 Vorverkauf"
-    },
-    {
-     "tienda": "ebay",
-     "precio": 87.99,
-     "envio": 5.5,
-     "total": 93.49,
-     "url": "https://www.ebay.de/itm/206786823047?_skw=lego+72060&hash=item3025748387%3Ag%3AtlwAAeSwkHlrK8EY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
-     "stock": true,
-     "titulo": "LEGO® Super Mario™ 72060 Feuer-Mario & Bowsers Festung NEU VVK"
-    }
-   ],
-   "u": "/de/set/72060-super-mario-mario-de-fuego-en-el-castillo-de-bowser-juguetes-par/",
-   "n": "Fire Mario & Bowser's Castle"
   },
   {
    "id": "60521",
@@ -9641,9 +9604,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-131420.htm",
      "stock": true,
      "titulo": null
@@ -9814,6 +9777,43 @@
    "n": "Number Train - Learn To Count"
   },
   {
+   "id": "77071",
+   "set": "77071",
+   "nombre": "FORTNITE 77071: Llama de suministros",
+   "img": "https://img3.slatic.net/g/fb/kf/E558f1b40842a45dca5b192d73d9452f7s.png",
+   "ofertas": [
+    {
+     "tienda": "ebay",
+     "precio": 19.0,
+     "envio": 12.49,
+     "total": 31.49,
+     "url": "https://www.ebay.de/itm/137752421841?_skw=lego+77071&hash=item2012af25d1%3Ag%3ANlkAAeSwmX1qnBum&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO Fortnite  77071  Boîte Neuve Scellée"
+    },
+    {
+     "tienda": "ebay",
+     "precio": 26.99,
+     "envio": 6.19,
+     "total": 33.18,
+     "url": "https://www.ebay.de/itm/157680555527?_skw=lego+77071&hash=item24b67e5607%3Ag%3ABS8AAeSw3NlpUCmr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "LEGO® Fortnite 77071 - Vorratslama von **NEU & OVP** "
+    },
+    {
+     "tienda": "ebay",
+     "precio": 27.0,
+     "envio": 6.19,
+     "total": 33.19,
+     "url": "https://www.ebay.de/itm/287220376806?_skw=lego+77071&hash=item42dfab24e6%3Ag%3AVrEAAeSwyc1pvaU8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339264499&customid=bloquesde&toolid=10049",
+     "stock": true,
+     "titulo": "77071 Lego® Fortnite Vorratslama"
+    }
+   ],
+   "u": "/de/set/77071-llama-de-suministros/",
+   "n": "Supply Llama"
+  },
+  {
    "id": "42625",
    "set": "42625",
    "nombre": "Friends Puesto de Batidos de la Playa",
@@ -9881,9 +9881,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.99,
+     "precio": 50.99,
      "envio": 9.99,
-     "total": 59.98,
+     "total": 60.98,
      "url": "https://www.juguetilandia.de/produkt/x-136244.htm",
      "stock": true,
      "titulo": null
@@ -9901,9 +9901,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.99,
+     "precio": 50.99,
      "envio": 9.99,
-     "total": 59.98,
+     "total": 60.98,
      "url": "https://www.juguetilandia.de/produkt/x-137499.htm",
      "stock": true,
      "titulo": null
@@ -9981,9 +9981,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-132909.htm",
      "stock": true,
      "titulo": null
@@ -10121,9 +10121,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 14.99,
+     "precio": 15.5,
      "envio": 9.99,
-     "total": 24.98,
+     "total": 25.49,
      "url": "https://www.juguetilandia.de/produkt/x-137504.htm",
      "stock": true,
      "titulo": null
@@ -10281,9 +10281,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-129827.htm",
      "stock": true,
      "titulo": null
@@ -10321,9 +10321,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-135894.htm",
      "stock": true,
      "titulo": null
@@ -10421,9 +10421,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-135299.htm",
      "stock": true,
      "titulo": null
@@ -10441,9 +10441,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 39.99,
+     "precio": 40.5,
      "envio": 9.99,
-     "total": 49.98,
+     "total": 50.49,
      "url": "https://www.juguetilandia.de/produkt/x-136247.htm",
      "stock": true,
      "titulo": null
@@ -10461,9 +10461,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-136246.htm",
      "stock": true,
      "titulo": null
@@ -10481,9 +10481,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-129945.htm",
      "stock": true,
      "titulo": null
@@ -10501,9 +10501,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-131949.htm",
      "stock": true,
      "titulo": null
@@ -10521,9 +10521,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-135042.htm",
      "stock": true,
      "titulo": null
@@ -10541,9 +10541,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-135043.htm",
      "stock": true,
      "titulo": null
@@ -10561,9 +10561,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.99,
+     "precio": 50.99,
      "envio": 9.99,
-     "total": 59.98,
+     "total": 60.98,
      "url": "https://www.juguetilandia.de/produkt/x-135300.htm",
      "stock": true,
      "titulo": null
@@ -10601,9 +10601,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-135048.htm",
      "stock": true,
      "titulo": null
@@ -11601,9 +11601,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-135301.htm",
      "stock": true,
      "titulo": null
@@ -12381,9 +12381,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-137569.htm",
      "stock": true,
      "titulo": null
@@ -12401,9 +12401,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 45.5,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 55.49,
      "url": "https://www.juguetilandia.de/produkt/x-137572.htm",
      "stock": true,
      "titulo": null
@@ -12421,9 +12421,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-137803.htm",
      "stock": true,
      "titulo": null
@@ -12441,9 +12441,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-135811.htm",
      "stock": true,
      "titulo": null
@@ -12481,9 +12481,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-135813.htm",
      "stock": true,
      "titulo": null
@@ -12501,9 +12501,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-136188.htm",
      "stock": true,
      "titulo": null
@@ -12521,9 +12521,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-136311.htm",
      "stock": true,
      "titulo": null
@@ -12541,9 +12541,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-136310.htm",
      "stock": true,
      "titulo": null
@@ -12561,9 +12561,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-136187.htm",
      "stock": true,
      "titulo": null
@@ -12581,9 +12581,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-135893.htm",
      "stock": true,
      "titulo": null
@@ -12601,9 +12601,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-135814.htm",
      "stock": true,
      "titulo": null
@@ -13341,9 +13341,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-135298.htm",
      "stock": true,
      "titulo": null
@@ -13501,9 +13501,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-133265.htm",
      "stock": true,
      "titulo": null
@@ -13581,9 +13581,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-137516.htm",
      "stock": true,
      "titulo": null
@@ -13621,9 +13621,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 69.99,
+     "precio": 70.99,
      "envio": 9.99,
-     "total": 79.98,
+     "total": 80.98,
      "url": "https://www.juguetilandia.de/produkt/x-138365.htm",
      "stock": true,
      "titulo": null
@@ -13681,9 +13681,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 20.5,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 30.49,
      "url": "https://www.juguetilandia.de/produkt/x-136280.htm",
      "stock": true,
      "titulo": null
@@ -13701,9 +13701,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 49.99,
+     "precio": 50.99,
      "envio": 9.99,
-     "total": 59.98,
+     "total": 60.98,
      "url": "https://www.juguetilandia.de/produkt/x-136256.htm",
      "stock": true,
      "titulo": null
@@ -13881,9 +13881,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 20.5,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 30.49,
      "url": "https://www.juguetilandia.de/produkt/x-135344.htm",
      "stock": true,
      "titulo": null
@@ -13914,6 +13914,26 @@
    "n": "Ninjago Dragons Rising Kampf-Mech-Rüstung von Zane"
   },
   {
+   "id": "n:lego ninjago dragons rising coche de carreras con motor de carga manual de lloyd",
+   "set": null,
+   "nombre": "Ninjago Dragons Rising Coche de Carreras con Motor de Carga Manual de Lloyd",
+   "img": "https://cdn.juguetilandia.com/images/articulos/1999980259g00.jpg",
+   "ofertas": [
+    {
+     "tienda": "juguetilandia",
+     "precio": 25.5,
+     "envio": 9.99,
+     "total": 35.49,
+     "url": "https://www.juguetilandia.de/produkt/x-129884.htm",
+     "stock": true,
+     "titulo": null
+    }
+   ],
+   "nombre_pais": "Ninjago Dragons Rising Rennwagen mit Aufziehmotor von Lloyd",
+   "u": "/de/set/n-lego-ninjago-dragons-rising-coche-de-carreras-con-motor-de-carga-man/",
+   "n": "Ninjago Dragons Rising Rennwagen mit Aufziehmotor von Lloyd"
+  },
+  {
    "id": "n:lego ninjago dragons rising pack de combate meca drag n de lloyd",
    "set": null,
    "nombre": "Ninjago Dragons Rising Pack de Combate: Meca Dragón de Lloyd",
@@ -13921,9 +13941,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 9.99,
+     "precio": 10.5,
      "envio": 9.99,
-     "total": 19.98,
+     "total": 20.49,
      "url": "https://www.juguetilandia.de/produkt/x-136406.htm",
      "stock": true,
      "titulo": null
@@ -13941,9 +13961,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 99.99,
+     "precio": 101.99,
      "envio": 0.0,
-     "total": 99.99,
+     "total": 101.99,
      "url": "https://www.juguetilandia.de/produkt/x-135178.htm",
      "stock": true,
      "titulo": null
@@ -13981,9 +14001,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-136412.htm",
      "stock": true,
      "titulo": null
@@ -14081,9 +14101,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-137542.htm",
      "stock": true,
      "titulo": null
@@ -14101,9 +14121,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-137544.htm",
      "stock": true,
      "titulo": null
@@ -14141,9 +14161,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 99.99,
+     "precio": 101.99,
      "envio": 0.0,
-     "total": 99.99,
+     "total": 101.99,
      "url": "https://www.juguetilandia.de/produkt/x-137454.htm",
      "stock": true,
      "titulo": null
@@ -14161,9 +14181,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-137458.htm",
      "stock": true,
      "titulo": null
@@ -14181,9 +14201,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 69.95,
+     "precio": 70.99,
      "envio": 9.99,
-     "total": 79.94,
+     "total": 80.98,
      "url": "https://www.juguetilandia.de/produkt/x-137459.htm",
      "stock": true,
      "titulo": null
@@ -14541,9 +14561,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 64.99,
+     "precio": 65.99,
      "envio": 9.99,
-     "total": 74.98,
+     "total": 75.98,
      "url": "https://www.juguetilandia.de/produkt/x-135061.htm",
      "stock": true,
      "titulo": null
@@ -14561,9 +14581,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 44.99,
+     "precio": 45.99,
      "envio": 9.99,
-     "total": 54.98,
+     "total": 55.98,
      "url": "https://www.juguetilandia.de/produkt/x-135901.htm",
      "stock": true,
      "titulo": null
@@ -14601,9 +14621,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 39.99,
+     "precio": 40.99,
      "envio": 9.99,
-     "total": 49.98,
+     "total": 50.98,
      "url": "https://www.juguetilandia.de/produkt/x-135956.htm",
      "stock": true,
      "titulo": null
@@ -14621,9 +14641,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 59.99,
+     "precio": 60.99,
      "envio": 9.99,
-     "total": 69.98,
+     "total": 70.98,
      "url": "https://www.juguetilandia.de/produkt/x-137798.htm",
      "stock": true,
      "titulo": null
@@ -14641,9 +14661,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-131442.htm",
      "stock": true,
      "titulo": null
@@ -14661,9 +14681,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 69.99,
+     "precio": 70.99,
      "envio": 9.99,
-     "total": 79.98,
+     "total": 80.98,
      "url": "https://www.juguetilandia.de/produkt/x-129786.htm",
      "stock": true,
      "titulo": null
@@ -14701,9 +14721,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 64.99,
+     "precio": 65.99,
      "envio": 9.99,
-     "total": 74.98,
+     "total": 75.98,
      "url": "https://www.juguetilandia.de/produkt/x-132906.htm",
      "stock": true,
      "titulo": null
@@ -14721,9 +14741,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 79.99,
+     "precio": 80.99,
      "envio": 9.99,
-     "total": 89.98,
+     "total": 90.98,
      "url": "https://www.juguetilandia.de/produkt/x-135060.htm",
      "stock": true,
      "titulo": null
@@ -14741,9 +14761,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 89.99,
-     "envio": 9.99,
-     "total": 99.98,
+     "precio": 90.99,
+     "envio": 0.0,
+     "total": 90.99,
      "url": "https://www.juguetilandia.de/produkt/x-135062.htm",
      "stock": true,
      "titulo": null
@@ -14781,9 +14801,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 99.99,
+     "precio": 101.99,
      "envio": 0.0,
-     "total": 99.99,
+     "total": 101.99,
      "url": "https://www.juguetilandia.de/produkt/x-129771.htm",
      "stock": true,
      "titulo": null
@@ -14801,9 +14821,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 20.5,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 30.49,
      "url": "https://www.juguetilandia.de/produkt/x-135069.htm",
      "stock": true,
      "titulo": null
@@ -14821,9 +14841,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 69.99,
+     "precio": 70.99,
      "envio": 9.99,
-     "total": 79.98,
+     "total": 80.98,
      "url": "https://www.juguetilandia.de/produkt/x-131444.htm",
      "stock": true,
      "titulo": null
@@ -14841,9 +14861,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 14.99,
+     "precio": 15.5,
      "envio": 9.99,
-     "total": 24.98,
+     "total": 25.49,
      "url": "https://www.juguetilandia.de/produkt/x-131958.htm",
      "stock": true,
      "titulo": null
@@ -14861,9 +14881,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 14.99,
+     "precio": 15.5,
      "envio": 9.99,
-     "total": 24.98,
+     "total": 25.49,
      "url": "https://www.juguetilandia.de/produkt/x-135071.htm",
      "stock": true,
      "titulo": null
@@ -14901,9 +14921,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 9.99,
+     "precio": 10.5,
      "envio": 9.99,
-     "total": 19.98,
+     "total": 20.49,
      "url": "https://www.juguetilandia.de/produkt/x-135070.htm",
      "stock": true,
      "titulo": null
@@ -14921,9 +14941,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 74.99,
+     "precio": 75.99,
      "envio": 9.99,
-     "total": 84.98,
+     "total": 85.98,
      "url": "https://www.juguetilandia.de/produkt/x-135900.htm",
      "stock": true,
      "titulo": null
@@ -14941,9 +14961,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 69.99,
+     "precio": 70.99,
      "envio": 9.99,
-     "total": 79.98,
+     "total": 80.98,
      "url": "https://www.juguetilandia.de/produkt/x-132907.htm",
      "stock": true,
      "titulo": null
@@ -14981,9 +15001,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 19.99,
+     "precio": 20.5,
      "envio": 9.99,
-     "total": 29.98,
+     "total": 30.49,
      "url": "https://www.juguetilandia.de/produkt/x-135180.htm",
      "stock": true,
      "titulo": null
@@ -15021,9 +15041,9 @@
    "ofertas": [
     {
      "tienda": "juguetilandia",
-     "precio": 29.99,
+     "precio": 30.99,
      "envio": 9.99,
-     "total": 39.98,
+     "total": 40.98,
      "url": "https://www.juguetilandia.de/produkt/x-135075.htm",
      "stock": true,
      "titulo": null
