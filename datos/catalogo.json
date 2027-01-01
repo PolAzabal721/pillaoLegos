@@ -1,4466 +1,6 @@
 {
-"_t": 1798750834.107793,
+"_t": 1798837302.4232726,
 "sets": {
-"10342": {
-"nombre": "Pretty Pink Flower Bouquet",
-"tema": "Botanicals",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/10342-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 749,
-"edad": 18,
-"anio": 2025
-},
-"10343": {
-"nombre": "Mini Orchid",
-"tema": "Botanicals",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10343-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 274,
-"edad": 18,
-"anio": 2025
-},
-"10344": {
-"nombre": "Lucky Bamboo",
-"tema": "Botanicals",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10344-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 325,
-"edad": 18,
-"anio": 2025
-},
-"10345": {
-"nombre": "Flower Arrangement",
-"tema": "Botanicals",
-"pvp": 109.99,
-"img": "https://images.brickset.com/sets/images/10345-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1161,
-"edad": 18,
-"anio": 2025
-},
-"10347": {
-"nombre": "Petite Sunny Bouquet",
-"tema": "Botanicals",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10347-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 373,
-"edad": 9,
-"anio": 2025
-},
-"10348": {
-"nombre": "Japanese Maple Tree",
-"tema": "Botanicals",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/10348-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 474,
-"edad": 18,
-"anio": 2025
-},
-"10349": {
-"nombre": "Happy Plants",
-"tema": "Botanicals",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10349-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 217,
-"edad": 9,
-"anio": 2025
-},
-"10350": {
-"nombre": "Tudor Corner",
-"tema": "Icons",
-"pvp": 229.99,
-"img": "https://images.brickset.com/sets/images/10350-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 3266,
-"edad": 18,
-"anio": 2025
-},
-"10351": {
-"nombre": "Sherlock Holmes: Book Nook",
-"tema": "Icons",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/10351-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1359,
-"edad": 18,
-"anio": 2025
-},
-"10352": {
-"nombre": "The Simpsons: Krusty Burger",
-"tema": "Icons",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/10352-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 1635,
-"edad": 18,
-"anio": 2025
-},
-"10353": {
-"nombre": "Williams Racing FW14B & Nigel Mansell",
-"tema": "Icons",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/10353-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 799,
-"edad": 18,
-"anio": 2025
-},
-"10354": {
-"nombre": "The Lord of the Rings: The Shire",
-"tema": "Icons",
-"pvp": 269.99,
-"img": "https://images.brickset.com/sets/images/10354-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 2017,
-"edad": 18,
-"anio": 2025
-},
-"10355": {
-"nombre": "Blacktron Renegade",
-"tema": "Icons",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/10355-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 1151,
-"edad": 18,
-"anio": 2025
-},
-"10356": {
-"nombre": "Star Trek: U.S.S. Enterprise NCC-1701-D",
-"tema": "Icons",
-"pvp": 379.99,
-"img": "https://images.brickset.com/sets/images/10356-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 3600,
-"edad": 18,
-"anio": 2025
-},
-"10357": {
-"nombre": "Shelby Cobra 427 S/C",
-"tema": "Icons",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/10357-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1241,
-"edad": 18,
-"anio": 2025
-},
-"10358": {
-"nombre": "Transformers: Soundwave",
-"tema": "Icons",
-"pvp": 179.99,
-"img": "https://images.brickset.com/sets/images/10358-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 1505,
-"edad": 18,
-"anio": 2025
-},
-"10359": {
-"nombre": "Fountain Garden",
-"tema": "Icons",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/10359-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1302,
-"edad": 18,
-"anio": 2025
-},
-"10360": {
-"nombre": "Shuttle Carrier Aircraft",
-"tema": "Icons",
-"pvp": 229.99,
-"img": "https://images.brickset.com/sets/images/10360-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 2417,
-"edad": 18,
-"anio": 2025
-},
-"10361": {
-"nombre": "Holiday Express Train",
-"tema": "Icons",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/10361-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 956,
-"edad": 18,
-"anio": 2025
-},
-"10362": {
-"nombre": "French Café",
-"tema": "Icons",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/10362-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1101,
-"edad": 18,
-"anio": 2025
-},
-"10363": {
-"nombre": "Leonardo da Vinci's Flying Machine",
-"tema": "Icons",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/10363-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 493,
-"edad": 18,
-"anio": 2025
-},
-"10365": {
-"nombre": "Captain Jack Sparrow's Pirate Ship",
-"tema": "Icons",
-"pvp": 349.99,
-"img": "https://images.brickset.com/sets/images/10365-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 2862,
-"edad": 18,
-"anio": 2025
-},
-"10366": {
-"nombre": "Tropical Aquarium",
-"tema": "Icons",
-"pvp": 449.99,
-"img": "https://images.brickset.com/sets/images/10366-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 4154,
-"edad": 18,
-"anio": 2025
-},
-"10367": {
-"nombre": "The Lord of the Rings: Balrog Book Nook",
-"tema": "Icons",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/10367-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1201,
-"edad": 18,
-"anio": 2025
-},
-"10372": {
-"nombre": "Hibiscus",
-"tema": "Botanicals",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/10372-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 660,
-"edad": 18,
-"anio": 2025
-},
-"10373": {
-"nombre": "Mini Bonsai Trees",
-"tema": "Botanicals",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/10373-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 709,
-"edad": 18,
-"anio": 2025
-},
-"10374": {
-"nombre": "Bouquet of Pink Roses",
-"tema": "Botanicals",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/10374-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 789,
-"edad": 18,
-"anio": 2025
-},
-"10375": {
-"nombre": "How to Train Your Dragon: Toothless",
-"tema": "Icons",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/10375-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 784,
-"edad": 18,
-"anio": 2025
-},
-"10425": {
-"nombre": "Train Tunnel and Tracks",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10425-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 20,
-"edad": 2,
-"anio": 2025
-},
-"10426": {
-"nombre": "Train Bridge and Tracks",
-"tema": "Duplo",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/10426-1.jpg",
-"retirada": "2029-12-31",
-"piezas": 42,
-"edad": 2,
-"anio": 2025
-},
-"10427": {
-"nombre": "Interactive Adventure Train",
-"tema": "Duplo",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/10427-1.jpg",
-"retirada": "2030-12-31",
-"piezas": 57,
-"edad": 2,
-"anio": 2025
-},
-"10428": {
-"nombre": "Big Interactive Community Train",
-"tema": "Duplo",
-"pvp": 139.99,
-"img": "https://images.brickset.com/sets/images/10428-1.jpg",
-"retirada": "2030-12-31",
-"piezas": 103,
-"edad": 3,
-"anio": 2025
-},
-"10440": {
-"nombre": "Balancing & Stacking Tree",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10440-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 27,
-"edad": null,
-"anio": 2025
-},
-"10441": {
-"nombre": "Shape Sorter: Puppy House",
-"tema": "Duplo",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10441-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 17,
-"edad": null,
-"anio": 2025
-},
-"10442": {
-"nombre": "Wild Animal Families: Penguins & Lions",
-"tema": "Duplo",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/10442-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 10,
-"edad": 2,
-"anio": 2025
-},
-"10443": {
-"nombre": "First Time at the Airport",
-"tema": "Duplo",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10443-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 23,
-"edad": 2,
-"anio": 2025
-},
-"10444": {
-"nombre": "Creative Garden & Flowers",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10444-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 45,
-"edad": 2,
-"anio": 2025
-},
-"10445": {
-"nombre": "F1 Team Racing Cars & Drivers",
-"tema": "Duplo",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/10445-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 70,
-"edad": 2,
-"anio": 2025
-},
-"10446": {
-"nombre": "3in1 Wild Animal Families",
-"tema": "Duplo",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/10446-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 92,
-"edad": 2,
-"anio": 2025
-},
-"10447": {
-"nombre": "Ambulance Driver ",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10447-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 19,
-"edad": 2,
-"anio": 2025
-},
-"10448": {
-"nombre": "3in1 Animals on Wheels",
-"tema": "Duplo",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/10448-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 58,
-"edad": 2,
-"anio": 2025
-},
-"10449": {
-"nombre": "First Time: Visit with the Doctor ",
-"tema": "Duplo",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/10449-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 65,
-"edad": 2,
-"anio": 2025
-},
-"10450": {
-"nombre": "Hopsy's Castle Game",
-"tema": "Duplo",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/10450-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 47,
-"edad": 3,
-"anio": 2025
-},
-"10451": {
-"nombre": "3in1 Dinosaurs on Wheels",
-"tema": "Duplo",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/10451-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 108,
-"edad": 3,
-"anio": 2025
-},
-"10452": {
-"nombre": "Camping Trip",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10452-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 32,
-"edad": 2,
-"anio": 2025
-},
-"10453": {
-"nombre": "Funfair",
-"tema": "Duplo",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/10453-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 53,
-"edad": 2,
-"anio": 2025
-},
-"10454": {
-"nombre": "Mickey Mouse Clubhouse & Car ",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10454-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 27,
-"edad": 2,
-"anio": 2025
-},
-"10455": {
-"nombre": "Anna and Elsa's Frozen Castle Party",
-"tema": "Duplo",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/10455-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 54,
-"edad": 2,
-"anio": 2025
-},
-"10456": {
-"nombre": "McQueen's Visit to Doc's Garage",
-"tema": "Duplo",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10456-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 35,
-"edad": 2,
-"anio": 2025
-},
-"10457": {
-"nombre": "Winnie the Pooh's Birthday Party",
-"tema": "Duplo",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/10457-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 22,
-"edad": null,
-"anio": 2025
-},
-"10458": {
-"nombre": "Ice Cream Trip with Bluey",
-"tema": "Duplo",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/10458-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 22,
-"edad": 2,
-"anio": 2025
-},
-"10459": {
-"nombre": "Bluey's Family House with Memory Game",
-"tema": "Duplo",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/10459-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 83,
-"edad": 3,
-"anio": 2025
-},
-"10460": {
-"nombre": "Green Building Plate",
-"tema": "Duplo",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/10460-1.jpg",
-"retirada": null,
-"piezas": 1,
-"edad": null,
-"anio": 2025
-},
-"10461": {
-"nombre": "Grandpa Pig's Garden and Greenhouse",
-"tema": "Duplo",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/10461-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 102,
-"edad": 2,
-"anio": 2025
-},
-"11039": {
-"nombre": "Creative Food Friends",
-"tema": "Classic",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/11039-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 150,
-"edad": 4,
-"anio": 2025
-},
-"11040": {
-"nombre": "Magical Transparent Box",
-"tema": "Classic",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11040-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 340,
-"edad": 5,
-"anio": 2025
-},
-"11041": {
-"nombre": "Creative Dinosaurs",
-"tema": "Classic",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/11041-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 450,
-"edad": 5,
-"anio": 2025
-},
-"11042": {
-"nombre": "Creative Happy Box",
-"tema": "Classic",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/11042-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 680,
-"edad": 5,
-"anio": 2025
-},
-"11043": {
-"nombre": "Cool Creative Box",
-"tema": "Classic",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/11043-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 510,
-"edad": 5,
-"anio": 2025
-},
-"11044": {
-"nombre": "Creative Build-and-Play Box",
-"tema": "Classic",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/11044-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 750,
-"edad": 5,
-"anio": 2025
-},
-"11198": {
-"nombre": "Spin and Electro Dinosaur Vehicle Chase",
-"tema": "Marvel Super Heroes",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11198-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 124,
-"edad": 4,
-"anio": 2025
-},
-"11199": {
-"nombre": "Team Spidey Dino Crawler Rescue",
-"tema": "Marvel Super Heroes",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/11199-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 136,
-"edad": 4,
-"anio": 2025
-},
-"11200": {
-"nombre": "Spidey and Gobby's Raptor Battle at Tree House HQ",
-"tema": "Marvel Super Heroes",
-"pvp": 54.99,
-"img": "https://images.brickset.com/sets/images/11200-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 143,
-"edad": 4,
-"anio": 2025
-},
-"11201": {
-"nombre": "Playground Fun with Bluey and Chloe",
-"tema": "Bluey",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11201-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 104,
-"edad": 4,
-"anio": 2025
-},
-"11202": {
-"nombre": "Bluey's Beach & Family Car Trip",
-"tema": "Bluey",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/11202-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 133,
-"edad": 4,
-"anio": 2025
-},
-"11203": {
-"nombre": "Bluey's Family House",
-"tema": "Bluey",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/11203-1.jpg",
-"retirada": "2030-12-31",
-"piezas": 382,
-"edad": 4,
-"anio": 2025
-},
-"11204": {
-"nombre": "Mermaid Gabby's Aquarium Adventure",
-"tema": "Gabby's Dollhouse",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/11204-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 103,
-"edad": 4,
-"anio": 2025
-},
-"11205": {
-"nombre": "Sweet Treat Mountain & Kitty Garden",
-"tema": "Gabby's Dollhouse",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/11205-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 263,
-"edad": 4,
-"anio": 2025
-},
-"21062": {
-"nombre": "Trevi Fountain",
-"tema": "Architecture",
-"pvp": 159.99,
-"img": "https://images.brickset.com/sets/images/21062-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1880,
-"edad": 18,
-"anio": 2025
-},
-"21063": {
-"nombre": "Neuschwanstein Castle",
-"tema": "Architecture",
-"pvp": 269.99,
-"img": "https://images.brickset.com/sets/images/21063-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 3455,
-"edad": 18,
-"anio": 2025
-},
-"21266": {
-"nombre": "The Nether Lava Battle",
-"tema": "Minecraft",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/21266-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 99,
-"edad": 6,
-"anio": 2025
-},
-"21267": {
-"nombre": "The Illager Desert Patrol",
-"tema": "Minecraft",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/21267-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 105,
-"edad": 7,
-"anio": 2025
-},
-"21268": {
-"nombre": "The Baby Pig House",
-"tema": "Minecraft",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/21268-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 238,
-"edad": 7,
-"anio": 2025
-},
-"21269": {
-"nombre": "The Armadillo Mine Expedition",
-"tema": "Minecraft",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/21269-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 247,
-"edad": 8,
-"anio": 2025
-},
-"21270": {
-"nombre": "The Mooshroom House",
-"tema": "Minecraft",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/21270-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 500,
-"edad": 8,
-"anio": 2025
-},
-"21271": {
-"nombre": "The Trial Chamber",
-"tema": "Minecraft",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/21271-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 322,
-"edad": 8,
-"anio": 2025
-},
-"21272": {
-"nombre": "Woodland Mansion Fighting Ring",
-"tema": "Minecraft",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/21272-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 491,
-"edad": 10,
-"anio": 2025
-},
-"21273": {
-"nombre": "The Ghast Balloon Village Attack",
-"tema": "Minecraft",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/21273-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 555,
-"edad": 10,
-"anio": 2025
-},
-"21274": {
-"nombre": "The Warden Encounter",
-"tema": "Minecraft",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/21274-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 238,
-"edad": 7,
-"anio": 2025
-},
-"21275": {
-"nombre": "The TNT Jungle House",
-"tema": "Minecraft",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/21275-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 287,
-"edad": 8,
-"anio": 2025
-},
-"21276": {
-"nombre": "The Creeper",
-"tema": "Minecraft",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/21276-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 665,
-"edad": 10,
-"anio": 2025
-},
-"21277": {
-"nombre": "The Pickaxe Mine",
-"tema": "Minecraft",
-"pvp": 54.99,
-"img": "https://images.brickset.com/sets/images/21277-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 530,
-"edad": 8,
-"anio": 2025
-},
-"21278": {
-"nombre": "The Pillager Outpost and Ravager",
-"tema": "Minecraft",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/21278-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 665,
-"edad": 9,
-"anio": 2025
-},
-"21279": {
-"nombre": "The Enderman Tower",
-"tema": "Minecraft",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/21279-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 867,
-"edad": 9,
-"anio": 2025
-},
-"21280": {
-"nombre": "LEGO Minecraft Advent Calendar 2025",
-"tema": "Minecraft",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/21280-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 300,
-"edad": 7,
-"anio": 2025
-},
-"21282": {
-"nombre": "The Parrot Houses",
-"tema": "Minecraft",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/21282-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 535,
-"edad": 8,
-"anio": 2025
-},
-"21354": {
-"nombre": "Twilight The Cullen House",
-"tema": "Ideas",
-"pvp": 219.99,
-"img": "https://images.brickset.com/sets/images/21354-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 2001,
-"edad": 18,
-"anio": 2025
-},
-"21355": {
-"nombre": "The Evolution of STEM",
-"tema": "Ideas",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/21355-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 879,
-"edad": 18,
-"anio": 2025
-},
-"21356": {
-"nombre": "River Steamboat",
-"tema": "Ideas",
-"pvp": 329.99,
-"img": "https://images.brickset.com/sets/images/21356-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 4090,
-"edad": 18,
-"anio": 2025
-},
-"21357": {
-"nombre": "Disney Pixar Luxo Jr.",
-"tema": "Ideas",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/21357-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 613,
-"edad": 18,
-"anio": 2025
-},
-"21358": {
-"nombre": "Minifigure Vending Machine",
-"tema": "Ideas",
-"pvp": 169.99,
-"img": "https://images.brickset.com/sets/images/21358-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1343,
-"edad": 18,
-"anio": 2025
-},
-"21359": {
-"nombre": "Italian Riviera",
-"tema": "Ideas",
-"pvp": 279.99,
-"img": "https://images.brickset.com/sets/images/21359-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 3251,
-"edad": 18,
-"anio": 2025
-},
-"21360": {
-"nombre": "Willy Wonka & the Chocolate Factory",
-"tema": "Ideas",
-"pvp": 219.99,
-"img": "https://images.brickset.com/sets/images/21360-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 2025,
-"edad": 18,
-"anio": 2025
-},
-"21361": {
-"nombre": "Gremlins: Gizmo",
-"tema": "Ideas",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/21361-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1125,
-"edad": 18,
-"anio": 2025
-},
-"21362": {
-"nombre": "Mineral Collection",
-"tema": "Ideas",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/21362-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 880,
-"edad": 18,
-"anio": 2025
-},
-"21363": {
-"nombre": "The Goonies",
-"tema": "Ideas",
-"pvp": 299.99,
-"img": "https://images.brickset.com/sets/images/21363-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 2912,
-"edad": 18,
-"anio": 2025
-},
-"31159": {
-"nombre": "Surprising Spider",
-"tema": "Creator",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/31159-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 153,
-"edad": 7,
-"anio": 2025
-},
-"31160": {
-"nombre": "Race Plane",
-"tema": "Creator",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/31160-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 178,
-"edad": 7,
-"anio": 2025
-},
-"31161": {
-"nombre": "Medieval Dragon",
-"tema": "Creator",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/31161-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 715,
-"edad": 9,
-"anio": 2025
-},
-"31162": {
-"nombre": "Cute Bunny",
-"tema": "Creator",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/31162-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 326,
-"edad": 8,
-"anio": 2025
-},
-"31163": {
-"nombre": "Playful Cat",
-"tema": "Creator",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/31163-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 407,
-"edad": 8,
-"anio": 2025
-},
-"31164": {
-"nombre": "Space Robot",
-"tema": "Creator",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/31164-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 281,
-"edad": 8,
-"anio": 2025
-},
-"31165": {
-"nombre": "Panda Family",
-"tema": "Creator",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/31165-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 626,
-"edad": 8,
-"anio": 2025
-},
-"31166": {
-"nombre": "Beautiful Horse",
-"tema": "Creator",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/31166-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 685,
-"edad": 9,
-"anio": 2025
-},
-"31167": {
-"nombre": "Haunted Mansion",
-"tema": "Creator",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/31167-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 736,
-"edad": 9,
-"anio": 2025
-},
-"31168": {
-"nombre": "Medieval Horse Knight Castle",
-"tema": "Creator",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/31168-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 1371,
-"edad": 9,
-"anio": 2025
-},
-"31169": {
-"nombre": "Typewriter with Flowers",
-"tema": "Creator",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/31169-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 363,
-"edad": 8,
-"anio": 2025
-},
-"31170": {
-"nombre": "Pink Flamingo",
-"tema": "Creator",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/31170-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 288,
-"edad": 8,
-"anio": 2025
-},
-"31171": {
-"nombre": "Majestic Rhino",
-"tema": "Creator",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/31171-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 780,
-"edad": 9,
-"anio": 2025
-},
-"31172": {
-"nombre": "Record Player with Flowers",
-"tema": "Creator",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/31172-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 366,
-"edad": 8,
-"anio": 2025
-},
-"31173": {
-"nombre": "Tropical Toucan",
-"tema": "Creator",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/31173-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 225,
-"edad": 7,
-"anio": 2025
-},
-"31174": {
-"nombre": "Retro Telephone",
-"tema": "Creator",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/31174-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 383,
-"edad": 8,
-"anio": 2025
-},
-"31175": {
-"nombre": "Unicorn Castle",
-"tema": "Creator",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/31175-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 390,
-"edad": 8,
-"anio": 2025
-},
-"31214": {
-"nombre": "LOVE",
-"tema": "Art",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/31214-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 791,
-"edad": 18,
-"anio": 2025
-},
-"31215": {
-"nombre": "Vincent van Gogh – Sunflowers",
-"tema": "Art",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/31215-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 2615,
-"edad": 18,
-"anio": 2025
-},
-"31216": {
-"nombre": "Keith Haring - Dancing Figures",
-"tema": "Art",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/31216-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1773,
-"edad": 18,
-"anio": 2025
-},
-"31217": {
-"nombre": "Tiger",
-"tema": "Art",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/31217-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 744,
-"edad": 18,
-"anio": 2025
-},
-"40791": {
-"nombre": "The Goblet of Fire Figures",
-"tema": "BrickHeadz",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/40791-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 671,
-"edad": 10,
-"anio": 2025
-},
-"40792": {
-"nombre": "Dumbo",
-"tema": "BrickHeadz",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/40792-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 176,
-"edad": 10,
-"anio": 2025
-},
-"40793": {
-"nombre": "Tom & Jerry Figures",
-"tema": "BrickHeadz",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40793-1.jpg",
-"retirada": null,
-"piezas": 212,
-"edad": 10,
-"anio": 2025
-},
-"40794": {
-"nombre": "Elphaba & Glinda Figures",
-"tema": "BrickHeadz",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/40794-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 325,
-"edad": 10,
-"anio": 2025
-},
-"40795": {
-"nombre": "Luke Skywalker (Rebel Pilot)",
-"tema": "BrickHeadz",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/40795-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 138,
-"edad": 10,
-"anio": 2025
-},
-"40796": {
-"nombre": "Revenge of the Sith Heroes & Villains",
-"tema": "BrickHeadz",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/40796-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 656,
-"edad": 10,
-"anio": 2025
-},
-"40797": {
-"nombre": "Eeyore",
-"tema": "BrickHeadz",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/40797-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 156,
-"edad": 10,
-"anio": 2025
-},
-"40798": {
-"nombre": "Red Panda Mei",
-"tema": "BrickHeadz",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/40798-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 121,
-"edad": 10,
-"anio": 2025
-},
-"40799": {
-"nombre": "Monkey D. Luffy Figure",
-"tema": "BrickHeadz",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/40799-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 136,
-"edad": 10,
-"anio": 2025
-},
-"40800": {
-"nombre": "Buggy the Clown Figure",
-"tema": "BrickHeadz",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/40800-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 176,
-"edad": 10,
-"anio": 2025
-},
-"40801": {
-"nombre": "Mike, Dustin, Lucas and Will Figures",
-"tema": "BrickHeadz",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/40801-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 542,
-"edad": 10,
-"anio": 2025
-},
-"40802": {
-"nombre": "Luna Lovegood & Thestral Figures",
-"tema": "BrickHeadz",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/40802-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 292,
-"edad": 10,
-"anio": 2025
-},
-"40803": {
-"nombre": "Optimus Prime Robot & Vehicle",
-"tema": "BrickHeadz",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/40803-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 237,
-"edad": 10,
-"anio": 2025
-},
-"40804": {
-"nombre": "Bumblebee Robot & Vehicle",
-"tema": "BrickHeadz",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/40804-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 253,
-"edad": 10,
-"anio": 2025
-},
-"40805": {
-"nombre": "Arcade Machine",
-"tema": "Miscellaneous",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/40805-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 468,
-"edad": 12,
-"anio": 2025
-},
-"40806": {
-"nombre": "Gingerbread AT-AT Walker",
-"tema": "Star Wars",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/40806-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 697,
-"edad": 10,
-"anio": 2025
-},
-"40807": {
-"nombre": "Birthday Numbers",
-"tema": "Seasonal",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/40807-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 281,
-"edad": 6,
-"anio": 2025
-},
-"40808": {
-"nombre": "Easter Bunny and Chick Egg Hunt",
-"tema": "Seasonal",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/40808-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 140,
-"edad": 8,
-"anio": 2025
-},
-"40809": {
-"nombre": "Festive Gingerbread House",
-"tema": "Seasonal",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/40809-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 498,
-"edad": 10,
-"anio": 2025
-},
-"40811": {
-"nombre": "Altar of the Dead",
-"tema": "Seasonal",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40811-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 231,
-"edad": 9,
-"anio": 2025
-},
-"40812": {
-"nombre": "Snowman Ornaments",
-"tema": "Seasonal",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/40812-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 168,
-"edad": 6,
-"anio": 2025
-},
-"40813": {
-"nombre": "Lucky Cat",
-"tema": "Seasonal",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/40813-1.jpg",
-"retirada": null,
-"piezas": 280,
-"edad": 9,
-"anio": 2025
-},
-"40814": {
-"nombre": "Baby Elephant in the Sky",
-"tema": "Miscellaneous",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/40814-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 402,
-"edad": 18,
-"anio": 2025
-},
-"40815": {
-"nombre": "Birthday Party Cake",
-"tema": "Seasonal",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40815-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 219,
-"edad": 7,
-"anio": 2025
-},
-"40816": {
-"nombre": "Decorative Easter Egg",
-"tema": "Seasonal",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/40816-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 386,
-"edad": 9,
-"anio": 2025
-},
-"40817": {
-"nombre": "Yellow Travel Suitcase",
-"tema": "Miscellaneous",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40817-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 184,
-"edad": 7,
-"anio": 2025
-},
-"40818": {
-"nombre": "Italy Postcard",
-"tema": "Creator",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40818-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 189,
-"edad": 9,
-"anio": 2025
-},
-"40819": {
-"nombre": "Up-Scaled Racing Driver Minifigure",
-"tema": "Miscellaneous",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/40819-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 694,
-"edad": 10,
-"anio": 2025
-},
-"40820": {
-"nombre": "Up-Scaled Santa Minifigure",
-"tema": "Seasonal",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/40820-1.jpg",
-"retirada": null,
-"piezas": 761,
-"edad": 10,
-"anio": 2025
-},
-"40821": {
-"nombre": "Love Bears",
-"tema": "Seasonal",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40821-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 287,
-"edad": 9,
-"anio": 2025
-},
-"40822": {
-"nombre": "Jack-O'-Lantern Pickup Truck",
-"tema": "Seasonal",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/40822-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 177,
-"edad": 8,
-"anio": 2025
-},
-"40824": {
-"nombre": "Sweetheart Tweety Bird",
-"tema": "Seasonal",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/40824-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 412,
-"edad": 12,
-"anio": 2025
-},
-"40825": {
-"nombre": "Halloween Wreath",
-"tema": "Seasonal",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/40825-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 617,
-"edad": 12,
-"anio": 2025
-},
-"40884": {
-"nombre": "Drift & Raven",
-"tema": "BrickHeadz",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/40884-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 280,
-"edad": 10,
-"anio": 2025
-},
-"41843": {
-"nombre": "Family Christmas Tree Decoration",
-"tema": "Seasonal",
-"pvp": 299.99,
-"img": "https://images.brickset.com/sets/images/41843-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 3171,
-"edad": 9,
-"anio": 2025
-},
-"42197": {
-"nombre": "Backhoe Loader",
-"tema": "Technic",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/42197-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 104,
-"edad": 7,
-"anio": 2025
-},
-"42198": {
-"nombre": "Bush Plane",
-"tema": "Technic",
-"pvp": 27.99,
-"img": "https://images.brickset.com/sets/images/42198-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 333,
-"edad": 8,
-"anio": 2025
-},
-"42199": {
-"nombre": "Monster Jam DIGatron Pull-Back",
-"tema": "Technic",
-"pvp": 27.99,
-"img": "https://images.brickset.com/sets/images/42199-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 218,
-"edad": 7,
-"anio": 2025
-},
-"42200": {
-"nombre": "Monster Jam ThunderROARus Pull-Back",
-"tema": "Technic",
-"pvp": 27.99,
-"img": "https://images.brickset.com/sets/images/42200-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 232,
-"edad": 7,
-"anio": 2025
-},
-"42201": {
-"nombre": "Deep-Sea Research Submarine",
-"tema": "Technic",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/42201-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 413,
-"edad": 9,
-"anio": 2025
-},
-"42202": {
-"nombre": "Ducati Panigale V4 S",
-"tema": "Technic",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/42202-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1603,
-"edad": 18,
-"anio": 2025
-},
-"42203": {
-"nombre": "Tipping Dump Truck",
-"tema": "Technic",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/42203-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 462,
-"edad": 9,
-"anio": 2025
-},
-"42204": {
-"nombre": "Fast & Furious Toyota Supra MK4",
-"tema": "Technic",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42204-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 810,
-"edad": 9,
-"anio": 2025
-},
-"42205": {
-"nombre": "Chevrolet Corvette Stingray",
-"tema": "Technic",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42205-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 732,
-"edad": 9,
-"anio": 2025
-},
-"42206": {
-"nombre": "Oracle Red Bull Racing RB20 F1 Car",
-"tema": "Technic",
-"pvp": 229.99,
-"img": "https://images.brickset.com/sets/images/42206-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1639,
-"edad": 18,
-"anio": 2025
-},
-"42207": {
-"nombre": "Ferrari SF-24 F1 Car",
-"tema": "Technic",
-"pvp": 229.99,
-"img": "https://images.brickset.com/sets/images/42207-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1361,
-"edad": 18,
-"anio": 2025
-},
-"42208": {
-"nombre": "Aston Martin Valkyrie",
-"tema": "Technic",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42208-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 707,
-"edad": 9,
-"anio": 2025
-},
-"42209": {
-"nombre": "Volvo L120 Electric Wheel Loader",
-"tema": "Technic",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/42209-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 973,
-"edad": 9,
-"anio": 2025
-},
-"42210": {
-"nombre": "2 Fast 2 Furious Nissan Skyline GT-R (R34)",
-"tema": "Technic",
-"pvp": 139.99,
-"img": "https://images.brickset.com/sets/images/42210-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1410,
-"edad": 18,
-"anio": 2025
-},
-"42211": {
-"nombre": "Lunar Outpost Moon Rover",
-"tema": "Technic",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/42211-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1082,
-"edad": 10,
-"anio": 2025
-},
-"42212": {
-"nombre": "Ferrari FXX K",
-"tema": "Technic",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42212-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 897,
-"edad": 9,
-"anio": 2025
-},
-"42213": {
-"nombre": "Ford Bronco SUV",
-"tema": "Technic",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42213-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 943,
-"edad": 9,
-"anio": 2025
-},
-"42214": {
-"nombre": "Lamborghini Revuelto",
-"tema": "Technic",
-"pvp": 179.99,
-"img": "https://images.brickset.com/sets/images/42214-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1135,
-"edad": 10,
-"anio": 2025
-},
-"42215": {
-"nombre": "Volvo EC500 Hybrid Excavator",
-"tema": "Technic",
-"pvp": 399.99,
-"img": "https://images.brickset.com/sets/images/42215-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 2359,
-"edad": 18,
-"anio": 2025
-},
-"42217": {
-"nombre": "Chevrolet Corvette Stingray",
-"tema": "Technic",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42217-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 732,
-"edad": 9,
-"anio": 2025
-},
-"42640": {
-"nombre": "Guinea Pig Playground",
-"tema": "Friends",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/42640-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 86,
-"edad": 5,
-"anio": 2025
-},
-"42641": {
-"nombre": "Surfing Dogs and Scooter Adventure",
-"tema": "Friends",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/42641-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 113,
-"edad": 6,
-"anio": 2025
-},
-"42642": {
-"nombre": "Friendship Movie Night",
-"tema": "Friends",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/42642-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 154,
-"edad": 6,
-"anio": 2025
-},
-"42643": {
-"nombre": "Cotton Candy Stand and Scooter",
-"tema": "Friends",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/42643-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 110,
-"edad": 6,
-"anio": 2025
-},
-"42644": {
-"nombre": "Heartlake City Ice Cream Truck",
-"tema": "Friends",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/42644-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 92,
-"edad": 4,
-"anio": 2025
-},
-"42645": {
-"nombre": "Aliya's Baby Sister's Playroom",
-"tema": "Friends",
-"pvp": 17.99,
-"img": "https://images.brickset.com/sets/images/42645-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 125,
-"edad": 6,
-"anio": 2025
-},
-"42646": {
-"nombre": "Autumn's Room",
-"tema": "Friends",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/42646-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 222,
-"edad": 6,
-"anio": 2025
-},
-"42647": {
-"nombre": "Paisley's Room",
-"tema": "Friends",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/42647-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 199,
-"edad": 6,
-"anio": 2025
-},
-"42648": {
-"nombre": "Panda Sanctuary",
-"tema": "Friends",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/42648-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 243,
-"edad": 7,
-"anio": 2025
-},
-"42649": {
-"nombre": "Heartlake City Candy Store",
-"tema": "Friends",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/42649-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 376,
-"edad": 6,
-"anio": 2025
-},
-"42650": {
-"nombre": "Pet Accessories Shop",
-"tema": "Friends",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/42650-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 375,
-"edad": 6,
-"anio": 2025
-},
-"42651": {
-"nombre": "Horse and Pet Vet Clinic",
-"tema": "Friends",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/42651-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 428,
-"edad": 7,
-"anio": 2025
-},
-"42652": {
-"nombre": "Friendship Tree House Hangout",
-"tema": "Friends",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/42652-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 701,
-"edad": 8,
-"anio": 2025
-},
-"42653": {
-"nombre": "Music Shop & Apartment",
-"tema": "Friends",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/42653-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 483,
-"edad": 7,
-"anio": 2025
-},
-"42654": {
-"nombre": "Pony Ranch & Stable",
-"tema": "Friends",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/42654-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 727,
-"edad": 7,
-"anio": 2025
-},
-"42655": {
-"nombre": "Restaurant and Cooking School",
-"tema": "Friends",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/42655-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 896,
-"edad": 8,
-"anio": 2025
-},
-"42656": {
-"nombre": "Heartlake City Airport and Airplane",
-"tema": "Friends",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/42656-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 958,
-"edad": 8,
-"anio": 2025
-},
-"42658": {
-"nombre": "Unicorn & Flamingo Pool Party",
-"tema": "Friends",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/42658-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 99,
-"edad": 5,
-"anio": 2025
-},
-"42659": {
-"nombre": "Friendship Road-Trip Travel Car",
-"tema": "Friends",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/42659-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 220,
-"edad": 6,
-"anio": 2025
-},
-"42661": {
-"nombre": "Costume Party",
-"tema": "Friends",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/42661-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 261,
-"edad": 6,
-"anio": 2025
-},
-"42662": {
-"nombre": "Hair Salon and Accessories Store",
-"tema": "Friends",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/42662-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 347,
-"edad": 7,
-"anio": 2025
-},
-"42663": {
-"nombre": "Friendship Camper Van Adventure",
-"tema": "Friends",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/42663-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 778,
-"edad": 7,
-"anio": 2025
-},
-"42664": {
-"nombre": "Travel Boat Adventure",
-"tema": "Friends",
-"pvp": 74.99,
-"img": "https://images.brickset.com/sets/images/42664-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 685,
-"edad": 8,
-"anio": 2025
-},
-"42665": {
-"nombre": "Puppy Playground",
-"tema": "Friends",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/42665-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 66,
-"edad": 4,
-"anio": 2025
-},
-"42666": {
-"nombre": "Cat Birthday Party",
-"tema": "Friends",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/42666-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 321,
-"edad": 6,
-"anio": 2025
-},
-"42668": {
-"nombre": "LEGO Friends Advent Calendar 2025",
-"tema": "Friends",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/42668-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 237,
-"edad": 6,
-"anio": 2025
-},
-"42669": {
-"nombre": "Beekeepers' House and Flower Garden",
-"tema": "Friends",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/42669-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 1161,
-"edad": 12,
-"anio": 2025
-},
-"42670": {
-"nombre": "Heartlake City Apartments and Stores",
-"tema": "Friends",
-"pvp": 169.99,
-"img": "https://images.brickset.com/sets/images/42670-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 2040,
-"edad": 12,
-"anio": 2025
-},
-"42671": {
-"nombre": "Plant Café & Flower Shop",
-"tema": "Friends",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/42671-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1138,
-"edad": 9,
-"anio": 2025
-},
-"42672": {
-"nombre": "Creative Beach and Travel Suitcase",
-"tema": "Friends",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/42672-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 188,
-"edad": 5,
-"anio": 2025
-},
-"42673": {
-"nombre": "Family Vacation Beach Resort",
-"tema": "Friends",
-"pvp": 129.99,
-"img": "https://images.brickset.com/sets/images/42673-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1140,
-"edad": 8,
-"anio": 2025
-},
-"42674": {
-"nombre": "Comic Book and Game Store",
-"tema": "Friends",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/42674-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1005,
-"edad": 9,
-"anio": 2025
-},
-"43008": {
-"nombre": "Nike Dunk",
-"tema": "Nike",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/43008-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1180,
-"edad": 10,
-"anio": 2025
-},
-"43010": {
-"nombre": "Nike Slam Dunk",
-"tema": "Nike",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/43010-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 809,
-"edad": 10,
-"anio": 2025
-},
-"43021": {
-"nombre": "Nike Dunk Trickshot",
-"tema": "Nike",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/43021-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 454,
-"edad": 10,
-"anio": 2025
-},
-"43256": {
-"nombre": "Anna's Sleigh Adventure",
-"tema": "Disney",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/43256-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 192,
-"edad": 4,
-"anio": 2025
-},
-"43257": {
-"nombre": "Angel",
-"tema": "Disney",
-"pvp": 64.99,
-"img": "https://images.brickset.com/sets/images/43257-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 784,
-"edad": 9,
-"anio": 2025
-},
-"43258": {
-"nombre": "Kakamora Barge",
-"tema": "Disney",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/43258-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 572,
-"edad": 7,
-"anio": 2025
-},
-"43259": {
-"nombre": "Twirling Ariel",
-"tema": "Disney",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/43259-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 93,
-"edad": 5,
-"anio": 2025
-},
-"43260": {
-"nombre": "Moana's Island Fun",
-"tema": "Disney",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/43260-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 175,
-"edad": 5,
-"anio": 2025
-},
-"43261": {
-"nombre": "Encanto Mini House",
-"tema": "Disney",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/43261-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 186,
-"edad": 5,
-"anio": 2025
-},
-"43262": {
-"nombre": "Maleficent's and Cruella De Vil's Dresses",
-"tema": "Disney",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/43262-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 524,
-"edad": 9,
-"anio": 2025
-},
-"43263": {
-"nombre": "Beauty and the Beast Castle",
-"tema": "Disney",
-"pvp": 279.99,
-"img": "https://images.brickset.com/sets/images/43263-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 2916,
-"edad": 18,
-"anio": 2025
-},
-"43264": {
-"nombre": "Toy Story Celebration Train & RC Car",
-"tema": "Disney",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/43264-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 206,
-"edad": 4,
-"anio": 2025
-},
-"43265": {
-"nombre": "Arendelle Frozen Castle",
-"tema": "Disney",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/43265-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 177,
-"edad": 5,
-"anio": 2025
-},
-"43266": {
-"nombre": "Cinderella's Dress",
-"tema": "Disney",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/43266-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 474,
-"edad": 9,
-"anio": 2025
-},
-"43267": {
-"nombre": "Princess Castle & Royal Pets",
-"tema": "Disney",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/43267-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 787,
-"edad": 6,
-"anio": 2025
-},
-"43268": {
-"nombre": "Lilo and Stitch Beach House",
-"tema": "Disney",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/43268-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 834,
-"edad": 9,
-"anio": 2025
-},
-"43269": {
-"nombre": "101 Dalmatians Puppy",
-"tema": "Disney",
-"pvp": 139.99,
-"img": "https://images.brickset.com/sets/images/43269-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1722,
-"edad": 18,
-"anio": 2025
-},
-"43270": {
-"nombre": "Moana's Adventure Canoe",
-"tema": "Disney",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/43270-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 529,
-"edad": 6,
-"anio": 2025
-},
-"43271": {
-"nombre": "Lucky & Penny 101 Dalmatians Puppies",
-"tema": "Disney",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/43271-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 268,
-"edad": 6,
-"anio": 2025
-},
-"43272": {
-"nombre": "Heihei",
-"tema": "Disney",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/43272-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 566,
-"edad": 9,
-"anio": 2025
-},
-"43273": {
-"nombre": "LEGO Disney Advent Calendar 2025",
-"tema": "Disney",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/43273-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 231,
-"edad": 5,
-"anio": 2025
-},
-"43274": {
-"nombre": "Minnie's Pet Hotel",
-"tema": "Disney",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/43274-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 161,
-"edad": 4,
-"anio": 2025
-},
-"43275": {
-"nombre": "Cinderella's Castle & Horse Carriage",
-"tema": "Disney",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/43275-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 596,
-"edad": 6,
-"anio": 2025
-},
-"43277": {
-"nombre": "Cruella De Vil's Car",
-"tema": "Disney",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/43277-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 378,
-"edad": 9,
-"anio": 2025
-},
-"43278": {
-"nombre": "Mini Arendelle Castle & Elsa's Ice Palace",
-"tema": "Disney",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/43278-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 306,
-"edad": 5,
-"anio": 2025
-},
-"43279": {
-"nombre": "WALL-E and EVE",
-"tema": "Disney",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/43279-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 811,
-"edad": 18,
-"anio": 2025
-},
-"60442": {
-"nombre": "F1 Driver with McLaren Race Car",
-"tema": "City",
-"pvp": 12.99,
-"img": "https://images.brickset.com/sets/images/60442-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 86,
-"edad": 6,
-"anio": 2025
-},
-"60443": {
-"nombre": "F1 Pit Stop & Pit Crew with Ferrari Car",
-"tema": "City",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/60443-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 322,
-"edad": 6,
-"anio": 2025
-},
-"60444": {
-"nombre": "F1 Garage & Mercedes-AMG & Alpine Cars",
-"tema": "City",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/60444-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 678,
-"edad": 7,
-"anio": 2025
-},
-"60445": {
-"nombre": "F1 Truck with RB20 & AMR24 F1 Cars",
-"tema": "City",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/60445-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1086,
-"edad": 8,
-"anio": 2025
-},
-"60446": {
-"nombre": "Galactic Spaceship",
-"tema": "City",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/60446-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 717,
-"edad": 7,
-"anio": 2025
-},
-"60447": {
-"nombre": "Off-Road Mountain Truck",
-"tema": "City",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/60447-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 221,
-"edad": 6,
-"anio": 2025
-},
-"60448": {
-"nombre": "Sports Car",
-"tema": "City",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/60448-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 109,
-"edad": 5,
-"anio": 2025
-},
-"60449": {
-"nombre": "Off-Road Police Car Chase",
-"tema": "City",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/60449-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 467,
-"edad": 6,
-"anio": 2025
-},
-"60450": {
-"nombre": "Wheel Loader",
-"tema": "City",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/60450-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 81,
-"edad": 4,
-"anio": 2025
-},
-"60451": {
-"nombre": "Emergency Ambulance",
-"tema": "City",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/60451-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 184,
-"edad": 5,
-"anio": 2025
-},
-"60452": {
-"nombre": "Donut Truck",
-"tema": "City",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/60452-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 196,
-"edad": 5,
-"anio": 2025
-},
-"60453": {
-"nombre": "Lifeguard Truck",
-"tema": "City",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/60453-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 214,
-"edad": 6,
-"anio": 2025
-},
-"60454": {
-"nombre": "Holiday Camper Van",
-"tema": "City",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/60454-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 385,
-"edad": 6,
-"anio": 2025
-},
-"60455": {
-"nombre": "Police Motorcycle",
-"tema": "City",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/60455-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 65,
-"edad": 4,
-"anio": 2025
-},
-"60456": {
-"nombre": "Police Boat",
-"tema": "City",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/60456-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 264,
-"edad": 6,
-"anio": 2025
-},
-"60457": {
-"nombre": "Custom Police Garage",
-"tema": "City",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/60457-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 489,
-"edad": 6,
-"anio": 2025
-},
-"60458": {
-"nombre": "Pizza vs. Fire Truck Race Car Pack",
-"tema": "City",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/60458-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 70,
-"edad": 5,
-"anio": 2025
-},
-"60459": {
-"nombre": "Airplane vs. Hospital Bed Race Car Pack",
-"tema": "City",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/60459-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 70,
-"edad": 5,
-"anio": 2025
-},
-"60460": {
-"nombre": "No Limits: Race Car Ramp Track",
-"tema": "City",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/60460-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 436,
-"edad": 6,
-"anio": 2025
-},
-"60461": {
-"nombre": "Tractor with Trailer",
-"tema": "City",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/60461-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 116,
-"edad": 4,
-"anio": 2025
-},
-"60462": {
-"nombre": "Helicopter, Fire Truck & Submarine Remix",
-"tema": "City",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/60462-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 874,
-"edad": 7,
-"anio": 2025
-},
-"60463": {
-"nombre": "Fire Truck",
-"tema": "City",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/60463-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 82,
-"edad": 4,
-"anio": 2025
-},
-"60464": {
-"nombre": "F1 Williams Racing & Haas F1 Race Cars",
-"tema": "City",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/60464-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 92,
-"edad": 4,
-"anio": 2025
-},
-"60465": {
-"nombre": "Air Ambulance",
-"tema": "City",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/60465-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 403,
-"edad": 6,
-"anio": 2025
-},
-"60466": {
-"nombre": "Bulldozer",
-"tema": "City",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/60466-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 682,
-"edad": 8,
-"anio": 2025
-},
-"60467": {
-"nombre": "Tow Truck",
-"tema": "City",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/60467-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 793,
-"edad": 8,
-"anio": 2025
-},
-"60469": {
-"nombre": "Central Train Station",
-"tema": "City",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/60469-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 752,
-"edad": 7,
-"anio": 2025
-},
-"60470": {
-"nombre": "Explorer Train",
-"tema": "City",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/60470-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1517,
-"edad": 7,
-"anio": 2025
-},
-"60471": {
-"nombre": "Arctic Truck",
-"tema": "City",
-"pvp": 109.99,
-"img": "https://images.brickset.com/sets/images/60471-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1057,
-"edad": 8,
-"anio": 2025
-},
-"60472": {
-"nombre": "Scrapyard",
-"tema": "City",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/60472-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 871,
-"edad": 7,
-"anio": 2025
-},
-"60473": {
-"nombre": "The City Tower",
-"tema": "City",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/60473-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1941,
-"edad": 8,
-"anio": 2025
-},
-"60474": {
-"nombre": "F1 Grid with VCARB & Sauber Race Cars",
-"tema": "City",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/60474-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 313,
-"edad": 6,
-"anio": 2025
-},
-"60475": {
-"nombre": "LEGO City Advent Calendar 2025",
-"tema": "City",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/60475-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 186,
-"edad": 5,
-"anio": 2025
-},
-"71487": {
-"nombre": "Z-Blob's Robot and Vehicle Adventures",
-"tema": "Dreamzzz",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/71487-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 121,
-"edad": 7,
-"anio": 2025
-},
-"71488": {
-"nombre": "Bunchu's Creative Animal Adventures",
-"tema": "Dreamzzz",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/71488-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 143,
-"edad": 7,
-"anio": 2025
-},
-"71489": {
-"nombre": "Cooper's Gaming Controller Jet",
-"tema": "Dreamzzz",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/71489-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 266,
-"edad": 7,
-"anio": 2025
-},
-"71490": {
-"nombre": " Izzie and Bunchurro the Gaming Bunny",
-"tema": "Dreamzzz",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/71490-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 252,
-"edad": 7,
-"anio": 2025
-},
-"71491": {
-"nombre": "Mateo and the Z-Blob Action Race Car",
-"tema": "Dreamzzz",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/71491-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 485,
-"edad": 8,
-"anio": 2025
-},
-"71492": {
-"nombre": "Mateo's Fire Chameleon",
-"tema": "Dreamzzz",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/71492-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 443,
-"edad": 7,
-"anio": 2025
-},
-"71494": {
-"nombre": "Zoey's Time Owl",
-"tema": "Dreamzzz",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/71494-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 359,
-"edad": 8,
-"anio": 2025
-},
-"71495": {
-"nombre": "Mateo vs. Cyber Brain Mech",
-"tema": "Dreamzzz",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/71495-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 368,
-"edad": 8,
-"anio": 2025
-},
-"71497": {
-"nombre": "Cooper's Tiger Mech & Zero's Hot Rod Car",
-"tema": "Dreamzzz",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/71497-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 1006,
-"edad": 9,
-"anio": 2025
-},
-"71499": {
-"nombre": "Mateo's Spray Paint Truck",
-"tema": "Dreamzzz",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/71499-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 929,
-"edad": 9,
-"anio": 2025
-},
-"71500": {
-"nombre": "Nightmare Shark Submarine",
-"tema": "Dreamzzz",
-"pvp": 139.99,
-"img": "https://images.brickset.com/sets/images/71500-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1413,
-"edad": 9,
-"anio": 2025
-},
-"71823": {
-"nombre": "Kai's Dragon Spinjitzu Spinner",
-"tema": "Ninjago",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/71823-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 54,
-"edad": 6,
-"anio": 2025
-},
-"71824": {
-"nombre": "Sora's Dragon Spinjitzu Spinner",
-"tema": "Ninjago",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/71824-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 56,
-"edad": 6,
-"anio": 2025
-},
-"71826": {
-"nombre": "Dragon Spinjitzu Battle Pack",
-"tema": "Ninjago",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/71826-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 186,
-"edad": 6,
-"anio": 2025
-},
-"71827": {
-"nombre": "Zane's Battle Suit Mech",
-"tema": "Ninjago",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/71827-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 92,
-"edad": 6,
-"anio": 2025
-},
-"71828": {
-"nombre": "Lloyd's Pull-Back Race Car",
-"tema": "Ninjago",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/71828-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 181,
-"edad": 7,
-"anio": 2025
-},
-"71829": {
-"nombre": "Lloyd's Green Forest Dragon",
-"tema": "Ninjago",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/71829-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 128,
-"edad": 6,
-"anio": 2025
-},
-"71830": {
-"nombre": "Kai's Mech Storm Rider",
-"tema": "Ninjago",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/71830-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 333,
-"edad": 7,
-"anio": 2025
-},
-"71831": {
-"nombre": "Ninja Spinjitzu Temple",
-"tema": "Ninjago",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/71831-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 158,
-"edad": 4,
-"anio": 2025
-},
-"71832": {
-"nombre": "Thunderfang Dragon of Chaos",
-"tema": "Ninjago",
-"pvp": 74.99,
-"img": "https://images.brickset.com/sets/images/71832-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 668,
-"edad": 8,
-"anio": 2025
-},
-"71833": {
-"nombre": "Ras and Arin's Super Storm Jet",
-"tema": "Ninjago",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/71833-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 510,
-"edad": 8,
-"anio": 2025
-},
-"71834": {
-"nombre": "Zane's Ultra Combiner Mech",
-"tema": "Ninjago",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/71834-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1187,
-"edad": 9,
-"anio": 2025
-},
-"71836": {
-"nombre": "Arc Dragon of Focus",
-"tema": "Ninjago",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/71836-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 869,
-"edad": 9,
-"anio": 2025
-},
-"71837": {
-"nombre": "NINJAGO City Workshops",
-"tema": "Ninjago",
-"pvp": 249.99,
-"img": "https://images.brickset.com/sets/images/71837-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 3244,
-"edad": 14,
-"anio": 2025
-},
-"71838": {
-"nombre": "Kai's Motorcycle Speed Race",
-"tema": "Ninjago",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/71838-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 79,
-"edad": 6,
-"anio": 2025
-},
-"71839": {
-"nombre": "Arin's Spinjitzu Battle Mech",
-"tema": "Ninjago",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/71839-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 213,
-"edad": 7,
-"anio": 2025
-},
-"71840": {
-"nombre": "Rogue vs. Drix Race Car Duel",
-"tema": "Ninjago",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/71840-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 111,
-"edad": 4,
-"anio": 2025
-},
-"71841": {
-"nombre": "Dragonian Storm Village",
-"tema": "Ninjago",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/71841-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 305,
-"edad": 7,
-"anio": 2025
-},
-"71842": {
-"nombre": "Rontu the Master Dragon",
-"tema": "Ninjago",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/71842-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 381,
-"edad": 7,
-"anio": 2025
-},
-"71843": {
-"nombre": "Rogue's Mech Dragon Rider",
-"tema": "Ninjago",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/71843-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 584,
-"edad": 8,
-"anio": 2025
-},
-"71844": {
-"nombre": "Ninja Combat Vehicle",
-"tema": "Ninjago",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/71844-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 561,
-"edad": 8,
-"anio": 2025
-},
-"71845": {
-"nombre": "Lloyd's Jet Mech",
-"tema": "Ninjago",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/71845-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1112,
-"edad": 9,
-"anio": 2025
-},
-"71846": {
-"nombre": "The Fire Knight Mech",
-"tema": "Ninjago",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/71846-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 996,
-"edad": 14,
-"anio": 2025
-},
-"71847": {
-"nombre": "The Guardian Dragon",
-"tema": "Ninjago",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/71847-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1650,
-"edad": 14,
-"anio": 2025
-},
-"71848": {
-"nombre": "The Temple Bounty",
-"tema": "Ninjago",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/71848-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 2387,
-"edad": 14,
-"anio": 2025
-},
-"72031": {
-"nombre": "Yoshi Bike",
-"tema": "Super Mario",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/72031-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 133,
-"edad": 7,
-"anio": 2025
-},
-"72032": {
-"nombre": "Standard Kart",
-"tema": "Super Mario",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/72032-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 174,
-"edad": 7,
-"anio": 2025
-},
-"72033": {
-"nombre": "Donkey Kong & DK Jumbo",
-"tema": "Super Mario",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/72033-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 387,
-"edad": 8,
-"anio": 2025
-},
-"72034": {
-"nombre": "Baby Mario vs. Baby Luigi",
-"tema": "Super Mario",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/72034-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 321,
-"edad": 8,
-"anio": 2025
-},
-"72035": {
-"nombre": "Toad's Garage",
-"tema": "Super Mario",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/72035-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 390,
-"edad": 8,
-"anio": 2025
-},
-"72036": {
-"nombre": "Baby Peach & Grand Prix Set",
-"tema": "Super Mario",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/72036-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 823,
-"edad": 8,
-"anio": 2025
-},
-"72037": {
-"nombre": "Mario Kart - Mario & Standard Kart",
-"tema": "Super Mario",
-"pvp": 169.99,
-"img": "https://images.brickset.com/sets/images/72037-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1972,
-"edad": 18,
-"anio": 2025
-},
-"72038": {
-"nombre": "Wario & King Boo",
-"tema": "Super Mario",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/72038-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 512,
-"edad": 8,
-"anio": 2025
-},
-"72039": {
-"nombre": "Bowser's Castle",
-"tema": "Super Mario",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/72039-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1068,
-"edad": 9,
-"anio": 2025
-},
-"72040": {
-"nombre": "Captain Toad's Camp",
-"tema": "Super Mario",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/72040-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 159,
-"edad": 6,
-"anio": 2025
-},
-"72041": {
-"nombre": "Party at Toad's House",
-"tema": "Super Mario",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/72041-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 276,
-"edad": 7,
-"anio": 2025
-},
-"72042": {
-"nombre": "Prince Florian & Castle Bowser",
-"tema": "Super Mario",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/72042-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1251,
-"edad": 9,
-"anio": 2025
-},
-"72043": {
-"nombre": "Interactive LEGO Mario & Standard Kart",
-"tema": "Super Mario",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/72043-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 278,
-"edad": 7,
-"anio": 2025
-},
-"72044": {
-"nombre": "Piranha Plant Power-Up Pursuit",
-"tema": "Super Mario",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/72044-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 588,
-"edad": 8,
-"anio": 2025
-},
-"72045": {
-"nombre": "Shy Guy & P-Wing",
-"tema": "Super Mario",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/72045-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 249,
-"edad": 7,
-"anio": 2025
-},
-"72046": {
-"nombre": "Game Boy",
-"tema": "Super Mario",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/72046-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 421,
-"edad": 18,
-"anio": 2025
-},
-"75399": {
-"nombre": "Rebel U-wing Starfighter",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75399-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 594,
-"edad": 8,
-"anio": 2025
-},
-"75400": {
-"nombre": "Plo Koon's Jedi Starfighter Microfighter",
-"tema": "Star Wars",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/75400-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 89,
-"edad": 6,
-"anio": 2025
-},
-"75401": {
-"nombre": "Ahsoka's Jedi Interceptor",
-"tema": "Star Wars",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/75401-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 290,
-"edad": 8,
-"anio": 2025
-},
-"75402": {
-"nombre": "ARC-170 Starfighter",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75402-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 497,
-"edad": 9,
-"anio": 2025
-},
-"75403": {
-"nombre": "Grogu with Hover Pram",
-"tema": "Star Wars",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/75403-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1048,
-"edad": 10,
-"anio": 2025
-},
-"75404": {
-"nombre": "Acclamator-class Assault Ship",
-"tema": "Star Wars",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/75404-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 450,
-"edad": 18,
-"anio": 2025
-},
-"75405": {
-"nombre": "Home One Starcruiser",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75405-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 559,
-"edad": 18,
-"anio": 2025
-},
-"75406": {
-"nombre": "Kylo Ren's Command Shuttle",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75406-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 386,
-"edad": 18,
-"anio": 2025
-},
-"75407": {
-"nombre": "Brick-Built Star Wars Logo",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75407-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 700,
-"edad": 18,
-"anio": 2025
-},
-"75408": {
-"nombre": "Jango Fett Helmet",
-"tema": "Star Wars",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/75408-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 616,
-"edad": 18,
-"anio": 2025
-},
-"75409": {
-"nombre": "Jango Fett's Starship",
-"tema": "Star Wars",
-"pvp": 299.99,
-"img": "https://images.brickset.com/sets/images/75409-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 2970,
-"edad": 18,
-"anio": 2025
-},
-"75410": {
-"nombre": "Mando and Grogu's N-1 Starfighter",
-"tema": "Star Wars",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/75410-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 92,
-"edad": 4,
-"anio": 2025
-},
-"75411": {
-"nombre": "Darth Maul Mech",
-"tema": "Star Wars",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/75411-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 143,
-"edad": 6,
-"anio": 2025
-},
-"75412": {
-"nombre": "Death Trooper & Night Trooper Battle Pack",
-"tema": "Star Wars",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/75412-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 119,
-"edad": 6,
-"anio": 2025
-},
-"75413": {
-"nombre": "Republic Juggernaut",
-"tema": "Star Wars",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/75413-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 813,
-"edad": 9,
-"anio": 2025
-},
-"75414": {
-"nombre": "The Force Burner Snowspeeder",
-"tema": "Star Wars",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/75414-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 349,
-"edad": 7,
-"anio": 2025
-},
-"75415": {
-"nombre": "Kylo Ren Helmet",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75415-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 529,
-"edad": 18,
-"anio": 2025
-},
-"75416": {
-"nombre": "Chopper (C1-10P)",
-"tema": "Star Wars",
-"pvp": 109.99,
-"img": "https://images.brickset.com/sets/images/75416-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1039,
-"edad": 10,
-"anio": 2025
-},
-"75417": {
-"nombre": "AT-ST",
-"tema": "Star Wars",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/75417-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 1513,
-"edad": 18,
-"anio": 2025
-},
-"75418": {
-"nombre": "LEGO Star Wars Advent Calendar 2025",
-"tema": "Star Wars",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/75418-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 263,
-"edad": 6,
-"anio": 2025
-},
-"75419": {
-"nombre": "Death Star",
-"tema": "Star Wars",
-"pvp": 999.99,
-"img": "https://images.brickset.com/sets/images/75419-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 9023,
-"edad": 18,
-"anio": 2025
-},
-"75428": {
-"nombre": "Battle Droid with STAP",
-"tema": "Star Wars",
-"pvp": 129.99,
-"img": "https://images.brickset.com/sets/images/75428-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1088,
-"edad": 12,
-"anio": 2025
-},
-"75429": {
-"nombre": "AT-AT Driver Helmet",
-"tema": "Star Wars",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/75429-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 730,
-"edad": 18,
-"anio": 2025
-},
-"75430": {
-"nombre": "Wicket the Ewok",
-"tema": "Star Wars",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/75430-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1010,
-"edad": 12,
-"anio": 2025
-},
-"75431": {
-"nombre": "327th Star Corps Clone Troopers Battle Pack",
-"tema": "Star Wars",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/75431-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 258,
-"edad": 7,
-"anio": 2025
-},
-"75432": {
-"nombre": "V-19 Torrent Starfighter",
-"tema": "Star Wars",
-"pvp": 64.99,
-"img": "https://images.brickset.com/sets/images/75432-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 567,
-"edad": 9,
-"anio": 2025
-},
-"75433": {
-"nombre": "Jango Fett's Starship",
-"tema": "Star Wars",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75433-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 707,
-"edad": 9,
-"anio": 2025
-},
-"75434": {
-"nombre": "K-2SO",
-"tema": "Star Wars",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/75434-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 845,
-"edad": 10,
-"anio": 2025
-},
-"75435": {
-"nombre": "Battle of Felucia Separatist MTT",
-"tema": "Star Wars",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/75435-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 976,
-"edad": 9,
-"anio": 2025
-},
-"75636": {
-"nombre": "Windmill Village Hut",
-"tema": "One Piece",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/75636-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 299,
-"edad": 8,
-"anio": 2025
-},
-"75637": {
-"nombre": "Buggy the Clown's Circus Tent",
-"tema": "One Piece",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/75637-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 573,
-"edad": 8,
-"anio": 2025
-},
-"75638": {
-"nombre": "Battle at Arlong Park",
-"tema": "One Piece",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/75638-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 926,
-"edad": 9,
-"anio": 2025
-},
-"75639": {
-"nombre": "The Going Merry Pirate Ship",
-"tema": "One Piece",
-"pvp": 129.99,
-"img": "https://images.brickset.com/sets/images/75639-1.jpg",
-"retirada": "2028-12-31",
-"piezas": 1376,
-"edad": 10,
-"anio": 2025
-},
-"75640": {
-"nombre": "The Baratie Floating Restaurant",
-"tema": "One Piece",
-"pvp": 299.99,
-"img": "https://images.brickset.com/sets/images/75640-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 3402,
-"edad": 18,
-"anio": 2025
-},
-"75685": {
-"nombre": "Emerald City Wall Art",
-"tema": "Wicked",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/75685-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1518,
-"edad": 18,
-"anio": 2025
-},
-"75687": {
-"nombre": "Elphaba's Retreat",
-"tema": "Wicked",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/75687-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 228,
-"edad": 7,
-"anio": 2025
-},
-"75688": {
-"nombre": "Glinda's Wedding Day",
-"tema": "Wicked",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/75688-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 476,
-"edad": 8,
-"anio": 2025
-},
-"75689": {
-"nombre": "Emerald City & Kiamo Ko Castle",
-"tema": "Wicked",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/75689-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 860,
-"edad": 9,
-"anio": 2025
-},
-"75690": {
-"nombre": "Glinda & Elphaba Visit Munchkinland",
-"tema": "Wicked",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/75690-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 744,
-"edad": 9,
-"anio": 2025
-},
-"75691": {
-"nombre": "Glinda & Elphaba Bookends",
-"tema": "Wicked",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/75691-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 1327,
-"edad": 18,
-"anio": 2025
-},
-"76300": {
-"nombre": "Arkham Asylum",
-"tema": "DC Comics Super Heroes",
-"pvp": 299.99,
-"img": "https://images.brickset.com/sets/images/76300-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 2953,
-"edad": 18,
-"anio": 2025
-},
-"76301": {
-"nombre": "Batman & Batmobile vs. Mr. Freeze",
-"tema": "DC Comics Super Heroes",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/76301-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 63,
-"edad": 4,
-"anio": 2025
-},
-"76302": {
-"nombre": "Superman Mech vs. Lex Luthor",
-"tema": "DC Comics Super Heroes",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/76302-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 120,
-"edad": 6,
-"anio": 2025
-},
-"76303": {
-"nombre": "Batman Tumbler vs. Two-Face & The Joker",
-"tema": "DC Comics Super Heroes",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/76303-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 429,
-"edad": 8,
-"anio": 2025
-},
-"76304": {
-"nombre": "Batman Forever Batmobile",
-"tema": "DC Comics Super Heroes",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76304-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 909,
-"edad": 12,
-"anio": 2025
-},
-"76307": {
-"nombre": "Iron Man Mech vs. Ultron",
-"tema": "Marvel Super Heroes",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/76307-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 101,
-"edad": 6,
-"anio": 2025
-},
-"76308": {
-"nombre": "Spider-Man Mech vs. Anti-Venom",
-"tema": "Marvel Super Heroes",
-"pvp": 14.99,
-"img": "https://images.brickset.com/sets/images/76308-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 107,
-"edad": 6,
-"anio": 2025
-},
-"76309": {
-"nombre": "Spider-Man vs. Venom Muscle Car",
-"tema": "Marvel Super Heroes",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/76309-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 254,
-"edad": 7,
-"anio": 2025
-},
-"76310": {
-"nombre": "Iron Man Car & Black Panther vs. Red Hulk",
-"tema": "Marvel Super Heroes",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/76310-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 295,
-"edad": 7,
-"anio": 2025
-},
-"76311": {
-"nombre": "Miles Morales vs. the Spot",
-"tema": "Marvel Super Heroes",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76311-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 375,
-"edad": 9,
-"anio": 2025
-},
-"76312": {
-"nombre": "The Hulk Truck vs. Thanos",
-"tema": "Marvel Super Heroes",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/76312-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 229,
-"edad": 7,
-"anio": 2025
-},
-"76313": {
-"nombre": "MARVEL Logo",
-"tema": "Marvel Super Heroes",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76313-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 931,
-"edad": 12,
-"anio": 2025
-},
-"76314": {
-"nombre": "Captain America: Civil War Battle",
-"tema": "Marvel Super Heroes",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76314-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 736,
-"edad": 10,
-"anio": 2025
-},
-"76315": {
-"nombre": "Iron Man's Laboratory: Hall of Armor",
-"tema": "Marvel Super Heroes",
-"pvp": 54.99,
-"img": "https://images.brickset.com/sets/images/76315-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 384,
-"edad": 8,
-"anio": 2025
-},
-"76316": {
-"nombre": "Fantastic Four vs. Galactus Construction Figure",
-"tema": "Marvel Super Heroes",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/76316-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 427,
-"edad": 9,
-"anio": 2025
-},
-"76317": {
-"nombre": "Peter Parker's Apartment",
-"tema": "Marvel Super Heroes",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76317-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 394,
-"edad": 8,
-"anio": 2025
-},
-"76319": {
-"nombre": "Captain America vs. Thanos",
-"tema": "Marvel Super Heroes",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/76319-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 107,
-"edad": 4,
-"anio": 2025
-},
-"76320": {
-"nombre": "Iron Man & War Machine vs. Hammer Drones",
-"tema": "Marvel Super Heroes",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/76320-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 204,
-"edad": 7,
-"anio": 2025
-},
-"76321": {
-"nombre": "Spider-Man vs. Doc Ock Subway Train Scene",
-"tema": "Marvel Super Heroes",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76321-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 393,
-"edad": 9,
-"anio": 2025
-},
-"76322": {
-"nombre": "Avengers: Endgame Thor vs. Chitauri",
-"tema": "Marvel Super Heroes",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76322-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 373,
-"edad": 8,
-"anio": 2025
-},
-"76323": {
-"nombre": "Avengers: Endgame Final Battle",
-"tema": "Marvel Super Heroes",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76323-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 621,
-"edad": 10,
-"anio": 2025
-},
-"76324": {
-"nombre": "Spider-Man vs. Oscorp",
-"tema": "Marvel Super Heroes",
-"pvp": 129.99,
-"img": "https://images.brickset.com/sets/images/76324-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 808,
-"edad": 10,
-"anio": 2025
-},
-"76325": {
-"nombre": "Avengers: Age of Ultron Quinjet",
-"tema": "Marvel Super Heroes",
-"pvp": 119.99,
-"img": "https://images.brickset.com/sets/images/76325-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1131,
-"edad": 12,
-"anio": 2025
-},
-"76326": {
-"nombre": "Iron Spider-Man Bust",
-"tema": "Marvel Super Heroes",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/76326-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 379,
-"edad": 18,
-"anio": 2025
-},
-"76327": {
-"nombre": "Iron Man MK4 Bust",
-"tema": "Marvel Super Heroes",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/76327-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 436,
-"edad": 18,
-"anio": 2025
-},
-"76329": {
-"nombre": "Miles Morales' Mask",
-"tema": "Marvel Super Heroes",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/76329-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 487,
-"edad": 18,
-"anio": 2025
-},
-"76441": {
-"nombre": "Hogwarts Castle: Dueling Club",
-"tema": "Harry Potter",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/76441-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 158,
-"edad": 8,
-"anio": 2025
-},
-"76442": {
-"nombre": "Hogwarts Castle: Charms Class",
-"tema": "Harry Potter",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/76442-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 204,
-"edad": 8,
-"anio": 2025
-},
-"76443": {
-"nombre": "Hagrid & Harry's Motorcycle Ride",
-"tema": "Harry Potter",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76443-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 617,
-"edad": 9,
-"anio": 2025
-},
-"76444": {
-"nombre": "Diagon Alley Wizarding Shops",
-"tema": "Harry Potter",
-"pvp": 199.99,
-"img": "https://images.brickset.com/sets/images/76444-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 2750,
-"edad": 18,
-"anio": 2025
-},
-"76445": {
-"nombre": "Hogwarts Castle: Herbology Class",
-"tema": "Harry Potter",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76445-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 390,
-"edad": 8,
-"anio": 2025
-},
-"76446": {
-"nombre": "Knight Bus Adventure",
-"tema": "Harry Potter",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76446-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 499,
-"edad": 8,
-"anio": 2025
-},
-"76447": {
-"nombre": "Hogwarts Castle: Flying Lessons",
-"tema": "Harry Potter",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/76447-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 651,
-"edad": 9,
-"anio": 2025
-},
-"76448": {
-"nombre": "Fawkes: Dumbledore's Phoenix",
-"tema": "Harry Potter",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/76448-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 299,
-"edad": 8,
-"anio": 2025
-},
-"76449": {
-"nombre": "Chomping Monster Book of Monsters",
-"tema": "Harry Potter",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/76449-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 518,
-"edad": 9,
-"anio": 2025
-},
-"76450": {
-"nombre": "Book Nook: Hogwarts Express",
-"tema": "Harry Potter",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76450-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 832,
-"edad": 10,
-"anio": 2025
-},
-"76451": {
-"nombre": "Privet Drive: Aunt Marge's Visit",
-"tema": "Harry Potter",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/76451-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 639,
-"edad": 8,
-"anio": 2025
-},
-"76452": {
-"nombre": "Quality Quidditch Supplies & Ice Cream Parlour",
-"tema": "Harry Potter",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76452-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 795,
-"edad": 8,
-"anio": 2025
-},
-"76453": {
-"nombre": "Malfoy Manor",
-"tema": "Harry Potter",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/76453-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 1601,
-"edad": 10,
-"anio": 2025
-},
-"76454": {
-"nombre": "Hogwarts Castle: The Main Tower",
-"tema": "Harry Potter",
-"pvp": 249.99,
-"img": "https://images.brickset.com/sets/images/76454-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 2135,
-"edad": 10,
-"anio": 2025
-},
-"76456": {
-"nombre": "LEGO Harry Potter Advent Calendar 2025",
-"tema": "Harry Potter",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/76456-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 278,
-"edad": 7,
-"anio": 2025
-},
-"76457": {
-"nombre": "Hogsmeade Village - Collectors' Edition",
-"tema": "Harry Potter",
-"pvp": 379.99,
-"img": "https://images.brickset.com/sets/images/76457-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 3228,
-"edad": 18,
-"anio": 2025
-},
-"76458": {
-"nombre": "Thestral Family",
-"tema": "Harry Potter",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/76458-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 548,
-"edad": 10,
-"anio": 2025
-},
-"76784": {
-"nombre": "Black Dahlia Flower",
-"tema": "Wednesday",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/76784-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 358,
-"edad": 9,
-"anio": 2025
-},
-"76785": {
-"nombre": "Thing's Apartment",
-"tema": "Wednesday",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/76785-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 828,
-"edad": 12,
-"anio": 2025
-},
-"76786": {
-"nombre": "Morticia's Cottage",
-"tema": "Wednesday",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76786-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1002,
-"edad": 10,
-"anio": 2025
-},
-"76967": {
-"nombre": "Little Eatie: T. rex",
-"tema": "Jurassic World",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/76967-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 317,
-"edad": 7,
-"anio": 2025
-},
-"76968": {
-"nombre": "Dinosaur Fossils: Tyrannosaurus rex",
-"tema": "Jurassic World",
-"pvp": 249.99,
-"img": "https://images.brickset.com/sets/images/76968-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 3145,
-"edad": 18,
-"anio": 2025
-},
-"76969": {
-"nombre": "Dinosaur Fossils: Triceratops Skull",
-"tema": "Jurassic World",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/76969-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 468,
-"edad": 9,
-"anio": 2025
-},
-"76970": {
-"nombre": "Baby Dinosaur Dolores: Aquilops",
-"tema": "Jurassic World",
-"pvp": 24.99,
-"img": "https://images.brickset.com/sets/images/76970-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 339,
-"edad": 7,
-"anio": 2025
-},
-"76972": {
-"nombre": "Raptor Off-Road Escape",
-"tema": "Jurassic World",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/76972-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 285,
-"edad": 6,
-"anio": 2025
-},
-"76973": {
-"nombre": "Raptor & Titanosaurus Tracking Mission",
-"tema": "Jurassic World",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/76973-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 582,
-"edad": 7,
-"anio": 2025
-},
-"76974": {
-"nombre": "Brick-Built Mosasaurus Boat Mission",
-"tema": "Jurassic World",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/76974-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 858,
-"edad": 9,
-"anio": 2025
-},
-"76975": {
-"nombre": "T. rex River Escape",
-"tema": "Jurassic World",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/76975-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 199,
-"edad": 5,
-"anio": 2025
-},
-"76976": {
-"nombre": "Spinosaurus & Quetzalcoatlus Air Mission",
-"tema": "Jurassic World",
-"pvp": 149.99,
-"img": "https://images.brickset.com/sets/images/76976-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 984,
-"edad": 8,
-"anio": 2025
-},
-"77001": {
-"nombre": "Sonic's Campfire Clash",
-"tema": "Sonic the Hedgehog",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/77001-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 177,
-"edad": 7,
-"anio": 2025
-},
-"77002": {
-"nombre": "Cyclone vs. Metal Sonic",
-"tema": "Sonic the Hedgehog",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/77002-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 290,
-"edad": 8,
-"anio": 2025
-},
-"77003": {
-"nombre": "Super Shadow vs. Biolizard",
-"tema": "Sonic the Hedgehog",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/77003-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 419,
-"edad": 9,
-"anio": 2025
-},
-"77005": {
-"nombre": "Knuckles vs. Dr. Eggman Egg Crusher Mech",
-"tema": "Sonic the Hedgehog",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/77005-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 350,
-"edad": 8,
-"anio": 2025
-},
-"77006": {
-"nombre": "Team Sonic Command Truck",
-"tema": "Sonic the Hedgehog",
-"pvp": 69.99,
-"img": "https://images.brickset.com/sets/images/77006-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 747,
-"edad": 8,
-"anio": 2025
-},
-"77037": {
-"nombre": "Aloy & Varl vs. Shell-Walker & Sawtooth",
-"tema": "Horizon",
-"pvp": 44.99,
-"img": "https://images.brickset.com/sets/images/77037-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 768,
-"edad": 9,
-"anio": 2025
-},
-"77053": {
-"nombre": "Stargazing with Celeste",
-"tema": "Animal Crossing",
-"pvp": 9.99,
-"img": "https://images.brickset.com/sets/images/77053-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 78,
-"edad": 6,
-"anio": 2025
-},
-"77054": {
-"nombre": "Leif's Caravan & Garden Shop",
-"tema": "Animal Crossing",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/77054-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 263,
-"edad": 7,
-"anio": 2025
-},
-"77055": {
-"nombre": "Able Sisters Clothing Shop",
-"tema": "Animal Crossing",
-"pvp": 39.99,
-"img": "https://images.brickset.com/sets/images/77055-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 322,
-"edad": 6,
-"anio": 2025
-},
-"77056": {
-"nombre": "Blathers's Museum Collection",
-"tema": "Animal Crossing",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/77056-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 543,
-"edad": 7,
-"anio": 2025
-},
-"77057": {
-"nombre": "Creative Houses: Seasons of Fun",
-"tema": "Animal Crossing",
-"pvp": 89.99,
-"img": "https://images.brickset.com/sets/images/77057-1.jpg",
-"retirada": "2026-07-31",
-"piezas": 814,
-"edad": 7,
-"anio": 2025
-},
-"77058": {
-"nombre": "Goldie's Cosy House",
-"tema": "Animal Crossing",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/77058-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 149,
-"edad": 6,
-"anio": 2025
-},
-"77075": {
-"nombre": "Peely & Sparkplug's Camp",
-"tema": "Fortnite",
-"pvp": 19.99,
-"img": "https://images.brickset.com/sets/images/77075-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 250,
-"edad": 7,
-"anio": 2025
-},
-"77076": {
-"nombre": "Durrr Burger Restaurant",
-"tema": "Fortnite",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/77076-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 546,
-"edad": 10,
-"anio": 2025
-},
-"77077": {
-"nombre": "Klombo",
-"tema": "Fortnite",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/77077-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 1084,
-"edad": 10,
-"anio": 2025
-},
-"77078": {
-"nombre": "Mecha Team Leader",
-"tema": "Fortnite",
-"pvp": 229.99,
-"img": "https://images.brickset.com/sets/images/77078-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 2503,
-"edad": 18,
-"anio": 2025
-},
-"77237": {
-"nombre": "Dodge Challenger SRT Hellcat",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77237-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 390,
-"edad": 9,
-"anio": 2025
-},
-"77238": {
-"nombre": "Lamborghini Revuelto & Lamborghini Huracán STO",
-"tema": "Speed Champions",
-"pvp": 49.99,
-"img": "https://images.brickset.com/sets/images/77238-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 607,
-"edad": 10,
-"anio": 2025
-},
-"77239": {
-"nombre": "Porsche 911 GT3 RS",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77239-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 348,
-"edad": 9,
-"anio": 2025
-},
-"77240": {
-"nombre": "Bugatti Centodieci",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77240-1.jpg",
-"retirada": "2027-07-31",
-"piezas": 291,
-"edad": 9,
-"anio": 2025
-},
-"77241": {
-"nombre": "2 Fast 2 Furious Honda S2000",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77241-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 300,
-"edad": 9,
-"anio": 2025
-},
-"77242": {
-"nombre": "Ferrari SF-24",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77242-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 275,
-"edad": 10,
-"anio": 2025
-},
-"77243": {
-"nombre": "Oracle Red Bull Racing RB20",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77243-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 251,
-"edad": 18,
-"anio": 2025
-},
-"77244": {
-"nombre": "Mercedes-AMG PETRONAS F1 Team W15 E Performance",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77244-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 267,
-"edad": 10,
-"anio": 2025
-},
-"77245": {
-"nombre": "Aston Martin Aramco F1 AMR24",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77245-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 269,
-"edad": 10,
-"anio": 2025
-},
-"77246": {
-"nombre": "Visa Cash App VCARB 01",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77246-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 248,
-"edad": 18,
-"anio": 2025
-},
-"77247": {
-"nombre": "KICK Sauber F1 Team C44",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77247-1.jpg",
-"retirada": "2025-12-31",
-"piezas": 259,
-"edad": 10,
-"anio": 2025
-},
-"77248": {
-"nombre": "BWT Alpine F1 Team A524",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77248-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 258,
-"edad": 10,
-"anio": 2025
-},
-"77249": {
-"nombre": "Williams Racing FW46",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77249-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 263,
-"edad": 10,
-"anio": 2025
-},
-"77250": {
-"nombre": "MoneyGram Haas F1 Team VF-24",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77250-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 242,
-"edad": 10,
-"anio": 2025
-},
-"77251": {
-"nombre": "McLaren F1 Team MCL38",
-"tema": "Speed Champions",
-"pvp": 26.99,
-"img": "https://images.brickset.com/sets/images/77251-1.jpg",
-"retirada": "2026-12-31",
-"piezas": 269,
-"edad": 10,
-"anio": 2025
-},
-"80065": {
-"nombre": "Erlang's Celestial Mech",
-"tema": "Monkie Kid",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/80065-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 806,
-"edad": 9,
-"anio": 2025
-},
-"80066": {
-"nombre": "Mythical Creature Qilin",
-"tema": "Monkie Kid",
-"pvp": 59.99,
-"img": "https://images.brickset.com/sets/images/80066-1.jpg",
-"retirada": "2027-12-31",
-"piezas": 791,
-"edad": 9,
-"anio": 2025
-},
-"80116": {
-"nombre": "Trotting Lantern",
-"tema": "Seasonal",
-"pvp": 99.99,
-"img": "https://images.brickset.com/sets/images/80116-1.jpg",
-"retirada": null,
-"piezas": 1295,
-"edad": 9,
-"anio": 2025
-},
-"80117": {
-"nombre": "Good Fortune",
-"tema": "Seasonal",
-"pvp": 79.99,
-"img": "https://images.brickset.com/sets/images/80117-1.jpg",
-"retirada": null,
-"piezas": 1021,
-"edad": 9,
-"anio": 2025
-},
-"88020": {
-"nombre": "USB Power Adapter",
-"tema": "Powered Up",
-"pvp": 34.99,
-"img": "https://images.brickset.com/sets/images/88020-1.jpg",
-"retirada": null,
-"piezas": 1,
-"edad": 7,
-"anio": 2025
-},
-"88021": {
-"nombre": "Rechargeable Battery",
-"tema": "Powered Up",
-"pvp": 29.99,
-"img": "https://images.brickset.com/sets/images/88021-1.jpg",
-"retirada": null,
-"piezas": 3,
-"edad": 7,
-"anio": 2025
-},
 "10371": {
 "nombre": "Cosy Plants",
 "tema": "Botanicals",
@@ -9130,6 +4670,1786 @@
 "piezas": 1530,
 "edad": 9,
 "anio": 2026
+},
+"11046": {
+"nombre": "Creative Flower Garden with Animals",
+"tema": "Classic",
+"pvp": 24.99,
+"img": "https://images.brickset.com/sets/images/11046-1.jpg",
+"retirada": null,
+"piezas": 333,
+"edad": 4,
+"anio": 2027
+},
+"11088": {
+"nombre": "Princess Belle in the Enchanted Castle",
+"tema": "Duplo",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/11088-1.jpg",
+"retirada": null,
+"piezas": 40,
+"edad": 2,
+"anio": 2027
+},
+"11091": {
+"nombre": "Baby Farm Animal Nursery",
+"tema": "Duplo",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/11091-1.jpg",
+"retirada": null,
+"piezas": 15,
+"edad": 2,
+"anio": 2027
+},
+"11092": {
+"nombre": "Fire Station and Fire Truck with Ladder",
+"tema": "Duplo",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/11092-1.jpg",
+"retirada": null,
+"piezas": 80,
+"edad": 2,
+"anio": 2027
+},
+"11093": {
+"nombre": "F1 LEGO Racing F1 ACADEMY Race Cars",
+"tema": "Duplo",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/11093-1.jpg",
+"retirada": null,
+"piezas": 25,
+"edad": 2,
+"anio": 2027
+},
+"11094": {
+"nombre": "Farm Animals at the Barn with Tractor",
+"tema": "Duplo",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/11094-1.jpg",
+"retirada": null,
+"piezas": 47,
+"edad": 2,
+"anio": 2027
+},
+"11096": {
+"nombre": "3 in 1 Wild Animals with Babies",
+"tema": "Duplo",
+"pvp": 69.99,
+"img": "https://images.brickset.com/sets/images/11096-1.jpg",
+"retirada": null,
+"piezas": 61,
+"edad": 2,
+"anio": 2027
+},
+"11098": {
+"nombre": "Hopsy Stacking Counting Tower",
+"tema": "Duplo",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/11098-1.jpg",
+"retirada": null,
+"piezas": 21,
+"edad": null,
+"anio": 2027
+},
+"11100": {
+"nombre": "Bath Time Fun Animals in Floating Rings",
+"tema": "Duplo",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/11100-1.jpg",
+"retirada": null,
+"piezas": 16,
+"edad": null,
+"anio": 2027
+},
+"11102": {
+"nombre": "Airport First Time Flying on an Airplane",
+"tema": "Duplo",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/11102-1.jpg",
+"retirada": null,
+"piezas": 23,
+"edad": 2,
+"anio": 2027
+},
+"11222": {
+"nombre": "Spidey Monster Truck vs. Green Goblin",
+"tema": "Marvel Super Heroes",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/11222-1.jpg",
+"retirada": null,
+"piezas": 86,
+"edad": 4,
+"anio": 2027
+},
+"11223": {
+"nombre": "Spidey Helicopter, Hulk & Electro's Car",
+"tema": "Marvel Super Heroes",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/11223-1.jpg",
+"retirada": null,
+"piezas": 114,
+"edad": 4,
+"anio": 2027
+},
+"11227": {
+"nombre": "Gabby's Dollhouse and Doozie's Doghouse",
+"tema": "Gabby's Dollhouse",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/11227-1.jpg",
+"retirada": null,
+"piezas": 133,
+"edad": 4,
+"anio": 2027
+},
+"11229": {
+"nombre": "Creative Flowers",
+"tema": "Classic",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/11229-1.jpg",
+"retirada": null,
+"piezas": 117,
+"edad": 4,
+"anio": 2027
+},
+"11391": {
+"nombre": "Clock Tower",
+"tema": "Icons",
+"pvp": 249.99,
+"img": "https://images.brickset.com/sets/images/11391-1.jpg",
+"retirada": null,
+"piezas": 3264,
+"edad": 18,
+"anio": 2027
+},
+"11392": {
+"nombre": "Dune: Shai-Hulud - Sandworm of Arrakis",
+"tema": "Icons",
+"pvp": 149.99,
+"img": "https://images.brickset.com/sets/images/11392-1.jpg",
+"retirada": null,
+"piezas": 1837,
+"edad": 18,
+"anio": 2027
+},
+"11394": {
+"nombre": "French Bulldog Puppy",
+"tema": "Icons",
+"pvp": 129.99,
+"img": "https://images.brickset.com/sets/images/11394-1.jpg",
+"retirada": null,
+"piezas": 1417,
+"edad": 18,
+"anio": 2027
+},
+"11515": {
+"nombre": "Peony Bouquet",
+"tema": "Botanicals",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/11515-1.jpg",
+"retirada": null,
+"piezas": 633,
+"edad": 18,
+"anio": 2027
+},
+"11516": {
+"nombre": "Cherry Blossom Branches",
+"tema": "Botanicals",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/11516-1.jpg",
+"retirada": null,
+"piezas": 405,
+"edad": 18,
+"anio": 2027
+},
+"11518": {
+"nombre": "Lovely Plants",
+"tema": "Botanicals",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/11518-1.jpg",
+"retirada": null,
+"piezas": 274,
+"edad": 9,
+"anio": 2027
+},
+"11519": {
+"nombre": "Wild Orchid",
+"tema": "Botanicals",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/11519-1.jpg",
+"retirada": null,
+"piezas": 606,
+"edad": 18,
+"anio": 2027
+},
+"11522": {
+"nombre": "Perfectly Pastel Flower Bouquet",
+"tema": "Botanicals",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/11522-1.jpg",
+"retirada": null,
+"piezas": 650,
+"edad": 18,
+"anio": 2027
+},
+"11532": {
+"nombre": "Buttercup Flowers",
+"tema": "Botanicals",
+"pvp": 4.99,
+"img": "https://images.brickset.com/sets/images/11532-1.jpg",
+"retirada": null,
+"piezas": 78,
+"edad": 8,
+"anio": 2027
+},
+"11533": {
+"nombre": "Malva Flowers",
+"tema": "Botanicals",
+"pvp": 4.99,
+"img": "https://images.brickset.com/sets/images/11533-1.jpg",
+"retirada": null,
+"piezas": 56,
+"edad": 8,
+"anio": 2027
+},
+"11534": {
+"nombre": "Bluebell Flowers",
+"tema": "Botanicals",
+"pvp": 4.99,
+"img": "https://images.brickset.com/sets/images/11534-1.jpg",
+"retirada": null,
+"piezas": 57,
+"edad": 8,
+"anio": 2027
+},
+"11535": {
+"nombre": "Sweet Pea Flowers",
+"tema": "Botanicals",
+"pvp": 4.99,
+"img": "https://images.brickset.com/sets/images/11535-1.jpg",
+"retirada": null,
+"piezas": 69,
+"edad": 8,
+"anio": 2027
+},
+"11536": {
+"nombre": "Nasturtium Flowers",
+"tema": "Botanicals",
+"pvp": 4.99,
+"img": "https://images.brickset.com/sets/images/11536-1.jpg",
+"retirada": null,
+"piezas": 75,
+"edad": 8,
+"anio": 2027
+},
+"11537": {
+"nombre": "Chicory Flowers",
+"tema": "Botanicals",
+"pvp": 4.99,
+"img": "https://images.brickset.com/sets/images/11537-1.jpg",
+"retirada": null,
+"piezas": 73,
+"edad": 8,
+"anio": 2027
+},
+"21599": {
+"nombre": "The Forest Attack",
+"tema": "Minecraft",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/21599-1.jpg",
+"retirada": null,
+"piezas": 66,
+"edad": 6,
+"anio": 2027
+},
+"21600": {
+"nombre": " The Jungle Fort Skeleton Attack",
+"tema": "Minecraft",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/21600-1.jpg",
+"retirada": null,
+"piezas": 175,
+"edad": 7,
+"anio": 2027
+},
+"21601": {
+"nombre": "The Baby Wolf House",
+"tema": "Minecraft",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/21601-1.jpg",
+"retirada": null,
+"piezas": 205,
+"edad": 7,
+"anio": 2027
+},
+"21602": {
+"nombre": "The Blaze Battle Arena",
+"tema": "Minecraft",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/21602-1.jpg",
+"retirada": null,
+"piezas": 182,
+"edad": 7,
+"anio": 2027
+},
+"21603": {
+"nombre": "The Mineshaft Cave Expedition",
+"tema": "Minecraft",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/21603-1.jpg",
+"retirada": null,
+"piezas": 347,
+"edad": 8,
+"anio": 2027
+},
+"21604": {
+"nombre": "The Pig",
+"tema": "Minecraft",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/21604-1.jpg",
+"retirada": null,
+"piezas": 397,
+"edad": 10,
+"anio": 2027
+},
+"21605": {
+"nombre": "The Nether Fortress",
+"tema": "Minecraft",
+"pvp": 49.99,
+"img": "https://images.brickset.com/sets/images/21605-1.jpg",
+"retirada": null,
+"piezas": 433,
+"edad": 8,
+"anio": 2027
+},
+"21606": {
+"nombre": "The Castle Joust",
+"tema": "Minecraft",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/21606-1.jpg",
+"retirada": null,
+"piezas": 442,
+"edad": 8,
+"anio": 2027
+},
+"31222": {
+"nombre": "Vincent van Gogh - Almond Blossom",
+"tema": "Art",
+"pvp": 219.99,
+"img": "https://images.brickset.com/sets/images/31222-1.jpg",
+"retirada": null,
+"piezas": 2903,
+"edad": 18,
+"anio": 2027
+},
+"31395": {
+"nombre": "Baby Penguins",
+"tema": "Creator",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/31395-1.jpg",
+"retirada": null,
+"piezas": 190,
+"edad": 7,
+"anio": 2027
+},
+"31396": {
+"nombre": "Magical Mermaid",
+"tema": "Creator",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/31396-1.jpg",
+"retirada": null,
+"piezas": 245,
+"edad": 7,
+"anio": 2027
+},
+"31397": {
+"nombre": "Bento Box",
+"tema": "Creator",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/31397-1.jpg",
+"retirada": null,
+"piezas": 274,
+"edad": 7,
+"anio": 2027
+},
+"31398": {
+"nombre": "Mecha Super Robot",
+"tema": "Creator",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/31398-1.jpg",
+"retirada": null,
+"piezas": 222,
+"edad": 8,
+"anio": 2027
+},
+"31399": {
+"nombre": "Micro Cyber Spaceship",
+"tema": "Creator",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/31399-1.jpg",
+"retirada": null,
+"piezas": 126,
+"edad": 8,
+"anio": 2027
+},
+"31400": {
+"nombre": "Playful Bunny",
+"tema": "Creator",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/31400-1.jpg",
+"retirada": null,
+"piezas": 244,
+"edad": 8,
+"anio": 2027
+},
+"31401": {
+"nombre": "Tropical Macaw Parrot",
+"tema": "Creator",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/31401-1.jpg",
+"retirada": null,
+"piezas": 326,
+"edad": 8,
+"anio": 2027
+},
+"31403": {
+"nombre": "Cool Skateboard Deck Art",
+"tema": "Creator",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/31403-1.jpg",
+"retirada": null,
+"piezas": 244,
+"edad": 8,
+"anio": 2027
+},
+"31404": {
+"nombre": "Beautiful Pink Guitar",
+"tema": "Creator",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/31404-1.jpg",
+"retirada": null,
+"piezas": 394,
+"edad": 8,
+"anio": 2027
+},
+"31411": {
+"nombre": "Beautiful Butterflies with a Flower",
+"tema": "Creator",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/31411-1.jpg",
+"retirada": null,
+"piezas": 231,
+"edad": 8,
+"anio": 2027
+},
+"34101": {
+"nombre": "Melodii - Music Unicorn",
+"tema": "Cutelings",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/34101-1.jpg",
+"retirada": null,
+"piezas": 146,
+"edad": 5,
+"anio": 2027
+},
+"34102": {
+"nombre": "Sunnii - Flower Bunny",
+"tema": "Cutelings",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/34102-1.jpg",
+"retirada": null,
+"piezas": 146,
+"edad": 5,
+"anio": 2027
+},
+"34103": {
+"nombre": "Charlii - Trendy Cat",
+"tema": "Cutelings",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/34103-1.jpg",
+"retirada": null,
+"piezas": 135,
+"edad": 5,
+"anio": 2027
+},
+"34104": {
+"nombre": "Swiftii - Adventure Puppy",
+"tema": "Cutelings",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/34104-1.jpg",
+"retirada": null,
+"piezas": 137,
+"edad": 5,
+"anio": 2027
+},
+"34105": {
+"nombre": "Yummii - Picnic Panda",
+"tema": "Cutelings",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/34105-1.jpg",
+"retirada": null,
+"piezas": 139,
+"edad": 5,
+"anio": 2027
+},
+"34106": {
+"nombre": "Spriinkles - Birthday Party Elephant",
+"tema": "Cutelings",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/34106-1.jpg",
+"retirada": null,
+"piezas": 149,
+"edad": 5,
+"anio": 2027
+},
+"40976": {
+"nombre": "Prosperity Lion",
+"tema": "Seasonal",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/40976-1.jpg",
+"retirada": null,
+"piezas": 411,
+"edad": 9,
+"anio": 2027
+},
+"40977": {
+"nombre": "Hearts of Love",
+"tema": "Seasonal",
+"pvp": 12.99,
+"img": "https://images.brickset.com/sets/images/40977-1.jpg",
+"retirada": null,
+"piezas": 158,
+"edad": 9,
+"anio": 2027
+},
+"40992": {
+"nombre": "Harry, Draco & Hagrid Figures",
+"tema": "BrickHeadz",
+"pvp": 24.99,
+"img": "https://images.brickset.com/sets/images/40992-1.jpg",
+"retirada": null,
+"piezas": 380,
+"edad": 10,
+"anio": 2027
+},
+"40993": {
+"nombre": "Hula Stitch & Experiment 626",
+"tema": "BrickHeadz",
+"pvp": 24.99,
+"img": "https://images.brickset.com/sets/images/40993-1.jpg",
+"retirada": null,
+"piezas": 333,
+"edad": 10,
+"anio": 2027
+},
+"40994": {
+"nombre": "Batman Figures 10th Anniversary",
+"tema": "BrickHeadz",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/40994-1.jpg",
+"retirada": null,
+"piezas": 482,
+"edad": 10,
+"anio": 2027
+},
+"40995": {
+"nombre": "The Lord of the Rings: Heroes & Villains Figures",
+"tema": "BrickHeadz",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/40995-1.jpg",
+"retirada": null,
+"piezas": 530,
+"edad": 10,
+"anio": 2027
+},
+"42244": {
+"nombre": "Dune Buggy",
+"tema": "Technic",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/42244-1.jpg",
+"retirada": null,
+"piezas": 113,
+"edad": 7,
+"anio": 2027
+},
+"42245": {
+"nombre": "Blue Helicopter",
+"tema": "Technic",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/42245-1.jpg",
+"retirada": null,
+"piezas": 133,
+"edad": 7,
+"anio": 2027
+},
+"42246": {
+"nombre": "Monster Jam Classroom Crusher",
+"tema": "Technic",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/42246-1.jpg",
+"retirada": null,
+"piezas": 320,
+"edad": 7,
+"anio": 2027
+},
+"42247": {
+"nombre": "Monster Jam DinoSPIKE",
+"tema": "Technic",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/42247-1.jpg",
+"retirada": null,
+"piezas": 249,
+"edad": 7,
+"anio": 2027
+},
+"42248": {
+"nombre": "Ferrari F80",
+"tema": "Technic",
+"pvp": 269.99,
+"img": "https://images.brickset.com/sets/images/42248-1.jpg",
+"retirada": null,
+"piezas": 2689,
+"edad": 18,
+"anio": 2027
+},
+"42249": {
+"nombre": "Monster Jam Grave Digger Wheelie",
+"tema": "Technic",
+"pvp": 49.99,
+"img": "https://images.brickset.com/sets/images/42249-1.jpg",
+"retirada": null,
+"piezas": 410,
+"edad": 9,
+"anio": 2027
+},
+"42250": {
+"nombre": "BMW M 1000 RR",
+"tema": "Technic",
+"pvp": 79.99,
+"img": "https://images.brickset.com/sets/images/42250-1.jpg",
+"retirada": null,
+"piezas": 675,
+"edad": 10,
+"anio": 2027
+},
+"42254": {
+"nombre": "Solar System Planets in Orbit",
+"tema": "Technic",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/42254-1.jpg",
+"retirada": null,
+"piezas": 572,
+"edad": 10,
+"anio": 2027
+},
+"42706": {
+"nombre": "Baby Panda Playground",
+"tema": "Friends",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/42706-1.jpg",
+"retirada": null,
+"piezas": 81,
+"edad": 5,
+"anio": 2027
+},
+"42708": {
+"nombre": "Bunny Spring Picnic",
+"tema": "Friends",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/42708-1.jpg",
+"retirada": null,
+"piezas": 184,
+"edad": 6,
+"anio": 2027
+},
+"42709": {
+"nombre": "Pet Care & Play Centre",
+"tema": "Friends",
+"pvp": 49.99,
+"img": "https://images.brickset.com/sets/images/42709-1.jpg",
+"retirada": null,
+"piezas": 366,
+"edad": 7,
+"anio": 2027
+},
+"42711": {
+"nombre": "Handbag & Accessories Shop",
+"tema": "Friends",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/42711-1.jpg",
+"retirada": null,
+"piezas": 110,
+"edad": 6,
+"anio": 2027
+},
+"42712": {
+"nombre": "Dog Fashion Show",
+"tema": "Friends",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/42712-1.jpg",
+"retirada": null,
+"piezas": 225,
+"edad": 6,
+"anio": 2027
+},
+"42713": {
+"nombre": "Yummy Donut Truck",
+"tema": "Friends",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/42713-1.jpg",
+"retirada": null,
+"piezas": 94,
+"edad": 4,
+"anio": 2027
+},
+"42714": {
+"nombre": "Birthday Party Cupcake",
+"tema": "Friends",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/42714-1.jpg",
+"retirada": null,
+"piezas": 158,
+"edad": 6,
+"anio": 2027
+},
+"42715": {
+"nombre": "Heartlake City Chocolate & Sweet Shop",
+"tema": "Friends",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/42715-1.jpg",
+"retirada": null,
+"piezas": 372,
+"edad": 6,
+"anio": 2027
+},
+"42717": {
+"nombre": "Family Dollhouse",
+"tema": "Friends",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/42717-1.jpg",
+"retirada": null,
+"piezas": 212,
+"edad": 5,
+"anio": 2027
+},
+"42718": {
+"nombre": "Friendship Party Bus",
+"tema": "Friends",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/42718-1.jpg",
+"retirada": null,
+"piezas": 676,
+"edad": 7,
+"anio": 2027
+},
+"42719": {
+"nombre": "Heartlake City Shopping Mall",
+"tema": "Friends",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/42719-1.jpg",
+"retirada": null,
+"piezas": 843,
+"edad": 7,
+"anio": 2027
+},
+"42726": {
+"nombre": "Birthday Pyjama Party",
+"tema": "Friends",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/42726-1.jpg",
+"retirada": null,
+"piezas": 313,
+"edad": 6,
+"anio": 2027
+},
+"42728": {
+"nombre": "Heartlake City Art & Design School",
+"tema": "Friends",
+"pvp": 74.99,
+"img": "https://images.brickset.com/sets/images/42728-1.jpg",
+"retirada": null,
+"piezas": 711,
+"edad": 8,
+"anio": 2027
+},
+"43036": {
+"nombre": "Lamine Yamal - Football Highlights",
+"tema": "Editions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/43036-1.jpg",
+"retirada": null,
+"piezas": 430,
+"edad": 10,
+"anio": 2027
+},
+"43057": {
+"nombre": "F1 Race Week Calendar 2027",
+"tema": "Editions",
+"pvp": 89.99,
+"img": "https://images.brickset.com/sets/images/43057-1.jpg",
+"retirada": null,
+"piezas": 1006,
+"edad": 10,
+"anio": 2027
+},
+"43058": {
+"nombre": "Ferrari SF-26 F1 Car",
+"tema": "Editions",
+"pvp": 89.99,
+"img": "https://images.brickset.com/sets/images/43058-1.jpg",
+"retirada": null,
+"piezas": 740,
+"edad": 14,
+"anio": 2027
+},
+"43059": {
+"nombre": "Cadillac MAC-26 F1 Car",
+"tema": "Editions",
+"pvp": 89.99,
+"img": "https://images.brickset.com/sets/images/43059-1.jpg",
+"retirada": null,
+"piezas": 712,
+"edad": 14,
+"anio": 2027
+},
+"43308": {
+"nombre": "Twirling Elsa & Snowgies",
+"tema": "Disney",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/43308-1.jpg",
+"retirada": null,
+"piezas": 98,
+"edad": 5,
+"anio": 2027
+},
+"43309": {
+"nombre": "Twirling Olaf & Bruni",
+"tema": "Disney",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/43309-1.jpg",
+"retirada": null,
+"piezas": 97,
+"edad": 5,
+"anio": 2027
+},
+"43310": {
+"nombre": "Aurora's Mini Castle",
+"tema": "Disney",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/43310-1.jpg",
+"retirada": null,
+"piezas": 132,
+"edad": 5,
+"anio": 2027
+},
+"43311": {
+"nombre": "Jasmine's Mini Palace",
+"tema": "Disney",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/43311-1.jpg",
+"retirada": null,
+"piezas": 116,
+"edad": 5,
+"anio": 2027
+},
+"43313": {
+"nombre": "Ariel's Magical Underwater Palace",
+"tema": "Disney",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/43313-1.jpg",
+"retirada": null,
+"piezas": 117,
+"edad": 4,
+"anio": 2027
+},
+"43314": {
+"nombre": "Cats and Dogs Magical Castle Fun",
+"tema": "Disney",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/43314-1.jpg",
+"retirada": null,
+"piezas": 283,
+"edad": 4,
+"anio": 2027
+},
+"43315": {
+"nombre": "Elsa and The Nokk's Adventure",
+"tema": "Disney",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/43315-1.jpg",
+"retirada": null,
+"piezas": 97,
+"edad": 4,
+"anio": 2027
+},
+"43324": {
+"nombre": "Lady and the Tramp",
+"tema": "Disney",
+"pvp": 79.99,
+"img": "https://images.brickset.com/sets/images/43324-1.jpg",
+"retirada": null,
+"piezas": 1044,
+"edad": 18,
+"anio": 2027
+},
+"43332": {
+"nombre": "Zootopia's Judy & Nick",
+"tema": "Disney",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/43332-1.jpg",
+"retirada": null,
+"piezas": 560,
+"edad": 9,
+"anio": 2027
+},
+"43340": {
+"nombre": "Sulley, Mike & Boo",
+"tema": "Disney",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/43340-1.jpg",
+"retirada": null,
+"piezas": 1052,
+"edad": 9,
+"anio": 2027
+},
+"60513": {
+"nombre": "The LEGO Van",
+"tema": "City",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/60513-1.jpg",
+"retirada": null,
+"piezas": 70,
+"edad": 5,
+"anio": 2027
+},
+"60514": {
+"nombre": "Recycling Truck",
+"tema": "City",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/60514-1.jpg",
+"retirada": null,
+"piezas": 62,
+"edad": 5,
+"anio": 2027
+},
+"60515": {
+"nombre": "Popcorn Tuk-Tuk",
+"tema": "City",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/60515-1.jpg",
+"retirada": null,
+"piezas": 136,
+"edad": 5,
+"anio": 2027
+},
+"60516": {
+"nombre": "Stunt Plane",
+"tema": "City",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/60516-1.jpg",
+"retirada": null,
+"piezas": 79,
+"edad": 5,
+"anio": 2027
+},
+"60517": {
+"nombre": "Dump Truck, Bulldozer & Cement Mixer",
+"tema": "City",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/60517-1.jpg",
+"retirada": null,
+"piezas": 107,
+"edad": 4,
+"anio": 2027
+},
+"60518": {
+"nombre": "Off-Road Truck",
+"tema": "City",
+"pvp": 17.99,
+"img": "https://images.brickset.com/sets/images/60518-1.jpg",
+"retirada": null,
+"piezas": 118,
+"edad": 5,
+"anio": 2027
+},
+"60519": {
+"nombre": "Ice Cream Truck",
+"tema": "City",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/60519-1.jpg",
+"retirada": null,
+"piezas": 215,
+"edad": 5,
+"anio": 2027
+},
+"60520": {
+"nombre": "Panda Tour Bus",
+"tema": "City",
+"pvp": 34.99,
+"img": "https://images.brickset.com/sets/images/60520-1.jpg",
+"retirada": null,
+"piezas": 309,
+"edad": 6,
+"anio": 2027
+},
+"60521": {
+"nombre": "Race Car vs. Speed Boat",
+"tema": "City",
+"pvp": 34.99,
+"img": "https://images.brickset.com/sets/images/60521-1.jpg",
+"retirada": null,
+"piezas": 249,
+"edad": 6,
+"anio": 2027
+},
+"60526": {
+"nombre": "F1 Alpine & Cadillac Race Cars",
+"tema": "City",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/60526-1.jpg",
+"retirada": null,
+"piezas": 99,
+"edad": 4,
+"anio": 2027
+},
+"60527": {
+"nombre": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+"tema": "City",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/60527-1.jpg",
+"retirada": null,
+"piezas": 528,
+"edad": 7,
+"anio": 2027
+},
+"60528": {
+"nombre": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+"tema": "City",
+"pvp": 119.99,
+"img": "https://images.brickset.com/sets/images/60528-1.jpg",
+"retirada": null,
+"piezas": 1276,
+"edad": 8,
+"anio": 2027
+},
+"60530": {
+"nombre": "F1 Driver with Mercedes-AMG Race Car",
+"tema": "City",
+"pvp": 12.99,
+"img": "https://images.brickset.com/sets/images/60530-1.jpg",
+"retirada": null,
+"piezas": 86,
+"edad": 6,
+"anio": 2027
+},
+"60532": {
+"nombre": "Police Car",
+"tema": "City",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/60532-1.jpg",
+"retirada": null,
+"piezas": 103,
+"edad": 5,
+"anio": 2027
+},
+"60533": {
+"nombre": "Police Helicopter Prison Break",
+"tema": "City",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/60533-1.jpg",
+"retirada": null,
+"piezas": 211,
+"edad": 6,
+"anio": 2027
+},
+"60534": {
+"nombre": "Police Truck & Undercover Police Car",
+"tema": "City",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/60534-1.jpg",
+"retirada": null,
+"piezas": 563,
+"edad": 7,
+"anio": 2027
+},
+"60535": {
+"nombre": "Police Station",
+"tema": "City",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/60535-1.jpg",
+"retirada": null,
+"piezas": 1124,
+"edad": 7,
+"anio": 2027
+},
+"60536": {
+"nombre": "High Speed Passenger Train",
+"tema": "City",
+"pvp": 179.99,
+"img": "https://images.brickset.com/sets/images/60536-1.jpg",
+"retirada": null,
+"piezas": 1205,
+"edad": 7,
+"anio": 2027
+},
+"60539": {
+"nombre": "Interstellar Space Shuttle",
+"tema": "City",
+"pvp": 24.99,
+"img": "https://images.brickset.com/sets/images/60539-1.jpg",
+"retirada": null,
+"piezas": 263,
+"edad": 6,
+"anio": 2027
+},
+"60541": {
+"nombre": "Fire, Police & Construction Parade Truck",
+"tema": "City",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/60541-1.jpg",
+"retirada": null,
+"piezas": 274,
+"edad": 5,
+"anio": 2027
+},
+"67001": {
+"nombre": "Spider-Man vs. Demo Goblin",
+"tema": "Marvel Super Heroes",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/67001-1.jpg",
+"retirada": null,
+"piezas": 82,
+"edad": 6,
+"anio": 2027
+},
+"67002": {
+"nombre": "Scarlet Spider Mech vs. Lasher",
+"tema": "Marvel Super Heroes",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/67002-1.jpg",
+"retirada": null,
+"piezas": 146,
+"edad": 6,
+"anio": 2027
+},
+"67003": {
+"nombre": "Mech Battle: Doctor Doom vs. Thor",
+"tema": "Marvel Super Heroes",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/67003-1.jpg",
+"retirada": null,
+"piezas": 237,
+"edad": 6,
+"anio": 2027
+},
+"67004": {
+"nombre": "Epic Battle: Spider-Man vs. Green Goblin",
+"tema": "Marvel Super Heroes",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/67004-1.jpg",
+"retirada": null,
+"piezas": 240,
+"edad": 9,
+"anio": 2027
+},
+"67005": {
+"nombre": "Marvel What If...? Doctor Strange Supreme",
+"tema": "Marvel Super Heroes",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/67005-1.jpg",
+"retirada": null,
+"piezas": 814,
+"edad": 9,
+"anio": 2027
+},
+"67006": {
+"nombre": "The Marvel Skyline",
+"tema": "Marvel Super Heroes",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/67006-1.jpg",
+"retirada": null,
+"piezas": 1261,
+"edad": 18,
+"anio": 2027
+},
+"67008": {
+"nombre": "Batman Returns Batmobile & Duck",
+"tema": "DC Comics Super Heroes",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/67008-1.jpg",
+"retirada": null,
+"piezas": 672,
+"edad": 9,
+"anio": 2027
+},
+"67009": {
+"nombre": "Arkham Batman Batmobile",
+"tema": "DC Comics Super Heroes",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/67009-1.jpg",
+"retirada": null,
+"piezas": 317,
+"edad": 9,
+"anio": 2027
+},
+"67012": {
+"nombre": "The Joker Wall Art Comic Cover",
+"tema": "Art",
+"pvp": 169.99,
+"img": "https://images.brickset.com/sets/images/67012-1.jpg",
+"retirada": null,
+"piezas": 1849,
+"edad": 18,
+"anio": 2027
+},
+"67021": {
+"nombre": "Doctor Doom Collector's Edition",
+"tema": "Marvel Super Heroes",
+"pvp": 149.99,
+"img": "https://images.brickset.com/sets/images/67021-1.jpg",
+"retirada": null,
+"piezas": 1421,
+"edad": 18,
+"anio": 2027
+},
+"67022": {
+"nombre": "Spider-Man 3 Logo",
+"tema": "Marvel Super Heroes",
+"pvp": 54.99,
+"img": "https://images.brickset.com/sets/images/67022-1.jpg",
+"retirada": null,
+"piezas": 480,
+"edad": 12,
+"anio": 2027
+},
+"67023": {
+"nombre": "Marvel Rivals: Jeff the Land Shark",
+"tema": "Marvel Super Heroes",
+"pvp": 49.99,
+"img": "https://images.brickset.com/sets/images/67023-1.jpg",
+"retirada": null,
+"piezas": 495,
+"edad": 12,
+"anio": 2027
+},
+"71873": {
+"nombre": "Cole vs. Evil Cole Spinner",
+"tema": "Ninjago",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/71873-1.jpg",
+"retirada": null,
+"piezas": 58,
+"edad": 6,
+"anio": 2027
+},
+"71875": {
+"nombre": "Lloyd vs. Ras Spinner Battle",
+"tema": "Ninjago",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/71875-1.jpg",
+"retirada": null,
+"piezas": 153,
+"edad": 6,
+"anio": 2027
+},
+"71876": {
+"nombre": "Kai's Red Fire Dragon",
+"tema": "Ninjago",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/71876-1.jpg",
+"retirada": null,
+"piezas": 191,
+"edad": 7,
+"anio": 2027
+},
+"71877": {
+"nombre": "Jay's Transforming Jet",
+"tema": "Ninjago",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/71877-1.jpg",
+"retirada": null,
+"piezas": 365,
+"edad": 8,
+"anio": 2027
+},
+"71879": {
+"nombre": "Zane's Transforming Mech",
+"tema": "Ninjago",
+"pvp": 49.99,
+"img": "https://images.brickset.com/sets/images/71879-1.jpg",
+"retirada": null,
+"piezas": 491,
+"edad": 7,
+"anio": 2027
+},
+"71880": {
+"nombre": "Arin's Transforming Bike",
+"tema": "Ninjago",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/71880-1.jpg",
+"retirada": null,
+"piezas": 108,
+"edad": 7,
+"anio": 2027
+},
+"71881": {
+"nombre": " Kai's Dual Pull-Back Racers",
+"tema": "Ninjago",
+"pvp": 64.99,
+"img": "https://images.brickset.com/sets/images/71881-1.jpg",
+"retirada": null,
+"piezas": 370,
+"edad": 7,
+"anio": 2027
+},
+"71882": {
+"nombre": "Gardoz the Transforming Dragon",
+"tema": "Ninjago",
+"pvp": 89.99,
+"img": "https://images.brickset.com/sets/images/71882-1.jpg",
+"retirada": null,
+"piezas": 757,
+"edad": 8,
+"anio": 2027
+},
+"71883": {
+"nombre": "Destiny's Bounty",
+"tema": "Ninjago",
+"pvp": 139.99,
+"img": "https://images.brickset.com/sets/images/71883-1.jpg",
+"retirada": null,
+"piezas": 1282,
+"edad": 9,
+"anio": 2027
+},
+"71887": {
+"nombre": "Oni Demon Mech",
+"tema": "Ninjago",
+"pvp": 129.99,
+"img": "https://images.brickset.com/sets/images/71887-1.jpg",
+"retirada": null,
+"piezas": 1326,
+"edad": 12,
+"anio": 2027
+},
+"71888": {
+"nombre": "Ivo's Ninja Dojo",
+"tema": "Ninjago",
+"pvp": 279.99,
+"img": "https://images.brickset.com/sets/images/71888-1.jpg",
+"retirada": null,
+"piezas": 3495,
+"edad": 14,
+"anio": 2027
+},
+"71889": {
+"nombre": "Earth Mech Battle Unit",
+"tema": "Ninjago",
+"pvp": 69.99,
+"img": "https://images.brickset.com/sets/images/71889-1.jpg",
+"retirada": null,
+"piezas": 733,
+"edad": 10,
+"anio": 2027
+},
+"72052": {
+"nombre": "Mario's Pipe Jump",
+"tema": "Super Mario",
+"pvp": 9.99,
+"img": "https://images.brickset.com/sets/images/72052-1.jpg",
+"retirada": null,
+"piezas": 61,
+"edad": 6,
+"anio": 2027
+},
+"72054": {
+"nombre": "Racing with Mario",
+"tema": "Super Mario",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/72054-1.jpg",
+"retirada": null,
+"piezas": 84,
+"edad": 6,
+"anio": 2027
+},
+"72055": {
+"nombre": "Mario's Beach Adventures",
+"tema": "Super Mario",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/72055-1.jpg",
+"retirada": null,
+"piezas": 196,
+"edad": 6,
+"anio": 2027
+},
+"72056": {
+"nombre": "Luigi & Bowser Jr.'s Race",
+"tema": "Super Mario",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/72056-1.jpg",
+"retirada": null,
+"piezas": 104,
+"edad": 4,
+"anio": 2027
+},
+"72057": {
+"nombre": "Yoshi at Mario's House",
+"tema": "Super Mario",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/72057-1.jpg",
+"retirada": null,
+"piezas": 147,
+"edad": 4,
+"anio": 2027
+},
+"72058": {
+"nombre": "Bowser's Rumbling Race",
+"tema": "Super Mario",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/72058-1.jpg",
+"retirada": null,
+"piezas": 409,
+"edad": 7,
+"anio": 2027
+},
+"72060": {
+"nombre": "Fire Mario & Bowser's Castle",
+"tema": "Super Mario",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/72060-1.jpg",
+"retirada": null,
+"piezas": 850,
+"edad": 8,
+"anio": 2027
+},
+"72061": {
+"nombre": "Fire Luigi vs. Koopa Troopa Battle",
+"tema": "Super Mario",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/72061-1.jpg",
+"retirada": null,
+"piezas": 241,
+"edad": 7,
+"anio": 2027
+},
+"72118": {
+"nombre": "All-in-One Activator ",
+"tema": "SMART Play",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/72118-1.jpg",
+"retirada": null,
+"piezas": 81,
+"edad": 6,
+"anio": 2027
+},
+"75463": {
+"nombre": "Luke Skywalker's X-wing Microfighter",
+"tema": "Star Wars",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/75463-1.jpg",
+"retirada": null,
+"piezas": 120,
+"edad": 6,
+"anio": 2027
+},
+"75464": {
+"nombre": "Anakin Skywalker's Jedi Starfighter",
+"tema": "Star Wars",
+"pvp": 24.99,
+"img": "https://images.brickset.com/sets/images/75464-1.jpg",
+"retirada": null,
+"piezas": 160,
+"edad": 5,
+"anio": 2027
+},
+"75466": {
+"nombre": "Darth Vader 2 in 1 Wall Art",
+"tema": "Star Wars",
+"pvp": 69.99,
+"img": "https://images.brickset.com/sets/images/75466-1.jpg",
+"retirada": null,
+"piezas": 628,
+"edad": 18,
+"anio": 2027
+},
+"75467": {
+"nombre": "A New Hope Movie Poster",
+"tema": "Star Wars",
+"pvp": 299.99,
+"img": "https://images.brickset.com/sets/images/75467-1.jpg",
+"retirada": null,
+"piezas": 3209,
+"edad": 18,
+"anio": 2027
+},
+"75470": {
+"nombre": "Mustafar Duel",
+"tema": "Star Wars",
+"pvp": 39.99,
+"img": "https://images.brickset.com/sets/images/75470-1.jpg",
+"retirada": null,
+"piezas": 372,
+"edad": 9,
+"anio": 2027
+},
+"75476": {
+"nombre": "Endor Battle Pack",
+"tema": "Star Wars",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/75476-1.jpg",
+"retirada": null,
+"piezas": 168,
+"edad": 6,
+"anio": 2027
+},
+"75478": {
+"nombre": "Rebel Y-wing Starfighter",
+"tema": "Star Wars",
+"pvp": 79.99,
+"img": "https://images.brickset.com/sets/images/75478-1.jpg",
+"retirada": null,
+"piezas": 676,
+"edad": 8,
+"anio": 2027
+},
+"75480": {
+"nombre": "Duel on Bespin",
+"tema": "Star Wars",
+"pvp": 79.99,
+"img": "https://images.brickset.com/sets/images/75480-1.jpg",
+"retirada": null,
+"piezas": 718,
+"edad": 9,
+"anio": 2027
+},
+"75482": {
+"nombre": "Up-Scaled Luke Skywalker Minifigure",
+"tema": "Star Wars",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/75482-1.jpg",
+"retirada": null,
+"piezas": 981,
+"edad": 10,
+"anio": 2027
+},
+"75495": {
+"nombre": "Stormtrooper (Concept Art) Helmet",
+"tema": "Star Wars",
+"pvp": 79.99,
+"img": "https://images.brickset.com/sets/images/75495-1.jpg",
+"retirada": null,
+"piezas": 832,
+"edad": 18,
+"anio": 2027
+},
+"76479": {
+"nombre": "Harry Meets Dobby",
+"tema": "Harry Potter",
+"pvp": 14.99,
+"img": "https://images.brickset.com/sets/images/76479-1.jpg",
+"retirada": null,
+"piezas": 102,
+"edad": 7,
+"anio": 2027
+},
+"76481": {
+"nombre": "Privet Drive",
+"tema": "Harry Potter",
+"pvp": 59.99,
+"img": "https://images.brickset.com/sets/images/76481-1.jpg",
+"retirada": null,
+"piezas": 545,
+"edad": 8,
+"anio": 2027
+},
+"76482": {
+"nombre": "Gryffindor Common Room",
+"tema": "Harry Potter",
+"pvp": 89.99,
+"img": "https://images.brickset.com/sets/images/76482-1.jpg",
+"retirada": null,
+"piezas": 738,
+"edad": 9,
+"anio": 2027
+},
+"76483": {
+"nombre": "First Year at Hogwarts Castle",
+"tema": "Harry Potter",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/76483-1.jpg",
+"retirada": null,
+"piezas": 773,
+"edad": 8,
+"anio": 2027
+},
+"76487": {
+"nombre": "Hogwarts Express & Platform 9¾",
+"tema": "Harry Potter",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/76487-1.jpg",
+"retirada": null,
+"piezas": 771,
+"edad": 9,
+"anio": 2027
+},
+"77084": {
+"nombre": "P-1000",
+"tema": "Fortnite",
+"pvp": 89.99,
+"img": "https://images.brickset.com/sets/images/77084-1.jpg",
+"retirada": null,
+"piezas": 1103,
+"edad": 14,
+"anio": 2027
+},
+"77088": {
+"nombre": "Guaco's Tacos",
+"tema": "Fortnite",
+"pvp": 19.99,
+"img": "https://images.brickset.com/sets/images/77088-1.jpg",
+"retirada": null,
+"piezas": 193,
+"edad": 14,
+"anio": 2027
+},
+"77267": {
+"nombre": "Ferrari SF-26 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77267-1.jpg",
+"retirada": null,
+"piezas": 230,
+"edad": 10,
+"anio": 2027
+},
+"77268": {
+"nombre": "Oracle Red Bull Racing RB22 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77268-1.jpg",
+"retirada": null,
+"piezas": 203,
+"edad": 18,
+"anio": 2027
+},
+"77269": {
+"nombre": "McLaren Mastercard MCL40 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77269-1.jpg",
+"retirada": null,
+"piezas": 198,
+"edad": 10,
+"anio": 2027
+},
+"77270": {
+"nombre": "Mercedes-AMG PETRONAS W17 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77270-1.jpg",
+"retirada": null,
+"piezas": 216,
+"edad": 10,
+"anio": 2027
+},
+"77271": {
+"nombre": "Aston Martin Aramco AMR26 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77271-1.jpg",
+"retirada": null,
+"piezas": 199,
+"edad": 10,
+"anio": 2027
+},
+"77272": {
+"nombre": "Atlassian Williams FW48 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77272-1.jpg",
+"retirada": null,
+"piezas": 231,
+"edad": 10,
+"anio": 2027
+},
+"77273": {
+"nombre": "Visa Cash App RB VCARB 03 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77273-1.jpg",
+"retirada": null,
+"piezas": 206,
+"edad": 18,
+"anio": 2027
+},
+"77274": {
+"nombre": "BWT Alpine A526 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77274-1.jpg",
+"retirada": null,
+"piezas": 212,
+"edad": 10,
+"anio": 2027
+},
+"77275": {
+"nombre": "TGR Haas VF-26 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77275-1.jpg",
+"retirada": null,
+"piezas": 209,
+"edad": 10,
+"anio": 2027
+},
+"77276": {
+"nombre": "Audi Revolut R26 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77276-1.jpg",
+"retirada": null,
+"piezas": 215,
+"edad": 10,
+"anio": 2027
+},
+"77277": {
+"nombre": "Cadillac MAC-26 F1 Race Car",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77277-1.jpg",
+"retirada": null,
+"piezas": 212,
+"edad": 10,
+"anio": 2027
+},
+"77280": {
+"nombre": "Lamborghini Fenomeno",
+"tema": "Speed Champions",
+"pvp": 29.99,
+"img": "https://images.brickset.com/sets/images/77280-1.jpg",
+"retirada": null,
+"piezas": 280,
+"edad": 9,
+"anio": 2027
+},
+"80122": {
+"nombre": "Auspicious Pixiu Under Fortune Tree",
+"tema": "Seasonal",
+"pvp": 69.99,
+"img": "https://images.brickset.com/sets/images/80122-1.jpg",
+"retirada": null,
+"piezas": 879,
+"edad": 9,
+"anio": 2027
+},
+"80123": {
+"nombre": "Spring Festival Voyage",
+"tema": "Seasonal",
+"pvp": 99.99,
+"img": "https://images.brickset.com/sets/images/80123-1.jpg",
+"retirada": null,
+"piezas": 1529,
+"edad": 9,
+"anio": 2027
 }
 }
 }
