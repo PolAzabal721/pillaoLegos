@@ -1,6 +1,6 @@
 # Pillao Bloques
 
-> Comparador de precios de sets de LEGO en España. Compara 1329 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
+> Comparador de precios de sets de LEGO en España. Compara 1395 productos en 8 tiendas online con el envío a España incluido, se actualiza varias veces al día y guarda el historial de precios de cada producto. No vende nada: enlaza a la tienda más barata.
 
 Datos útiles:
 - Todos los precios incluyen IVA y el envío a España; el precio válido es siempre el de la tienda.
@@ -16,17 +16,17 @@ Datos útiles:
 
 ## Temas
 
-- [Star Wars](https://pillaobloques.com/tema/star-wars/): 105 productos
-- [City](https://pillaobloques.com/tema/city/): 86 productos
-- [Technic](https://pillaobloques.com/tema/technic/): 68 productos
+- [Star Wars](https://pillaobloques.com/tema/star-wars/): 122 productos
+- [City](https://pillaobloques.com/tema/city/): 92 productos
+- [Technic](https://pillaobloques.com/tema/technic/): 71 productos
+- [Disney](https://pillaobloques.com/tema/disney/): 67 productos
 - [Fórmula 1](https://pillaobloques.com/tema/formula-1/): 63 productos
-- [Disney](https://pillaobloques.com/tema/disney/): 62 productos
+- [Friends](https://pillaobloques.com/tema/friends/): 53 productos
 - [Marvel](https://pillaobloques.com/tema/marvel/): 52 productos
-- [Friends](https://pillaobloques.com/tema/friends/): 51 productos
-- [Ninjago](https://pillaobloques.com/tema/ninjago/): 31 productos
-- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 30 productos
-- [Icons](https://pillaobloques.com/tema/icons/): 28 productos
-- [Super Mario](https://pillaobloques.com/tema/super-mario/): 23 productos
+- [Harry Potter](https://pillaobloques.com/tema/harry-potter/): 33 productos
+- [Ninjago](https://pillaobloques.com/tema/ninjago/): 32 productos
+- [Icons](https://pillaobloques.com/tema/icons/): 30 productos
+- [Super Mario](https://pillaobloques.com/tema/super-mario/): 24 productos
 - [Animal Crossing](https://pillaobloques.com/tema/animal-crossing/): 16 productos
 - [Pokémon](https://pillaobloques.com/tema/pokemon/): 11 productos
 - [One Piece](https://pillaobloques.com/tema/one-piece/): 5 productos
@@ -46,11 +46,16 @@ Datos útiles:
 
 - [75451 · Batalla contra el Droide Centinela en el Palacio Hutt](https://pillaobloques.com/set/75451-batalla-contra-el-droide-centinela-en-el-palacio-hutt/): desde 28.48 €
 - [10330 · Icons McLaren MP4/4 y Ayrton Senna Maqueta de coche para adultos](https://pillaobloques.com/set/10330-icons-mclaren-mp4-4-y-ayrton-senna-maqueta-de-coche-para-adultos/): desde 44.00 €
+- [10328 · Botanical Ramo de Rosas Rojas Icons](https://pillaobloques.com/set/10328-botanical-ramo-de-rosas-rojas-icons/): desde 48.37 €
 - [75379 · R2-D2 para Construir, Droide con Accesorios y Placa de Información, Ideal para Exponer y Revivir Aventuras Galácticas](https://pillaobloques.com/set/75379-r2-d2-para-construir-droide-con-accesorios-y-placa-de-informacio/): desde 60.81 €
+- [11026 · Classic Base Blanca](https://pillaobloques.com/set/11026-classic-base-blanca/): desde 8.99 €
 - [75436 · Moto Speeder del Mandaloriano](https://pillaobloques.com/set/75436-moto-speeder-del-mandaloriano/): desde 9.99 €
+- [11024 · Classic Base Gris](https://pillaobloques.com/set/11024-classic-base-gris/): desde 11.09 €
 - [75443 · Hogar de Grogu](https://pillaobloques.com/set/75443-hogar-de-grogu/): desde 12.95 €
+- [40460 · Rosas (contiene 2 flores rojas, hojas verdes y tallos de longitud ajustable)](https://pillaobloques.com/set/40460-rosas-contiene-2-flores-rojas-hojas-verdes-y-tallos-de-longitud/): desde 14.99 €
 - [77256 · Speed Champions Máquina del Tiempo de Regreso al Futuro](https://pillaobloques.com/set/77256-speed-champions-maquina-del-tiempo-de-regreso-al-futuro/): desde 15.98 €
 - [75437 · Speeder de Cobb Vanth](https://pillaobloques.com/set/75437-speeder-de-cobb-vanth/): desde 18.48 €
+- [60415 · Coche de Policía y Potente Deportivo](https://pillaobloques.com/set/60415-coche-de-policia-y-potente-deportivo/): desde 18.95 €
 - [21586 · El Jardin Pálido](https://pillaobloques.com/set/21586-el-jardin-palido/): desde 19.99 €
 - [75449 · Pack de Combate Asedio de Mandaloriano](https://pillaobloques.com/set/75449-pack-de-combate-asedio-de-mandaloriano/): desde 19.99 €
 - [21585 · Minecraft La Granja de Gallinas](https://pillaobloques.com/set/21585-minecraft-la-granja-de-gallinas/): desde 19.99 €
@@ -77,13 +82,8 @@ Datos útiles:
 - [21588 · Minecraft El Zorro](https://pillaobloques.com/set/21588-minecraft-el-zorro/): desde 40.01 €
 - [10914 · Duplo Caja ladrillos deluxe](https://pillaobloques.com/set/10914-duplo-caja-ladrillos-deluxe/): desde 40.78 €
 - [76481 · Harry Potter™ Privet Drive - Juguete de Construcción de una Casa - Mayores de 8 Años](https://pillaobloques.com/set/76481-harry-potter-privet-drive-juguete-de-construccion-de-una-casa-ma/): desde 41.56 €
+- [77264 · Speed Champions Jaguar Project 7 y Land Rover Defender](https://pillaobloques.com/set/77264-speed-champions-jaguar-project-7-y-land-rover-defender/): desde 42.16 €
 - [75441 · Crucero de Ataque Clase Venator - Maqueta para Construir para Adultos de Nave de la República - Decoración para el Salón - Para Fans de La Venganza de los Sith](https://pillaobloques.com/set/75441-crucero-de-ataque-clase-venator-maqueta-para-construir-para-adul/): desde 43.21 €
-- [76482 · Harry Potter™ Sala Común de Gryffindor™ - Juguete de Construcción de Hogwarts™ 9+](https://pillaobloques.com/set/76482-harry-potter-sala-comun-de-gryffindor-juguete-de-construccion-de/): desde 44.33 €
-- [10328 · Botanicals - Ramo de Rosas](https://pillaobloques.com/set/10328-botanicals-ramo-de-rosas/): desde 48.37 €
-- [76349 · Spider-Man: Persecución del Furgón Penitenciario de Juguete](https://pillaobloques.com/set/76349-spider-man-persecucion-del-furgon-penitenciario-de-juguete/): desde 48.70 €
-- [10329 · Plantas Diminutas LEGO Botanical con 9 Flores Artificiales para Construir en Maceta](https://pillaobloques.com/set/10329-plantas-diminutas-lego-botanical-con-9-flores-artificiales-para/): desde 49.99 €
-- [67023 · Rivals: Jeff the Land Shark - Juguete de Construcción Coleccionable 12+](https://pillaobloques.com/set/67023-rivals-jeff-the-land-shark-juguete-de-construccion-coleccionable/): desde 49.99 €
-- [42222 · Hipercoche Bugatti Chiron Pur Sport - Maqueta de Coche de Carreras de Juguete con Motor W16, Dirección y Puertas que Se Abren para Niños de 9+ Años y Fans del Motor](https://pillaobloques.com/set/42222-hipercoche-bugatti-chiron-pur-sport-maqueta-de-coche-de-carreras/): desde 51.46 €
 
 ## Optional
 
